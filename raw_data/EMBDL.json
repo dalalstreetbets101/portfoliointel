@@ -2,11 +2,11 @@
   "ticker": "NSE:EMBDL",
   "company_name": "Embassy Developments Ltd",
   "sector": "Infra & Railways",
-  "news_found": true,
-  "ltp": 50.03,
-  "change": 0.29,
-  "change_percent": 0.58,
-  "prev_close": 49.74,
+  "news_found": false,
+  "ltp": 51.08,
+  "change": 1.05,
+  "change_percent": 2.1,
+  "prev_close": 50.03,
   "fifty_two_week_high": 78.39,
   "fifty_two_week_low": 39.46,
   "currency": "INR",
@@ -14,7 +14,7 @@
     "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-11-22) Embassy Developments Updates Share Encumbrance Details Under SEBI Takeover Code - scanx.trade [scanx.trade]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-11-22",
-      "headline": "Embassy Developments Updates Share Encumbrance Details Under SEBI Takeover Code - scanx.trade",
-      "category": "Government Policy & Regulatory",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSDFZWFZOOUhqTlVWNWFoWW5hQlVfb0t6VHEwdy1MbkNMS1RxeTVwNTVZOHhBYzZwN0s0NUVEYVFZTklCcE1oaTllay1DNGRLZ3N5ZnRTVTBzM2UwVnVycnNXSEhmWGFCU3hVUmFXUFBhZ0dOYmxSdUdBMG8waTB4NHE1NjVieFpOWlFHSmctQWE0SlNmMVlibVBVUVFLLU9Rd2JEajhTU29rVktSMy04YnV3VVMwdGI4V0Z0cE5lUUR3NTNmYkkwY2kzYXRtakVQMHRJV1FtSzZRVHdlWE56clVZN19GdTBn?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-11-22. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    }
-  ]
+  "developments": []
 }

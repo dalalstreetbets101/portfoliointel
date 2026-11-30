@@ -3,10 +3,10 @@
   "company_name": "Titagarh Rail Systems Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 751.35,
-  "change": 3.55,
-  "change_percent": 0.47,
-  "prev_close": 747.8,
+  "ltp": 749.7,
+  "change": -1.65,
+  "change_percent": -0.22,
+  "prev_close": 751.35,
   "fifty_two_week_high": 971,
   "fifty_two_week_low": 568.7,
   "currency": "INR",
@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-23) Titagarh Rail Systems wins JSW wagon order, delivers naval vessel, gets auto carrier clearance - BusinessLine [BusinessLine]",
+    "order_inflow_changes": "(2026-11-28) Titagarh Rail Systems Wins Rs. 770.9 mn JSW Wagon Order - Construction World [Construction World]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Machine Maker publication."
     },
     {
-      "date": "2026-11-23",
-      "headline": "Titagarh Rail Systems wins JSW wagon order, delivers naval vessel, gets auto carrier clearance - BusinessLine",
+      "date": "2026-11-28",
+      "headline": "Titagarh Rail Systems Wins Rs. 770.9 mn JSW Wagon Order - Construction World",
       "category": "Order Inflows & Contracts",
-      "source_name": "BusinessLine",
-      "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaElKTk5QdzBfRHVpaDU3QWJxNFJVZ1hLSkJuVTh1V3dGbXpXLXZIVHhjOHQzU2xITnl6TGQzanliSjFJcDZodFc5TmNMVUFnWGJvLUFFa3EwQTRWa2VvYllORGRyV0REMVlJdUgzY3QzcW1xLV83NDBFaEh2OVFUNHFHOUk0YURGNjNmdFNhenQzMmRMVkF6REhrbXkwQVNBbkJCOXMwSUpsNTNpZHRNeG93U2tsdmJEVEVBTUc4Q20zX2xaMmFTZWlBVEhaaU94ZTc5ZkdkdXNPSVJkM3lhcDZCZGtGUjRFMHZtT3lfeVhrbXdBRTNhcmtzdGh4YW9W0gGHAkFVX3lxTE02M3dSX0hZRUhXdFRKUFBzUWpJYlp5amxYNGRraENaMl9KTHVfYjNIaHZrMEV3aDhfUzNUUkhxdTVmS19qSlVuREZkeHBMc0Ztd0VGb1QtR3Z5ZG9yMGRLZ3pUNUQ4THVGUy05X3NhNi10OTNUbkpmVjR6WXpIRlVWTjQ4YU9GRUp0bGVyVHdjN2VPX2hpYnFyZndmM3VsN2MxZHRjcC1rUVRmQWRLajJ6NFc0VHQ5QS1aV2NhV0hBcm9palA5M2FVTU8tQlBacXliN1FRN2l2THFITkQ1Q3VVRGhEOVZhR0tkM19SWDQ2LUh3QjJLcWdBc0VIQ1BtaC04el84c3lV?oc=5",
+      "source_name": "Construction World",
+      "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSU5sY3VwTk5KVzVycV9pbkVmd09yNzAzdHo4RkxjZlFTTHk3Q2lZOWZLQVZMTGJQTmlaOEUwLXNoZjJqMlZsdlY0SVdGWTVvNnM3TXUwaEN6U0ttWHpiaWo1ZDdIakVYRkhqYlVydnMyQ1NiMGpUVmdGd1prSEtQZ3kwZGFmUXhVX0ZyeERuVWFMcnRwdktjM1VTWXhqVGMtVE82Z0MzaVhPZkw1aHBwd1JFazNwMjdXTkQ5YVhiUXMzY2tDY21pZkVtU19xVGtfRjJyTVlZTFE5Ql9HRWotcnkzY2lHUEZMTm5mY0RKb2M?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by BusinessLine on 2026-11-23. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by Construction World on 2026-11-28. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from BusinessLine publication."
+      "hidden_implications": "Information verified directly from Construction World publication."
     }
   ]
 }

@@ -3,10 +3,10 @@
   "company_name": "Ircon International Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 110.73,
-  "change": 1.67,
-  "change_percent": 1.53,
-  "prev_close": 109.06,
+  "ltp": 109.02,
+  "change": -1.71,
+  "change_percent": -1.54,
+  "prev_close": 110.73,
   "fifty_two_week_high": 186.44,
   "fifty_two_week_low": 95.76,
   "currency": "INR",
@@ -16,8 +16,8 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-11-27) Ircon International fined ₹7.69 lakh by NSE and BSE for board non-compliance - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-25) Supreme Court Grants Bail To 3 Former Rajasthan PHED Officials In ₹979 Crore Jal Jeevan Mission Tender... - Live Law [Live Law]",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "demand_cycle_changes": "(2026-11-27) Ircon International Stock Price Forecast. Should You Buy IRCON.NS? - StockInvest.us [StockInvest.us]",
     "management_commentary": "(2026-11-24) IRCON International Stock Prediction 2026: Analyst Targets - Univest [Univest]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Univest publication."
     },
     {
-      "date": "2026-11-25",
-      "headline": "Supreme Court Grants Bail To 3 Former Rajasthan PHED Officials In ₹979 Crore Jal Jeevan Mission Tender... - Live Law",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Live Law",
-      "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS09EcUV3LV9XUzM4YmVVVVV6Yi1kYXRqMUgwSlo2RjVqQ0x5SU1aQ2VTVlVMWGdLMHgyNUlpbGF3MW1ZYXNmeVBDdFd2dHpENTg4TXhJb1NhYkJORUVKSHhZaTNla01uVDY1Tm10VENZZXpHLVpfMmJ1RDMtcmNUTmIxOEVyLWhBNmJnSmpBREhhUWg2emVqaWFlTE1MYXdfNG5VbTVfazFLNjE0ZkVVUGp4ajJwbzYxZHlPTmUtWmhzTHRwa3dLT081ODVRbktjZzRZUXBSQ2hxYlhYUkdjbHRtNWUzQkVSbVHSAeoBQVVfeXFMTUtPRHFFdy1fV1MzOGJlVVVVemItZGF0ajFIMEpaNkY1akNMeUlNWkNlU1ZVTFhnSzB4MjVJaWxhdzFtWWFzZnlQQ3RXdnR6RDU4OE14SW9TYWJCTkVFSkh4WWkzZWtNblQ2NU5tdFRDWWV6Ry1aXzJidUQzLXJjVE5iMThFci1oQTZiZ0pqQURIYVFoNnplamlhZUxNTGF3XzRuVW01X2sxSzYxNGZFVVBqeGoycG82MWR5T05lLVpoc0x0cGt3S09PNTg1UW5LY2c0WVFwUkNocWJYWFJHY2x0bTVlM0JFUm1R?oc=5",
+      "date": "2026-11-27",
+      "headline": "Ircon International Stock Price Forecast. Should You Buy IRCON.NS? - StockInvest.us",
+      "category": "Capex & Expansion",
+      "source_name": "StockInvest.us",
+      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CVEZsR1YxX3QtZWxGa0ZlNVVpdVNmdzZ5RnVidWlGdTZDbkNfNlJOc0lhRS1WalpYeGJMZGpBN2RNYlY4aFpHblNtamVqUQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Live Law on 2026-11-25. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by StockInvest.us on 2026-11-27. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Live Law publication."
+      "hidden_implications": "Information verified directly from StockInvest.us publication."
     }
   ]
 }

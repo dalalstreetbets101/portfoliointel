@@ -3,22 +3,22 @@
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 222.6,
-  "change": -4.4,
-  "change_percent": -1.94,
-  "prev_close": 227,
+  "ltp": 224.55,
+  "change": 1.95,
+  "change_percent": 0.88,
+  "prev_close": 222.6,
   "fifty_two_week_high": 308.15,
   "fifty_two_week_low": 202.51,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-25) Jio Financial Services vs Reliance vs Jio Platforms shares: Which Mukesh Ambani's stock to buy amid Dalal Street rally? - Livemint [Livemint]",
+    "direct_company_news": "(2026-11-26) Is Jio Financial Services (NSEI:JIOFIN) Above Fair Value On Earnings? - Simply Wall St [Simply Wall St]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "management_commentary": "(2026-11-27) Jio Financial Services Falls 45%, Target 270 to 350 - Univest [Univest]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from Kalkine India publication."
     },
     {
+      "date": "2026-11-27",
+      "headline": "Jio Financial Services Falls 45%, Target 270 to 350 - Univest",
+      "category": "Management & Strategy",
+      "source_name": "Univest",
+      "source_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRlpGWHozMTRpdnNucXdjQjFQYlZMR0dJdHZhc3gzRzcyQ05BcGhUeE1IU2JpeHFFZTNoLWR1M2NZWW5hVENLTTdlY3NnMDVXQ2lsYUVEcm8zdzF6ckcwT3R3NDlMQTllUDBpTzgyUkhNSlN2b0xHX2RrX1pkLXc?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Univest on 2026-11-27. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Univest publication."
+    },
+    {
       "date": "2026-11-26",
       "headline": "Is Jio Financial Services (NSEI:JIOFIN) Above Fair Value On Earnings? - Simply Wall St",
       "category": "Financial Performance & Results",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Simply Wall St publication."
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Jio Financial Services vs Reliance vs Jio Platforms shares: Which Mukesh Ambani's stock to buy amid Dalal Street rally? - Livemint",
-      "category": "Strategic Corporate News",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMThQczI3WlYyOWpfaXZ2MXZJM2M0Ml9RQUtCM3U3U3F4RFNWQnhnLUJURnJSQmpQZmVHS2xBdFRyN3VBRW5IZnVpUXpzLVJwWXZBLTkwaEVrN0JKWFlDSldvNm5BNXQ0SkJrc01MckZlMDBoWE9xbHNGVEFzOXFlZE9WbE03VVpiTXB3U0hjMndleWtQVHg3c0oteUlxOXA1LVBmZ1IwY0tmZDBad2tnR3RaRzJ0bFlsdGNiVWh1aUl2NGZSSzNNWndLT3Y5Y1ptUWNBQjRpSGhmV3F0NDd5SGdMTFRtVDNjNEg2ZEFBVlBZOFIwTTBOaGRXWmk2aWFaVF9keWtSZmNuSjhWS29icjR4elnSAZoCQVVfeXFMTWVrNWhPU3ZMa01lZEFlZ3J5SjNIaERSbHNrUU56TnN1R2dZT0lhZTg1VGc1OHZOMUxXa2F4NWR1bzMzbFVwQWx1VHQ3STIxRUFXMVI2V19XTUNCY0FwMDB6M3BDbGNwdU9URnhyNEFIVzR2MWtXS0lKZ0VlWmtCNHhrVWN0VjYtN3JyNHplX0JGd2M1NDA1dnFKNXBKUndoT2JIZTVqRkJwRzhJUFlkbE1EX3dyNFZLQS1od1kzd2M5VWtKcXBrZWkxeG11MzJORVdhS25JRDZrWXRCLXVtak5GWjRScndFX01CaE16X3ZMaml4R3pTWlFYMkdhSmdHcmM2a3pXNHJJZG1UNWdUbXRpTlF4Y0syYlln?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Livemint on 2026-11-25. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
     }
   ]
 }

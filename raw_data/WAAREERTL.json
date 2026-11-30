@@ -3,10 +3,10 @@
   "company_name": "Waaree Renewable Technologies Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 825.7,
-  "change": 137.6,
-  "change_percent": 20,
-  "prev_close": 688.1,
+  "ltp": 794.35,
+  "change": -31.35,
+  "change_percent": -3.8,
+  "prev_close": 825.7,
   "fifty_two_week_high": 1202,
   "fifty_two_week_low": 653.75,
   "currency": "INR",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-27) Waaree Renewable Bags 120 MWp Solar Order From Private Firm - Equitypandit [Equitypandit]",
+    "order_inflow_changes": "(2026-11-27) Waaree Renewable share price rallies 14% after securing 120-MWp EPC order - Business Standard [Business Standard]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-11-27",
+      "headline": "Waaree Renewable Technologies shares surge 13% after 120 MWp solar project win - Moneycontrol.com",
+      "category": "Strategic Corporate News",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa1QwQWFwYUVuVmFwWjNTb0ZjMUFreUg2Y3NCMUZzV2h6WVdNcTBqcVE4R3FIMEVucTZGRFgweDloMlM4cFhVUWs2YkpKTEU2a2VVb3NYOWNmU1dUM3dNam83dFp0N0hXTWhjdm1aTmdadk02aWxnbUtrZnl0aXoxc01VRm9LYjVPQ1Y4Nk1XMnFWbnMwLUgyVE02czRDajdxT0J5VVZvcm1RWEFSa2dNNFlSMjNpR2JJWnJqSFI2dlhvYmwwU1dFRmktZGRvUDc3LXpnS1UtMVdCdw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Moneycontrol.com on 2026-11-27. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
+    },
     {
       "date": "2026-11-27",
       "headline": "Waaree Renewable Shares Rally After Securing 120 MWp Solar Project With EPC and Module Supply - Kotak Neo",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Business Standard publication."
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Waaree Renewable Bags 120 MWp Solar Order From Private Firm - Equitypandit",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Equitypandit",
-      "source_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXBUMkJlTGNLRk9lOHhxNklVSkNqMlZSQ0htaXdQZm1IOVhzQTZabGs0TmRDYXNFLTQ1TWlkZDg3TjBkRlZHRm14RVdqeDkwRzRnbXZYRlpBTjdFOFltNThMdUdCNXZlaTdrdmVOSFZBVnBZb2NXOGowT0owSlg2dU9zc0hSUTY0dDE1aTY0ZXlWc2M?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Equitypandit on 2026-11-27. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Equitypandit publication."
     }
   ]
 }

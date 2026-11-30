@@ -3,26 +3,42 @@
   "company_name": "Oriental Rail Infrastructure Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 119.81,
-  "change": 1.03,
-  "change_percent": 0.87,
-  "prev_close": 118.78,
+  "ltp": 120.15,
+  "change": 0.34,
+  "change_percent": 0.28,
+  "prev_close": 119.81,
   "fifty_two_week_high": 142,
   "fifty_two_week_low": 102.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-11-29) Oriental Rail Infrastructure net profit surges 83% in Q1FY27 - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-26) Oriental Rail Infrastructure wins Rs 4.11 crore work order from Integral Coach Factory - scanx.trade [scanx.trade]",
+    "order_inflow_changes": "(2026-11-26) Oriental Rail Infrastructure Secures Order Worth 41.1 Million Rupees From Integral Coach Factory - TradingView [TradingView]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-11-29",
+      "headline": "Oriental Rail Infrastructure net profit surges 83% in Q1FY27 - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZy1mNUpqTTlIWGo4cmVMMmh1Z1c4MVVPNUY1aWE3SEd0VU1iaTBMQ0JjRExHaDY0TjFvOWlGWi1nQnJacnRBLVpPWnIyZkR4Szg1QkpNUXVjVmltc0ZMbS1PaGlrQWtVU1VNMXpKQ0txTDhXbWhNZWFYLTZKUGYtSGN5MnJCaXVwWEF6VmZhYmZmTjVJUzYwV2s3WVY5c1FWZDVDSXllZDNFYkxhOExIU3ZuemxDSDBTX3YzOWxn?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
     {
       "date": "2026-11-26",
       "headline": "Oriental Rail Infrastructure Secures ₹4.11 Crore Railway Coach Seat Order; Shares Rise 1.30% - HDFC Sky",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from TradingView publication."
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Oriental Rail Infrastructure wins Rs 4.11 crore work order from Integral Coach Factory - scanx.trade",
-      "category": "Order Inflows & Contracts",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPei1TV1lXTE1pVG5OVjZiSks4UVEtOFBNelZCUEFGSVRzZ2QycDdib1c1dHhpOVJPcWdOOEs5VGw0dUNiMklWdUdkM3ctZHJYWTBIUWFqaFRiMmhHMUZWQncwWmpBdnhLNzdYXzJ4ejNIUmpZX1Ayc1BKT3o2NjY0emhEMDhzVWd1b2FyTG9RbGVXOExwMXVNZmdtMGFTcS12UVJGMzVYd28xUTVlZ3pDYnZEbGQ0dHAyUFZIbWVQcWVLUQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-11-26. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

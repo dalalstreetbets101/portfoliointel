@@ -3,10 +3,10 @@
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 246.74,
-  "change": 0.32,
-  "change_percent": 0.13,
-  "prev_close": 246.42,
+  "ltp": 246.3,
+  "change": -0.44,
+  "change_percent": -0.18,
+  "prev_close": 246.74,
   "fifty_two_week_high": 391,
   "fifty_two_week_low": 220.06,
   "currency": "INR",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-28) RailTel Corporation of India Ltd Gets ₹145.75 Crore Order - Multibagg AI [Multibagg AI]",
+    "order_inflow_changes": "(2026-11-30) RailTel Wins ₹145.75 Cr Northern Railway Order - HDFC Sky [HDFC Sky]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-11-30",
+      "headline": "RailTel Share Price Rises 1.76% After Securing ₹145.75 Crore Northern Railway Communication Network Order - Kotak Neo",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFQ3UW9xTVJlV01XVDN5c2J0WFFneXVoZ0ZzNlEwNU9vN2pabzl5MXpMX09kOHlSZ2RZcEtnN2gzbXpsd0dkejJzTDRwcG9mQXVaQl9YZE9UVmZQMWRKd3FpQTVXVUZjTktTcER4NERWdmVlVkhYUFl3Z1BrbUJxTzlsRU0yR0NHWjJDdVJ0MnZXekdBQUNNS2h5cktVWEpvenBPTWJXTjc3bHFvSk9rNzIzdGVXM0o0VmlfaHhnSGtuQzg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-11-30. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
+    },
     {
       "date": "2026-11-23",
       "headline": "RailTel bags Rs 27 crore order to develop AI-powered legal platform for Andhra Pradesh government - ETLegalWorld",
@@ -40,36 +56,20 @@
       "hidden_implications": "Information verified directly from ETLegalWorld publication."
     },
     {
-      "date": "2026-11-22",
-      "headline": "RailTel wins ₹27 crore order to develop Legal AI platform for Andhra Pradesh government - CNBC TV18",
+      "date": "2026-11-30",
+      "headline": "RailTel Wins ₹145.75 Cr Northern Railway Order - HDFC Sky",
       "category": "Order Inflows & Contracts",
-      "source_name": "CNBC TV18",
-      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVlhSjZaOW9nMlZCTFJGcUl1aklhekUyaUR2SmJFX3YtS2ladXZqZUl0MERHcWhVWFkyVjZ3X21UbWNMVzNON0sxUjZKV2ZPV2p0UkRVVzBoV0c0VDhKZGlodmdCRjlCcERER2Vubk9TMVlQNnI4b2FsZzhZRTVsaG1XaWtFTjd2MHFqdkZ6a2U1b2o4WUl4RkZDR0xkV19KcFQtZ2dvR2lITm52NFA3Q1VCMnVENmRWRGlkUHJMVlNUMDhuU0RDVU9MVGQ3blnSAdQBQVVfeXFMUGs2V3JjSWFQS0NNY1pwZVJsTzhEakdDdWx1OHdQRlVVaEFoNUdoMUlTVnNNWkg1N2pwQnpBYU1NNGNJWFNoU1RPY2JENUFSUTNyaldYaUxYd2Vmei1fdC1nbnFFTVJuTHVfZUNrMnFJYlFfSDRucVVRTFVWX2gyejc4elgwaHZsdEhxdXhISnYtNDhKUWI4MmtweE1wX04ya3plMTJnUWNmMUs0LVZkTVQyclU0X2RkUVAtOEJoZ2c4bkNSYTNwcFhSUkFPSnhSZFVZTWU?oc=5",
+      "source_name": "HDFC Sky",
+      "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEd2M01OODR2YjV0SFcybXdlZG9aUks2dHpHUUkyWThFQmZ0bGZta18yUnViYkNUYlh3YkVuSlZVMWFNdVEtLVExdUZSYkRQb0R2dGFuZjh5dVBGVnB2YmlwV0RDVjNRSWdZdm9LWDBrVjZsNkNzeGxOX185c0hHMGtOZTBFVjFrY3g0UkwyZk14UDIyU2NRalFjcENSbURMTk9qNTZNcmFhczVUOHJ3Y0FnSTV2cHBLaEVIdFVGYmQ4cFhKQk9XMQ?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by CNBC TV18 on 2026-11-22. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by HDFC Sky on 2026-11-30. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "RailTel Corporation of India Ltd Gets ₹145.75 Crore Order - Multibagg AI",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Multibagg AI",
-      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUphMTk4eEpaR3BEeGpjenlPWkk4eXpNekJhUlk4SGVXelhMcE9sVHlxdmx4d1VNdW5LMDM0QkQ0Y0ZJZ1IyQWRuLW9Vbjl3TkltWndHZWxpY3VwUkNpMlJURTBZOFltYld3RTRiV0FqNXFYT0d6bHY1VUl3aU9NRG14QmNmTWQ2Y2lIbnk0TEdHRzY5VWdoWDlLSE5KdGpjdkdiSDJ3?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Multibagg AI on 2026-11-28. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Multibagg AI publication."
+      "hidden_implications": "Information verified directly from HDFC Sky publication."
     }
   ]
 }

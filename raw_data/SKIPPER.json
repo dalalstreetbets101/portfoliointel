@@ -3,24 +3,24 @@
   "company_name": "Skipper Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 510.2,
-  "change": 5,
-  "change_percent": 0.99,
-  "prev_close": 505.2,
+  "ltp": 499.45,
+  "change": -10.75,
+  "change_percent": -2.11,
+  "prev_close": 510.2,
   "fifty_two_week_high": 616.8,
   "fifty_two_week_low": 327.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-27) Skipper NSE:SKIPPER Independent Director Postal Ballot Result - Kalkine India [Kalkine India]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-11-27) Power Stock With an Order Book 166% Higher Than Its Market Cap and FY27 Growth Guidance to Keep an Eye On - Trade Brains [Trade Brains]",
     "demand_cycle_changes": "(2026-11-26) ETFs Investing in Skipper Ltd Stocks - TradingView [TradingView]",
-    "management_commentary": "(2026-11-23) Skipper Share Price Target 2026 — Analyst Forecast - Univest [Univest]",
-    "institutional_activity": "FII/DII holding changes and block trading trends.",
-    "promoter_activity": "Promoter shareholding stability and pledge tracking."
+    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "institutional_activity": "(2026-11-30) Skipper promoter group executes inter-se share transfer on November 25, 2026 - scanx.trade [scanx.trade]",
+    "promoter_activity": "(2026-11-30) Skipper promoter group executes inter-se share transfer on November 25, 2026 - scanx.trade [scanx.trade]"
   },
   "developments": [
     {
@@ -40,36 +40,36 @@
       "hidden_implications": "Information verified directly from TradingView publication."
     },
     {
-      "date": "2026-11-23",
-      "headline": "Skipper Share Price Target 2026 — Analyst Forecast - Univest",
-      "category": "Management & Strategy",
-      "source_name": "Univest",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vOGxrNm5XZWU0eHVIbDYyMVVZNE9WdGtadlk2VkFhR2dfcmJHWkkxOG5EeDZnVG5qLXRMNVNKYUU5MFVPS3NPM0xfWGNzcWlTLVAtWmh2OGtva2haZ2JnTG1RUEh1V0FqWGJNUGh0N29KUQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Univest on 2026-11-23. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Univest publication."
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Skipper NSE:SKIPPER Independent Director Postal Ballot Result - Kalkine India",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZXlXaGRRQ3FNRy0yNTBUS0ZoanM5NUpDbVZFa0k0dHlwY0FyclR3NDVFRk11QzVra2VjajVaNWw5MV92UkZnVk5xdG5WcnR2OG1NUE9vU2pDM3hrYlpPNkJZcFlfaExfR0x2OHROUF9qcGFua1hocldZZDNnT25TVFlBdGtsUWxWT3pMWm5aRmFRNGU3VlhUN0paYkw5blFEQ0xTRmVOUEZWaDdZMXJscHJPLWZMTzhwamg5aA?oc=5",
+      "date": "2026-11-30",
+      "headline": "Skipper promoter group executes inter-se share transfer on November 25, 2026 - scanx.trade",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXVvOVFPdUQ0VG5hRUtXYklERnZkODZhYVZUM2hHTW5lZVR2aUFPcEt2REpxNnRpVUwwX3V5RWpCR3pXalVJRnhwSkdCcWcwUlJiSHpBN1J5MExWX0tzVHk4UnVHRGp1UmdKRmJIUFdjaV8wbXp2MWI2TDZpaDhSOTdBb051NGFaYjVHRVhONEpfMElQOU1UTjVmcEE3NFlyMjlIdEhFbWhiajJZSVgzVnB0Q1pnQ1VKN0ZnNWZjNDZDdw?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Kalkine India on 2026-11-27. Corporate development in Financial Performance & Results.",
+      "short_term_impact": "Reported by scanx.trade on 2026-11-30. Corporate development in Institutional & Promoter Activity.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Power Stock With an Order Book 166% Higher Than Its Market Cap and FY27 Growth Guidance to Keep an Eye On - Trade Brains",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Trade Brains",
+      "source_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEwzcGFzc3NkU19IcVExanI2U2FPbHpzV1VPSlg0N202ZWpLSWF1aUJ1SXdCU2Z1S1V0UGVSQVQ1UnFtd0o4VEwyU1IxMXI2emhGa0NzTV9VazFjVTdEZ1pnRUF6bmxFdEo4bmltQTlQOEZzMG5VbE5LMDNBWjNkMi1ycWVMNzFVVVpCbmk5SlByUUNVMWhMd0pjSFl4cmR5NklzMC1ZTTJqTDhZazJQMFBackdnNlFRU0dMblpuQVJVOWNxWDk4NEhSOEVnR0dyOTU1YlNVXzlwMlo1RnJsQ0t4b2ZFQQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Trade Brains on 2026-11-27. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Trade Brains publication."
     }
   ]
 }
