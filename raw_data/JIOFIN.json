@@ -3,11 +3,11 @@
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 224.55,
-  "change": 1.95,
-  "change_percent": 0.88,
-  "prev_close": 222.6,
-  "fifty_two_week_high": 308.15,
+  "ltp": 223.36,
+  "change": -1.19,
+  "change_percent": -0.53,
+  "prev_close": 224.55,
+  "fifty_two_week_high": 307,
   "fifty_two_week_low": 202.51,
   "currency": "INR",
   "canvas_categories": {
@@ -25,22 +25,6 @@
   "developments": [
     {
       "date": "2026-11-27",
-      "headline": "Jio Financial Business Growth, Profit and Chart Recovery - Kalkine India",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGN1OW5ENHV1cVl4dDNoZEVlZUxENmFkYVJZYl9DaWw3WHVMRVVMLVJWMXFOcTduQ0J0UmF3OEllWmRCcWN4TzZLd05DUmNlOEpSMEdFTURhOXYtVmVzR2FlSTItdW51QVpJUWt6ejVLQUlKZkdOczR4djY5ek1RM2hCUGRRZlhuLVVhdEZid2RZTEtBYWZUbWhRbEtCOUtZQ01qcFZ0ZU53TkYwM2M1M1Y1VlFPc2k2VTlETzJXY2Y?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Kalkine India on 2026-11-27. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
-    },
-    {
-      "date": "2026-11-27",
       "headline": "Jio Financial Services Falls 45%, Target 270 to 350 - Univest",
       "category": "Management & Strategy",
       "source_name": "Univest",
@@ -54,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Univest publication."
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Jio Financial Business Growth, Profit and Chart Recovery - Kalkine India",
+      "category": "Financial Performance & Results",
+      "source_name": "Kalkine India",
+      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGN1OW5ENHV1cVl4dDNoZEVlZUxENmFkYVJZYl9DaWw3WHVMRVVMLVJWMXFOcTduQ0J0UmF3OEllWmRCcWN4TzZLd05DUmNlOEpSMEdFTURhOXYtVmVzR2FlSTItdW51QVpJUWt6ejVLQUlKZkdOczR4djY5ek1RM2hCUGRRZlhuLVVhdEZid2RZTEtBYWZUbWhRbEtCOUtZQ01qcFZ0ZU53TkYwM2M1M1Y1VlFPc2k2VTlETzJXY2Y?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kalkine India on 2026-11-27. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kalkine India publication."
     },
     {
       "date": "2026-11-26",

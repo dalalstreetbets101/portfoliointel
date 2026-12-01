@@ -3,10 +3,10 @@
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 246.3,
-  "change": -0.44,
-  "change_percent": -0.18,
-  "prev_close": 246.74,
+  "ltp": 246.49,
+  "change": 0.19,
+  "change_percent": 0.08,
+  "prev_close": 246.3,
   "fifty_two_week_high": 391,
   "fifty_two_week_low": 220.06,
   "currency": "INR",
@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-30) RailTel Wins ₹145.75 Cr Northern Railway Order - HDFC Sky [HDFC Sky]",
+    "order_inflow_changes": "(2026-11-30) RailTel Wins Rs 145.7 Cr Northern Railway Network Contract - Equitypandit [Equitypandit]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
-      "date": "2026-11-23",
-      "headline": "RailTel bags Rs 27 crore order to develop AI-powered legal platform for Andhra Pradesh government - ETLegalWorld",
-      "category": "Order Inflows & Contracts",
-      "source_name": "ETLegalWorld",
-      "source_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbkZRTDR3cDVnY1BEcWZ2OTlkRlNxdUE4Sk5LVXhiU0FTR1VjaE1ZRVh0UEpkSHMzZWVJdjVPOUktdjZsYmEtVXBrWkh5bzZfamdzN1VyU3BLUmFtMm1qSEpWcGRJbFd6RkFvWDg5OWtOelpVNVFGc0JEZEIxeDUzWG5Vc28zck1WVFNOenQyYVQ0NkNYNTRTSFpvLW0zbWQyRVpYelVOZ0FjX09WZ0Q2TlQ1dEFqMzBIRE1aTVZ2RjN3Zm1oUTktN1BHb3BPTW9WV09BcGp6czZvWC1XcllPZjdvZ0p6M1JZSHFYSXlYd0t4M29fS0xKRThB0gH_AUFVX3lxTE1yZ0xLSlNJRXZib0k5RzhGSkpvZWk5RVZTbndWamRRTWJiZmpHOWVHSFctc2szclNqUVRLS0I2UGIwTEZSaDZZMXdWUjEtZXhtWEV6OGsyQ3ZXVDREVW9WaFB4SHJ6R005cDlJaGxaVlo3alZIWHRJZTFsdWR2YXBYbXlzbkI3elBCcEV5eTNEWU5vWGRUVy1EU0trTTlGd192RDFoTW1qeEJ0YUNGVDRGOXBwNXgwekNCX29jVDJfMjVDMC1DaDhUR2RuMlFaY3pkclhhSERsem8xN1gtazE1cldWRmdnM0c5dDlYQktnclBLSGVkb1JyMXV1VUFFdw?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by ETLegalWorld on 2026-11-23. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from ETLegalWorld publication."
-    },
-    {
       "date": "2026-11-30",
       "headline": "RailTel Wins ₹145.75 Cr Northern Railway Order - HDFC Sky",
       "category": "Order Inflows & Contracts",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from HDFC Sky publication."
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "RailTel Wins Rs 145.7 Cr Northern Railway Network Contract - Equitypandit",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Equitypandit",
+      "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUNjM21wcEJoazNicVlJYko5Y3d6QnlCY0xEbEh4bm9hTGp2TGZNN1M4ZHpQYVZPTzVMUGJqRFdZa2k3bnNWcnVyWHhyM0hrSFg3b3RSaFd5YlV0ekRYNU5nRkFfd05ZV2lldkpKTFNId1hrLXFoWVRVa3VzN2NlcElBUkd2aDhaLUZSREtQcVNqUQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Equitypandit on 2026-11-30. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Equitypandit publication."
     }
   ]
 }

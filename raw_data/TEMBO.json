@@ -3,10 +3,10 @@
   "company_name": "Tembo Global Industries Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 47.18,
-  "change": -1.05,
-  "change_percent": -2.18,
-  "prev_close": 48.23,
+  "ltp": 48.45,
+  "change": 1.27,
+  "change_percent": 2.69,
+  "prev_close": 47.18,
   "fifty_two_week_high": 79.24,
   "fifty_two_week_low": 43.335,
   "currency": "INR",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-01",
+      "headline": "Tembo targets Rs 300 crore arms revenue as FY28 production starts - Multibagg AI",
+      "category": "Financial Performance & Results",
+      "source_name": "Multibagg AI",
+      "source_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFdlY1JHVnd1Z2dSbFJ0U3ZlQ2ZSWG5nZzU5cVNhWjV5OEdHZlBELVAtZUdPQTJnTmJwS0s1b213S2FXUGFiUGIxbUlKUjFYUVpPSmNJVzhmWTEyR2wtOGhjbXJYN3VrNHp4d1VMTC1aa3d0b1Y2V0JLQm4tTHJMQXRoRUtBeEVNNEtZN1E5S1JtektrdmlFcERBZ1FIU0RVWXJpWEhCLURFS1Bf?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Multibagg AI on 2026-12-01. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Multibagg AI publication."
+    },
     {
       "date": "2026-11-27",
       "headline": "Tembo Global Industries (NSE:TEMBO): Why Was an Earnings Call Audio Recording Filed on 27 November 2026? - Kalkine India",

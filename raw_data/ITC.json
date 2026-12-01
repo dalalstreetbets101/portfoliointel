@@ -3,10 +3,10 @@
   "company_name": "ITC Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 310.55,
-  "change": 5.85,
-  "change_percent": 1.92,
-  "prev_close": 304.7,
+  "ltp": 308.25,
+  "change": -2.3,
+  "change_percent": -0.74,
+  "prev_close": 310.55,
   "fifty_two_week_high": 409.5,
   "fifty_two_week_low": 252.8,
   "currency": "INR",
@@ -17,28 +17,12 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-11-26) Itc Stock Price Forecast. Should You Buy ITC.NS? - StockInvest.us [StockInvest.us]",
     "management_commentary": "(2026-11-25) ITC Limited, HDFC Bank, NMDC Limited post divergent returns - Multibagg AI [Multibagg AI]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-11-29",
-      "headline": "ITC shareholders approve final dividend, reappoint Hemant Bhargava - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
     {
       "date": "2026-11-25",
       "headline": "ITC Limited, HDFC Bank, NMDC Limited post divergent returns - Multibagg AI",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from https://safariindia.com/ publication."
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "Itc Stock Price Forecast. Should You Buy ITC.NS? - StockInvest.us",
+      "category": "Capex & Expansion",
+      "source_name": "StockInvest.us",
+      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDWGdaZ3dYUzdEWDJtb0Q0S1N2RHJKZHJGQk9UUnd2X29XbGJWc1ZLN1hSSTV4UWMzU3JLUXVUSHpPZW1IOFVnMVpfVQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by StockInvest.us on 2026-11-26. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from StockInvest.us publication."
     }
   ]
 }
