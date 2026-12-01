@@ -11,7 +11,7 @@
   "fifty_two_week_low": 251.5,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-24) Tata Motors PV To Raise Prices Of Cars & SUVs From 1st Dec - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "(2026-11-30) Weekly Recap: Quarterly loss and S&P sees 2027 margin rise, cash deficit - TradingView [TradingView]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from ET Auto publication."
     },
     {
+      "date": "2026-11-29",
+      "headline": "Tata Motors PV Q2FY27: JLR wholesales up 25%, UVC domestic sales surge - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEdyLUE4Qlpic0o0R2VBajBLdE1FUWdiWVZyUWRyQ1lwem5Tay1TRzhuQjUxUVRIN0lHQm1Yd2NlbVM5NEc3TGR1Q0hyY3c5OEExdC1MTS04QnVUUEhpVXJWdE9sQnVBcWphZWN5bkN5SzVBZFhnVHpOM2QxZFRkejFpWjlSVHpOUWRtaUMwaEhJNVNmTHc1ZXQyM0ZqeExpenhKMm52b0ZoaDFSbjZjWHZ4VUJKMWJ6X3pr?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
+    {
       "date": "2026-11-30",
       "headline": "Weekly Recap: Quarterly loss and S&P sees 2027 margin rise, cash deficit - TradingView",
       "category": "Strategic Corporate News",
@@ -54,22 +70,6 @@
       "risks": "Near-term market volatility or earnings/regulatory headwind.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from TradingView publication."
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Tata Motors PV To Raise Prices Of Cars & SUVs From 1st Dec - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3h2MUJJbl9OTzRUenZpd1dpNTNMdFc4d3hzbzRHOFE3RkZqUktXUDZEWWxUS3RCYV9RSWtRYzJyeDVVNGw3MzBEem8tMC1SRVY3bkNIN0JQZi1PZ2VudjZRd1A2YzQyVThOcnhKR3FMR2RQSTRUTWFTSldlM09Hb005M1UtejhBRVdkUHpQUFJJNVQ4eEZoc2FKWGhBY0tldGhN0gGrAUFVX3lxTE9IcVVQcWI5YlR0S1FtaWpKUEc0X3R5dGZNVlJCVUtpVEhyRTlacXBiTHR0R29STm1hMkFXOU1oc3o4cDN1WDlvX2dXQ2JfZWZjWTZfZ2Fkd2ZwN085aE9IdnNDTFc3aW92YmRyWkptMUlPdi1rN3RXYnF1N1QtTEZiUlRON2J3UWtxaVQ3a1RoS3o5NWF0c0JldjEzTGZRZXBlb3psTkFGdnRGbw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-11-24. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
     }
   ]
 }

@@ -19,41 +19,25 @@
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-11-27) Jio Financial Services Falls 45%, Target 270 to 350 - Univest [Univest]",
-    "institutional_activity": "FII/DII holding changes and block trading trends.",
-    "promoter_activity": "Promoter shareholding stability and pledge tracking."
+    "institutional_activity": "(2026-11-29) Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade [scanx.trade]",
+    "promoter_activity": "(2026-11-29) Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade [scanx.trade]"
   },
   "developments": [
     {
-      "date": "2026-11-27",
-      "headline": "Jio Financial Business Growth, Profit and Chart Recovery - Kalkine India",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGN1OW5ENHV1cVl4dDNoZEVlZUxENmFkYVJZYl9DaWw3WHVMRVVMLVJWMXFOcTduQ0J0UmF3OEllWmRCcWN4TzZLd05DUmNlOEpSMEdFTURhOXYtVmVzR2FlSTItdW51QVpJUWt6ejVLQUlKZkdOczR4djY5ek1RM2hCUGRRZlhuLVVhdEZid2RZTEtBYWZUbWhRbEtCOUtZQ01qcFZ0ZU53TkYwM2M1M1Y1VlFPc2k2VTlETzJXY2Y?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Kalkine India on 2026-11-27. Corporate development in Financial Performance & Results.",
+      "date": "2026-11-29",
+      "headline": "Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUlEZ0xLMXB2dVY2THNrRHlhX21nUGZFRFpfNUFNWEQ5YWU2em9hOFNQSS1yck00SDgwbEdpbXFJTjF5a25OR1ZYNFFwblZodXRpNWdlb2NLdDBOY3RTSUQ1cDFoT18yeGtFSVNDRTAtUFF5RjdDQlk5YTF4RDB3R050Y3J3cEZDdHFidDUxTzlfT2dkeElDbVoxeTh1NTRXNU9zMFU2VW9Rajh0eXBpTXRLLWFBYngwaTZfb1Z3bUJ5emkzZFJBRFNKcDlnRnVWbV81eFhIamQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Institutional & Promoter Activity.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Jio Financial Services Falls 45%, Target 270 to 350 - Univest",
-      "category": "Management & Strategy",
-      "source_name": "Univest",
-      "source_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRlpGWHozMTRpdnNucXdjQjFQYlZMR0dJdHZhc3gzRzcyQ05BcGhUeE1IU2JpeHFFZTNoLWR1M2NZWW5hVENLTTdlY3NnMDVXQ2lsYUVEcm8zdzF6ckcwT3R3NDlMQTllUDBpTzgyUkhNSlN2b0xHX2RrX1pkLXc?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Univest on 2026-11-27. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Univest publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
       "date": "2026-11-26",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Simply Wall St publication."
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Jio Financial Services Falls 45%, Target 270 to 350 - Univest",
+      "category": "Management & Strategy",
+      "source_name": "Univest",
+      "source_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRlpGWHozMTRpdnNucXdjQjFQYlZMR0dJdHZhc3gzRzcyQ05BcGhUeE1IU2JpeHFFZTNoLWR1M2NZWW5hVENLTTdlY3NnMDVXQ2lsYUVEcm8zdzF6ckcwT3R3NDlMQTllUDBpTzgyUkhNSlN2b0xHX2RrX1pkLXc?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Univest on 2026-11-27. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Univest publication."
     }
   ]
 }

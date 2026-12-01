@@ -11,18 +11,34 @@
   "fifty_two_week_low": 1976.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-27) IT Stocks Slide as TCS, Infosys Drop 2% on Profit Booking - Equitypandit [Equitypandit]",
+    "direct_company_news": "(2026-11-25) Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today? - Kotak Neo [Kotak Neo]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-11-26) Titan, Trent, TCS, Indian Hotels: Tata Group stocks in focus ahead of November 30 board meet; latest updates - Upstox [Upstox]",
+    "demand_cycle_changes": "(2026-11-29) TCS, Infosys, HDFC Bank rethink how they measure learning investments - ETHRWorld.com [ETHRWorld.com]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-11-27",
+      "headline": "TCS Outlook for the Week (November 30, 2026 – December 04, 2026) - Equitypandit",
+      "category": "Strategic Corporate News",
+      "source_name": "Equitypandit",
+      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SNFp3SFI0WTNJcElOelBiT2I0Tzd2SDIzZWMzNzZTM21qeHpEWGVfTVkwaU4tTWJsakdKRHVVdGpzb21HS3JWcXlsMWZiYk1qSXUxcVZSX2k2Y1J6M3RFZ3lGYjk?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Equitypandit on 2026-11-27. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Equitypandit publication."
+    },
     {
       "date": "2026-11-25",
       "headline": "Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today? - Kotak Neo",
@@ -40,36 +56,20 @@
       "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
-      "date": "2026-11-27",
-      "headline": "IT Stocks Slide as TCS, Infosys Drop 2% on Profit Booking - Equitypandit",
-      "category": "Financial Performance & Results",
-      "source_name": "Equitypandit",
-      "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcllwbmJiX19fSDQ3SnZFTXFXMFFweXBaRGtuSUZHWFIxWjAxbnhMRTc3QUYyNTFuR0JEVTdNeFo1N1RKZEIwX05MWmVIc0ltTEVtZkxYai1PWF9CZVd1RTdFSXhQZWp0em8tcXh1d3ZQM0JQZUQxWl8yOFJNR3lqOGYtR0FwYXVDV0FmZFNB?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Equitypandit on 2026-11-27. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Equitypandit publication."
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Titan, Trent, TCS, Indian Hotels: Tata Group stocks in focus ahead of November 30 board meet; latest updates - Upstox",
-      "category": "Management & Strategy",
-      "source_name": "Upstox",
-      "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdnVyd0JKS3hTZUtCYVhXenhHT1A1N2x5WFJUbXVQUHFJMjctWF80a0VRdWxocnFtV1dVUHQ1aU12bFd1WHd0T1RHUkQwMExMRWpsQ05jcE9YRXBJQkFOUFQwcDVXdFlGOEVOenF3WjdsVzBrOEpaNDZaaWdXMURvVUtxbXFsbUFSdjBHWlQweV9zeVpZakZRZDRXcjgwUFh2ZDZ6dkNqRmxKcURvSUd1bTA0eGZTdFpyMmYtN2NReVdjTWlISGVlSGpCUUhmSjF4MHM2azBlSFJwLWczc1dYcEZ2RnZzd2RGMjkzemVpa2c?oc=5",
+      "date": "2026-11-29",
+      "headline": "TCS, Infosys, HDFC Bank rethink how they measure learning investments - ETHRWorld.com",
+      "category": "Capex & Expansion",
+      "source_name": "ETHRWorld.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcVplUG5tNGJ5bWhIb29LQlpqYlJMMWstT2R0QTM1V2RPS3pZUDIwZFhCOW5ybmVGcUpueWdJd0d3TkxtV2JkZzExRTVxU1ppZkNJdURhZ3dPaUhmcHVHZk9NSWkwSFY5UElCMm41RUdCTkRMNC01UFJYZ0Q3Y3VsNU1qdXBHaEE4aUROTEZuZzRTU01OY2c1SjZtZWVNRkNZeUhIUHFwWnFiWEJEOEJ1bTQybUZ0MWIyRFVVeUxLOGg5NGplSlZZUVdhZzRMcGEwUnVzUEp6Y25hN3fSAeABQVVfeXFMTkV2M2IwTk5TMm44YVV4WENYNW14YWVBUzRfd2NoSmpieDFjU3Y4NmdPRE9KRF82OGE3NzZqc0lXTUFLNmFXc1ZnU0tpT2tsSTNvYmtmNldDMUpyeXkzdTdKcGJUTXlkSDdjZTVoWmlkSmdsOGlDb09YM1BEZ2hIeFo1NEFYWmhDN2lQbkdmR0xXMkowODBGemNZUlpCR1hoLXZKbnRJVDI0RTBCNC0yWjVUcGpybjJ0VzZPQzVDVXFMYjdHTzdJUFN4SWUxMlZ5YURBZml4NU1pTklFbnBuY0M?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Upstox on 2026-11-26. Corporate development in Management & Strategy.",
+      "short_term_impact": "Reported by ETHRWorld.com on 2026-11-29. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Upstox publication."
+      "hidden_implications": "Information verified directly from ETHRWorld.com publication."
     }
   ]
 }

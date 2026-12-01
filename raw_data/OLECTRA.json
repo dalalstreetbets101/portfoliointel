@@ -2,7 +2,7 @@
   "ticker": "NSE:OLECTRA",
   "company_name": "Olectra Greentech Ltd",
   "sector": "Power & Renewables",
-  "news_found": true,
+  "news_found": false,
   "ltp": 984.65,
   "change": -34.95,
   "change_percent": -3.43,
@@ -11,65 +11,16 @@
   "fifty_two_week_low": 866.6,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-23) BEST to audit wet-lease buses as costs, safety concerns mount; Mumbai needs 13,000 buses: BEST general ma - The Times of India [The Times of India]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-11-30) Olectra to launch six indigenous e-trucks, working on made-in-India bus platform: MD Mahesh Babu - ET Auto [ET Auto]",
-    "institutional_activity": "(2026-11-28) Aditya Birla Real Estate and RHI Magnesita India were down 27% each - Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes - The Economic Times [The Economic Times]",
-    "promoter_activity": "(2026-11-28) Aditya Birla Real Estate and RHI Magnesita India were down 27% each - Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes - The Economic Times [The Economic Times]"
+    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-11-30",
-      "headline": "Olectra to launch six indigenous e-trucks, working on made-in-India bus platform: MD Mahesh Babu - ET Auto",
-      "category": "Management & Strategy",
-      "source_name": "ET Auto",
-      "source_link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNbDVRS1hhUzBocmZpTmgzMWdnN09JUlhYMGJWM0VKTGd4ZEVUT2t4OG1pOHV5RThHVkpSNUZhOGgxY1QxOEhkOHVBSFZKZ1Q4aEJ0RXY5R2hpV3NoWDJsancwYmZuZEhVNmc1aFRpbDl5WTU5N0NVTHNPUkNsRl84SkgwRFhudTMxQkdicE5qS0o1VGh0a3QxbE16eFFPMUxMZG9ibGlTQlo1cXpyLTV3TlNVZkpGbjZ2ZnluQmtuTFkxRWUzOE9zTl9GNUxMcndjOHJuV01RZl83SXVNLVJETE9lV1hHMXZWWWllUWxrS2xyVVZCRklkTk5yNEE2UTkxVlU2TC0wWk9nZmFrNzh0bklXam54T3hNZlNYOXNONGlEYVlIUHhtRzhPdUVOODRncW9RVEY2aVV3d9IBhAJBVV95cUxOMm16YURoNlBaX1R1Y29fMEdWU0RfY2JJVzNwXzYwS0p3dHFEdUV6QmxERndYcXdsd0dja05lSUV0azdMYmZwaVo5M00tb1hRWVZjVUJhYURDZXVMTkNueEEwcDNZM2VMcTJYZ056UDlVNU5NR1RzRkdOVm1BQ3d5c0Z6TjRKZmwzTUltV0xpTmhsRzhaaXlfUjFTTFNrdFRUMlFwTXZNSG1aTzh6SEFFVk5kVlZBNWVPQmprYzNfMmhPZjVJbEk3MDBLRWNuUmpxN2xkYlFGbWxWcUNYVzRWZkY0QnBST1BZSEpQSk1jdEdFQ2Q1TW5TV2tGMkdGQjdTMUlaMg?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by ET Auto on 2026-11-30. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from ET Auto publication."
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Aditya Birla Real Estate and RHI Magnesita India were down 27% each - Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes - The Economic Times",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOblJfWlM5aWRZUGphODJXaGYxZERGWTNwMmdKQkxWaWFPWWFrWjU0dGVGbnZ1NjFkbF9DaG42OFJGZlZSaml3amt3QVFod19hZS1fM1V2WmhQeS00SWJwQ2lBNmNna3kxWGxoVGpzelNIYTRzOTFaQ0ZYSFo3TlVtR2ZFYjQ5RlBKZjN0YWp5bUhLSDhRa2tiMk9TZzd2MEoydnlOS2pLRnY0UVhvT21xMW1qbWNBSm50RmdJT1lPbWlkUXpMVkYyaEZnOHZzeGZRT1k2Mk9XY1JXMzFnVml2bEcwWEF3d2ppTzFYSFp5NGQ2cXRqRWhsZ25Lc1FJamlPVjhmS0REa0dEY2I3VlBhZ2Z2dHhCOGc2VXJyZFlVZEgyZFFIcmNrcHIwaVhfajVsNEVsOURFZE9jNjByQlJ0cTExdDFnYl9qOGlXNkpSZ3U2SEdkSVFnWUVXdUVQdm5Uc0hTa1lNWnozZ3lPZG5VU2dKbGxFWWxYYVM2U0ptVUo1TjMyaTdjVW92aw?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-11-28. Corporate development in Institutional & Promoter Activity.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "BEST to audit wet-lease buses as costs, safety concerns mount; Mumbai needs 13,000 buses: BEST general ma - The Times of India",
-      "category": "Strategic Corporate News",
-      "source_name": "The Times of India",
-      "source_link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQLXFaaXpXa0ZQX2UyTkhwQUVPQ3dxY2JXME1nSzh6SmdTVlJKZ3pvSkpvNk01Um9PZU9BOHJVWjNrM1pZbUlBaXVNSGs3ZlJSZ2pSVENIMlI4Z2ZxYlRvaDl0Q0pfa2pVOEZuenlfa2xyci0yOXJTNmlmODRjMGd6c2c5MnNNVXB0ZDh4NnhTNjBmclRCREo5ckhoZUNpbE1aVVhpSXNvVEV1REVZcHhnWFl6VTRkazRZbHI3SVN5aERUa0Zfb0NrU0hzN0F4S0JnQVdkbmRaYXRtUnF2elREMmRDampiZl84aVlOaTVzazhSazNOR0k3SHh0REl1ZzF5OW9iX2tpWHBGSXhm0gGSAkFVX3lxTFBFdVR0WEdHb3lxazBTLUhVelB4dGd0NkxaVnJNUHhsZjhnakpoNnpyRmo2Q2FKR1V6ZUNkZER2M1o0MUpjaEozcml6RXYxQkJJZkVPU2IyMWNTQjlrSjlfN1ZVQXhiOFN3SDh3bW9KaW1rcXY3XzBNSmxjWnhndFVzYldlbTNZS0ItMjNyV2ZzbnkyeXRMT1c2SzBwN2dpV1l5VEpQUjliZmJQNm9yNXdhQUZtMENnMmM2TWwxZUpJa3pxT0NROVlyS05mbnUzd0RSVnNqQW5FbzhRZWlLWlBhdXB1S2M0Z0RXS08taEVZQUx6ZUREU2pQYUlJWkU5X0tNdGpETmxRY3JXYXZhN3hSekE?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Times of India on 2026-11-23. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Times of India publication."
-    }
-  ]
+  "developments": []
 }
