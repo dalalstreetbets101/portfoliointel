@@ -11,7 +11,7 @@
   "fifty_two_week_low": 980.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-27) Infosys Limited - ADR Key Financial Ratios \u2013 Valuation, Profitability & More - Value Research [Value Research]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -37,54 +37,6 @@
       "risks": "Subject to operational execution.",
       "red_flags": "None",
       "hidden_implications": "Original signed filing document available at official BSE repository."
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Infosys sees nearly eightfold jump in new US H-1B employment approvals in FY26 - Moneycontrol.com",
-      "category": "Strategic Corporate News",
-      "source_name": "Moneycontrol.com",
-      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSHdIcmZqQ0lyM1J1WEVhdjc3V3NQNEpGdzRIQS00Y0xfTVUyWVg2YTdid0RLRksybjQ1UU1ZcFdOcm1GM1ZVQnV6TVFGQkxxZWJBcFJkVnlBMnBvUExIdWxTdzZRbVF0YXN1c3VLbm44dTVSQ3lWQ0M1bW1yQUwzRUZBY1J1ZkltZlRyejJjN0JnNjdQSnB5U0dka1ZMX0RfV1JGN2lJR3BDSEtkZ1ZLVUhZaVFmaTNraDhLb2tnOTdFVGltUHlNODkxRkl4YThE?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Moneycontrol.com on 2026-11-27. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Infosys Q4 FY26 Results: Audited Financials, Net Profit \u20b98,509 Crore, Revenue \u20b946,402 Crore - scanx.trade",
-      "category": "Financial Performance & Results",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbFdUVGtPMlNXZFF1RzlRQkt6SGdBQ1VVTjZlVXAwYnE0U25wSE5hN2U2TDJkVlM2VU9wdWEyc0ljMEVnc2J0cUVsbzZJX2hONW9DYW9pLTcwTTdGa1BOQWhITjdTbFUzanBGV2lIeThPSzU0VXdmNHBvSWpIMGtlYlBGMW9MZDdjNUxqc2tVNF95TE4tZ2V3SVdmMHBKWVBkVUh4M3JlaFhGdi02M3RyTHlxTTlsNmhzV01wSEJ5LUs1cnoxajFWWGRNZXBvOTBWVkZXNg?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-11-28. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Infosys Limited - ADR Key Financial Ratios \u2013 Valuation, Profitability & More - Value Research",
-      "category": "Financial Performance & Results",
-      "source_name": "Value Research",
-      "source_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWgxRkdGUGJGcDZXTUZHMUloVm5PWFRxdUY4SVFET2pveEp4ZkEtbUl2NjZ6NlYzUmtKZW1leTE5N01HZHp3QW9pdG1XRzZsZHhNckVVQnBlaTVpdktyaHNkOU1ORGl5R0l0RFBSTmd1d0FfVjJXOWdYUE1CWXBrU2JZV2t3WEhP?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Value Research on 2026-11-27. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Value Research publication."
     }
   ]
 }
