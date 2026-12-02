@@ -11,7 +11,7 @@
   "fifty_two_week_low": 1116.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-02) Varvee Global confirms credit of sub-divided shares after split - scanx.trade [scanx.trade]",
+    "direct_company_news": "(2026-11-27) Central Depository Services (India) Ltd Sees Significant Open Interest Surge Amid Bullish Market Positioning - MarketsMojo [MarketsMojo]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -24,8 +24,38 @@
   },
   "developments": [
     {
+      "date": "2026-12-02",
+      "headline": "7NR Retail Ltd - 540615 - Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40a99cd5-1970-4d34-a8bb-f519bf384da9.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 540615.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "7NR Retail Ltd - 540615 - Submission Of Voting Results Of Extra-Ordinary General Meeting Of The Company Under Regulation 44(3) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e049731d-4876-4c6e-a364-788d0c3fc8d2.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 540615.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
       "date": "2026-12-01",
-      "headline": "CDSL consolidated profit rises 47% to ₹117.67 crore in Q1FY26 - scanx.trade",
+      "headline": "CDSL consolidated profit rises 47% to \u20b9117.67 crore in Q1FY26 - scanx.trade",
       "category": "Financial Performance & Results",
       "source_name": "scanx.trade",
       "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOUdlRnE0WUMycVlSd1FtU3p4ZTJZVkFqWDNDYVBpZzNKX3pqUHdfZ1FhakZDMWtUZnFyUWMxLXNiQzQ5T0k5ZnBVTndCVEFkZ2FEV1dDeWE2bUc2UXRjWEtkUkRTM0htQU9la29ldHNfRDZHZ1VBRWNNZkp0emZEbnhnYXQ2NFFxMFgwc3ZSbFlRcU1jUlotRl9SVi1SNU9XcDhMZGE1SUZCLThkdUE?oc=5",
@@ -56,20 +86,20 @@
       "hidden_implications": "Information verified directly from The Times of India publication."
     },
     {
-      "date": "2026-12-02",
-      "headline": "Varvee Global confirms credit of sub-divided shares after split - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmJUNGhtZl9Oai0xUUhndkFqTWZPUXQ5WUQyemd3ekMwVFR2SGl5bUlabWRHd0dTQ3VaYWhqSUN0Xy1sOEhGenFuMzF2V3hxak83M2stTk5ORXZQSW5ZUFJVeVgtZWZIUGxNNEd2SXdDenhxWldNWGVNRkpQT0RqcTN1VS1wbHFzZkRLYnJJSVJtQnh6NktDc3RfbERpZkxuNFFvOFNhRE1CRG9uNVJqSw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-02. Corporate development in Corporate Action & M&A.",
+      "date": "2026-11-27",
+      "headline": "Central Depository Services (India) Ltd Sees Significant Open Interest Surge Amid Bullish Market Positioning - MarketsMojo",
+      "category": "Strategic Corporate News",
+      "source_name": "MarketsMojo",
+      "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSmE5djhYYXJpOUltNHFwVGRvdDVBYWo1M2dhMzdubGk0MWlLbTA1SUVGc3VaMUNZM2JXeHJKMlVscHVfQlhDMHUwd3RaamFPczJsOFhIQWMzU05qR0xrTl9ZRm92bmtLQnFhYUE4ZzZUdFlDMzQ4RDJ1cUM3cExYWWtxcURkRzRDWjk5bV8yV1hLUEhXWVlRQThuTWpESEd6LXlXcDBIQ2RfUDBjMVM5MFo4YU9zRGtkRWRoaHV4b2lXMkh2dzdHbk9vVTg5T1Z5N0FrNXdIeGxkTE53ckFiWlFXajc4QUVrX3FPT1IySU5PWHIySGMw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by MarketsMojo on 2026-11-27. Corporate development in Strategic Corporate News.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
+      "hidden_implications": "Information verified directly from MarketsMojo publication."
     }
   ]
 }

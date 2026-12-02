@@ -16,9 +16,9 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-11-30) Claims are moving from a black box to a fishbowl, Allianz claims head says - Insurance Business [Insurance Business]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-27) Recovered black box from Ethiopian Airlines crashed flight is cockpit voice recorder - Yeni Safak English [Yeni Safak English]",
+    "order_inflow_changes": "(2026-11-30) Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance - Payload Space [Payload Space]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "management_commentary": "(2026-11-30) Alonso is not alone in Chelsea's crisis: the board fear opening the black box! - Goal.com [Goal.com]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Insurance Business publication."
     },
     {
-      "date": "2026-11-27",
-      "headline": "Recovered black box from Ethiopian Airlines crashed flight is cockpit voice recorder - Yeni Safak English",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Yeni Safak English",
-      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWG5oREFzX0hOSmx6bmdwYzBELXdYUVBPd2Job3M4dnR4VkVwejZwZkdlZmFpNWVzQ0dSd3BheGxGQXVkNGJSeGw1OWpDUk5INENqN0dnUHE1aDZnRUxxUzVsMzFnNWFJdC1JYTVsczY1WUFnNXlST3o5ajZWNS13MFNsWGhlVmFSZGNMVmZIY25vSmg5UDg3bmhqcXNYT195TDhENzJ4WFl0b1BnZTRTank2SUo3VG9Fc0ZWYzFhV3c?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Yeni Safak English on 2026-11-27. Corporate development in Order Inflows & Contracts.",
+      "date": "2026-11-30",
+      "headline": "Alonso is not alone in Chelsea's crisis: the board fear opening the black box! - Goal.com",
+      "category": "Management & Strategy",
+      "source_name": "Goal.com",
+      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXRxWFlxVzFiYUZwZlMzeElYb2VGNW94SWc1QzV2aWFzVWZMcmVVaHh6ekN3elRydEh6VU5TSnoxb1ZEVzNzeHY0aXVmSU9sS05mMFVfaGJmMnk5U2xjeHJUQndOZ2pmdzMyMnJQVHVhOXFKcGRkYk1Gd0tzVTV6YmRUbUc1U2ZVdTNZcWM2QnJYSUNwTW55V0czUmhWV1VnMXltR3ZyQTRiRUlkNXp2TUQ2OVFtTk9iX0pGLWhKUTVQVW8?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Goal.com on 2026-11-30. Corporate development in Management & Strategy.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Yeni Safak English publication."
+      "hidden_implications": "Information verified directly from Goal.com publication."
     }
   ]
 }

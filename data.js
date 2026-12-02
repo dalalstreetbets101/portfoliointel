@@ -39,9 +39,9 @@ const stockData = [
     "fifty_two_week_high": 1103,
     "fifty_two_week_low": 444.3,
     "news_found": true,
-    "sentiment": "Bullish",
+    "sentiment": "Neutral",
     "risk_level": "Low",
-    "action_required": "Accumulate on dips",
+    "action_required": "Hold/Monitor",
     "developments": [
       {
         "date": "2026-11-30",
@@ -76,20 +76,20 @@ const stockData = [
         "hidden_implications": "Information verified directly from Insurance Business publication."
       },
       {
-        "date": "2026-11-27",
-        "headline": "Recovered black box from Ethiopian Airlines crashed flight is cockpit voice recorder - Yeni Safak English",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Yeni Safak English",
-        "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWG5oREFzX0hOSmx6bmdwYzBELXdYUVBPd2Job3M4dnR4VkVwejZwZkdlZmFpNWVzQ0dSd3BheGxGQXVkNGJSeGw1OWpDUk5INENqN0dnUHE1aDZnRUxxUzVsMzFnNWFJdC1JYTVsczY1WUFnNXlST3o5ajZWNS13MFNsWGhlVmFSZGNMVmZIY25vSmg5UDg3bmhqcXNYT195TDhENzJ4WFl0b1BnZTRTank2SUo3VG9Fc0ZWYzFhV3c?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Yeni Safak English on 2026-11-27. Corporate development in Order Inflows & Contracts.",
+        "date": "2026-11-30",
+        "headline": "Alonso is not alone in Chelsea's crisis: the board fear opening the black box! - Goal.com",
+        "category": "Management & Strategy",
+        "source_name": "Goal.com",
+        "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXRxWFlxVzFiYUZwZlMzeElYb2VGNW94SWc1QzV2aWFzVWZMcmVVaHh6ekN3elRydEh6VU5TSnoxb1ZEVzNzeHY0aXVmSU9sS05mMFVfaGJmMnk5U2xjeHJUQndOZ2pmdzMyMnJQVHVhOXFKcGRkYk1Gd0tzVTV6YmRUbUc1U2ZVdTNZcWM2QnJYSUNwTW55V0czUmhWV1VnMXltR3ZyQTRiRUlkNXp2TUQ2OVFtTk9iX0pGLWhKUTVQVW8?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Goal.com on 2026-11-30. Corporate development in Management & Strategy.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Yeni Safak English publication."
+        "hidden_implications": "Information verified directly from Goal.com publication."
       }
     ],
     "canvas_categories": {
@@ -98,9 +98,9 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "(2026-11-30) Claims are moving from a black box to a fishbowl, Allianz claims head says - Insurance Business [Insurance Business]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-11-27) Recovered black box from Ethiopian Airlines crashed flight is cockpit voice recorder - Yeni Safak English [Yeni Safak English]",
+      "order_inflow_changes": "(2026-11-30) Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance - Payload Space [Payload Space]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-      "management_commentary": "Quarterly guidance and management strategic updates.",
+      "management_commentary": "(2026-11-30) Alonso is not alone in Chelsea's crisis: the board fear opening the black box! - Goal.com [Goal.com]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
@@ -198,38 +198,6 @@ const stockData = [
     "action_required": "Hold/Monitor",
     "developments": [
       {
-        "date": "2026-11-25",
-        "headline": "HD Fire Protect IPO: Price, Apply or Avoid - INDmoney",
-        "category": "Strategic Corporate News",
-        "source_name": "INDmoney",
-        "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGYU5SWEhhcmpjcHpDMVliZk1yaWdJa3VfUUVIS0NESGd5eXg3S1c0Rmw3dUxuSHRSZkZrYzVRSWNrWUEta2hydTZZeWtWUjIyU0V2UnhOcllxMVhYM043UTNn?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by INDmoney on 2026-11-25. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from INDmoney publication."
-      },
-      {
-        "date": "2026-11-29",
-        "headline": "IRIS Regtech Solutions promoter declares no encumbrance on shares for FY 2025-26 - scanx.trade",
-        "category": "Institutional & Promoter Activity",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWkN6dnBLT0tlOXVUTUF6ME95VjJ3TTRkOHIwZmhYMDBLcHJPSHVzMVNzN05INmZRQ09NaDZmWnJVa19ubG1iZ2ZvR0RNaHpuMGgzQllsSlBsU0dDVzNlSkltUE4wVDdtUDUzLWN5SW9yUTBMdFcycUJadFFxNWJuTGd0akJqTjRBWHdvV29vS2RCVW9jTVRsOExSU1F0VFZwcGI2WUtTbzNESFZpNUpSNmhMcWFFamZpMHI0TWdaaUN6UENL?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Institutional & Promoter Activity.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
-      {
         "date": "2026-12-02",
         "headline": "BSE approves reclassification of SJ Corporation promoters to public - scanx.trade",
         "category": "Institutional & Promoter Activity",
@@ -244,13 +212,45 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
+        "date": "2026-11-29",
+        "headline": "Sudarshan Pharma shareholders approve migration to main board - scanx.trade",
+        "category": "Government Policy & Regulatory",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbk1YU1V1ck1TS09WUnpDRGxHcU9yQ01xeHpMQXBuU1kzTHNPOFdFTUhMZC1oQ2txeTFkdU1rVjBmUG9aendCRW5EbTBxRFk3aHNkeUxDcmtfT2Z0REdpbV9MbUhkWUhuUk9nQXlyOGJ3RWRUWFlyUzVtMlN6UWtlSTJJUGZRdXFmSUV3dDVrTUg0VEphTkUxVS1pLWNCSGluWHhFWDAxVjU4aXRXX2RyamFjSEZ2YmF5cnc?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Government Policy & Regulatory.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "Devyani gets NSE, BSE no-objection for Sapphire Foods merger - scanx.trade",
+        "category": "Corporate Action & M&A",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUd4LXlORDlNNzg0cUpkMFh1NlNER0pWZzV4OGd3Yk5tWUJ0ZFlNYThmVjBobWdWRGdicHRRNmliUlRfSnI3UjNWM21zRlg2X1BBRmRQTnBfdDZGRV9wNW15cWRWc1R6cy1PdVV0SmMwS1d4cjR1dUNMcGN2MlR2Rlp1ME5YMmZEQXR1NU41WlBiRk01ejA1WjFoNUVmUHI0VE9FalZhdU5FRzktYmQ3R1d3?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by scanx.trade on 2026-11-30. Corporate development in Corporate Action & M&A.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-11-25) HD Fire Protect IPO: Price, Apply or Avoid - INDmoney [INDmoney]",
+      "direct_company_news": "(2026-11-30) Devyani gets NSE, BSE no-objection for Sapphire Foods merger - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+      "government_policy_changes": "(2026-11-29) Sudarshan Pharma shareholders approve migration to main board - scanx.trade [scanx.trade]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -352,6 +352,36 @@ const stockData = [
     "action_required": "Hold/Monitor",
     "developments": [
       {
+        "date": "2026-12-02",
+        "headline": "7NR Retail Ltd - 540615 - Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+        "source_name": "BSE Official Filing (PDF)",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40a99cd5-1970-4d34-a8bb-f519bf384da9.pdf",
+        "sentiment": "Neutral",
+        "importance_score": 9,
+        "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 540615.",
+        "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Verified exchange-level corporate action/announcement.",
+        "risks": "Subject to operational execution.",
+        "red_flags": "None",
+        "hidden_implications": "Original signed filing document available at official BSE repository."
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "7NR Retail Ltd - 540615 - Submission Of Voting Results Of Extra-Ordinary General Meeting Of The Company Under Regulation 44(3) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+        "source_name": "BSE Official Filing (PDF)",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e049731d-4876-4c6e-a364-788d0c3fc8d2.pdf",
+        "sentiment": "Neutral",
+        "importance_score": 9,
+        "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 540615.",
+        "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Verified exchange-level corporate action/announcement.",
+        "risks": "Subject to operational execution.",
+        "red_flags": "None",
+        "hidden_implications": "Original signed filing document available at official BSE repository."
+      },
+      {
         "date": "2026-12-01",
         "headline": "CDSL consolidated profit rises 47% to ₹117.67 crore in Q1FY26 - scanx.trade",
         "category": "Financial Performance & Results",
@@ -384,24 +414,24 @@ const stockData = [
         "hidden_implications": "Information verified directly from The Times of India publication."
       },
       {
-        "date": "2026-12-02",
-        "headline": "Varvee Global confirms credit of sub-divided shares after split - scanx.trade",
-        "category": "Corporate Action & M&A",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmJUNGhtZl9Oai0xUUhndkFqTWZPUXQ5WUQyemd3ekMwVFR2SGl5bUlabWRHd0dTQ3VaYWhqSUN0Xy1sOEhGenFuMzF2V3hxak83M2stTk5ORXZQSW5ZUFJVeVgtZWZIUGxNNEd2SXdDenhxWldNWGVNRkpQT0RqcTN1VS1wbHFzZkRLYnJJSVJtQnh6NktDc3RfbERpZkxuNFFvOFNhRE1CRG9uNVJqSw?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-02. Corporate development in Corporate Action & M&A.",
+        "date": "2026-11-27",
+        "headline": "Central Depository Services (India) Ltd Sees Significant Open Interest Surge Amid Bullish Market Positioning - MarketsMojo",
+        "category": "Strategic Corporate News",
+        "source_name": "MarketsMojo",
+        "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSmE5djhYYXJpOUltNHFwVGRvdDVBYWo1M2dhMzdubGk0MWlLbTA1SUVGc3VaMUNZM2JXeHJKMlVscHVfQlhDMHUwd3RaamFPczJsOFhIQWMzU05qR0xrTl9ZRm92bmtLQnFhYUE4ZzZUdFlDMzQ4RDJ1cUM3cExYWWtxcURkRzRDWjk5bV8yV1hLUEhXWVlRQThuTWpESEd6LXlXcDBIQ2RfUDBjMVM5MFo4YU9zRGtkRWRoaHV4b2lXMkh2dzdHbk9vVTg5T1Z5N0FrNXdIeGxkTE53ckFiWlFXajc4QUVrX3FPT1IySU5PWHIySGMw?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by MarketsMojo on 2026-11-27. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
+        "hidden_implications": "Information verified directly from MarketsMojo publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-02) Varvee Global confirms credit of sub-divided shares after split - scanx.trade [scanx.trade]",
+      "direct_company_news": "(2026-11-27) Central Depository Services (India) Ltd Sees Significant Open Interest Surge Amid Bullish Market Positioning - MarketsMojo [MarketsMojo]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -945,20 +975,20 @@ const stockData = [
         "hidden_implications": "Information verified directly from Equitypandit publication."
       },
       {
-        "date": "2026-11-27",
-        "headline": "INDIAN OIL CORPORATION LTD (IOC4.BO) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
-        "category": "Management & Strategy",
-        "source_name": "Yahoo Finance UK",
-        "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RWHM0RXV1RGJjMV9PeFVqeUZaejh2dW9QLU9xbmdoOFpZWDFkTkhJNDhGVjFGc2VnUkxEUEJ0WGFtbWZQbUhadDZTWjVDV0RqV19RQnU5V1oydmc1VmJDZy1kYTVxMWhpaUNPVw?oc=5",
+        "date": "2026-12-02",
+        "headline": "Expo Engineering & Projects wins Rs 1.04 crore work order from IOCL Gujarat Refinery - scanx.trade",
+        "category": "Order Inflows & Contracts",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWkRIZlhhcHo5akNvaXNQV2NieFNDMTlHVXdjaHRpekx0N2lxZlpSMnhpaEhFWjktUVRfTmNYM2FkZ01xTFU5UnVWUTE5UlYyUUp4MFFob1ZmRWVkRi1PcWdpX0RyZTdGMXpWb3M3ZTlMN1pPMzkwQ1ZtcFpTVnBTUXVjVWREQWZXNXF0QzJJMUhKeGlNRG5XWlU5UFdmWTN4MTVuLVdmdzdsR2pnY3hqUUhTcTJKaWxRUzdOdGIxZjBGNmM?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by Yahoo Finance UK on 2026-11-27. Corporate development in Management & Strategy.",
+        "short_term_impact": "Reported by scanx.trade on 2026-12-02. Corporate development in Order Inflows & Contracts.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Bullish",
         "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Yahoo Finance UK publication."
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
@@ -967,9 +997,9 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "Commercial order book and revenue visibility.",
+      "order_inflow_changes": "(2026-12-02) Expo Engineering & Projects wins Rs 1.04 crore work order from IOCL Gujarat Refinery - scanx.trade [scanx.trade]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-      "management_commentary": "(2026-11-27) INDIAN OIL CORPORATION LTD (IOC4.BO) Analyst insights, Price targets and Recommendations - Yahoo Finance UK [Yahoo Finance UK]",
+      "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
@@ -1144,22 +1174,6 @@ const stockData = [
     "action_required": "Hold/Monitor",
     "developments": [
       {
-        "date": "2026-11-25",
-        "headline": "ITC Limited, HDFC Bank, NMDC Limited post divergent returns - Multibagg AI",
-        "category": "Management & Strategy",
-        "source_name": "Multibagg AI",
-        "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUFQzR21pSVkyV2F2RGI0bnRXSEpPN2dGQnpmX29XX0JPbHg3WUdYVzdyVUIwTHFSYmRNRFBJYUh6R0d4WHYwcko3c2pMY2QweUwwaTVaMm80QUF5S0c5VjkyTk55MVNoaEFSejV3NVkzM0VYYTRBTHN4NjU5SGxlcHFjZFRCbFU4ejBkbHNndnpEek42MFg3UDl3?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Multibagg AI on 2026-11-25. Corporate development in Management & Strategy.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Multibagg AI publication."
-      },
-      {
         "date": "2026-12-01",
         "headline": "ITC Hotels Posts Q1 Gains, Advances Expansion Strategy - https://safariindia.com/",
         "category": "Financial Performance & Results",
@@ -1190,6 +1204,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from StockInvest.us publication."
+      },
+      {
+        "date": "2026-11-30",
+        "headline": "BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore - TradingView",
+        "category": "Institutional & Promoter Activity",
+        "source_name": "TradingView",
+        "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWFpscWF3WkpyX042SjRpZmVYaGNuaVhveGVGMzd0OVdUR0JmQlFlUFB2UVQ1aURhQjU3SmxfTjJUZkNmX1NSVUxiazFob0ZFSUUyNk90SXYydXAwRmJ4cTl6ajZPaVJCWWFqUURaSzNBYTdUU2pTZ2hrelFnUkRJYWcwQlNZeExYWG1qYlhSSm83ZUhuWkxjZEVEWXBORlZKSWxPQUY1TmE1bHI1UkRnUmlVNWt3T1VaZGxyYmdIUmJ2M3FtNVdjaHJOR191dw?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by TradingView on 2026-11-30. Corporate development in Institutional & Promoter Activity.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from TradingView publication."
       }
     ],
     "canvas_categories": {
@@ -1200,9 +1230,9 @@ const stockData = [
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "(2026-11-26) Itc Stock Price Forecast. Should You Buy ITC.NS? - StockInvest.us [StockInvest.us]",
-      "management_commentary": "(2026-11-25) ITC Limited, HDFC Bank, NMDC Limited post divergent returns - Multibagg AI [Multibagg AI]",
-      "institutional_activity": "FII/DII holding changes and block trading trends.",
-      "promoter_activity": "Promoter shareholding stability and pledge tracking."
+      "management_commentary": "Quarterly guidance and management strategic updates.",
+      "institutional_activity": "(2026-11-30) BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore - TradingView [TradingView]",
+      "promoter_activity": "(2026-11-30) BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore - TradingView [TradingView]"
     }
   },
   {
@@ -1338,26 +1368,10 @@ const stockData = [
     "fifty_two_week_high": 86.83,
     "fifty_two_week_low": 68.79,
     "news_found": true,
-    "sentiment": "Bullish",
+    "sentiment": "Neutral",
     "risk_level": "Low",
-    "action_required": "Accumulate on dips",
+    "action_required": "Hold/Monitor",
     "developments": [
-      {
-        "date": "2026-11-29",
-        "headline": "NHPC fixes Aug 12 record date for ₹0.21 dividend per share in FY26 - scanx.trade",
-        "category": "Corporate Action & M&A",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbnExWVFHOG82VWVvV19zZGVVM016VUQ0Zm1YRGRTR05tRVVua2RRMzRuRlBWZTNCTFdMbWszWHE2M3dHUW5ycldYNk1ibFRqb1RBTjd4V2xNWnV0bWU3RzJaZFlxM1JwcVhzQmNGdnFzaU5rTmt0Qk1oSnFINXQ3Wkc3NEhpMEZ1RUNQdlBsOFh0cjgxVVVHZXplYkU0ejM2S2tRbUpuSEctcHdJZWQ5R3VQUHU1SEJJT3paRXE1dw?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Corporate Action & M&A.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
       {
         "date": "2026-11-26",
         "headline": "ACME Solar Commissions 63.78 MW Battery Storage Capacity in Rajasthan Under NHPC Renewable Energy Project - Kotak Neo",
@@ -1375,30 +1389,46 @@ const stockData = [
         "hidden_implications": "Information verified directly from Kotak Neo publication."
       },
       {
-        "date": "2026-11-28",
-        "headline": "National Hydroelectric Power Corporation Invites Applications For 291 Posts - NDTV",
-        "category": "Strategic Corporate News",
-        "source_name": "NDTV",
-        "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcDRzOFBaaGs2d2lJYUlESDZhME5fWHpiLVRjNXhsaVFCQ0M4UnBtWm5NN1lpRnRGZFNXRWN3Mzc0YVB5dUUzX0dnM29XVE03Q2gyYi0wZTVGM0VVZTZ6M2ttNVc3am9VeE12R2pNU05udkFCQ3UxbVdSN21qVHRJU0FSQjV1Um1BZkFYX0tKd2Y1Q3V4RDkwVjlIa0JfSkR1Y0MxQy00ZlAyQ2VlWVFJaktJQ2hrZURJNDQ5N0NYVGxTUkQtZFlhLVJVb2dWenYzNTBaR0YzU0VkS3lC0gHkAUFVX3lxTE9fRkpTOFBDQW9wSEt1dkdqaFBXUl9ZZlBzSFhpMW9BYjFNSXhqM2d4WndHZ1pEUmRLTnlzTEUtWFFxaFAySG9hYkxGeHZ2cnFzTFhQSW1iR3dOd3JnVlptZGd2ekdsQ0x1QW16eWs4eDdrTGtEa2kxWDRXUXg2RTNDTTZ0ZlNaR01YT1pId1JUVy1JODRqcl92ZG1KYUwwT3NNaDU2NzF0Q2RBeDFBSmdhbW40ekt5dVdScktIZUFwN1lIU2NBcGVRd19QdVFzVHM0R09PODJ3aW82a0dQTFV5UDNlYg?oc=5",
+        "date": "2026-11-26",
+        "headline": "ACME Solar commissions 63.78 MW BESS component of NHPC project - scanx.trade",
+        "category": "Capex & Expansion",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbjFVTG5IdGFNMUR4N0g5UkUwM1pfbmtGM09jdWEyem4yaThfanBOUER0MnBzVEpGM25BR2JZSkpKNU1qVm16TXkwYnU1Qk1LYlI3MnZCNkZDdXdXM2k2bjNvR0taMHJQRHNrTGp1aEhiSHVvTEdRdWRwc0RuaHl4cnJsMkVzR05TMTVZcXJtXzJ6d3NXUVNVbWdoSFM0Zm9UaElqRzZnOERBb1hIajZBMmVIU2ZkOGc?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by NDTV on 2026-11-28. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by scanx.trade on 2026-11-26. Corporate development in Capex & Expansion.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from NDTV publication."
+        "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
+        "date": "2026-11-28",
+        "headline": "National Hydroelectric Power Corporation Invites Applications For 291 Posts - شبكة تواصل الإخبارية",
+        "category": "Strategic Corporate News",
+        "source_name": "شبكة تواصل الإخبارية",
+        "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GUDVhMnlEWG95b0tQckZHbHFYX2lvOWJCY3lRblRyZnhIOFV0RTZPZERPbjgxVmItTTBtTmZ6Y1VJRTFteFM1Sm9Mb19yWVhxS0Rz?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by شبكة تواصل الإخبارية on 2026-11-28. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from شبكة تواصل الإخبارية publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-11-28) National Hydroelectric Power Corporation Invites Applications For 291 Posts - NDTV [NDTV]",
+      "direct_company_news": "(2026-11-28) National Hydroelectric Power Corporation Invites Applications For 291 Posts - شبكة تواصل الإخبارية [شبكة تواصل الإخبارية]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-11-26) ACME Solar Commissions 63.78 MW Battery Storage Capacity in Rajasthan Under NHPC Renewable Energy Project - Kotak Neo [Kotak Neo]",
+      "demand_cycle_changes": "(2026-11-26) ACME Solar commissions 63.78 MW BESS component of NHPC project - scanx.trade [scanx.trade]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -2015,20 +2045,20 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
-        "date": "2026-12-02",
-        "headline": "SJVN LIMITED (SJVN-EQ.NS) balance sheet - Yahoo Finance UK",
-        "category": "Corporate Action & M&A",
-        "source_name": "Yahoo Finance UK",
-        "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmWTRVWWFhTkhLWENYWXhqLUhtUzRtY3otVGpRanZHWG5FS3pkc0doT1dEU1RrZEdOVFdjN3JPUWs2X2Z4VHd5dUh6bHMySEJRMXdoU1cxeG1hSWdNS3J6eGNCYUtza1RwMllUTg?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Yahoo Finance UK on 2026-12-02. Corporate development in Corporate Action & M&A.",
+        "date": "2026-11-28",
+        "headline": "SJVN reports Q1FY27 consolidated net profit at ₹224.74 crore amid revenue surge - scanx.trade",
+        "category": "Financial Performance & Results",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGZuYzczVnNSb2xKd3QwOHV3MkpxeGs0MGc1NmIyLUR4Ml82cEFQVlRSVDZtU2Exd3MzWUlUR2tMV2V5MW1JbmlBOGhJWW9JQkpaU2ZrV2RzMXpJcnlkblVmQVFrTFVwOTZmbkZPMFZJS3dOSU5ST0FCQ3BweGVPa0lSU2t6WVpJYUtTZXd4QTBUMUxZazBOeGxWTzFvRWdjb3JLNVNuTmlSQTJTdXFzUW5XSF9rUE5jUDBwR3kySGRkRG8?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by scanx.trade on 2026-11-28. Corporate development in Financial Performance & Results.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Yahoo Finance UK publication."
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       },
       {
         "date": "2026-11-25",
@@ -2047,24 +2077,24 @@ const stockData = [
         "hidden_implications": "Information verified directly from Mercomindia.com publication."
       },
       {
-        "date": "2026-11-29",
-        "headline": "SJVN inaugurates 1000 MW Bikaner solar project worth ₹5,492 crore - scanx.trade",
+        "date": "2026-11-30",
+        "headline": "SJVN announces winners for 2 GW PSP auction - Powerline Magazine",
         "category": "Corporate Action & M&A",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW5obXl3OVg1dXMwM29feG9kN2JjV1hpcU9qM0IxMWx2ai00VDZGaFZpUDBBTUdRVy1sejBZM0E0am5XcUg5cEllOEpDYUxzNnBhSFJob0hlX0h0eE0ta3J6aG5PcVJpWk1za185RjFMdk1UOFFjYkhUbmNPb3R4djFPY1JPZ0c1bXl4VFlNR01MZF8wd1hMTTQ5ekZHU0dldGNzS21WZVhjQWRKQ0hQczQxWkhQOUltczc0UllzNGdPd1FGOWRz?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Corporate Action & M&A.",
+        "source_name": "Powerline Magazine",
+        "source_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUnpNR0RBS2RvQWZ2TkpDSVo2dGg1QTJUMUlCdDJTc1Q1a2JLYjhtbWtyeG9MMlhrTVlnWm4yTUZHMjBmUmRyMjJ4X29kUE1ZV1NTM3hQVjNSdVV2Ynl3ckM5Y01HR292ZGxGV1BEalE5TUhOM3M1NVRiV0w4Wi14QnRFMFpSMWF1Vnc?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Powerline Magazine on 2026-11-30. Corporate development in Corporate Action & M&A.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
+        "hidden_implications": "Information verified directly from Powerline Magazine publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-11-29) SJVN inaugurates 1000 MW Bikaner solar project worth ₹5,492 crore - scanx.trade [scanx.trade]",
+      "direct_company_news": "(2026-11-30) SJVN announces winners for 2 GW PSP auction - Powerline Magazine [Powerline Magazine]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2124,29 +2154,29 @@ const stockData = [
         "hidden_implications": "Information verified directly from scanx.trade publication."
       },
       {
-        "date": "2026-11-27",
-        "headline": "Power Stock With an Order Book 166% Higher Than Its Market Cap and FY27 Growth Guidance to Keep an Eye On - Trade Brains",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Trade Brains",
-        "source_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEwzcGFzc3NkU19IcVExanI2U2FPbHpzV1VPSlg0N202ZWpLSWF1aUJ1SXdCU2Z1S1V0UGVSQVQ1UnFtd0o4VEwyU1IxMXI2emhGa0NzTV9VazFjVTdEZ1pnRUF6bmxFdEo4bmltQTlQOEZzMG5VbE5LMDNBWjNkMi1ycWVMNzFVVVpCbmk5SlByUUNVMWhMd0pjSFl4cmR5NklzMC1ZTTJqTDhZazJQMFBackdnNlFRU0dMblpuQVJVOWNxWDk4NEhSOEVnR0dyOTU1YlNVXzlwMlo1RnJsQ0t4b2ZFQQ?oc=5",
+        "date": "2026-11-29",
+        "headline": "Skipper Q1FY27 net profit rises 26.5% to ₹565M on infra surge - scanx.trade",
+        "category": "Financial Performance & Results",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNU9YQzN3OGs2TzlReDhHZDRSWUkxcHVXdkozTXZiU21HeWJHVlBxM0dpMk5NRzlmWTFZc3dOTGs4QTVkQ2hSNW9VTWFaUFQ1Z1BHQll1R3EySm5Oc2hXYUExbjVLalU2ZENGTG9NUVZkb19KM0ZnVmttXzNXeXlHcmJlQUtPcHZzLUxtZVFrcmNkM3U3RDNLWEVTcjZ3dXVhc1p4OHZkSlRoa3cwcThhZnNyNjliaUgyYk9UTEVn?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by Trade Brains on 2026-11-27. Corporate development in Order Inflows & Contracts.",
+        "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Financial Performance & Results.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Bullish",
         "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Trade Brains publication."
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-11-29) Skipper Q1FY27 net profit rises 26.5% to ₹565M on infra surge - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-11-27) Power Stock With an Order Book 166% Higher Than Its Market Cap and FY27 Growth Guidance to Keep an Eye On - Trade Brains [Trade Brains]",
+      "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "(2026-11-26) ETFs Investing in Skipper Ltd Stocks - TradingView [TradingView]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "(2026-11-30) Skipper promoter group executes inter-se share transfer on November 25, 2026 - scanx.trade [scanx.trade]",
@@ -2339,22 +2369,6 @@ const stockData = [
         "hidden_implications": "Information verified directly from Upstox publication."
       },
       {
-        "date": "2026-11-25",
-        "headline": "Unlisted shares: Why a listing should not be the investment goal - Business Standard",
-        "category": "Capex & Expansion",
-        "source_name": "Business Standard",
-        "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGotU01CT3poejliV3lPUzdfYWdDSWNCeHpRTWJYVHk2eHFDRXhaUUk0RHRZc2loLUtPNDZTcmk3aUNPMjZKeTdJZ2xWN0taY3hiMHhJVDk0SHVoNFhvTnFtOU51cTFCWDRSMW0xWVRGcjgycXE2aDI3MDhiTXVuaERpa2NRYU5jUXBoU2xYUVNGRmkxbFNPSnBqT05iNmFBdEQ1bHByOEdiUzRGcW9VbE1MMVBheVdJeDdCdFJSSUJkbjVQQzZ1QTBFTFdsdFNuc3RoUGtWNmlpUdIB3wFBVV95cUxPWlZQdEg3ekVXa2pYMHRfNlFRNExKbUlnaURITFIxN0FaMmQxSXIwZmk0YWhiUklrcS1lUEliMGhHQW9sd3R3UlQwM0FCVWhZX3ZaaXdpeXQyWHVzVkxBcGlJSFdxLU1MRHhuZ3lWRmo0SW5hRGdPTnJ5VE14LUNHMk1oV01XTHRLTlVOVENjQkNnd21aQ3JjXzF6M2NDMjJrQ05pT282RVV4aUJBb2YyMThPY3pGVkZZUTdsc2phanJfN0F2aEZoSHVXa3JMakUyVXRCOHgwSi1GXzAyU2Jz?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Business Standard on 2026-11-25. Corporate development in Capex & Expansion.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Business Standard publication."
-      },
-      {
         "date": "2026-12-02",
         "headline": "NIFTY50 falls 2.3% in 2 days as IT, auto, banking, oil-linked stocks tumble; 5 factors impacting equity markets today - Upstox",
         "category": "Strategic Corporate News",
@@ -2369,16 +2383,32 @@ const stockData = [
         "risks": "Near-term market volatility or earnings/regulatory headwind.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Upstox publication."
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "HDFC Bank, Bank of India: NIFTY Bank, PSU Bank decline ahead of RBI policy; what Bernstein said on banking stocks - Upstox",
+        "category": "Government Policy & Regulatory",
+        "source_name": "Upstox",
+        "source_link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRC0xYjB2RHdvdDhGYW1mZzZ2eHh5Q3VTdXZkTTlSeVRDOUtpZW1yT3NyTkhuand6SU9wSkpoSXRvTFpOYjlJSUtzOEhNYmpNMld4QjAya0tyN2wwZGdBbjRCaktiZTE5LVdnNFozejJsNFF3cXl0NFRSVFlDOC1Scy1UZGV5aGVNZ2dMV2ppa2UtdG9SWC0zQ0xGc0hWb2tNdUVhcUxVYzNFRmZ3LUFrWmxlMEtOZTlQcVJEOXNLUmJkT0xWQVNBTlpha1FMSXZaM3RtUk14bXAtaFllRXVBanNiWkFMM1R6OHZSRDViOW1BVHhBMFNmbXlNbFU?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Upstox on 2026-12-02. Corporate development in Government Policy & Regulatory.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Upstox publication."
       }
     ],
     "canvas_categories": {
       "direct_company_news": "(2026-12-02) NIFTY50 falls 2.3% in 2 days as IT, auto, banking, oil-linked stocks tumble; 5 factors impacting equity markets today - Upstox [Upstox]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+      "government_policy_changes": "(2026-12-02) HDFC Bank, Bank of India: NIFTY Bank, PSU Bank decline ahead of RBI policy; what Bernstein said on banking stocks - Upstox [Upstox]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-11-25) Unlisted shares: Why a listing should not be the investment goal - Business Standard [Business Standard]",
+      "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -2740,27 +2770,27 @@ const stockData = [
         "hidden_implications": "Information verified directly from Equitypandit publication."
       },
       {
-        "date": "2026-12-01",
-        "headline": "Tata Sons IPO: Listing Plan Goes to RBI, Tata Stocks Rally - Univest",
-        "category": "Government Policy & Regulatory",
-        "source_name": "Univest",
-        "source_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOemZNb3Zfd1dmemtJYTA3elc2M2hYZE5fZmNZQUV2bk9fQ3d2Um91SVZuZjU3WThCNV9kNEM1Zk95eEJfck1xaDlFMWRzNmdvZjdHWFlwa3lYbnR2RjcxM2g0ZlhISjBLUS1PaGViZnlESGEwY3FaNXhBdkNDM1gyRU51RTF4ZkxSak5TY2FZWEVqejdvYWNGdWF4dHhFdUtmcHg1MUlsT2k0OEFMSm9oZHhSTnFrZmJyNGpCcg?oc=5",
+        "date": "2026-11-29",
+        "headline": "Tata Motors PV Q2FY27: JLR wholesales up 25%, UVC domestic sales surge - scanx.trade",
+        "category": "Financial Performance & Results",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEdyLUE4Qlpic0o0R2VBajBLdE1FUWdiWVZyUWRyQ1lwem5Tay1TRzhuQjUxUVRIN0lHQm1Yd2NlbVM5NEc3TGR1Q0hyY3c5OEExdC1MTS04QnVUUEhpVXJWdE9sQnVBcWphZWN5bkN5SzVBZFhnVHpOM2QxZFRkejFpWjlSVHpOUWRtaUMwaEhJNVNmTHc1ZXQyM0ZqeExpenhKMm52b0ZoaDFSbjZjWHZ4VUJKMWJ6X3pr?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by Univest on 2026-12-01. Corporate development in Government Policy & Regulatory.",
+        "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Financial Performance & Results.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Bullish",
         "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Univest publication."
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-01) Tata Motors PV Shares Jump 5% on Tata Sons Listing Nod - Equitypandit [Equitypandit]",
+      "direct_company_news": "(2026-11-29) Tata Motors PV Q2FY27: JLR wholesales up 25%, UVC domestic sales surge - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-01) Tata Sons IPO: Listing Plan Goes to RBI, Tata Stocks Rally - Univest [Univest]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -2906,6 +2936,22 @@ const stockData = [
         "hidden_implications": "Information verified directly from NiftyTrader publication."
       },
       {
+        "date": "2026-11-26",
+        "headline": "Nifty 500: Siemens Energy India jumps 7% as profit surges 82%; LG Electronics falls on block deal - CNBC TV18",
+        "category": "Financial Performance & Results",
+        "source_name": "CNBC TV18",
+        "source_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeXA5d3NqbHNOTXlFNVVQdkJIV3oxUmFxZ3MxT3R3OHRXM3NzdHkxelJUMTlaUFFCSHc2eE51NnpfRWt2bWdLaFhrTkdITkJSdlM5SjM4UUdaclJ3djI0Ri15bXUwdnRoajlKb1c4Qi00R2ZoVVNUYno3TU4tWXExTTBqWElOM2plWDJvTUNsc1hYRHZHcWlldnkzZmYyYVVNZUxFSzc3R0JaNkVJQWxrWWRtcnVCZkZYMll1cm5Yd1BjMG1RS2JCLVFTRUxqMWxNMXpZU01GMHNlRWJTaDZYQWhmZldfN2VGbFBmMTFvRjdkRy1i0gH6AUFVX3lxTE5zc09GZmtFZGRsaUJqNHJRUjFOb1dvSVpPTmlPdDF2eXlXLTN4eHh0ODNxVTJ5RnNTYXhFamVyMUNzS2Vuam1FY3d2bzkxVXByYlFTWmt6WkJOTXByU0pST1dnZ3JVOFhEcXdhT0pxLTluRlF0THlaUDZfR2wteVVnWjk5enRxWGZMYUFJazROYUNuS2pwRXdZMmxWTHZibGNTQWNOSHdOcEFteFcyeV9FdmN4WWVNeDhKczBvLXA2WUJ3c1RxTVBRemZwM05qZE5rVlUwYTYzZndabUhpWVFnVEVob1o5OHBTQ1kxanAzN1BTNlVyUGE4bWc?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by CNBC TV18 on 2026-11-26. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from CNBC TV18 publication."
+      },
+      {
         "date": "2026-11-27",
         "headline": "EU Trade Deal: Top textile stock up 92% profit, trades at 15.03 P/E ratio - FlipItMoney",
         "category": "Financial Performance & Results",
@@ -2920,26 +2966,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from FlipItMoney publication."
-      },
-      {
-        "date": "2026-11-26",
-        "headline": "Trump Tariff Threat impact on Indian stocks: Gokaldas Exports to Welspun Living - Shares that could face biggest heat - Livemint",
-        "category": "Strategic Corporate News",
-        "source_name": "Livemint",
-        "source_link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNaU5KdGRMSlFiVmFXRjJHS1NieHpzS3gwbVEzVGx6SXBrb0FmUERkR2FqbV9aSzlNdHBMRm5sZEhvNHBMOU9SNkNLQnJVNGxlN1BmOFRLckYtVFViMVVkM19hZzNOTnhReGlZWURsekZyakUxQk5VVThBbnRKWm9sclJQV0JuY0djYlpQVGVxRC1ZazFXNUowWWxSZXVCWVE4T0g2UWlISld1NldmVDR2dHhjOXRNMmJpMEdiRUpwamNVMHV5WlF6OEd4Wlp3Q043cEw5dHZiU0h3Nkx1ZXBVeGdUWFc0NWpFUnZKMmlrSXR1blpGc3NOYjFBUUdPYUE5MlVGN1BGYVFkNnBidGo4MzJR0gGXAkFVX3lxTE9sMkJSWTJKbnFmSGNPNjNMM1Axelg1dDYxdEZiYUNHVnI2QW52X1M5MFNNWTBhaXdzV29tRFFucHNCeXZrVW53aWQ1SnF4ZU5KQXh1UFN4VWRuS0pLU0NicmxvU1RPN1hPZFQ0YUFSZEp0UVdTTkdycDVWUmJ5TGdaTW81djZTcWNWZnRrR1V3ZXVwRDNzYzQxcGVCWDlCZU9uc1UxOGlNcHpJcjVieWd4YkpYMnV3S1BESjdSc3FsTWpncUFwSWJrU1dCd3pDZEpsNjhma09HLWFFbFo3R3hhVVhYa2hTWDE4dFRnN1ZZQk9RTGJ3M2hwdkpoS1hweXJZOVhPQjVQcDR4QTRkdjBoMDdVU3NWMA?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Livemint on 2026-11-26. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Livemint publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-11-26) Trump Tariff Threat impact on Indian stocks: Gokaldas Exports to Welspun Living - Shares that could face biggest heat - Livemint [Livemint]",
+      "direct_company_news": "(2026-11-27) EU Trade Deal: Top textile stock up 92% profit, trades at 15.03 P/E ratio - FlipItMoney [FlipItMoney]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
