@@ -3,10 +3,10 @@
   "company_name": "Waaree Renewable Technologies Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 770.65,
-  "change": -23.7,
-  "change_percent": -2.98,
-  "prev_close": 794.35,
+  "ltp": 757.6,
+  "change": -13.05,
+  "change_percent": -1.69,
+  "prev_close": 770.65,
   "fifty_two_week_high": 1202,
   "fifty_two_week_low": 653.75,
   "currency": "INR",
@@ -28,7 +28,7 @@
       "headline": "Waaree Renewable Technologies shares surge 13% after 120 MWp solar project win - Moneycontrol.com",
       "category": "Strategic Corporate News",
       "source_name": "Moneycontrol.com",
-      "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa1QwQWFwYUVuVmFwWjNTb0ZjMUFreUg2Y3NCMUZzV2h6WVdNcTBqcVE4R3FIMEVucTZGRFgweDloMlM4cFhVUWs2YkpKTEU2a2VVb3NYOWNmU1dUM3dNam83dFp0N0hXTWhjdm1aTmdadk02aWxnbUtrZnl0aXoxc01VRm9LYjVPQ1Y4Nk1XMnFWbnMwLUgyVE02czRDajdxT0J5VVZvcm1RWEFSa2dNNFlSMjNpR2JJWnJqSFI2dlhvYmwwU1dFRmktZGRvUDc3LXpnS1UtMVdCdw?oc=5",
+      "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa1QwQWFwYUVuVmFwWjNTb0ZjMUFreUg2Y3NCMUZzV2h6WVdNcTBqcVE4R3FIMEVucTZGRFgweDloMlM4cFhVUWs2YkpKTEU2a2VVb3NYOWNmU1dUM3dNam83dFp0N0hXTWhjdm1aTmdadk02aWxnbUtrZnl0aXoxc01VRm9LYjVPQ1Y4Nk1XMnFWbnMwLUgyVE02czRDajdxT0J5VVZvcm1RWEFSa2dNNFlSMjNpR2JJWnJqSFI2dlhvYmwwU1dFRmktZGRvUDc3LXpnS1UtMVdCd9IB3wFBVV95cUxONE5vRTBWWGdnSHMzUGRta2FkcVJpOXVJR3FKcGthU0tsajkzbnVETkVDVEc3WXhyYmx3NlhGVU5LMHBKOVBGb2hKdmdMb0hxR01kTE0xZmhPRVp4c09tclkwZmRNTnBZWEgyMnRvUDE2ZTlBSGZJUG5yaUhmWDJveWh3NktSQzBRcVFIel9VbEs3a2todGZSdlpZRFR6X1ZDbk5ZX1hOR3VMT2x4S21rbkl6RmZ0YTdtbDI5QV93MzBLbGVvTHVTNDJSZVJuT2FLTVVNM3FRNXlKcXRXWFVz?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
       "short_term_impact": "Reported by Moneycontrol.com on 2026-11-27. Corporate development in Strategic Corporate News.",
@@ -38,22 +38,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Moneycontrol.com publication."
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Waaree Renewable Shares Rally After Securing 120 MWp Solar Project With EPC and Module Supply - Kotak Neo",
-      "category": "Strategic Corporate News",
-      "source_name": "Kotak Neo",
-      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDZOZExMUkhXc1R4SEU5Rzc5RTVCOXdVUDZ6WlBUNndGVUtKTy1ERFdtRlhJMENDa3EzYXhWX0tDZGFWSFNWRmo4anFPbW82bnE5M1dxVmpIeVpWMXlBT3VMNEJTR1NVSTRoa2RlNk9WMjZtc1lXVGhEX1dwZHJqNWltSzJranZ0MjQ4Y1d5ZXpxZjlFZDVZN0hROVBiOE9EZVM1aVY4eVhwNkNuSUFBMG41cGt5eW1mbnNXN0dWTXprUld5ZmhCclV5NWREUW8?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Kotak Neo on 2026-11-27. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
       "date": "2026-11-27",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Business Standard publication."
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Waaree Renewable Shares Rally After Securing 120 MWp Solar Project With EPC and Module Supply - Kotak Neo",
+      "category": "Strategic Corporate News",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDZOZExMUkhXc1R4SEU5Rzc5RTVCOXdVUDZ6WlBUNndGVUtKTy1ERFdtRlhJMENDa3EzYXhWX0tDZGFWSFNWRmo4anFPbW82bnE5M1dxVmpIeVpWMXlBT3VMNEJTR1NVSTRoa2RlNk9WMjZtc1lXVGhEX1dwZHJqNWltSzJranZ0MjQ4Y1d5ZXpxZjlFZDVZN0hROVBiOE9EZVM1aVY4eVhwNkNuSUFBMG41cGt5eW1mbnNXN0dWTXprUld5ZmhCclV5NWREUW8?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-11-27. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
     }
   ]
 }
