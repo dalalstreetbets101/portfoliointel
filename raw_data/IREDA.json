@@ -3,10 +3,10 @@
   "company_name": "Indian Renewable Energy Development Agency Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 126.61,
-  "change": -1.6,
-  "change_percent": -1.25,
-  "prev_close": 128.21,
+  "ltp": 123.34,
+  "change": -3.27,
+  "change_percent": -2.58,
+  "prev_close": 126.61,
   "fifty_two_week_high": 149.48,
   "fifty_two_week_low": 98.78,
   "currency": "INR",
@@ -14,7 +14,7 @@
     "direct_company_news": "(2026-11-26) IREDA Share Price Rise: Key Price Action and Fundamentals - Univest [Univest]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-11-29) IREDA board to meet Dec 4 to consider QIP fund raise - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -24,20 +24,20 @@
   },
   "developments": [
     {
-      "date": "2026-11-29",
-      "headline": "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Corporate Action & M&A.",
+      "date": "2026-11-30",
+      "headline": "IREDA Shares in Focus as Navratna PSU Calls Board Meeting to Decide on QIP Fundraising Proposal - Kotak Neo",
+      "category": "Management & Strategy",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlNwTlJFMVEyUmFWVTlvSkNiYkdadWFRUUVIVE8tWFNZRVp0YzFYSVJWa2o3aDE5clhwMWZHZmRxb2ZTVDRnRVRxekFJb01fb0JUaHNTUEFFTURieWVYMHhBYWFxanM5N084ZUtOanRjNzZFSFBNM25VSW43YTNVM3BiSlFGd1g1aUJETUY0N2tQNjNuV0tCREtMamRQM2FhQl9teEUzWWxVUQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Kotak Neo on 2026-11-30. Corporate development in Management & Strategy.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
       "date": "2026-11-26",
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Univest publication."
     },
     {
-      "date": "2026-11-30",
-      "headline": "IREDA Shares in Focus as Navratna PSU Calls Board Meeting to Decide on QIP Fundraising Proposal - Kotak Neo",
-      "category": "Management & Strategy",
-      "source_name": "Kotak Neo",
-      "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlNwTlJFMVEyUmFWVTlvSkNiYkdadWFRUUVIVE8tWFNZRVp0YzFYSVJWa2o3aDE5clhwMWZHZmRxb2ZTVDRnRVRxekFJb01fb0JUaHNTUEFFTURieWVYMHhBYWFxanM5N084ZUtOanRjNzZFSFBNM25VSW43YTNVM3BiSlFGd1g1aUJETUY0N2tQNjNuV0tCREtMamRQM2FhQl9teEUzWWxVUQ?oc=5",
+      "date": "2026-11-29",
+      "headline": "IREDA board to meet Dec 4 to consider QIP fund raise - scanx.trade",
+      "category": "Government Policy & Regulatory",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUzVOYldfeThjTC1YMGN5b3BhMVJMeEoxTC1UZXBzYUNBSG0tNUduQ2J1aVlUYVpZZThZQWxLVnp2UnluMmRHNkF3a1NkYm1veVdfNC12cnlZcVVLalhrclMtQ2JFUXBCcWplQmNkMlBtYUZIdmZ3SHdiUkJHSjZKZGhybkRrcmJSdHFXYXUxYjlkTjk2U0ZrR3dzbkpxM0RDOFVUOWxn?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Kotak Neo on 2026-11-30. Corporate development in Management & Strategy.",
+      "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Government Policy & Regulatory.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kotak Neo publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

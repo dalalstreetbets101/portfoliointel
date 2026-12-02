@@ -2,16 +2,16 @@
   "ticker": "NSE:ORIENTTECH",
   "company_name": "Orient Technologies Limited",
   "sector": "IT & Telecom",
-  "news_found": true,
-  "ltp": 199.9,
-  "change": 1.06,
-  "change_percent": 0.53,
-  "prev_close": 198.84,
+  "news_found": false,
+  "ltp": 197.84,
+  "change": -2.06,
+  "change_percent": -1.03,
+  "prev_close": 199.9,
   "fifty_two_week_high": 464,
   "fifty_two_week_low": 177.71,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-24) Recurring Revenue Is Not Guaranteed Profitability: Orient Technologies CFO - TradingView [TradingView]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-11-24",
-      "headline": "Recurring Revenue Is Not Guaranteed Profitability: Orient Technologies CFO - TradingView",
-      "category": "Financial Performance & Results",
-      "source_name": "TradingView",
-      "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9oc0VONzBHYkJHTDhseVd3dGxRT2R2R1ZKVmE4TTZ5Z3RMelh6UEM4ZmJ2amJMY3ZlZnZ6OTdoYlZ3bDJRTElqWEk1cWpkZjlVVl9kZzNMRUxiVmRtcDdlVmRucHExZHE0NWtmSW9za2NkQmFaeVZ6S202OUhzTFgzYk54dVpGUWRRT2d6YjJBWjFKam9XX1VRMVBkbVVsSk5JYVQtOXF1V2Npemh6S05RSHF2VmV3OVRGWklDNVJqSzBwWUg4WVBR?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by TradingView on 2026-11-24. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from TradingView publication."
-    }
-  ]
+  "developments": []
 }
