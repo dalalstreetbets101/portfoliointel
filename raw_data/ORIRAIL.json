@@ -11,7 +11,7 @@
   "fifty_two_week_low": 102.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-26) NCLT sanctions merger of Warren Tea Limited with Maple Hotels & Resorts Limited - EquityBulls [EquityBulls]",
+    "direct_company_news": "(2026-11-29) Oriental Rail Infrastructure net profit surges 83% in Q1FY27 - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-11-29",
+      "headline": "Oriental Rail Infrastructure net profit surges 83% in Q1FY27 - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZy1mNUpqTTlIWGo4cmVMMmh1Z1c4MVVPNUY1aWE3SEd0VU1iaTBMQ0JjRExHaDY0TjFvOWlGWi1nQnJacnRBLVpPWnIyZkR4Szg1QkpNUXVjVmltc0ZMbS1PaGlrQWtVU1VNMXpKQ0txTDhXbWhNZWFYLTZKUGYtSGN5MnJCaXVwWEF6VmZhYmZmTjVJUzYwV2s3WVY5c1FWZDVDSXllZDNFYkxhOExIU3ZuemxDSDBTX3YzOWxn?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-11-29. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
     {
       "date": "2026-11-30",
       "headline": "Oriental Rail Infrastructure secures INR 4.11 crore order from Integral Coach Factory - PropNewsTime",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "NCLT sanctions merger of Warren Tea Limited with Maple Hotels & Resorts Limited - EquityBulls",
-      "category": "Corporate Action & M&A",
-      "source_name": "EquityBulls",
-      "source_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnlfTlFiY3FtZEJhbExjZUd0U3BqandxaURnVEE3ZWVXRlpsdHVhNlVJbEJTN3JJRTBlS0hzZFlEMDJvcVRwQUVTd1R3aG51a3R4RlhnXzB3aDlFb1hLTXFRYjlUVFk4Rm91c0ZhRU5hLWFZQ2thSVJXZE9rWTNjS29wQVA4UlVOc2h1bnNjNmNrWTBnam55aQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by EquityBulls on 2026-11-26. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from EquityBulls publication."
     }
   ]
 }

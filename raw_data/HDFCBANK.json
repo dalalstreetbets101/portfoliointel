@@ -16,29 +16,13 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-11-27) HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo [Kotak Neo]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-26) Subvention fraud: SC orders HDFC, ICICI Bank to sanction prosecution - Business Standard [Business Standard]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-01) Who is HDFC Bank’s new CFO? Vaidyanathan retires as shares slip 0.96% - BusinessLine [BusinessLine]",
+    "management_commentary": "(2026-12-01) Rajiv Kumar Named Part-Time Chairman of HDFC Bank Board - Elets BFSI [Elets BFSI]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-11-26",
-      "headline": "Subvention fraud: SC orders HDFC, ICICI Bank to sanction prosecution - Business Standard",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOejZkbi1jSl9FOWlVRWFvUTVrenpqQXlrbnNTbTU0TFBGZzh3N0hZY2lWcVBNeXd6ZFUycmtack9GTVNPZ0dDTGNJLTdQaS1yaUVFX0tvZXVDQVJyZy1yaW9IV0RqMGh4TzdsRmVHVEhfVWVWWG9ETnVudTY3TS1iem9adTRTRFlLU0dhQ1hlM2tVeUd2WTdBTC15UXlwTXU3YWFMWUZWaGpNN3h6dUZTeW5RclRERkppeHJEdHR3QjdpZmNiOE12QWRMUHhIQ3NnOUFRbk1fdExMMTDSAeABQVVfeXFMTlgzaVMzRFpRRnBuVHpZa2drMXdXUFdVT2dndEY5QXFCRDJON0VVeVNwbTZlemN6TTRuV09zRS1KUVNFZVZfYmVoVGcwTkNCVTh6c1Z4V3IzQm5uVEZxWWZrdFJKanRfLUxnTmdXYU5XczVieTBIUTFvVkNvUkxkZXNOVG9XVTk3aTRLMm96UXFtZVU0X2xBTV85WjY0NGUyQWE4TF9PWGcxRjAya0NsRTZuSlNIM1NzQVFOVEFFQWwyT0Mxa3pIa0ZUX2hsMWN5a2RFWU5adDhFU0xZOXAwLVc?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Business Standard on 2026-11-26. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
-    },
     {
       "date": "2026-11-27",
       "headline": "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from BusinessLine publication."
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Rajiv Kumar Named Part-Time Chairman of HDFC Bank Board - Elets BFSI",
+      "category": "Management & Strategy",
+      "source_name": "Elets BFSI",
+      "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEFVOElETURfSHBSVm11UjdOQnBfd1lyUmhBbjY3ZFhhSEpFazBseFZwbmJ6NUpIRTlRYnpXRC1mX0JWTE56WnhJRVNJanZYQ3RIV19YSjFkNHBTclVQWWtPenprUVBaNU9OdVlXTE5BT2NhcEJzNXpZSWVLdVUzcGs2OXo2ZGowdmlZbG53?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Elets BFSI on 2026-12-01. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Elets BFSI publication."
     }
   ]
 }

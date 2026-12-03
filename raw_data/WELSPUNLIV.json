@@ -18,9 +18,9 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-11-28) Welspun Living Share Price Target at Rs 320: Motilal Oswal Financial Services - topnews.in [topnews.in]",
-    "institutional_activity": "FII/DII holding changes and block trading trends.",
-    "promoter_activity": "Promoter shareholding stability and pledge tracking."
+    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "institutional_activity": "(2026-12-01) Cupid Share Price Rallies 405% as FIIs Raise Stake to 4.69% in September 2026 Quarter - Kotak Neo [Kotak Neo]",
+    "promoter_activity": "(2026-12-01) Cupid Share Price Rallies 405% as FIIs Raise Stake to 4.69% in September 2026 Quarter - Kotak Neo [Kotak Neo]"
   },
   "developments": [
     {
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
+      "date": "2026-12-01",
+      "headline": "Cupid Share Price Rallies 405% as FIIs Raise Stake to 4.69% in September 2026 Quarter - Kotak Neo",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUl0UzRGR0p6Z0JJbEJVVVhyVzNYd1JUZ2pNYlFtMjg0b25STm1NdXNTYnJKXzNWbktwUUU1eUkxbEcyMmNydEF3c0dHRUI1eWRwTVppX2ZNelhSaTlRMmRMWjVGSXU4VDE2OWV6dWJITl81TUxqQ1Ytc3RCZ2ZsNUNacFE0eVNvdnd0Q0tpenRUbjh2LXJWSFZ4MWMyRTl5dmZSOEQwOWdYczB6UldrOHdR?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-12-01. Corporate development in Institutional & Promoter Activity.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
+    },
+    {
       "date": "2026-11-27",
       "headline": "EU Trade Deal: Top textile stock up 92% profit, trades at 15.03 P/E ratio - FlipItMoney",
       "category": "Financial Performance & Results",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from FlipItMoney publication."
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Welspun Living Share Price Target at Rs 320: Motilal Oswal Financial Services - topnews.in",
-      "category": "Management & Strategy",
-      "source_name": "topnews.in",
-      "source_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUzZiY05OUzEwZHZ6eEZXQUFlb1d6bGl1MDRxazVaOWw4dWx0TjBTM3BHcmRQdGtqUVRONTYtU3FBT013MWdPRVVBNTJFb3Brd0M4RG02bEpSNjU5bFVZcGJqWUJ2RjFjM1hUUlgxYmtQMl9HakhLaEE0OTFtYUptSmM3UURTRHYzTWg5U3BvaElXam9oSndvczM4SktzbFdUbWc?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by topnews.in on 2026-11-28. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from topnews.in publication."
     }
   ]
 }

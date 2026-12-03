@@ -18,7 +18,7 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-01) Tata Motors CV Gains 4% as 40% Market Share Target Set - Univest [Univest]",
+    "management_commentary": "(2026-12-01) Tata Motors' commercial vehicle sales rise 18% to 42,028 units in November 2026 - Storyboard18 [Storyboard18]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from Storyboard18 publication."
     },
     {
+      "date": "2026-12-02",
+      "headline": "Tata group shares surge up to 12% on Tata Sons listing hopes - The New Indian Express",
+      "category": "Strategic Corporate News",
+      "source_name": "The New Indian Express",
+      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVFNfR3RYMk9WQzdWbEc0TUM0THJYSWlLMVRxMU9vbTNJbHJpUWYtZERYeXQ1OG9OQzRlYzdfb2c1Z0lWWFRhUHpYZy1Cb0NFQWpqbXNtNXRpTmNicDB2NXlxbWYzU2l4OHJfc1BGMi1haUljLVRGdTUyeGVINVdMRm1MaDFtMHNSdzVPUERLU3l0djRCRVpmaGRaUzJ1WmRJbWUzUHI2WERqTHRpSzIxTTZ2Y9IBwAFBVV95cUxPbkdRWEE5VFZFZWlTR0NPcWVLUU9aYTlXaERnQWtFb29USEZZVGNJYUY4Z2YyZkJFOHhzTGl3aDZkUVc5QzFwWGJoMU82dnR6SzEtbjFoUC1ZQ0xGOGdNLU9OZ3RDUVRmYlFpeWliUm9fbGZJdy1ZVldEbGtOcGUzS1J6WUZESGhZSlpMQUJVNU1GZmJKY25WT0dZZjlEa05FRlF1UGZuNzR4UWpYMHVpaTd6bGMzaGxjLWJCZUdUeDY?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The New Indian Express on 2026-12-02. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The New Indian Express publication."
+    },
+    {
       "date": "2026-11-27",
       "headline": "Tata Motors: Subsidiary Status - Kalkine India",
       "category": "Corporate Action & M&A",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kalkine India publication."
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Tata Motors CV Gains 4% as 40% Market Share Target Set - Univest",
-      "category": "Management & Strategy",
-      "source_name": "Univest",
-      "source_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVNfanozeldscEp3ZXYzdkpsRUdiQW9menNEMXhvTUs4bUM5UWtfTzVtV2x1YkR2UzZPSm5xTEkxUi1odkRBeGhLVmFodkV1YmREbWk1M1U5VWRFdUxHYWt5WWdNYXBXdWp4dWUwMHc1Z3lLTHVteWlFYUU3QkhVNENpazJzV2R0SU9ueEl2cW8?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Univest on 2026-12-01. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Univest publication."
     }
   ]
 }

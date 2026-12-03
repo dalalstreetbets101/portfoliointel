@@ -11,7 +11,7 @@
   "fifty_two_week_low": 46.08,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-02) SJVN LIMITED (SJVN-EQ.NS) balance sheet - Yahoo Finance UK [Yahoo Finance UK]",
+    "direct_company_news": "(2026-12-03) Tata Power Secures 330 MW Pumped Hydro Storage Project From SJVN; Shares Fall 0.18% - HDFC Sky [HDFC Sky]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -25,19 +25,35 @@
   "developments": [
     {
       "date": "2026-12-03",
-      "headline": "Avaada Group secures pumped hydro storage project from SJVN - BusinessLine",
+      "headline": "Tata Power Secures 330 MW Pumped Hydro Storage Project From SJVN; Shares Fall 0.18% - HDFC Sky",
       "category": "Corporate Action & M&A",
-      "source_name": "BusinessLine",
-      "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUkRFMUlCd3ZzR2xybFk3aFI2VGJkQi0wVzM3U3llME4tQWhyeHBqaV96blNVZklQc3RiOG1GN1JJNlVsQU5YZWZLZjJIUUhsamlHWldTRGhaOVdRaUVRaHRtTVFMd0RnT3hWdU1Od3VlNm9Ia3ZiY1NVMFMyd21reTJRa2xKcmNpeG52QS1MeTZfTGluRnNveHpVU3hhM193X0VTSUVRUmhmZTlBcDVKaXh3MG0tTUd5dG5mZ3BoRjAyTnRW0gHLAUFVX3lxTE01dS05cERaTlVNc1U4TDdXNWdqY3ZZQ21oMTgyZzBYbldLd1I2WEZQM09JaXdYSWJyTGR4UUZmZnlZbnd0X1VXeGU2a0N0cWhLZGdzSE9hRjEtd2ZKUmJuazRIeHNCcG95emVoaFRqYkdpQURUVWx0ckNGeFFjT3FFVlRaVzhma0RKNjBkRHNMUmJLRTdzNzUyMXpZYW5UaGlqTVhwOGhYWGlNcV9ESU9jZlhDMnV6cGJiRW5IMFR6SWhacmI5VTFUajNj?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by BusinessLine on 2026-12-03. Corporate development in Corporate Action & M&A.",
+      "source_name": "HDFC Sky",
+      "source_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05RjhnMXhxNklIcEstUGpGRFdSZmJ6Ul9rWVNoUWdZdEFOOFBRUkJVRnVRZm92czdyVGpGakpZZFhQYThEZ2E2amQ5Ym1CQlpsZlVtQzVCMW5oRXZOU3hpbFN3OUN2d2FPY0JsQ1FnOXIwWDZ6RWJFcw?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by HDFC Sky on 2026-12-03. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
+      "thesis_impact": "Bearish",
       "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from HDFC Sky publication."
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Tata Power wins 330 MW pumped storage capacity from SJVN - ET EnergyWorld",
+      "category": "Order Inflows & Contracts",
+      "source_name": "ET EnergyWorld",
+      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1AxMGpfSW1qcEliaWdWbDN0SmsxS1RhNWVjTE5FU0NQazhjUkVfYjF1Vmw4SVpXMmp2X1BBVS0zTVFnbTAycWxXb1pJTWlpdmhwbHZOSndMeThDWnZiVEJrT0tTR1dfaUpKYVdWdFlLOFU1VFpEeTZMVnduWG41bVNfY0d1a1hjeWMxY091cUlEZThRVG50NmFZellGT2FKal9EVGlyM0VWTDY4U2tEU2FQMWZLQk9Jb19KNzYtYWxCTG_SAcgBQVVfeXFMUGZwS1BJYUk1UzRqTU5qc0hDN19vLUZQRDhBcjVuVVZGTU1RM0FfSG0wY3hHOE1fQThqRVR4VGpNalItdmdNYWFONDFOdm43ZHBadTdrQktLZmw0V29ISFBpZ3gzbkNtbnNReHJFMWgxTVI5bHFreGpyRkwxUl9sVXo3VlFOY2tyRVRnZjJrWFdOaDh2VWJmUTJjNjZ0X2pLQVlVSWxfZG1CYm9QeWlHdk5lVVo3S05mMmhJaTFnSS1wNExtbS13N1g?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by ET EnergyWorld on 2026-12-03. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from BusinessLine publication."
+      "hidden_implications": "Information verified directly from ET EnergyWorld publication."
     },
     {
       "date": "2026-12-03",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Saur Energy publication."
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "SJVN LIMITED (SJVN-EQ.NS) balance sheet - Yahoo Finance UK",
-      "category": "Corporate Action & M&A",
-      "source_name": "Yahoo Finance UK",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmWTRVWWFhTkhLWENYWXhqLUhtUzRtY3otVGpRanZHWG5FS3pkc0doT1dEU1RrZEdOVFdjN3JPUWs2X2Z4VHd5dUh6bHMySEJRMXdoU1cxeG1hSWdNS3J6eGNCYUtza1RwMllUTg?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Yahoo Finance UK on 2026-12-02. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Yahoo Finance UK publication."
     }
   ]
 }

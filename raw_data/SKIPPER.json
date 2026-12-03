@@ -17,28 +17,12 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-03) Skipper Limited SKIPPER Rs 1143 Crore T&D Order Win Dec 2026 - Kalkine India [Kalkine India]",
-    "demand_cycle_changes": "(2026-11-26) ETFs Investing in Skipper Ltd Stocks - TradingView [TradingView]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "FII/DII holding changes and block trading trends.",
-    "promoter_activity": "Promoter shareholding stability and pledge tracking."
+    "institutional_activity": "(2026-11-30) Skipper promoter group executes inter-se share transfer on November 25, 2026 - scanx.trade [scanx.trade]",
+    "promoter_activity": "(2026-11-30) Skipper promoter group executes inter-se share transfer on November 25, 2026 - scanx.trade [scanx.trade]"
   },
   "developments": [
-    {
-      "date": "2026-11-26",
-      "headline": "ETFs Investing in Skipper Ltd Stocks - TradingView",
-      "category": "Capex & Expansion",
-      "source_name": "TradingView",
-      "source_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOVnVLcWY5ZkFQQ01lVkpPS1J4TWROQUdWdmdUVXZUazlnR1JrSjVlcVJydWtvZmVlSmJlbHZINUE5bkNuVU1POU43ajd1MDVtUWtXOG81NGdMU1RDT2xSTmFDWQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by TradingView on 2026-11-26. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from TradingView publication."
-    },
     {
       "date": "2026-12-03",
       "headline": "Skipper Limited Wins ₹1,143 Crore Orders, Book Tops ₹11,000 Crore - Multibagg AI",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kalkine India publication."
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Skipper promoter group executes inter-se share transfer on November 25, 2026 - scanx.trade",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXVvOVFPdUQ0VG5hRUtXYklERnZkODZhYVZUM2hHTW5lZVR2aUFPcEt2REpxNnRpVUwwX3V5RWpCR3pXalVJRnhwSkdCcWcwUlJiSHpBN1J5MExWX0tzVHk4UnVHRGp1UmdKRmJIUFdjaV8wbXp2MWI2TDZpaDhSOTdBb051NGFaYjVHRVhONEpfMElQOU1UTjVmcEE3NFlyMjlIdEhFbWhiajJZSVgzVnB0Q1pnQ1VKN0ZnNWZjNDZDdw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by scanx.trade on 2026-11-30. Corporate development in Institutional & Promoter Activity.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }
