@@ -3,10 +3,10 @@
   "company_name": "BCPL Railway Infrastructure Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 65.6,
-  "change": 0.43,
-  "change_percent": 0.66,
-  "prev_close": 65.17,
+  "ltp": 64.96,
+  "change": -0.64,
+  "change_percent": -0.98,
+  "prev_close": 65.6,
   "fifty_two_week_high": 92,
   "fifty_two_week_low": 59.1,
   "currency": "INR",
@@ -17,8 +17,8 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-11-28) Bcpl Railway Infrastructure wins Rs 25.04 crore order from Eastern Railway for Ranaghat-Bangaon Doubling - scanx.trade [scanx.trade]",
-    "demand_cycle_changes": "(2026-11-25) Lotus Chocolate Plans ₹75 Crore Unit-1 Capacity Expansion - Multibagg AI [Multibagg AI]",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "management_commentary": "(2026-11-29) City Union Bank Re-Appoints Jayaraman K as Chief Compliance Officer for One Year - EquityBulls [EquityBulls]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
-      "date": "2026-11-25",
-      "headline": "Lotus Chocolate Plans ₹75 Crore Unit-1 Capacity Expansion - Multibagg AI",
-      "category": "Capex & Expansion",
-      "source_name": "Multibagg AI",
-      "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDJ4bHptMUxSRzhkcmtScXdOUlRrZFV6UEhwaWROZ2JxZUVLX1pIZGphQlNVTWJkWTl3Q2x0SnZNQlcyT0hfa1llbVIwN3ZETS0zTnIyU082UFVxZ3hIME13UlVqOTNpU2YzbnBNSG8zRlZ0dHZnc05EWUtsM0lYUTJydVJtTWFaekcxN1RnUmNUVnY1U3RqX1ZjZ2ZjMjFqTFFoMW1MWjdMMGpBcm1fMUVn?oc=5",
+      "date": "2026-11-29",
+      "headline": "City Union Bank Re-Appoints Jayaraman K as Chief Compliance Officer for One Year - EquityBulls",
+      "category": "Management & Strategy",
+      "source_name": "EquityBulls",
+      "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjExZnFqVzRGNFlfX1FPazB3Skp1d3FkVXFuanVSSXNLZ1JzRzkzOE9lZU1GbmtJbHJ6b3U4YTNXV1UwR1FLRm04NlRET0wzMVNubGd3a3F6Y052WnRTTEhsTHJTZmhYbWZzclpkMkRpenBkd2tScDJqdzlXV0hLdWFyMG5LczJVdjdMY0pR?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Multibagg AI on 2026-11-25. Corporate development in Capex & Expansion.",
+      "short_term_impact": "Reported by EquityBulls on 2026-11-29. Corporate development in Management & Strategy.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Multibagg AI publication."
+      "hidden_implications": "Information verified directly from EquityBulls publication."
     }
   ]
 }

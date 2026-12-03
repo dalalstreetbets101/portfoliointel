@@ -3,10 +3,10 @@
   "company_name": "Ircon International Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 107.46,
-  "change": -2.94,
-  "change_percent": -2.66,
-  "prev_close": 110.4,
+  "ltp": 108.85,
+  "change": 1.39,
+  "change_percent": 1.29,
+  "prev_close": 107.46,
   "fifty_two_week_high": 186.44,
   "fifty_two_week_low": 95.76,
   "currency": "INR",
@@ -18,7 +18,7 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-01) Afcons Infra shares jump 13% on value unlocking hopes after Tata Sons board initiates listing process - The Economic Times [The Economic Times]",
+    "management_commentary": "(2026-12-02) Ontario forest energy plan targets new uses for mill residues - PapNews [PapNews]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -40,36 +40,20 @@
       "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
-      "date": "2026-11-28",
-      "headline": "IRCON Receives Fine of ₹7.69 Lakh Each from NSE and BSE for Board Composition Non-Compliance - PSU Connect",
+      "date": "2026-12-02",
+      "headline": "Ontario forest energy plan targets new uses for mill residues - PapNews",
       "category": "Management & Strategy",
-      "source_name": "PSU Connect",
-      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVkZhc3dRU1B6T2VVVkxBTF96SzNCMEtZTHBaSnRnRFpHdmFwcnRSU3E3TGpWZTQwTWhQeFNIWGpsUGJCWFA2WnA0bzBpUGt5bEZUZlY0N1F1R0dPT0syd2pJUmRtOENpWFZwUWpKWjM0X3JLTHZ2am9jN2laTW1YZkdNaU9rU2x4UFF6bVBnbG9XVzNDemdEdFBaLTR5bWoxZGpKS3JIajBmUEI0ekFmSjhFY08tcFNSVzJxOEtlcHZaTlRKMS1NVDBrQm4?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by PSU Connect on 2026-11-28. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from PSU Connect publication."
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Afcons Infra shares jump 13% on value unlocking hopes after Tata Sons board initiates listing process - The Economic Times",
-      "category": "Management & Strategy",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRXRnMFZUeHdnU0tFbVRWLXQyZmZaa2lpTE90UEx1RzQ2TFJnTnd1NmpOSGVZeE1VWDE2aWhCYkoyY0RncURieHhxczRWWjZydjFrRG9sMFdwSTkyUDJPZEtvcWZxU2NNS0o5VzdhVldwaFhiZzFGb0ljYldGUlZvcDBnaEs0T2MxUkppY0dNYm9SQ2lZejRWbUhJT1FwZFFoQnF4andwSUh1cU1pcnptOEphckk4eUUtWlJ5WW9aSHlPWmcyMi13NzNhU2hHaklWMjZYaEdpTjBXZlJWQVYyQmJsTXcwUlFFY0ZINk45TWhXNTNua1MwOFpvcXJNLUtJU184T9IBigJBVV95cUxPVVhPcS1DVHpkVm9acnRLWlk3Nmh3YWFJdUl4b0NnUUdJUWZWejUta2lNSzZaeFdOWTJ1SVY3d1RXMTREYW5LbzhzQ0RBUW1odlI4OWcybV9SZEl2TFYyUi1OaDRJc09xaG5XRWtTbWdBN0dvdkg4VDJpZjlQSlBuNmUtX0gtNHhrZ1o5SGFTZThsVHlEaUxfQ0g5eXV3YkdQeHhNaXNjUVBYTUUtcEpadDJ2amZYNHR6Nkl0elhUNExlQXM3SV9aM3NENk04MlpESGdtbHJsczdEYzB4YlJEd29XMmYzLWxpbVBvdVd2Z2RhdWR1ZU1IenpHYmlYRjdRWDF4Q3QxYTJpdw?oc=5",
+      "source_name": "PapNews",
+      "source_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRmp3ZmxBN3ZNbmNGRFpnRHR5QmkwVUZrRk45cGc5bHNXMFk0Y29lT3ZVSEtxNTNaQkt2MFNnVVZWQ3k0QzhiaTE2bzNDbmlvQjR3S0xpUkhZbl9SOHN0M1JUZkMzaGdLN1lSek4xem9oVHRvMVk0TEVR?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-01. Corporate development in Management & Strategy.",
+      "short_term_impact": "Reported by PapNews on 2026-12-02. Corporate development in Management & Strategy.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
+      "hidden_implications": "Information verified directly from PapNews publication."
     }
   ]
 }

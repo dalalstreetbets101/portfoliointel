@@ -3,24 +3,24 @@
   "company_name": "Olectra Greentech Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 989.7,
-  "change": 3.4,
-  "change_percent": 0.34,
-  "prev_close": 986.3,
+  "ltp": 992.85,
+  "change": 3.15,
+  "change_percent": 0.32,
+  "prev_close": 989.7,
   "fifty_two_week_high": 1556,
   "fifty_two_week_low": 866.6,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-03) Olectra Greentech Q2 Net Profit Hits Rs 52 Crore, Revenue Grows - Whalesbook [Whalesbook]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-11-30) BEML Bags Rs 320 Cr Coal India Order for Electric Dump Trucks - Rediff Money [Rediff Money]",
+    "order_inflow_changes": "(2026-12-01) BEML Bags Rs 320 Cr Coal India Order for Electric Dump Trucks - Rediff MoneyWiz [Rediff MoneyWiz]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-11-30) Olectra to launch six indigenous e-trucks, working on made-in-India bus platform: MD Mahesh Babu - ET Auto [ET Auto]",
-    "institutional_activity": "(2026-11-28) Aditya Birla Real Estate and RHI Magnesita India were down 27% each - Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes - The Economic Times [The Economic Times]",
-    "promoter_activity": "(2026-11-28) Aditya Birla Real Estate and RHI Magnesita India were down 27% each - Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes - The Economic Times [The Economic Times]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
@@ -40,36 +40,36 @@
       "hidden_implications": "Information verified directly from ET Auto publication."
     },
     {
-      "date": "2026-11-30",
-      "headline": "BEML Bags Rs 320 Cr Coal India Order for Electric Dump Trucks - Rediff Money",
+      "date": "2026-12-01",
+      "headline": "BEML Bags Rs 320 Cr Coal India Order for Electric Dump Trucks - Rediff MoneyWiz",
       "category": "Order Inflows & Contracts",
-      "source_name": "Rediff Money",
-      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaExaZmNEUzF0cXpDZ1BPTUVHUDcxNTd6RDZ0eV9kUFh2TnRBcFJtUmpiM1YyRDVreGN3WVIzamF3dXpZSkxqQ3RoZHRsTnNYNkwwNHRWZENaOWJHaUp2d1MyS2xpdFVOMkdMb3c2NGNTOE9JY2dMemQtR2dMdVJyMU9YWUhKVm83U1RMNGhVNVlYb2ZNblBjdWF3LU0tc09YckZUWU1PdTlSMnlNSUMtMmlXczVDUWV10gG4AUFVX3lxTE1oTFpmY0RTMXRxekNnUE9NRUdQNzE1N3pENnR5X2RQWHZOdEFwUm1SamIzVjJENWt4Y3dZUjNqYXd1ellKTGpDdGhkdGxOc1g2TDA0dFZkQ1o5YkdpSnZ3UzJLbGl0VU4yR0xvdzY0Y1M4T0ljZ0x6ZC1HZ0x1UnIxT1hZSEpWbzdTVEw0aFU1WVhvZk1uUGN1YXctTS1zT1hyRlRZTU91OVIyeU1JQy0yaVdzNUNRZXU?oc=5",
+      "source_name": "Rediff MoneyWiz",
+      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUm00dkQ3MzEyUDcxZS0xMjcyWmJfdU5sUm55b0dBSlJhbm5EMkxiNEVVLUl2WWRzQ3Q3cjEyeWY5NVFzak5CZXg2emxoTmtOa1BOSjFoV3hrQW1vU0E1M0pfOXZ6c3lEelpsVm85MXB4MkhPejRBdG9fVTJVTEtEMnAtR0dEb3JLMnZfemY3d3QwLW9ZZll6NXdUcnRKd0FWTGlualhrVm9qdFNBaE1NYk1qSdIBuAFBVV95cUxNaExaZmNEUzF0cXpDZ1BPTUVHUDcxNTd6RDZ0eV9kUFh2TnRBcFJtUmpiM1YyRDVreGN3WVIzamF3dXpZSkxqQ3RoZHRsTnNYNkwwNHRWZENaOWJHaUp2d1MyS2xpdFVOMkdMb3c2NGNTOE9JY2dMemQtR2dMdVJyMU9YWUhKVm83U1RMNGhVNVlYb2ZNblBjdWF3LU0tc09YckZUWU1PdTlSMnlNSUMtMmlXczVDUWV1?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by Rediff Money on 2026-11-30. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by Rediff MoneyWiz on 2026-12-01. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Rediff Money publication."
+      "hidden_implications": "Information verified directly from Rediff MoneyWiz publication."
     },
     {
-      "date": "2026-11-28",
-      "headline": "Aditya Birla Real Estate and RHI Magnesita India were down 27% each - Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes - The Economic Times",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOblJfWlM5aWRZUGphODJXaGYxZERGWTNwMmdKQkxWaWFPWWFrWjU0dGVGbnZ1NjFkbF9DaG42OFJGZlZSaml3amt3QVFod19hZS1fM1V2WmhQeS00SWJwQ2lBNmNna3kxWGxoVGpzelNIYTRzOTFaQ0ZYSFo3TlVtR2ZFYjQ5RlBKZjN0YWp5bUhLSDhRa2tiMk9TZzd2MEoydnlOS2pLRnY0UVhvT21xMW1qbWNBSm50RmdJT1lPbWlkUXpMVkYyaEZnOHZzeGZRT1k2Mk9XY1JXMzFnVml2bEcwWEF3d2ppTzFYSFp5NGQ2cXRqRWhsZ25Lc1FJamlPVjhmS0REa0dEY2I3VlBhZ2Z2dHhCOGc2VXJyZFlVZEgyZFFIcmNrcHIwaVhfajVsNEVsOURFZE9jNjByQlJ0cTExdDFnYl9qOGlXNkpSZ3U2SEdkSVFnWUVXdUVQdm5Uc0hTa1lNWnozZ3lPZG5VU2dKbGxFWWxYYVM2U0ptVUo1TjMyaTdjVW92aw?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-11-28. Corporate development in Institutional & Promoter Activity.",
+      "date": "2026-12-03",
+      "headline": "Olectra Greentech Q2 Net Profit Hits Rs 52 Crore, Revenue Grows - Whalesbook",
+      "category": "Financial Performance & Results",
+      "source_name": "Whalesbook",
+      "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHZKT043VlJndUVuaU5icTNYQ0ZDcjR4N0xjdGxfSDYwbGoyVWJka0thZ21ROGZiZTBGb3hYQmxmTXBhUVQ2eE1uS1dCQ0NYYUdnak9fR2ZIbWNSdUNFanVtVWcwOE84dS16NkxDY0tUVUp5OElOcVVoQVRPM2RhUk5kOEN0TzdNdFhjYU53YXF4N3RXT3piT2o5WWtvMjBhVWV3M1JtWnpiMGU3bzZwUUpLTTg0dzlOS3d6MjdMTFFyaWctSFBnSVA5d2k1dTdpQnRBVVJGQ09BQQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Whalesbook on 2026-12-03. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
+      "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
+      "hidden_implications": "Information verified directly from Whalesbook publication."
     }
   ]
 }

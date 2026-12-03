@@ -3,10 +3,10 @@
   "company_name": "Black Box Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 920.15,
-  "change": -15.1,
-  "change_percent": -1.61,
-  "prev_close": 935.25,
+  "ltp": 944.35,
+  "change": 24.2,
+  "change_percent": 2.63,
+  "prev_close": 920.15,
   "fifty_two_week_high": 1103,
   "fifty_two_week_low": 444.3,
   "currency": "INR",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from Payload Space publication."
     },
     {
-      "date": "2026-11-30",
-      "headline": "Claims are moving from a black box to a fishbowl, Allianz claims head says - Insurance Business",
-      "category": "Government Policy & Regulatory",
-      "source_name": "Insurance Business",
-      "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ09mS2p3WTNHUmF6eUVaNzhVSzg0M2ZXN0V6eVhNdE13QjJmcGgzNUhudl9Ja2x3OTdoR0ZmSGtnTS15MWU2bEZ5dERPQUYtSnBTdllPWXNXZUp6MWZBdDRSUXpURGlZeWdodmdOV2F2N3BIRUdzWGl5WXoxaWRPZzM1NVBPQlM1MmtDY2lSLTNnb0xMaU5qZG9xWnNJYU1TVjVBelhRTlBQT2Z4eldOWS0wNEwtZlQtQ19BWTJfWWRwYzBUZ25tUnNWZDM1WTgzVjJv?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Insurance Business on 2026-11-30. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Insurance Business publication."
-    },
-    {
       "date": "2026-11-27",
       "headline": "Recovered black box from Ethiopian Airlines crashed flight is cockpit voice recorder - Yeni Safak English",
       "category": "Order Inflows & Contracts",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Yeni Safak English publication."
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Claims are moving from a black box to a fishbowl, Allianz claims head says - Insurance Business",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Insurance Business",
+      "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ09mS2p3WTNHUmF6eUVaNzhVSzg0M2ZXN0V6eVhNdE13QjJmcGgzNUhudl9Ja2x3OTdoR0ZmSGtnTS15MWU2bEZ5dERPQUYtSnBTdllPWXNXZUp6MWZBdDRSUXpURGlZeWdodmdOV2F2N3BIRUdzWGl5WXoxaWRPZzM1NVBPQlM1MmtDY2lSLTNnb0xMaU5qZG9xWnNJYU1TVjVBelhRTlBQT2Z4eldOWS0wNEwtZlQtQ19BWTJfWWRwYzBUZ25tUnNWZDM1WTgzVjJv?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Insurance Business on 2026-11-30. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Insurance Business publication."
     }
   ]
 }
