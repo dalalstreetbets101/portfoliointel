@@ -2,7 +2,7 @@
   "ticker": "NSE:TATAPOWER",
   "company_name": "Tata Power Company Ltd",
   "sector": "Power & Renewables",
-  "news_found": true,
+  "news_found": false,
   "ltp": 323,
   "change": -4,
   "change_percent": -1.22,
@@ -11,65 +11,16 @@
   "fifty_two_week_low": 319.1,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-03) Tata Power Secures 330 MW Pumped Hydro Storage Project From SJVN; Shares Fall 0.18% - HDFC Sky [HDFC Sky]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-03) Tata Power wins 330 MW pumped storage capacity from SJVN - ET EnergyWorld [ET EnergyWorld]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-03",
-      "headline": "Tata Power Secures 2,640 MWh SJVN Contract for 1,000 MW Bhivpuri Pumped Hydro Project - Saur Energy",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Saur Energy",
-      "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdnlEa0o4d3RrQVZyVlowSDZCX1R4WHdSZmd0cV9sdFVZbWZIOU92bndISkhDSG5feWlqMjJmMWpKb2NwdHE5cVVVYnZVcXR6QVFCUzFDOXpOVjVvcnN1cllfZUNZSXhzOFFIOXI5UFVYVFl3SHZzS0tvRDJReVR4WjU3RmZXdGhiU24zb3FiRUNQMW9mODIxcFZ6MjR4T3BMb3l5aHVoZGxLSXkzZG5JMDJtYnNCWDZvV2FqcXp5WVh0VkV0Q01ScHNFcGI0RjBCSGNz?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Saur Energy on 2026-12-03. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Saur Energy publication."
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Tata Power Secures 330 MW Pumped Hydro Storage Project From SJVN; Shares Fall 0.18% - HDFC Sky",
-      "category": "Corporate Action & M&A",
-      "source_name": "HDFC Sky",
-      "source_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05RjhnMXhxNklIcEstUGpGRFdSZmJ6Ul9rWVNoUWdZdEFOOFBRUkJVRnVRZm92czdyVGpGakpZZFhQYThEZ2E2amQ5Ym1CQlpsZlVtQzVCMW5oRXZOU3hpbFN3OUN2d2FPY0JsQ1FnOXIwWDZ6RWJFcw?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by HDFC Sky on 2026-12-03. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from HDFC Sky publication."
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Tata Power wins 330 MW pumped storage capacity from SJVN - ET EnergyWorld",
-      "category": "Order Inflows & Contracts",
-      "source_name": "ET EnergyWorld",
-      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1AxMGpfSW1qcEliaWdWbDN0SmsxS1RhNWVjTE5FU0NQazhjUkVfYjF1Vmw4SVpXMmp2X1BBVS0zTVFnbTAycWxXb1pJTWlpdmhwbHZOSndMeThDWnZiVEJrT0tTR1dfaUpKYVdWdFlLOFU1VFpEeTZMVnduWG41bVNfY0d1a1hjeWMxY091cUlEZThRVG50NmFZellGT2FKal9EVGlyM0VWTDY4U2tEU2FQMWZLQk9Jb19KNzYtYWxCTG_SAcgBQVVfeXFMUGZwS1BJYUk1UzRqTU5qc0hDN19vLUZQRDhBcjVuVVZGTU1RM0FfSG0wY3hHOE1fQThqRVR4VGpNalItdmdNYWFONDFOdm43ZHBadTdrQktLZmw0V29ISFBpZ3gzbkNtbnNReHJFMWgxTVI5bHFreGpyRkwxUl9sVXo3VlFOY2tyRVRnZjJrWFdOaDh2VWJmUTJjNjZ0X2pLQVlVSWxfZG1CYm9QeWlHdk5lVVo3S05mMmhJaTFnSS1wNExtbS13N1g?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by ET EnergyWorld on 2026-12-03. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from ET EnergyWorld publication."
-    }
-  ]
+  "developments": []
 }

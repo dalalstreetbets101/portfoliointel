@@ -2,7 +2,7 @@
   "ticker": "NSE:IREDA",
   "company_name": "Indian Renewable Energy Development Agency Ltd",
   "sector": "Power & Renewables",
-  "news_found": true,
+  "news_found": false,
   "ltp": 124.54,
   "change": 3.15,
   "change_percent": 2.59,
@@ -16,60 +16,11 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-04) IREDA shares in focus after firm secures $100 million ECB loan facility from SBI; stock up 14% in a month - Upstox [Upstox]",
-    "demand_cycle_changes": "(2026-12-04) IREDA secures $100 million ECB facility from SBI - BusinessLine [BusinessLine]",
-    "management_commentary": "(2026-11-30) IREDA Shares in Focus as Navratna PSU Calls Board Meeting to Decide on QIP Fundraising Proposal - Kotak Neo [Kotak Neo]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-11-30",
-      "headline": "IREDA Shares in Focus as Navratna PSU Calls Board Meeting to Decide on QIP Fundraising Proposal - Kotak Neo",
-      "category": "Management & Strategy",
-      "source_name": "Kotak Neo",
-      "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlNwTlJFMVEyUmFWVTlvSkNiYkdadWFRUUVIVE8tWFNZRVp0YzFYSVJWa2o3aDE5clhwMWZHZmRxb2ZTVDRnRVRxekFJb01fb0JUaHNTUEFFTURieWVYMHhBYWFxanM5N084ZUtOanRjNzZFSFBNM25VSW43YTNVM3BiSlFGd1g1aUJETUY0N2tQNjNuV0tCREtMamRQM2FhQl9teEUzWWxVUQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kotak Neo on 2026-11-30. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kotak Neo publication."
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "IREDA secures $100 million ECB facility from SBI - BusinessLine",
-      "category": "Capex & Expansion",
-      "source_name": "BusinessLine",
-      "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVRHUmVITWhFN2tOZ2hvQ0ppRWRxQlpPallvbGM0a3kzSFB2WnFMbDdCbXVtQWw1WWMxSWZibElnYmc2X1BpcWxwU0JmREZDQ1M5Sk1VOENoOHYtdXRvek51SGExQk5oMFBTWHlhY0JtZTB2Y0M1c1pGU200dUF5RjVDWGdteDZEdHBUMllqZW5BNWFBbUVnU0Vyc0xuU1VKc01lTGlZT3dyRVlIRlRDODNtd1jSAbsBQVVfeXFMTWoydUlWSk9PTDYwMjcxNFJiM3hmQ0ZPWEYxaEFrU0lhbEp5NkRubXZwWWNsYUR5OW9FNHdoalRBRnpSRXA4VGJlaXhya1Fsd19zOUtwNkFWRFZEMk8xRmtDVkZ0OWpXeVZfMlJtbFJGOHZ4UzB0bElUTzk1X3hhVGRPLUdvQ3dOSWFPZkRFbmtYRkdJaVZaZUJQTS1KWXNMSEtkQ05rZWR1a3NpNXFsTC0xamJOci0wYWZESQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by BusinessLine on 2026-12-04. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from BusinessLine publication."
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "IREDA shares in focus after firm secures $100 million ECB loan facility from SBI; stock up 14% in a month - Upstox",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Upstox",
-      "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdnBSaHBmYTlqT3VtcFh2QWNVX2pQaWJzQk9EbG1ycmQzOUd3MDZUOXFRWU5BVklDV0tqRGNjV2JVSHVVc1U3OXNESkh0S2tIc0R3bE9rUTJDV1NMcTBGeXU3ZndhRW81bEZ0Zk93NXRrZ2pFNEg2cXU4djRscjAzdkhlRXd0NzV4dFkxUnplTjNUU1F1a29qaEh2S21kamdyc1JLamRXelVkMVJ0MFVScF9BS21Ob0lYdjRfMHRZcjQ0NmRLUmpOZmNRVHdOYm9nQzdpcmNxNGFDX1lEdnJreWZKM0dkUG9LOWthaUNjbWpKc2s?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Upstox on 2026-12-04. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Upstox publication."
-    }
-  ]
+  "developments": []
 }
