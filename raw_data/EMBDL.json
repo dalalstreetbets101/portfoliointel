@@ -3,10 +3,10 @@
   "company_name": "Embassy Developments Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 50.13,
-  "change": 0.33,
-  "change_percent": 0.66,
-  "prev_close": 49.8,
+  "ltp": 50.04,
+  "change": -0.09,
+  "change_percent": -0.18,
+  "prev_close": 50.13,
   "fifty_two_week_high": 75.97,
   "fifty_two_week_low": 39.46,
   "currency": "INR",
@@ -17,30 +17,15 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-01) Embassy Developments Share Price Gains After Recording Rs 1,600 Crore Sales at Mumbai\u2019s Embassy Citadel - Dalal Street Investment Journal [Dalal Street Investment Journal]",
+    "demand_cycle_changes": "(2026-12-01) Embassy Developments Share Price Gains After Recording Rs 1,600 Crore Sales at Mumbai’s Embassy Citadel - Dalal Street Investment Journal [Dalal Street Investment Journal]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-03) Embassy Developments promoter buys 2.48 lakh shares worth \u20b91.24 crore - scanx.trade [scanx.trade]",
-    "promoter_activity": "(2026-12-03) Embassy Developments promoter buys 2.48 lakh shares worth \u20b91.24 crore - scanx.trade [scanx.trade]"
+    "institutional_activity": "(2026-12-04) Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India [Kalkine India]",
+    "promoter_activity": "(2026-12-04) Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India [Kalkine India]"
   },
   "developments": [
     {
       "date": "2026-12-03",
-      "headline": "Embassy Developments Ltd - 532832 - Promoter''s Acquisition Of Equity Shares Of The Company - Disclosure Pursuant To Regulation 7(2)(B) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015 ('SEBI PIT Regulations')",
-      "source_name": "BSE Official Filing (PDF)",
-      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ecd4bcc-c2ef-4130-8928-aebf136005cd.pdf",
-      "sentiment": "Neutral",
-      "importance_score": 9,
-      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 532832.",
-      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Verified exchange-level corporate action/announcement.",
-      "risks": "Subject to operational execution.",
-      "red_flags": "None",
-      "hidden_implications": "Original signed filing document available at official BSE repository."
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Embassy Developments promoter buys 2.48 lakh shares worth \u20b91.24 crore - scanx.trade",
+      "headline": "Embassy Developments promoter buys 2.48 lakh shares worth ₹1.24 crore - scanx.trade",
       "category": "Institutional & Promoter Activity",
       "source_name": "scanx.trade",
       "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEhJOGFqeGFnSlN1cU9veFZsR0lEdEU5dnZsWTVCMGNJT3REalFQdExoMktOaTlGZHBlTjhqUTJNVUV4b09HWnk4WmJ6NEw1X09NNGw2ZzRIMFMxYW1YZ1I3d0RqRDVNRDZVYlFyQzM3LW5BM2RhZ0o1ZUpEQjQwVndLblhGa0VrYWFETmF5VWR1eDN4anQ3Y0NHQm9udE52a1FRR0w0Z2tHVWJFVGlrYWUzSmNzemYyNW80TVc5Tl9QZjg?oc=5",
@@ -56,7 +41,7 @@
     },
     {
       "date": "2026-12-01",
-      "headline": "Embassy Developments Share Price Gains After Recording Rs 1,600 Crore Sales at Mumbai\u2019s Embassy Citadel - Dalal Street Investment Journal",
+      "headline": "Embassy Developments Share Price Gains After Recording Rs 1,600 Crore Sales at Mumbai’s Embassy Citadel - Dalal Street Investment Journal",
       "category": "Capex & Expansion",
       "source_name": "Dalal Street Investment Journal",
       "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnZ6VFZBYlNJd3NFOG1ORl9Rb2djZXQtQm9NMUVZYnZ6RlVlcTh1TzJJQ1dHMDY3eDQ5aWlXajhrZDRhSm5oYmRjRy0xXzZYYm5rRGd6MF9oN2x2M2lBY1lxa2JOb0RXaUFSRTJEQy04MEpOejVaQW4wRm4wSl9FV2ltUWRPTkxrU3BnRDh6S1ozLW55VDB6UXBRVzRCWWdIQWl2S2hWbWYzSkJyWjFRR1hOR1dwbzdFanBfc0JLM3JVNFNXVEd0SUdiOUJxOEZ0dXc1TnJseHpodjJL?oc=5",
@@ -69,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "Kalkine India",
+      "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbEd6dkF5b3dXUkwyUEstaE9YcVlEaVBsS0pkcmFfZ2VfNTFCYWZ3cnd5eVFPdkM1cDFrdWtNT2p0S0ZwVktVblRnT0x3NFg1MHo0djBDT3BneUtzZWVFVjY1ZGI0eXp5LU1BM3Q1eWZhbjQzbEp2QjAxZjdqWm45RlVtZ0RpeF96UzdRcEpCd19oWVBGTnBGelhmZ2tvQ2VKeU55Xy1EZmtVbFdrRTEtU09SUmtoOHI1Y0x5VENsX01pTVRCcERjZnZOMExNYVc0d3kydmhqZ1dQalkyeUR4dFlDRjcydnpqTnpkRkFnUTF1dnJZaVRlLXdXdTJpNC1zVW1F?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Kalkine India on 2026-12-04. Corporate development in Institutional & Promoter Activity.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kalkine India publication."
     }
   ]
 }

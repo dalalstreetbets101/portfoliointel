@@ -3,10 +3,10 @@
   "company_name": "Skipper Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 530.25,
-  "change": 17.8,
-  "change_percent": 3.47,
-  "prev_close": 512.45,
+  "ltp": 521.9,
+  "change": -8.35,
+  "change_percent": -1.57,
+  "prev_close": 530.25,
   "fifty_two_week_high": 616.8,
   "fifty_two_week_low": 327.05,
   "currency": "INR",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-03) Skipper shares gain 5% after company bags ₹1,143 crore power T&D orders - Business Standard [Business Standard]",
+    "order_inflow_changes": "(2026-12-03) Skipper Limited SKIPPER Rs 1143 Crore T&D Order Win Dec 2026 - Kalkine India [Kalkine India]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-04",
+      "headline": "Skipper Limited Secures ₹1,143 Crore Power T&D Orders - Machine Maker",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Machine Maker",
+      "source_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFAzWDVYV2hSR0RWRU5VYzgtdWtuRHZud3c2ajcyZFM1YnFob0luSU1qZkZ3a1RxM0Z4UDl2eEZ1eklnSDdVWndZY2JqLTBnSkRTVU0xVXc2QkhHUFNuS2dhMFhndUU5R2xMTDFZT2h6OWFyTXlQVC1SYzV2cUxLTWl4UlJHUzVrVXZXUk9fdkNtUG1HYmFNWg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Machine Maker on 2026-12-04. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Machine Maker publication."
+    },
     {
       "date": "2026-12-03",
       "headline": "Skipper Limited Wins ₹1,143 Crore Orders, Book Tops ₹11,000 Crore - Multibagg AI",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kalkine India publication."
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Skipper shares gain 5% after company bags ₹1,143 crore power T&D orders - Business Standard",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNy13Sjd0emhOYlBoSEdPRDFLLUVfMnFNWVJkWE9sNVFCTDNxY1M0NjBvX3Y4Zk1JaTlKZFFKbmVnOGtBamEwWlZlV2IwNlhuNGdhWmo4UUlKTGJmTm0xRHdkS0YxQlVub1UweE5EVUwtZ0IzZm1XN3AycVBQa1E3eTdnVHM1WUFaQ2kxbFpwbEVBckpwSG9jbXpyUHFJNFRWUUpSRXppaE0yT21xd0VONkhjS3ZzR3pUTDRHXzdmb0dVOWk3MnJEVlEyaE9rQ0lDVC1SLU9aRdIB1wFBVV95cUxPNy13Sjd0emhOYlBoSEdPRDFLLUVfMnFNWVJkWE9sNVFCTDNxY1M0NjBvX3Y4Zk1JaTlKZFFKbmVnOGtBamEwWlZlV2IwNlhuNGdhWmo4UUlKTGJmTm0xRHdkS0YxQlVub1UweE5EVUwtZ0IzZm1XN3AycVBQa1E3eTdnVHM1WUFaQ2kxbFpwbEVBckpwSG9jbXpyUHFJNFRWUUpSRXppaE0yT21xd0VONkhjS3ZzR3pUTDRHXzdmb0dVOWk3MnJEVlEyaE9rQ0lDVC1SLU9aRQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Business Standard on 2026-12-03. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
     }
   ]
 }

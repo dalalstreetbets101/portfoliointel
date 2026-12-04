@@ -3,15 +3,15 @@
   "company_name": "Tata Technologies Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 706.55,
-  "change": 8.55,
-  "change_percent": 1.22,
-  "prev_close": 698,
+  "ltp": 709.45,
+  "change": 2.9,
+  "change_percent": 0.41,
+  "prev_close": 706.55,
   "fifty_two_week_high": 891,
   "fifty_two_week_low": 507.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-02) Tata Technologies (NSE:TATATECH) Resubmits Q2 FY27 Financial Results Following NSE Compliance Notice - Kalkine Media [Kalkine Media]",
+    "direct_company_news": "(2026-12-03) Tata Sons forms two-member team to prepare for IPO, eyes H2 2027 listing - Fortune India [Fortune India]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -25,35 +25,19 @@
   "developments": [
     {
       "date": "2026-12-03",
-      "headline": "Tata Technologies Limited (NSE:TATATECH) Re-Files Q2 FY27 Results, Figures Unchanged - Kalkine India",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS2h5V2I2RHZVdjhxOC1jZURLMm9ubjNmcXNtbDdiMlVNMGhoLWx2aVk3N1k2TENYZ0dQY185NGhVc1c4NW1pZktERklpbHBUQW9QeE9ZRF9rY3VfRXR0czB2S1RlZXZyWWFod0VmQnZLcXFwTDRNNmxKUWFIWUstUTBMdDdqY1ZFSWxjVjRmaUhpNTd5Q3FZT2pwNXVPMlEtd1NSUXRLMXRHTVFhMERMbUlBUkUyS2FxYnlKZ3U1clpnZGRoQVEyOVZKa1FDdUF2N1pFbWNoc3ZIS1hEWFpuQS0yd2g4ZW03WHU4a3liM3hKQzRXSkVN?oc=5",
+      "headline": "Tata Sons forms core group of senior execs for IPO, aims for H2 2027 listing - The Hindu",
+      "category": "Strategic Corporate News",
+      "source_name": "The Hindu",
+      "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlYwVUJHS2RwdHdIZE1INzMxZUswQTc2cjhQaXpUanJMUVROWjk2aV9SNmV5eXF4bDNCbUxZazBsM3JwaWFKMGxOQUh4anZwNU1HNFROZHJ3bUdoTDZDZkZNd1FNTnFtaVlqVGlqWDVqSy1hTFJxcFJXS25WMUlacTRRTTBadWZHbWZYXy03a1l5ZGxxcjJQVE41aGdiUGJVblpjX09ZVWJhRnhyS3Nsb21qX3A0RGNVeGJkYUQ5NDNoMWdia0lYZtIBzwFBVV95cUxPaE9iYnhuZFBmcDd5RHlXVW96UmljTjRVWnFKSUxxOU4wUmFaMVdkWEF4Ry1FZHdEVjFJTnIxZjduekVoUWtxZ3dydmlmeGJRVHBQQlZSbUFmblFzWU52eEhvTEh4X3c4aUdjZUJPaGxoNXFLMjV0TXZWWXRMcHBfZUgwRXd0VnJ5UWJSNThfTzMyMVVyc2Q5ZmJCSU43Y25LUnFNakItTzA5dzhiR0NIcUtpYWNreXFkY256TElHXzIwMFpvU2o2MURDWDk4Wk0?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Kalkine India on 2026-12-03. Corporate development in Financial Performance & Results.",
+      "short_term_impact": "Reported by The Hindu on 2026-12-03. Corporate development in Strategic Corporate News.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Tata Technologies (NSE:TATATECH) Resubmits Q2 FY27 Financial Results Following NSE Compliance Notice - Kalkine Media",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine Media",
-      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV20tRXlfeTFibFBCZGFxNm5mWEtTekFQeUZOTzljREo0OEt6LU5hRko1b0EzTEZLbmJqT2FrU1g2MXZFbkcwUHZWRUN6Z1NETTFMc0drOXVNRHhTaDQ5VTVYVnpmQU9mWFh0d0M1dWxGNFV1SzlsMUhGUW1fMmpEWWJLUENRdno5ZURxdGRHVXdncUlfTmIzU0s0NGZIbW92clQwaURkSWRnSmJxQnlOQi1OUmhCOFdaTVZRWXE2Z0QtUUNNUVM2XzFndk4wbUtxZDZKaGtJSEVGT0NB?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Kalkine Media on 2026-12-02. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine Media publication."
+      "hidden_implications": "Information verified directly from The Hindu publication."
     },
     {
       "date": "2026-12-03",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Upstox publication."
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Tata Sons forms two-member team to prepare for IPO, eyes H2 2027 listing - Fortune India",
+      "category": "Strategic Corporate News",
+      "source_name": "Fortune India",
+      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWmxQSWUtdGktUERNbFZqaHZBMFVyOU5rOTFZQTd2S2ZfalJJdDFtX0NQUS1EWWlyUHpvdUNtZy1icFVmS3BONldrWjUtQlZSQm5KZGcwR1J0ZGlSTkdoZy1TV3ZHNVdfei1ZRmVjYVgxR3RnYklELTVZSUZZeXVwREZtZFpyN2hCcTNrdDNVdHA1M3ZSOTFSVnZhaTROajkya0M2bVdoX05xRDNpd0hTQjJhR1JrS3B0T1E2ODF30gHLAUFVX3lxTFBVZk5mTndOcUxzdlo5QkZQSzR0QWgtc0dzOTVtTHhNaU1fQUcta1FfNVpMYWo0OUdvSlhrS2pNMmdVMzB0WjdEQ2twMDMwMzk1Z0Z2THY2aG5MemhKZHhrRTc2M2RjWE92b3YxWGFGSDFHNUlRX3pGZEQzQzZhRU5jVEtHN1QxU2pDWTRzdXNBakRqcHJ0M1FCWHhQNE5ybzR5cXFWSDA0eGZhVDBSejNaNUhzXzV2QURXSVNFRWFIR1NKMkJ3amVZcUxB?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Fortune India on 2026-12-03. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Fortune India publication."
     }
   ]
 }
