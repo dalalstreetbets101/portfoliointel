@@ -2,7 +2,7 @@
   "ticker": "NSE:RELIANCE",
   "company_name": "Reliance Industries Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
+  "news_found": true,
   "ltp": 1341.6,
   "change": 5.9,
   "change_percent": 0.44,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 1152.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-04) Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2 - The Economic Times [The Economic Times]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,54 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-04",
+      "headline": "Reliance Industries Seen Delivering 18% Earnings CAGR Through FY29: Report - TradingView",
+      "category": "Financial Performance & Results",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmczdkdqRVoyRWlfS0t5V2FBMVJPTjVycFFGMTZlY1RNb0J0eEpYQnlHYlRHd2NZMjRWemVYV3paM1ZkOTB4SXJHeUxlMW0xOGNTc2hlRXNBdTdrcHFzZFpNTE1tcGdlLUZlbVR4dDc0TldybjlZRTRqbENPMnVqWkNqMnpFaGtoaEI3VDB4aXFIdHNoZTlSY1ozVkNhVW5Ld1NhVWlieU1aVlFsQnd6aGltMGJaMFVkcWJKOC1leTV0R3pXVm5IMw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by TradingView on 2026-12-04. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Reliance Industries poised for multi-year earnings breakout, 18 pc CAGR growth seen: Morgan Stanley - ANI News",
+      "category": "Financial Performance & Results",
+      "source_name": "ANI News",
+      "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY3BTeGJ1aFBEVTMtcEs2OUtsX25Nc2ZWNEJYQjZoaTdBVjUtbjduUHQ5czVlSC1jYmJwWWRXZ1lBeHpxNk8zeEtfWmkwektfRERjamMxdkQyc2lHMnFkUmRNZzFqMzlJdG5xdUFHVnRVaU9oYUJqV3dKNXJMLWRnYUlwS0R4aTU3b2g2TXNxTkhtR3FnZ3JuN1JGU3VRa3VNVVlLcVh3ZkxvVkRkai1DWDBzNVNlZDZDYTFtY1l3T2N1VEpqaXFWM0Y5OWpsUnFWTV9mdVcya25iTTJYV2RGR01B?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by ANI News on 2026-12-04. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from ANI News publication."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2 - The Economic Times",
+      "category": "Financial Performance & Results",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQNkpNUVlpdGM4QjlZd0JpaGRYTXNxQ1dJaGpKNHMzMElvSTZ0UmduZHJCUEdYTG42anZyaXJ1bUpaZEhQODRUTHJJMHdBcjJVOXhjOVhRU18xbEVrcDJzcTFNNWdDZzd0TGh0MnR0ZkVScXR5dlA4ODRSOVROUnhpcGhKcHNfcXZHeW9GNWNfQzNaY1V4Mkt2VVo5OWJmT2plN3E2d185OVNLVFg2Y1FpdU5IdmVqeW04SFFrOW15cUtycXpJZTFFRVhZa0pDU1UyNEU2N0lWQ1hVSHpDRllaLVp4ZFFOM0ZDZ2xRTzl3RS05eDRxc0l6V29pcm5VZEUxdVphcWI5V3lHQVUwVTlLQUEtVkp2TFZXMy1qRVZOSGFQVmo5d1FjRlJzMEY5YmtaT0JKN0hTQQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Economic Times on 2026-12-04. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Economic Times publication."
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "ticker": "NSE:TMCV",
   "company_name": "Tata Motors Commercial Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
+  "news_found": true,
   "ltp": 433.55,
   "change": 20.6,
   "change_percent": 4.99,
@@ -11,16 +11,65 @@
   "fifty_two_week_low": 349.35,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-02) Tata group shares surge up to 12% on Tata Sons listing hopes - The New Indian Express [The New Indian Express]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "demand_cycle_changes": "(2026-12-04) Tata Motors pays homage to leader who shaped Jamshedpur plant - The Avenue Mail [The Avenue Mail]",
+    "management_commentary": "(2026-12-01) Tata Motors' commercial vehicle sales rise 18% to 42,028 units in November 2026 - Storyboard18 [Storyboard18]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-01",
+      "headline": "Tata Motors' commercial vehicle sales rise 18% to 42,028 units in November 2026 - Storyboard18",
+      "category": "Management & Strategy",
+      "source_name": "Storyboard18",
+      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzBESmMyOTVjYmxiRmstSW9oVDJVclZoNEpiRHRLRnd0c0ZCVjQzRU5oOE45bklXb24wZ2ZyV3ZBREt1RFZCUGd1VzFzZ0k0c3d3c2kwRFphd19UeElqb0VBWEpCLXUzRm9vZ09aRlpjX1cwckh2SG9fZnVjN203ek9uSGs4aElaTmFFekVrVzUwcEZTNWs4Q0FTYV9lRW1uYWxlZ2R5aDBqREV1WWM3UlhscmRpTEk2eXFfbzhodXM4b3UxWkJwenE0ZHLSAdIBQVVfeXFMTkhSV3FjZjlpSUtPeWlCOEg5bTB5b2lYZHpvTHpyRTg5c0hzZXZnSnJFMnV2NVFBTThfczZvdFlXb2RDcE5Mcm9ONldDUnViNldNRXZhcjFFOGxrdnE2WHFJOHNuOHRQRUxobUktRzBwemJlSmdOWWZpMl9vRUo4cnpxZmxmZXVxYlNuaDV1RUxUbVBPR0RPWmdiTThlQkhvUFhHSmlwdlhkZXRzRm9xUHp3WjFnSVpqRG9jSUU3ei1HcHFzV0xVX0wySDI1bVRiMnVn?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Storyboard18 on 2026-12-01. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Storyboard18 publication."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Tata Motors pays homage to leader who shaped Jamshedpur plant - The Avenue Mail",
+      "category": "Capex & Expansion",
+      "source_name": "The Avenue Mail",
+      "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMl95eDZscXNwSG5QS0VfMDFmc0hDZ0xCRVNKUUhaS0tjU2NiSEZYcXZTeEhrRF83N2ZobzREc0gzWEw3b1BKRTVHdk1LaXBLV3BGWUFrQVNaeGt3RUlOdWxZRXN6QV85aFo2d2FackViU0hRLTNJTzhqcHE0cmMwaUh2S0Z2QXk0WGVCOQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Avenue Mail on 2026-12-04. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Avenue Mail publication."
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Tata group shares surge up to 12% on Tata Sons listing hopes - The New Indian Express",
+      "category": "Strategic Corporate News",
+      "source_name": "The New Indian Express",
+      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVFNfR3RYMk9WQzdWbEc0TUM0THJYSWlLMVRxMU9vbTNJbHJpUWYtZERYeXQ1OG9OQzRlYzdfb2c1Z0lWWFRhUHpYZy1Cb0NFQWpqbXNtNXRpTmNicDB2NXlxbWYzU2l4OHJfc1BGMi1haUljLVRGdTUyeGVINVdMRm1MaDFtMHNSdzVPUERLU3l0djRCRVpmaGRaUzJ1WmRJbWUzUHI2WERqTHRpSzIxTTZ2Y9IBwAFBVV95cUxPbkdRWEE5VFZFZWlTR0NPcWVLUU9aYTlXaERnQWtFb29USEZZVGNJYUY4Z2YyZkJFOHhzTGl3aDZkUVc5QzFwWGJoMU82dnR6SzEtbjFoUC1ZQ0xGOGdNLU9OZ3RDUVRmYlFpeWliUm9fbGZJdy1ZVldEbGtOcGUzS1J6WUZESGhZSlpMQUJVNU1GZmJKY25WT0dZZjlEa05FRlF1UGZuNzR4UWpYMHVpaTd6bGMzaGxjLWJCZUdUeDY?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The New Indian Express on 2026-12-02. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The New Indian Express publication."
+    }
+  ]
 }

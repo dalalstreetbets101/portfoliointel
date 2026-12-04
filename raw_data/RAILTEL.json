@@ -2,7 +2,7 @@
   "ticker": "NSE:RAILTEL",
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
-  "news_found": false,
+  "news_found": true,
   "ltp": 240.77,
   "change": 0.37,
   "change_percent": 0.15,
@@ -16,11 +16,60 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-11-30) RailTel Wins Rs 145.7 Cr Northern Railway Network Contract - Equitypandit [Equitypandit]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-11-30",
+      "headline": "RailTel Share Price Rises 1.76% After Securing ₹145.75 Crore Northern Railway Communication Network Order - Kotak Neo",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFQ3UW9xTVJlV01XVDN5c2J0WFFneXVoZ0ZzNlEwNU9vN2pabzl5MXpMX09kOHlSZ2RZcEtnN2gzbXpsd0dkejJzTDRwcG9mQXVaQl9YZE9UVmZQMWRKd3FpQTVXVUZjTktTcER4NERWdmVlVkhYUFl3Z1BrbUJxTzlsRU0yR0NHWjJDdVJ0MnZXekdBQUNNS2h5cktVWEpvenBPTWJXTjc3bHFvSk9rNzIzdGVXM0o0VmlfaHhnSGtuQzg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-11-30. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "RailTel Wins ₹145.75 Cr Northern Railway Order - HDFC Sky",
+      "category": "Order Inflows & Contracts",
+      "source_name": "HDFC Sky",
+      "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEd2M01OODR2YjV0SFcybXdlZG9aUks2dHpHUUkyWThFQmZ0bGZta18yUnViYkNUYlh3YkVuSlZVMWFNdVEtLVExdUZSYkRQb0R2dGFuZjh5dVBGVnB2YmlwV0RDVjNRSWdZdm9LWDBrVjZsNkNzeGxOX185c0hHMGtOZTBFVjFrY3g0UkwyZk14UDIyU2NRalFjcENSbURMTk9qNTZNcmFhczVUOHJ3Y0FnSTV2cHBLaEVIdFVGYmQ4cFhKQk9XMQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by HDFC Sky on 2026-11-30. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from HDFC Sky publication."
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "RailTel Wins Rs 145.7 Cr Northern Railway Network Contract - Equitypandit",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Equitypandit",
+      "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUNjM21wcEJoazNicVlJYko5Y3d6QnlCY0xEbEh4bm9hTGp2TGZNN1M4ZHpQYVZPTzVMUGJqRFdZa2k3bnNWcnVyWHhyM0hrSFg3b3RSaFd5YlV0ekRYNU5nRkFfd05ZV2lldkpKTFNId1hrLXFoWVRVa3VzN2NlcElBUkd2aDhaLUZSREtQcVNqUQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Equitypandit on 2026-11-30. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Equitypandit publication."
+    }
+  ]
 }

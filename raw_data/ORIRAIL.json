@@ -2,7 +2,7 @@
   "ticker": "NSE:ORIRAIL",
   "company_name": "Oriental Rail Infrastructure Ltd",
   "sector": "Infra & Railways",
-  "news_found": false,
+  "news_found": true,
   "ltp": 118.16,
   "change": -1.34,
   "change_percent": -1.12,
@@ -16,11 +16,44 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-11-28) Oriental Rail Infrastructure wins ₹4.26 crore order from Rail Coach Factory - scanx.trade [scanx.trade]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-11-30",
+      "headline": "Oriental Rail Infrastructure secures INR 4.11 crore order from Integral Coach Factory - PropNewsTime",
+      "category": "Order Inflows & Contracts",
+      "source_name": "PropNewsTime",
+      "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnJtSHV3UzVsVDVDbkhOcy1DdmpxSnF5WXVMYlFHRTNlTkx0NTdkMEx4QU5Xam11YUZsMUNKS3N6Zk95bHFBQXBXQ0tleDljbW5fQjV0SVFiUm1YS0hVbWxIZmxySG5ESlVxcVM5Y2MyRnY4Y25hVVh1VTNEUERuN3BoQlRpMDg1U0NteGRYdGp6cDBzcnZxaDByOHRwSmh3WjRYSVItWlV4ajJzNWpOUmhpcmRCU21acEJYcXhjZ3hxNm5NSDJVUGV3d2VIRHk2a0U0?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by PropNewsTime on 2026-11-30. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from PropNewsTime publication."
+    },
+    {
+      "date": "2026-11-28",
+      "headline": "Oriental Rail Infrastructure wins ₹4.26 crore order from Rail Coach Factory - scanx.trade",
+      "category": "Order Inflows & Contracts",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPei1TV1lXTE1pVG5OVjZiSks4UVEtOFBNelZCUEFGSVRzZ2QycDdib1c1dHhpOVJPcWdOOEs5VGw0dUNiMklWdUdkM3ctZHJYWTBIUWFqaFRiMmhHMUZWQncwWmpBdnhLNzdYXzJ4ejNIUmpZX1Ayc1BKT3o2NjY0emhEMDhzVWd1b2FyTG9RbGVXOExwMXVNZmdtMGFTcS12UVJGMzVYd28xUTVlZ3pDYnZEbGQ0dHAyUFZIbWVQcWVLUQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-11-28. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "ticker": "NSE:SKIPPER",
   "company_name": "Skipper Ltd",
   "sector": "Power & Renewables",
-  "news_found": false,
+  "news_found": true,
   "ltp": 521.9,
   "change": -8.35,
   "change_percent": -1.57,
@@ -16,11 +16,60 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-04) Skipper Limited Wins New Orders Of Rs 1,143 Crores - Mena FN [Mena FN]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-04",
+      "headline": "Skipper Limited Secures ₹1,143 Crore Power T&D Orders - Machine Maker",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Machine Maker",
+      "source_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFAzWDVYV2hSR0RWRU5VYzgtdWtuRHZud3c2ajcyZFM1YnFob0luSU1qZkZ3a1RxM0Z4UDl2eEZ1eklnSDdVWndZY2JqLTBnSkRTVU0xVXc2QkhHUFNuS2dhMFhndUU5R2xMTDFZT2h6OWFyTXlQVC1SYzV2cUxLTWl4UlJHUzVrVXZXUk9fdkNtUG1HYmFNWg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Machine Maker on 2026-12-04. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Machine Maker publication."
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Skipper Limited Wins ₹1,143 Crore Orders, Book Tops ₹11,000 Crore - Multibagg AI",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Multibagg AI",
+      "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLXlPQ0hFVUxwS08wYjFBeFNnWUVqUUhIeHJYOFdnRnR3Zm91b19wemdKakFDWnRCM3RrWXdKNWxUNHR3NUd6ZjI2R3FTRE5oSWFKenB1WFFGVGdGSllwN1laMGtHVDZONHZjNkx5UlBaa1V4eTJsUFJUTzNJUk5zaGJsUGdsOVJZajJSVDZ5X2RmcE00RElqZXJkbFRtOVQwbXNmb3Jub0s?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Multibagg AI on 2026-12-03. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Multibagg AI publication."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Skipper Limited Wins New Orders Of Rs 1,143 Crores - Mena FN",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Mena FN",
+      "source_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmFLS2UyUkJtUUVwcnN1M3BtMlVaOXk3UnJPN1VoazE1bXlHMU5JT3RKS1c0NEFYSUZsckMycjVOSk82alJwMkkwdmJScEhMWFQtVE9OamQ4SjRMQm1keVR4QWZ0c0gtUFk2SnhGbEExYTZncHNUYXhZVC1Ja2ZsaXk5TjFpdw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Mena FN on 2026-12-04. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Mena FN publication."
+    }
+  ]
 }

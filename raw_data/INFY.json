@@ -2,7 +2,7 @@
   "ticker": "NSE:INFY",
   "company_name": "Infosys Limited",
   "sector": "IT & Telecom",
-  "news_found": false,
+  "news_found": true,
   "ltp": 1171.3,
   "change": 19.5,
   "change_percent": 1.69,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 980.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-01) Nifty IT falls over 1% as Tech Mahindra, Persistent, Infosys slide; Indian IT stocks buck global AI rally - Moneycontrol.com [Moneycontrol.com]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,54 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-01",
+      "headline": "Nifty IT Falls Over 1% as Tech Mahindra, Persistent Systems and Infosys Slide Despite Global AI Rally - Kotak Neo",
+      "category": "Strategic Corporate News",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZFRZLUU1WktoRnhxN0Q4dlVET204U0xZY2ppOUNEVUZpdEhVWl90TTlncXdSVFFfMHI0WjFBMmw0d1NnWVk3S3VCOGRqRkdOalpwejBDeEFmS0phR3I2RXhuTzNld2RucHhaWWpKUVhQTTFHOWFpMy1ndVgtQjB5TUN4OTA1b3QwcWtYak9lZjNOUXlBeWVUbE5FaDcxN0pSZzJGU1R0UXdBZnM5cWZyeXpfU1BaSGRkTGF3QmhPN09XTnpiOW1yUnlURkUyVUVLTUpWREZZUUw0Z1BqcDhr?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-12-01. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Infosys, KPMG and Texas Instruments see higher new H-1B approvals in FY26 - People Matters - HR News",
+      "category": "Strategic Corporate News",
+      "source_name": "People Matters - HR News",
+      "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcV9UTDNFR25TbG1fRFI1WVlRdHpkUERySk5vVHhfQS1WRlpqbC1YdUMxWml5SmpldWlRRTNKMVhrUHlQNVBSNkR4MXRMemc2WDU1VHUxZkhwbzY4cXBuZmhWZFI3ZE54X0N3YmFOM1JxcWJVZ0RlMzRBMnpMbGlaWHBKdU9QOE0tZUtCSEJvN2ZSNDBESmEwWW5MMXJHNDVMTFAzSFc5MFg2VzM1MVpheEc2bVlSZ3hCWlFpY243RlpSeE1SVHc?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by People Matters - HR News on 2026-11-30. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from People Matters - HR News publication."
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Nifty IT falls over 1% as Tech Mahindra, Persistent, Infosys slide; Indian IT stocks buck global AI rally - Moneycontrol.com",
+      "category": "Strategic Corporate News",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdVpDeTVZS1NOZG15TGxHRGJRczdrQWdrMFp5Q3o5X3pwNmlWdWNYZGdoaTNELUpkNGszTV9YaUFWaTB2NERvTW5mckJ6ZF82TVFkemRKNDY3a1ZCanVfMERjUmN1UDA5VmpWOVM4TmJEdzd3MTRmZUJGWElWak5uM3NXUVpWak9KTzlpejBUR3hGX3dTTGZvMzk5YjFRa1M0a1hVNVFjTXVkU0x0ZVJEMm5VUC1TSjk1WnBOQnlXQm43RTRBS3dRQkJhS0Z1V2k5SjlKMEVzdDJWb0hBZEotUEVFZHJoSU1Uc3B6OXlUODYwSDVMUllSTHFn0gH_AUFVX3lxTFB6eTBaeURZX3A2bHlmNUtZcFV0X2J6eGtJMUU1dEZjalA2N3VPMHNOLXA3U0xySzVQWGdqcXNueWJHXzFTdVdZcVI2eHhWSlpuWDhXbVIxcVVudUp2cTAtOFprbTlfdjczazBxZWRaZ3BfUm5SaXYxbnlqb1YyUEdYdldaSVZOb0tmREt2Qzg1cjBPSk1iaENMZndWZjhtNlU1NjhfeUYwSkpOUXhla1ZTTW5mUlZpdk1TQXd0M1AtOXdaTjFxUWhSNnd0bVRmNUlja0t6WjRSa0hobmpjMDBGbnpkN3hhd0ZmNmNzc29SdFRmdFRGTFNxdVJSMVh6VQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Moneycontrol.com on 2026-12-01. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
+    }
+  ]
 }
