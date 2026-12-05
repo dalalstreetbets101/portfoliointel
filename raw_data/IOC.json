@@ -14,7 +14,7 @@
     "direct_company_news": "(2026-12-03) PESB invites applications for Director (Refineries) post at IOCL - Legend Officers [Legend Officers]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-04) E20 petrol meets prescribed quality standards, 893 samples across 27 states and UTs compliant: Ministry - DD News [DD News]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -24,36 +24,20 @@
   },
   "developments": [
     {
-      "date": "2026-11-28",
-      "headline": "Indian Oil Corporation outlines TDS norms for Rs 1.25 dividend - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGFuVGI0a0tCeE0wcFJLU0V5TllHeUl5WFdST3A2bVdidm9XeXRNMDNHaEdwWTZ0aDdaN2xVY2E0NmN5d19yTVpkR2owdGFKc1RLSUhaWHJJYklvS2hKcXJybUlPMUZrTGxyRGRGUFhjbGt3WFpVbVIwYWZobWhFTjVZc1U0SU9RQ0piYmduNnRnQU9FYnlqSDA4ZlhIUWZIcmdpVEZPVjBfTFRoeFNBVE14V0xnNDFfeFE?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-11-28. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "IOCL plans 5 Health ATMs worth Rs 1.25 cr in North Tripura, MoU signed - Tripuratimes",
+      "date": "2026-12-04",
+      "headline": "Is IOCL Hiring Junior Engineers? PIB Fact Check Cautions Job Seekers - Outlook Money",
       "category": "Strategic Corporate News",
-      "source_name": "Tripuratimes",
-      "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOck1XVHYtNlN5VUh5THFvdVZELXRuckoxWENOQW0zUWhMb0k4Q1JzdEQ5aEFmQkV5RWVhWm9XVDdfQ0NJd1BVRl9HS0M4c0NKSUQ0T0xRS3hWN0E1ZDdJQXFLcjJraENFOGo3cXdGUy1pV3lvQ1FieXVyUnpkS1VLNkFYVHg2SDNBRzhkUlBwLTdhNVhBSUdnY09DcTMwVzh6cjZ3MlJiS3FwSXA2MmtqYXNB?oc=5",
+      "source_name": "Outlook Money",
+      "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGRHLThEeDlMVGd1VUQxbE5GSmdNMkwtUm9hWkZwWDFoODR3WkRTamd5ekhzaXRralRSV0RYU1Vwdk1BYWtnZ0RoNUw2UFhBUEY5SlFzT0hDT3FfWTBPcjJkRTNZVUVmRXUtY204X3hQR2FCY2puMW5qUldvREFqSDNLcmcyMmdDeFc0cG0tT29UazA1bnlMejZYX2Qxc1Q2aHhz0gGwAUFVX3lxTE5XcDBpWFlRUHk4XzFpUFU0WThnbTRXTmMxbEtrTEx4cm1TUHg5NnBnbzkzazRWTy1iSUdpRzFGSkpsZTM5cFB2QWhTeWkzMGYwRjZvcjMxTXpnVzZDNlpUX3pZdE5XRG43UU1ySGlfVzV0WWFuRVBHWGx0NldpSkxPaURpUExzUEhSRlQ3YXc1VndYMVVXZHVMOFVkSHpBdmlpRklrOERSRFVHck9MbFdl?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Tripuratimes on 2026-12-03. Corporate development in Strategic Corporate News.",
+      "short_term_impact": "Reported by Outlook Money on 2026-12-04. Corporate development in Strategic Corporate News.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Tripuratimes publication."
+      "hidden_implications": "Information verified directly from Outlook Money publication."
     },
     {
       "date": "2026-12-03",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Legend Officers publication."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "E20 petrol meets prescribed quality standards, 893 samples across 27 states and UTs compliant: Ministry - DD News",
+      "category": "Government Policy & Regulatory",
+      "source_name": "DD News",
+      "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlBlWXpsbzNybTBvbkU2dTEyY29MZ0VZSDYxU1A0VHNIRjE5UlZ5UlV2M016eGlad0RsQ1p0cnNXV240RTg0SkNNV19JUUhOS2M2UVRVZEN2LVc0Q1ZhVkQ2LUNYOWFTYlhEaGJUcFlLQXBDUzZHTXFtc1RHcmZoT0lHckdlWWV1MEVjS0IzaE5URTRURktQb2cwNEZhT2p2ZkJualNQbF9wR0dNNXlGOWlfSFZPVmZzaW5PQ3ltQ1FDdFNYa3c?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by DD News on 2026-12-04. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from DD News publication."
     }
   ]
 }

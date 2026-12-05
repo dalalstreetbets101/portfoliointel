@@ -3,9 +3,9 @@
   "company_name": "Welspun Living Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 283.9,
-  "change": -7.15,
-  "change_percent": -2.46,
+  "ltp": 284.4,
+  "change": -6.65,
+  "change_percent": -2.28,
   "prev_close": 291.05,
   "fifty_two_week_high": 293.9,
   "fifty_two_week_low": 107.1,
@@ -17,12 +17,28 @@
     "government_policy_changes": "(2026-12-02) Welspun Specialty Solutions CFO Navin Agarwal resigns effective Dec 2, 2026 - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-01) Textile exporters ramp up capacity, bet on FTAs to diversify markets - The Financial Express [The Financial Express]",
+    "demand_cycle_changes": "(2026-12-05) Welspun eyes global No. 1 spot in home textiles next year; adds 10 crore towel-capacity in Gujarat - BusinessLine [BusinessLine]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-05",
+      "headline": "Welspun eyes global No. 1 spot in home textiles next year; adds 10 crore towel-capacity in Gujarat - BusinessLine",
+      "category": "Capex & Expansion",
+      "source_name": "BusinessLine",
+      "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYWtVbjAxRlFPcExfSm81THh6a0s5ZTYxTC12bFJvcVMzdWJwX1cxdVZqc29paHdZS01HNFliRl9OSW1pMTRhUlowZXo5Z0dIMlNMLXAyVVFzS2tCRW56VFllMGZCb0dmVGc1YXVwMFJ4WHVfSm5qajlzMXUtMFJnR3BHWllBRHJYTUtYcy1KTW5vYzB2YTh1TUltd3ZuaEFSVC1MVzQ2Nm1PcXBqTHdKY0V0QmZCTW1MdlRmQkVTaXp2eW1HV0lDLW1GSC00Ql8xOGtaNUZTX1Flc3hiOHhVQS10ckxiSzRVQW9rbDlxdDZmOTdzMWfSAfwBQVVfeXFMTWc4V2FralE1VFU3bXlKcnBhVFowWmJTcjA3NkU2cDF3VnFZa2ZDRXB2Z0Zob1Y3azFFZGh5MHptc2FFSnd1TGNxVFViU21NTTFiQTRSTlpmR0Z3VzZWcEVmcS1Fel9ZTzhwaHhITy1DUnBDUHJ4bFU3c1pKV2JRZWZKbjVvN3Vxay1qT1ZMU1l1dnRyelllVm5UWjMzVloyN2V6MVBHaW9EZVFpZWhJTDgxTlItT3l4akFBYVl5S1dvN0VsM0dFbEI5eGFwVlQ1eDk1bmVoWEdnNTQ3X3FXTTVwbi1EeUQ5N3VxeWxQai1teU9WNGc4YlRKbU81?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by BusinessLine on 2026-12-05. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from BusinessLine publication."
+    },
     {
       "date": "2026-12-02",
       "headline": "Welspun Specialty Solutions CFO Navin Agarwal resigns effective Dec 2, 2026 - scanx.trade",
@@ -38,22 +54,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Textile exporters ramp up capacity, bet on FTAs to diversify markets - The Financial Express",
-      "category": "Capex & Expansion",
-      "source_name": "The Financial Express",
-      "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTEtHZzhBaFhKUkswOVhPWkkzRllKT0cxdUxFOHJHZXloWXJTd2VteVdjMjBIQ0wzUTQ1X1E0OUY1QTd2UkdoZmJJNHVIZV9VRW5MMGFYQzI1MEJmdkdzR3Z5aTF2cE9nWXAycUNkMnIySTMzNEh5bVpGM2FOQnZEeEVodGNCcjlRNHRkdFV0cnl4RzdKRWZDaFRtZ1duc3pNVUFncmFGQklRcm5ZTEdLWmpsTGZ6UEF3VUlCQXo0QUV4Sk9qcHphTtIByAFBVV95cUxPTEtHZzhBaFhKUkswOVhPWkkzRllKT0cxdUxFOHJHZXloWXJTd2VteVdjMjBIQ0wzUTQ1X1E0OUY1QTd2UkdoZmJJNHVIZV9VRW5MMGFYQzI1MEJmdkdzR3Z5aTF2cE9nWXAycUNkMnIySTMzNEh5bVpGM2FOQnZEeEVodGNCcjlRNHRkdFV0cnl4RzdKRWZDaFRtZ1duc3pNVUFncmFGQklRcm5ZTEdLWmpsTGZ6UEF3VUlCQXo0QUV4Sk9qcHphTg?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Financial Express on 2026-12-01. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Financial Express publication."
     }
   ]
 }

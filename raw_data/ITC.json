@@ -11,7 +11,7 @@
   "fifty_two_week_low": 252.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-01) ITC Hotels Posts Q1 Gains, Advances Expansion Strategy - https://safariindia.com/ [https://safariindia.com/]",
+    "direct_company_news": "(2026-12-03) Happiest Minds Secures CCI Approval For Merger With ITC Infotech - Sahi [Sahi]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-02) ITC Limited declares no encumbrance on ITC Hotels shares in FY26 - scanx.trade [scanx.trade]",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
-      "date": "2026-11-30",
-      "headline": "ITC Hotels shares jump 8% after BAT clean out trade worth ₹2,367 crore in block window - CNBC TV18 - LinkedIn",
-      "category": "Strategic Corporate News",
-      "source_name": "LinkedIn",
-      "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXFDUUpSTmJBU2hRNGttUXhzNVR6aDNsRVZfQ3FKeXdxaUpnUUpyeFRDLU1Kdlh0N1BHYV84Z2YzaUo2cF9icXRXZGEwMnRFd1Z3dnlrbXZsdUQ2M3ZuV0Z3ZXZ3QlQ0dHZuM1ZwU3RkVTFvNkhERVpyWEhhS2RTZ1BMWExMNFhwZVZiUnlxQk9zLTdPSmtRZFdOTDlrWVNTZEdXTnp4aWM3LVdaLVRQMVphdlREZw?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by LinkedIn on 2026-11-30. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from LinkedIn publication."
-    },
-    {
       "date": "2026-12-01",
       "headline": "ITC Hotels Posts Q1 Gains, Advances Expansion Strategy - https://safariindia.com/",
       "category": "Financial Performance & Results",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from https://safariindia.com/ publication."
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Happiest Minds Secures CCI Approval For Merger With ITC Infotech - Sahi",
+      "category": "Corporate Action & M&A",
+      "source_name": "Sahi",
+      "source_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlFWbWQ1RHBFbDZIY2Y4NE93WEJOY3hyZmpORERPTjhMazRxOU5PeVZKalNlajlYcXV5SEhSQVZjR1V5ajItYmc0RDN5UDhqT25KU21zWnM5NWZFMTQ5LXh1ckZ0ejVmd0UzLXJzTFVYTlNMaWlSSlh4R2RlYWZxRzE4cW5XSWR6MVppd3Q3cHI0b2dr?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Sahi on 2026-12-03. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Sahi publication."
     }
   ]
 }
