@@ -2,7 +2,7 @@
   "ticker": "NSE:BCPL",
   "company_name": "BCPL Railway Infrastructure Ltd",
   "sector": "Infra & Railways",
-  "news_found": true,
+  "news_found": false,
   "ltp": 64.85,
   "change": -0.11,
   "change_percent": -0.17,
@@ -18,26 +18,9 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-11-29) City Union Bank Re-Appoints Jayaraman K as Chief Compliance Officer for One Year - EquityBulls [EquityBulls]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-11-29",
-      "headline": "City Union Bank Re-Appoints Jayaraman K as Chief Compliance Officer for One Year - EquityBulls",
-      "category": "Management & Strategy",
-      "source_name": "EquityBulls",
-      "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjExZnFqVzRGNFlfX1FPazB3Skp1d3FkVXFuanVSSXNLZ1JzRzkzOE9lZU1GbmtJbHJ6b3U4YTNXV1UwR1FLRm04NlRET0wzMVNubGd3a3F6Y052WnRTTEhsTHJTZmhYbWZzclpkMkRpenBkd2tScDJqdzlXV0hLdWFyMG5LczJVdjdMY0pR?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by EquityBulls on 2026-11-29. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from EquityBulls publication."
-    }
-  ]
+  "developments": []
 }

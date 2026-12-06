@@ -11,10 +11,10 @@
   "fifty_two_week_low": 933.9,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-11-30) Credit card rule changes in December: SBI, ICICI, Axis, HDFC and RBL revise fees, rewards and complimentary benefits - Livemint [Livemint]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-04) Bank holidays in December: SBI, HDFC, ICICI branches to be closed on 17 days this month; Check full RBI calendar here - Livemint [Livemint]",
+    "government_policy_changes": "(2026-12-03) PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision - Kotak Neo [Kotak Neo]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "(2026-12-01) SBI MF’s Head of Investments Dinesh Balachandran resigns; likely to pursue entrepreneurial venture - Moneycontrol.com [Moneycontrol.com]",
@@ -24,30 +24,14 @@
   },
   "developments": [
     {
-      "date": "2026-11-29",
-      "headline": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier - Business Standard",
-      "category": "Government Policy & Regulatory",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVzdXbkpZcF9WRG1XWldqb21vbkZqdjRmYXlJVnV4eGpHZk41RlkzbzctcXQ1MzhfbVVCSkJ2ZzFsaVlOamZ0TFgwU2xpRUlnVnJEOUJsVGFPM3JjZDN5QU9mYlNnSGV4M2RLc3dVUUlHY3lhYUJwTktubUV5RFRNVFVSekRQWVBVY1N3TjNpVVg4WFp4dGNKZ01KMFAwNGtBYkhoZ3VxeDl6OWlyZmF3a3Y0eld6dHgtbWNkbTBmMGJPMm5jYm1vY3dhSzY2V3AzeE9WVDBn0gHbAUFVX3lxTFAtQTg2TXdJZEtIWmZzWTZTeTNHRkFUaml3WnNocWw2cktRWXdrZnhRQ2t1STBlcnQzZkVnYTRVcTlmMWllRUlyTnBDcEFmNTk3OHVEc1JiTENBWHM0anctNE9VamRsQWtBV2JTbDh6U1NGRnRlcXp4bVFwWkJzUkxpZk40dms0bF9WbjI5eW9peXZSWDlZRmpTeWQzLXNKOTFPeUFlcWxYU0VrT2NCaXY5b2x1cmd4VWpjM1htQ0ZjMm9JaEU5UTVMU3dfZGV6a1FCem9mT3JMa25IYw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Business Standard on 2026-11-29. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Bank holidays in December: SBI, HDFC, ICICI branches to be closed on 17 days this month; Check full RBI calendar here - Livemint",
-      "category": "Government Policy & Regulatory",
+      "date": "2026-11-30",
+      "headline": "Credit card rule changes in December: SBI, ICICI, Axis, HDFC and RBL revise fees, rewards and complimentary benefits - Livemint",
+      "category": "Strategic Corporate News",
       "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUGFZQVNkeEhyRFEyU2ZDLUVGakZlbWFMVFZYdHhhTjdoQ3BWMUNsUUVCNl8ycV9NSy1NOFp1YUVVQzYwNWg4UF9JZTU1UW1RNkdrY0hQb1dkUzVSUHBSNVZWa1Z1TkF4V2xJdF9FdjFSUDBZejQ2QkMxNWZRWGEtZVcxaUtGbjdERWxlQTllU0Z5TnNoY0hyTHhuQTdNZzRqT2M4UnBMRVhVNGtRaUhNTFB1blpoQVpiT2tac2pDMEw3QzBleGdiZE9TR1pTcmVCT3h6TUg1cmMxTUptTGt1SjI3NzhCUnFWNGZRdWlWOU1EeDFoekhiaDY2aHdpeVVD0gGGAkFVX3lxTE9fY0tRcnk1WF9GOW5Qa2VVYjlxb2lNM3FqSGd6Um5vUm5WX1k4eTZtV2ZUZ2JUWS02Ny1SR0RkanhSQUd1V0JYR0Fja2JaaXk0N2FhbXZ6WURtTFpBZ2RLbTRqOS1FQ1hnQWFoMWVWUE43YzZLdXoxemxORktXYTF6Tk9BakE5UmZDdFd6U1ZGSFdUX3hnOE15Z0trN0JIbFl2ZDhYZUc5a05QSTdteDVTYTF3a2xvUFVvZVFPdE9DeGM0US15ZEZsUTlpRENVUEhsWERPeGFkVk01TEkzeXphZlJ5MW1ZOWpaWmpHcVhsVThkbHdSdDF5OFNDUzAyYVJOT2w3alE?oc=5",
+      "source_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMlR5T2xWSGZ0ZVd1dTFZVkRwS1d4VXF0R3h3LXNXSG1MT0JCVWZyZmxlcDQ3bDVPLXY5MHprLTRjRy1EelZHZjg1Z1pONW1FQlJnSHJ0ZTZmLTNyQjllM0VweDFxNkpzaFRRWnFqZVo1WVNCQU9DR1BkS3ZEcUE1bE9qVkpOLUVvelktbmRpa05YUWc5YXY4al9VNW9nRjh1YWhrV0NWNmdtZ2prRmtOUEhFdGVfLUcySHlUc1Q5d0s2MHplN3BIX19SbFp6RURyMGl5alZydHFVbDdsU1VyLXNrQl8yTDI3N0JZU1FpOHl2REtj0gH6AUFVX3lxTFBMeldlNWF6cktTTFQ4ZC1ZbEI4RmV5RGotekhVYklTV3VGV0dHRE5YeWc1al92c2VTYXN2ZllhXzlRakNJZHhpYUpSZzcwSU90Qlh4LTBiYVhMY2w2RS1MeEFkTlBvMXNMcTB5d2VaNjVVTW9CQTJDYmJ3VEs0ZkNqZHctOUR0N3VFRHdCakxzdFV0cXNoZ3lUS0RfekxxX1dIN21fSm0wVVJJY09OSW1jemdKWjJ6RnZtN0x0TjBhbzlNY2otTXE0TU5OcGdKVXBkQkJKbjBPU2Nna1BUS2NkOGdDbDdwWEQtRVhxc3l5TkhEUzB5Z2NzQ3c?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Livemint on 2026-12-04. Corporate development in Government Policy & Regulatory.",
+      "short_term_impact": "Reported by Livemint on 2026-11-30. Corporate development in Strategic Corporate News.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Moneycontrol.com publication."
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision - Kotak Neo",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWRsaGhOanFURjhzTDRBY0FQbDNPZnNTbnF4OE1oNGJHMmQtV3VZcHFPbEN4Y3RLamdvMkYzUHBGOE1uY1N6MEdwQ19hb0hVNlpGQkdvLXZOV1NSMTNaMUJsTVh3cUx6R25ZNmRGZ2pNZVVrLWlDVWFETGlWUnRjeXQybzQxc2NjY3BHdGZFM25kdlBMYVZIbnZRNXQxM1hPa0RlSldBUWFOMHV5a1pxWWpVM3NXVk4yLWN1SjU3aXBVcy1xR19qZ1ZyWE12a2c?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-12-03. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
     }
   ]
 }

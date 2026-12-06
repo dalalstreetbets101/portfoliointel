@@ -17,12 +17,28 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-01) Embassy Developments Share Price Gains After Recording Rs 1,600 Crore Sales at Mumbai’s Embassy Citadel - Dalal Street Investment Journal [Dalal Street Investment Journal]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-04) Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India [Kalkine India]",
-    "promoter_activity": "(2026-12-04) Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India [Kalkine India]"
+    "institutional_activity": "(2026-12-03) Embassy Developments promoter buys 2.48 lakh shares worth ₹1.24 crore - scanx.trade [scanx.trade]",
+    "promoter_activity": "(2026-12-03) Embassy Developments promoter buys 2.48 lakh shares worth ₹1.24 crore - scanx.trade [scanx.trade]"
   },
   "developments": [
+    {
+      "date": "2026-12-01",
+      "headline": "Embassy Developments Share Price Gains After Recording Rs 1,600 Crore Sales at Mumbai’s Embassy Citadel - Dalal Street Investment Journal",
+      "category": "Capex & Expansion",
+      "source_name": "Dalal Street Investment Journal",
+      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnZ6VFZBYlNJd3NFOG1ORl9Rb2djZXQtQm9NMUVZYnZ6RlVlcTh1TzJJQ1dHMDY3eDQ5aWlXajhrZDRhSm5oYmRjRy0xXzZYYm5rRGd6MF9oN2x2M2lBY1lxa2JOb0RXaUFSRTJEQy04MEpOejVaQW4wRm4wSl9FV2ltUWRPTkxrU3BnRDh6S1ozLW55VDB6UXBRVzRCWWdIQWl2S2hWbWYzSkJyWjFRR1hOR1dwbzdFanBfc0JLM3JVNFNXVEd0SUdiOUJxOEZ0dXc1TnJseHpodjJL?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Dalal Street Investment Journal on 2026-12-01. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
+    },
     {
       "date": "2026-12-03",
       "headline": "Embassy Developments EMBDL Promoter Acquires 2.48 Lakh Shares - Kalkine India",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbEd6dkF5b3dXUkwyUEstaE9YcVlEaVBsS0pkcmFfZ2VfNTFCYWZ3cnd5eVFPdkM1cDFrdWtNT2p0S0ZwVktVblRnT0x3NFg1MHo0djBDT3BneUtzZWVFVjY1ZGI0eXp5LU1BM3Q1eWZhbjQzbEp2QjAxZjdqWm45RlVtZ0RpeF96UzdRcEpCd19oWVBGTnBGelhmZ2tvQ2VKeU55Xy1EZmtVbFdrRTEtU09SUmtoOHI1Y0x5VENsX01pTVRCcERjZnZOMExNYVc0d3kydmhqZ1dQalkyeUR4dFlDRjcydnpqTnpkRkFnUTF1dnJZaVRlLXdXdTJpNC1zVW1F?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kalkine India on 2026-12-04. Corporate development in Institutional & Promoter Activity.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
     }
   ]
 }

@@ -11,14 +11,14 @@
   "fifty_two_week_low": 1116.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-11-30) Stocks to buy: What's the outlook for Nifty for November 30-December 4 week? Top stock recommendations - The Times of India [The Times of India]",
+    "direct_company_news": "(2026-11-30) CDSL Share Price up 3.07% as fundamentals stay in focus - Univest [Univest]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "management_commentary": "(2026-11-30) Analysts recommend HAL, CDSL, Sun Pharma, Bharat Forge, BEL and BSE; check targets and stop-losses - CNBC TV18 [CNBC TV18]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -57,19 +57,19 @@
     },
     {
       "date": "2026-11-30",
-      "headline": "Stocks to buy: What's the outlook for Nifty for November 30-December 4 week? Top stock recommendations - The Times of India",
-      "category": "Strategic Corporate News",
-      "source_name": "The Times of India",
-      "source_link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOMDF6cWkzYnhuNTFyZmw3UWdvY0ZKcEs0QVhTM2Q4b1lqZF9SZDVhbXVQYWRjM3ZPUFBycU5YMjhjbGdkeDZRZDNQRHRSTmkwc3dVam1ZM1dESW9Cc3dkeTYxY0ZvLUd5TVR4akJXcTN1U0IzUVNoa2NOdU9rR0ZLWDFxOV9HdkdhdVlRVDVheTRReHJPbUJkSVhaUGJ0dVREQy0wU1E0OXVxQkNsQ2JFVHV6X0M4d1lIeVhaLWxiTklIbjgzSll2TW40YUtZaE5FbHBVLWdoOWVEU0pyeTVqWjBhaG5YT1Y4VG53aHFUaUF6SHRWVmN6SURfa0VPOTlIUzRjYmQ2Y3QxOTJTUWJUOGJhV0tzLXlMak05MjNqYU1xbVBZZndCQThVUFJhakRmOVhwY1FmazduUzc1TE9MRnRkZWJYZ9IBywJBVV95cUxQN3Jlc04tTEtyNG9iZGEwcmI3eU1LSXhJa28zY1pWdkNTTXJZYkFfYnZLZDkyTkZZNXQ2ekZYeGxWUEcxLWRNTEtYWWhsOF8wekFkSnVvUHVCWkRkZ0VQVkpOeENROHdvV2l4UzNldXA0bHJfcTRiVGtfNVhKR211c3JobjE2LUNfV0NkQnpPWV9FVDdXRmRtZENJUWxQTF9YcXBZUEhmNXJOaWdvV1VsdDhiVm1ET254Qng1YUdfTWVFNVBiMnhtQXVDSE56WHg5UnNaUWxWaDJzWF9YZjhYbGRDM1FVRC1mQzFSSWZHdGFFN2dhS19XbWpLREdISG1nUUVCTVdGNENacUlDSkZTNnYzYV9CWFBvQVlhejFOTmMyTHhqTjJBajZ6STk4UkE3Vm9EU3BXbmFiMHpJbXdCclcxYk1Nc3Z5M3U0?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Times of India on 2026-11-30. Corporate development in Strategic Corporate News.",
+      "headline": "Analysts recommend HAL, CDSL, Sun Pharma, Bharat Forge, BEL and BSE; check targets and stop-losses - CNBC TV18",
+      "category": "Management & Strategy",
+      "source_name": "CNBC TV18",
+      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjdqa1ZvRzdWOGJCTkdDR21xSjFwNkpnUGJZMjVrVXMza3NZVXRaTjZPcTFBaU4zQS1GN1kzMFFUVlNCYm1GV0c3dWJwdHY4VHhVNjRhMjJVVHQ1WjJEdndEMmZRRU85OXZTSWpIeTBZY2pVVzM0SlU2LUFfYjVRX3FzdVc4U25mQm0yVGt1YnpiZ0tmRE9fdmw3UUVFMlVmWTQtS1gwTdIBrAFBVV95cUxQV0g5cXNoblcydjVnTWtGTG9VNkJwNWpFdTk0Rzh3SDRJaEliTUpTNV9rY1RjVkNvSU5NUW5pOGp6QWxER0ZkbXpscWNlc1V4MDg0N1RBT1I1NGwybWJrZVB4TXJqSV9OeTlMYXFnSTlTRVBrSW9FeUd4aS1VajJjcmRHM2UtMVBhUzIzOUw0X3I1NVU1N3l6YkV6WjdSUEdmMG1ibXRiT1VrV1FP?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by CNBC TV18 on 2026-11-30. Corporate development in Management & Strategy.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Times of India publication."
+      "hidden_implications": "Information verified directly from CNBC TV18 publication."
     }
   ]
 }
