@@ -3,10 +3,10 @@
   "company_name": "Tata Power Company Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 323,
-  "change": -4,
-  "change_percent": -1.22,
-  "prev_close": 327,
+  "ltp": 329,
+  "change": 6,
+  "change_percent": 1.86,
+  "prev_close": 323,
   "fifty_two_week_high": 464.9,
   "fifty_two_week_low": 319.1,
   "currency": "INR",
@@ -16,9 +16,9 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-03) Tata Power Secures 2,640 MWh SJVN Contract for 1,000 MW Bhivpuri Pumped Hydro Project - Saur Energy [Saur Energy]",
+    "order_inflow_changes": "(2026-12-03) Tata Power wins 330 MW pumped storage capacity from SJVN - ET EnergyWorld [ET EnergyWorld]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-11-30) Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here - Livemint [Livemint]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from HDFC Sky publication."
     },
     {
-      "date": "2026-11-30",
-      "headline": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here - Livemint",
-      "category": "Management & Strategy",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdEp2Ul9JdE9ISjU3eFVsS1A2Tkk3TTFGVW1WWTF0Mzk2bjQyU1R2bTFvZktObUZ3ejZQZ181VWZHamVVNHV2U2ZrS3RNMklmdnJwMXFNckNwOWlnX3dNeGhfOTQtZTZuV1dVQnNYMVhEOUFEUnM1VkZEcktkTHNyVmk0UWNzZENpekswSWFjOHE0X3pyUHVGV1UwbFhxamR3WVBhYTJaNGhVSHpvcVpHTm5MTkZkQ3lJOXViSnNieDVKeDFVdUpqUk9jM2NjbVEwNzlpWDV1NzFKT0NSNl96bHZMUExabmZGS3dNNF9XbUx1NXdhd19QOW5UZ1lNd2hRdjFfOTcyRzZRQzdZcnfSAZMCQVVfeXFMTWFodS1qQ2RQRC1CSTNrVDV0eFNpMFl6ajBpSkRsSllGOU1Pa3F6UkkwTGMyb1VOY2VNQzBnY1hQVkJuWldUbldzaFVJZktmaEEtNk92UWRFc3lNZE01cHlMZUVMQXoxM2pQaEExZFJac0Vaa2tLaWF3ZmFoZDZhMW5LM09xaTF5RG1hMTh5UjMwenVxOTBvazYxNXdEbThJaFAzWW9wN1dlN0ZjSjhFVkxhMUdWM3lfa3N3OFRsUllMcjZzSnhYZTNBZnIyYUgyT3REZXR5Q0c0cmhVSE8xNmx4VWpZN0lERGl4dTRnVThTZzRPTF9OckgtT2VneDUxMDN5UFIwV3ctOVNPdlB4YXlfajA?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Livemint on 2026-11-30. Corporate development in Management & Strategy.",
+      "date": "2026-12-03",
+      "headline": "Tata Power wins 330 MW pumped storage capacity from SJVN - ET EnergyWorld",
+      "category": "Order Inflows & Contracts",
+      "source_name": "ET EnergyWorld",
+      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1AxMGpfSW1qcEliaWdWbDN0SmsxS1RhNWVjTE5FU0NQazhjUkVfYjF1Vmw4SVpXMmp2X1BBVS0zTVFnbTAycWxXb1pJTWlpdmhwbHZOSndMeThDWnZiVEJrT0tTR1dfaUpKYVdWdFlLOFU1VFpEeTZMVnduWG41bVNfY0d1a1hjeWMxY091cUlEZThRVG50NmFZellGT2FKal9EVGlyM0VWTDY4U2tEU2FQMWZLQk9Jb19KNzYtYWxCTG_SAcgBQVVfeXFMUGZwS1BJYUk1UzRqTU5qc0hDN19vLUZQRDhBcjVuVVZGTU1RM0FfSG0wY3hHOE1fQThqRVR4VGpNalItdmdNYWFONDFOdm43ZHBadTdrQktLZmw0V29ISFBpZ3gzbkNtbnNReHJFMWgxTVI5bHFreGpyRkwxUl9sVXo3VlFOY2tyRVRnZjJrWFdOaDh2VWJmUTJjNjZ0X2pLQVlVSWxfZG1CYm9QeWlHdk5lVVo3S05mMmhJaTFnSS1wNExtbS13N1g?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by ET EnergyWorld on 2026-12-03. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
+      "hidden_implications": "Information verified directly from ET EnergyWorld publication."
     }
   ]
 }

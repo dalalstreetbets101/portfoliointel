@@ -3,10 +3,10 @@
   "company_name": "NHPC Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 78.35,
-  "change": -0.4,
-  "change_percent": -0.51,
-  "prev_close": 78.75,
+  "ltp": 78.99,
+  "change": 0.64,
+  "change_percent": 0.82,
+  "prev_close": 78.35,
   "fifty_two_week_high": 86.83,
   "fifty_two_week_low": 68.79,
   "currency": "INR",
@@ -17,7 +17,7 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-04) NHPC Floats Rs. 1,628 Crore Tender For 640 MW Madhya Pradesh Pumped Storage Project - Saur Energy [Saur Energy]",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-07) NHPC Invites Bids For Solar-Plus-BESS Project At 1,200 MW Jalaun Solar Park In Uttar Pradesh - SolarQuarter [SolarQuarter]",
     "management_commentary": "(2026-12-03) NHPC share price: CLSA sees positive reaction to Subansiri tariff approval, sets ₹117 target - CNBC TV18 - LinkedIn [LinkedIn]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -41,22 +41,6 @@
     },
     {
       "date": "2026-12-03",
-      "headline": "NHPC share price: CLSA sees positive reaction to Subansiri tariff approval, sets ₹117 target - CNBC TV18",
-      "category": "Management & Strategy",
-      "source_name": "CNBC TV18",
-      "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaThBc1hZUjc4cnUwRl9tbThMSzdCNlN4M0N5MDVoTmo1NlZJNVF5c215UXdQTTgzU0VXZ2ozeDhKMVRKalFJWV9Bby1GQzRGVmpqbUhFc3JMWEcyU2ptbkJHUEpPS3pOU2dVbTIybm9TT3o2ZFRRVFVVdFpGMW5ya2hOTkVnZGNfeDJUeUlfOF9SNGdqQ05oUDhDMDJhN1JrSDN0S0lsZVU2SE1Lb1hWTUpMQ1RKTnJvbnZ5RVJIWjQ3cFI5VVlrT2l30gHPAUFVX3lxTFA3UGVQNGFETVp1djZZcnBtUTEzeFpmeGgxcC1mczBDQVh5TmdxbmVjb3hHT0NITHZJODhtMmc3U1U4MjNxR19scTVkdFdmczdBNkZNSFdhcWpoX256SlJRaThwb3gyWHRvZndiZFNLblNSa080NmJCdlFROEM2djVQS3BfV0Fpd1hhODNlZ2JNTncxcW5EVWxja3BobTVYVDRyUVJPVjVGZnVBMXcxVmEzZ1ZJaExUbU1lNW1mVHlVQzgzdFJmaS0yZk1zTGlUbw?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by CNBC TV18 on 2026-12-03. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-12-03",
       "headline": "NHPC share price: CLSA sees positive reaction to Subansiri tariff approval, sets ₹117 target - CNBC TV18 - LinkedIn",
       "category": "Management & Strategy",
       "source_name": "LinkedIn",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from LinkedIn publication."
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "NHPC Invites Bids For Solar-Plus-BESS Project At 1,200 MW Jalaun Solar Park In Uttar Pradesh - SolarQuarter",
+      "category": "Capex & Expansion",
+      "source_name": "SolarQuarter",
+      "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ04zOU5Mek1GMXhybzh0ODVZcF8xODBKME9jTFlSV0RMT0lCTG91MUxlQWdOaG5EUU85cXBfUVVtUHpMcFhSYjk3N1FRNUJXalpnN3dKWUE0cjR1UWtTR3lqMXZaRWRPYjliNnIzUlhoanFwT0wzOXEzZm0teUFVMUlkeFl2OC1KOHpremY1V19sTmdYNk5zQWJMeDhOdU5uZnBKSXF2ekVTWDVqcW1sQVJybDJ0NVhybkg3RGlKZEY4dFpqb1dB?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by SolarQuarter on 2026-12-07. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from SolarQuarter publication."
     }
   ]
 }

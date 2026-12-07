@@ -3,10 +3,10 @@
   "company_name": "Ceigall India Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 376.5,
-  "change": -7.6,
-  "change_percent": -1.98,
-  "prev_close": 384.1,
+  "ltp": 372.65,
+  "change": -4,
+  "change_percent": -1.06,
+  "prev_close": 376.65,
   "fifty_two_week_high": 405.9,
   "fifty_two_week_low": 222.61,
   "currency": "INR",
@@ -17,8 +17,8 @@
     "government_policy_changes": "(2026-12-02) Ceigall India approves ₹427 crore funding for two highway SPVs - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-02) Ceigall India Approves ₹427.10 Crore Investment In VRK 11 And 12 Subsidiaries - Sahi [Sahi]",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "management_commentary": "(2026-12-07) Ceigall India Says Kapil Aggarwal Resigns As CFO W.E.F December 12 - TradingView [TradingView]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
+      "date": "2026-12-07",
+      "headline": "Ceigall India Says Kapil Aggarwal Resigns As CFO W.E.F December 12 - TradingView",
+      "category": "Management & Strategy",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmtBdEM3SnhrR0dNZzI4QmY3NWJxRzZrc2xac05qODg1MmVlSGVaVXNaajNlMjdWaE81THl1THBqV0JjemlVSTRWSVFSaG94ek15YkFQa3lTWF9TaDFRVDEwSWIwT1l5RVhoR2pZWnVudkthWFJYWXB3blNhUzdHWUl5b1kzLV9FV1FLSElMZFFDSGdyTHV6VlNFdWR1bGlxd0xQUVVzTTdQU1dTdXZiaWRSV2lXUURzLTR3Z2h6V2VqUE9RTXhXbGdsUGg4T2dPY1E?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by TradingView on 2026-12-07. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
+    },
+    {
       "date": "2026-12-02",
       "headline": "Ceigall India Approves ₹86.32 Crore SPV Funding, Security - Multibagg AI",
       "category": "Strategic Corporate News",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Multibagg AI publication."
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Ceigall India Approves ₹427.10 Crore Investment In VRK 11 And 12 Subsidiaries - Sahi",
-      "category": "Capex & Expansion",
-      "source_name": "Sahi",
-      "source_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZnFGZHlydjhxdDdJamZJYlNEV2NZcXdDS2tMVUphU09xaS1sOEFtQXcyS3ZoNjBmRUJjWTNvV25OVFJueVNnM21ORThveFY0Y3NnWjBpeThsYW8wUGxaTG01ZE9JUlhEWU1sOUNJV1FXV3k4TW5lRmxmbFYyanBfM0tfSXpZTk40TFR5NmRRNy1kRDZXRW9EQ2RYTDk1cXpYaHdtUQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Sahi on 2026-12-02. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Sahi publication."
     }
   ]
 }

@@ -3,15 +3,15 @@
   "company_name": "Poonawalla Fincorp Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 495,
-  "change": -4.15,
-  "change_percent": -0.83,
-  "prev_close": 499.15,
+  "ltp": 507,
+  "change": 11,
+  "change_percent": 2.22,
+  "prev_close": 496,
   "fifty_two_week_high": 532.3,
   "fifty_two_week_low": 361.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-04) Poonawalla Fincorp Closes QIP at ₹480, Allots 62.5 Million Shares - Multibagg AI [Multibagg AI]",
+    "direct_company_news": "(2026-12-01) Poonawalla Fincorp launches ₹3,000 crore QIP at ₹480 per share: Sources - CNBC TV18 [CNBC TV18]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-01",
+      "headline": "Poonawalla Fincorp opens QIP at ₹504.35 floor to fund lending growth - Dealroom",
+      "category": "Strategic Corporate News",
+      "source_name": "Dealroom",
+      "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT2pWaFlhR18tbDRpbG0xaWlrdjVJazhhUHVid2xtaWNTeE5Jb1ZoQTlHeElGajl4RlZzRmxER182cFlqSk5VcGRSSXJPekExX0VDTkh5a04xa1RKVlFvaEFUN1NwWXlSQzY2VVhOSU9NTG14clJLc256UWF2WWlJUnZfZ1RkcC0zWGFZckYtMTdFT19iME1hcVl0RDRzWVgwSzVR?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Dealroom on 2026-12-01. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Dealroom publication."
+    },
     {
       "date": "2026-12-05",
       "headline": "Poonawalla Fincorp Raises Rs 3,000 Cr Through QIP, Allots 6.25 Cr Shares - TradingView",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Poonawalla Fincorp Closes QIP at ₹480, Allots 62.5 Million Shares - Multibagg AI",
-      "category": "Strategic Corporate News",
-      "source_name": "Multibagg AI",
-      "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeVFRZ3hOYXhLSWVrdnByeXRncGIwZ2ltMUlEQnZBQ0xRUXNjQXFjWVYyZGlka1Fna2NaM0F6Y0dPeFhkTFFKSlVLR0RVV0RON1pfbUNrWmdwMnFjTHpjR25DQmhIckV3UmwwSW9idzlESzVqT0c0Yk42N0N3WEt2cl9udlFNVWFpMkVUN1I4ZS1aelN6MWxMcXBMRFc3eEhsZGp6QmZjMHlYdw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Multibagg AI on 2026-12-04. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Multibagg AI publication."
     }
   ]
 }
