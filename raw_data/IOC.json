@@ -11,13 +11,13 @@
   "fifty_two_week_low": 124.92,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-04) Is IOCL Hiring Junior Engineers? PIB Fact Check Cautions Job Seekers - Outlook Money [Outlook Money]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-05) Indian Oil Corporation board approves projects worth ₹16,649 crore - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-07) IOCL, OVL and Oil India join India-Canda discussions on deeper energy trade and investment ties - Business Today [Business Today]",
+    "demand_cycle_changes": "(2026-12-07) Indian Oil Corporation (IOC) Approves ₹16,649 Crore Expansion Plan, Led by Green Ammonia Project; Shares Rise - Kotak Neo [Kotak Neo]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
+      "date": "2026-12-04",
+      "headline": "Is IOCL Hiring Junior Engineers? PIB Fact Check Cautions Job Seekers - Outlook Money",
+      "category": "Strategic Corporate News",
+      "source_name": "Outlook Money",
+      "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGRHLThEeDlMVGd1VUQxbE5GSmdNMkwtUm9hWkZwWDFoODR3WkRTamd5ekhzaXRralRSV0RYU1Vwdk1BYWtnZ0RoNUw2UFhBUEY5SlFzT0hDT3FfWTBPcjJkRTNZVUVmRXUtY204X3hQR2FCY2puMW5qUldvREFqSDNLcmcyMmdDeFc0cG0tT29UazA1bnlMejZYX2Qxc1Q2aHhz0gGwAUFVX3lxTE5XcDBpWFlRUHk4XzFpUFU0WThnbTRXTmMxbEtrTEx4cm1TUHg5NnBnbzkzazRWTy1iSUdpRzFGSkpsZTM5cFB2QWhTeWkzMGYwRjZvcjMxTXpnVzZDNlpUX3pZdE5XRG43UU1ySGlfVzV0WWFuRVBHWGx0NldpSkxPaURpUExzUEhSRlQ3YXc1VndYMVVXZHVMOFVkSHpBdmlpRklrOERSRFVHck9MbFdl?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Outlook Money on 2026-12-04. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Outlook Money publication."
+    },
+    {
       "date": "2026-12-05",
       "headline": "Indian Oil Corporation board approves projects worth ₹16,649 crore - scanx.trade",
       "category": "Government Policy & Regulatory",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "IOCL, OVL and Oil India join India-Canda discussions on deeper energy trade and investment ties - Business Today",
-      "category": "Capex & Expansion",
-      "source_name": "Business Today",
-      "source_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY0MxWTNrU0QtSUhtdi1VbHk5c2syUmUtX0pHSHRUX0NWTEJGX0xyV0NlWEdFajF0ZkdraHNJVEpNNXRsSXFtMnh5Q2FHQXp5VEFhMTU4NVRGOXk4aFpBWXduMDNRbzg3czg1a1lqVjZHQnM5V1YwYlpQRFlGMmJCWHQ4VkJQUjYwRkdzMW9XSTNTRjJzY2MwaWltTHRoQlQ2c2ZpWURRMlBZcU5mY0h4QTNyNnY1Vm5pMGxpSk96ZHN3UDZFa0tYdEgwVlJ2WEE0RnE0SC0wSi01d0VnUnRIMlhNNXo2WHlOcjEyWtIB8gFBVV95cUxOR1RaRXFVQkljY0I1ZVRNNk1uUk9KWWtBQVBFZFlaR1lYNDlkQXJ4bjNLZ1dPYXdTUXBGMzlpUmo1ck40X2U5Tkh0Qmg3YUUxTWNFcHJGSXA2NHluQTRJdXU3U29nOEpxSmF4eTNnVnVUZHVlN2xRbUxBQkRpM0dkRV9CbTlYb2lBc1UxWHNKY3pjcnBSUUJITnNJU3NJTXBmTFVaV0g0ajVzbnRmVzdMRjk1RzAtaGRVTW5EdzdwYi1SYk83ckdDN293a3YtS0VTMVc3QTFkT1lONzFhNjR4OVpPWmRUMkZXQi1CTHVIcDgxUQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Business Today on 2026-12-07. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Today publication."
     }
   ]
 }

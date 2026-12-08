@@ -11,12 +11,12 @@
   "fifty_two_week_low": 327.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-05) Skipper Q1FY27 net profit rises 26.5% to ₹565M on infra surge - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-03) Skipper secures ₹1,143 crore orders as order book crosses ₹11,000 crore - Manufacturing Today India [Manufacturing Today India]",
+    "order_inflow_changes": "(2026-12-03) Skipper Limited Wins ₹1,143 Crore Orders, Book Tops ₹11,000 Crore - Multibagg AI [Multibagg AI]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -41,35 +41,35 @@
     },
     {
       "date": "2026-12-03",
-      "headline": "Skipper shares jump 4.5% after Rs 1,143 crore power transmission contract win; order book crosses Rs 11,000 crore - TradingView",
+      "headline": "Skipper Limited Wins ₹1,143 Crore Orders, Book Tops ₹11,000 Crore - Multibagg AI",
       "category": "Order Inflows & Contracts",
-      "source_name": "TradingView",
-      "source_link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOakxSMHgzbTRUYXNBY0Ywb2hGUXhtNWpTMEMwcHg0ekZjajZYZzZQR2R2eDlVSDFuaGtpVmhRcnpMTkFBZGFmdlBwMzR0ZGZnUTU2RlBZMUpodWJUS2dyQU02S090SzhSVFlZdTk4TW50c1FSeFR5emMwXzRCck9MMjRHcHZrVjJZeFpwQjBrSVE2RThPV0RYMU1POE4taGtwWGRCdjhqVmlhTzhRN2dEM2ljcVNETGlHN2dWTF9Kd0swY3V1TC03NHlQY3Zlb1R4Wk93dEg4VmREUTFYT3ZmS3lfRW9yX1hWMmUtdFp3b05naFo1TjlKbzhCQXFqNFhmbGY2eg?oc=5",
+      "source_name": "Multibagg AI",
+      "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLXlPQ0hFVUxwS08wYjFBeFNnWUVqUUhIeHJYOFdnRnR3Zm91b19wemdKakFDWnRCM3RrWXdKNWxUNHR3NUd6ZjI2R3FTRE5oSWFKenB1WFFGVGdGSllwN1laMGtHVDZONHZjNkx5UlBaa1V4eTJsUFJUTzNJUk5zaGJsUGdsOVJZajJSVDZ5X2RmcE00RElqZXJkbFRtOVQwbXNmb3Jub0s?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by TradingView on 2026-12-03. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by Multibagg AI on 2026-12-03. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from TradingView publication."
+      "hidden_implications": "Information verified directly from Multibagg AI publication."
     },
     {
-      "date": "2026-12-03",
-      "headline": "Skipper secures ₹1,143 crore orders as order book crosses ₹11,000 crore - Manufacturing Today India",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Manufacturing Today India",
-      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEF6a2lwVkxKbmxyTTVpcTZvR1lBSzRGcGg5Uk9KcVhKX1lpdno2aDRDNHBoUVB3YWRla29tN0pBcjZ2eExnRXFHNzRlOENyRHNwWXZUamhZOEtWQk1QMjgxakF1ZDdzTDZwWjJ3bENMMmxYUldHQ285Rm9lYXpmQm5tVl8wRmhnSE9MUnladVIzVDl2bE1jS0daZVNLQmhpWHZwZWxsUVhXeU1fZ0V2akVnNUtqV2dPSVppNHNiS25fXzg?oc=5",
+      "date": "2026-12-05",
+      "headline": "Skipper Q1FY27 net profit rises 26.5% to ₹565M on infra surge - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNU9YQzN3OGs2TzlReDhHZDRSWUkxcHVXdkozTXZiU21HeWJHVlBxM0dpMk5NRzlmWTFZc3dOTGs4QTVkQ2hSNW9VTWFaUFQ1Z1BHQll1R3EySm5Oc2hXYUExbjVLalU2ZENGTG9NUVZkb19KM0ZnVmttXzNXeXlHcmJlQUtPcHZzLUxtZVFrcmNkM3U3RDNLWEVTcjZ3dXVhc1p4OHZkSlRoa3cwcThhZnNyNjliaUgyYk9UTEVn?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by Manufacturing Today India on 2026-12-03. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by scanx.trade on 2026-12-05. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Manufacturing Today India publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }
