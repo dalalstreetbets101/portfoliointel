@@ -3,42 +3,26 @@
   "company_name": "Central Depository Services (India) Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 1416,
-  "change": -18,
-  "change_percent": -1.26,
-  "prev_close": 1434,
-  "fifty_two_week_high": 1565.9,
+  "ltp": 1406.2,
+  "change": -9.8,
+  "change_percent": -0.69,
+  "prev_close": 1416,
+  "fifty_two_week_high": 1537.4,
   "fifty_two_week_low": 1116.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-06) Street signs: Invits seek liquidity boost, demat babies, and IPO rush - Business Standard [Business Standard]",
+    "direct_company_news": "(2026-12-05) S.P. Apparels (NSE:SPAL) Activates New ISIN INE212101024 Ahead of Equity Share Split - Kalkine Media [Kalkine Media]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-04) Bombay High Court Allows Appeal by Depository Against Arbitral Award for Lost Shares Due to Third-Party Fraud. Court Holds That Depository Not Liable Absent Negligence or Breach of Contract Under Section 12(1-A) of SEBI Act, 1992. - Lawtext [Lawtext]",
-    "demand_cycle_changes": "(2026-12-06) CDSL approved to invest ₹20 Cr in India International Bullion Holding IFSC - scanx.trade [scanx.trade]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-06",
-      "headline": "CDSL approved to invest ₹20 Cr in India International Bullion Holding IFSC - scanx.trade",
-      "category": "Capex & Expansion",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQW1YX3EtSUlId0d1dVhfU0hDUXJhTWRxYzV6V0laQjBvY2ZTX2pwX3BuUVoweDdMMTJlUExGZllOV3g5NzZrX21RXzIzQkhLNjdqSDhvWklGX2dUaHVJNW5VV1pvN0EwZWxsdnpmdC1kZGlvS285dzlQNHdBeUNGUFIzTDk1ak1JQlpTWXJ4T3RVMUMxd2dHeldJclBLMXpYWWtBVXVvWFN5ZFduRmRZTXpIV3pjX3JUV0J4VDY2ZkRoS1hPWnR0TWJhUFUtTTFEUmVSR0xB?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-06. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
     {
       "date": "2026-12-06",
       "headline": "Street signs: Invits seek liquidity boost, demat babies, and IPO rush - Business Standard",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Lawtext publication."
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "S.P. Apparels (NSE:SPAL) Activates New ISIN INE212101024 Ahead of Equity Share Split - Kalkine Media",
+      "category": "Corporate Action & M&A",
+      "source_name": "Kalkine Media",
+      "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZHVic0RacG5KTE5hTHh6Z1pMUjZTNmwwaW1lY2lfNjhfRFlRb0dobTV0Wnc4Y3M3bWU5NVp4bGE1R2NzOEdzQjdld1ZRZEZqcE1nSnVtVkpyUEFKN1VyZVZCUDVZRTZtb1FPdzFFUDhxZjctMm9SRVdGUlhGRWwyaDM4QTNZLTVNU3hYVmJTSFFjaWRSczJJTG1nTl9jYnc2Q2N4YUxzX0o0cFEzZkthcDhsS1hwMHZLNmJYT2FaeUNzbi1V?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Kalkine Media on 2026-12-05. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kalkine Media publication."
     }
   ]
 }

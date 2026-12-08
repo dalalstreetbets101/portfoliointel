@@ -3,10 +3,10 @@
   "company_name": "BSE Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 4078.9,
-  "change": -42.5,
-  "change_percent": -1.03,
-  "prev_close": 4121.4,
+  "ltp": 4048,
+  "change": -30.9,
+  "change_percent": -0.76,
+  "prev_close": 4078.9,
   "fifty_two_week_high": 4446.8,
   "fifty_two_week_low": 2377.4,
   "currency": "INR",
@@ -14,13 +14,13 @@
     "direct_company_news": "(2026-12-03) BSE Revises SME Migration Criteria with Rs. 100 Crore Market Cap and Revenue Requirements - TaxGuru [TaxGuru]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-07) UP Hotels board to meet Dec 14 on voluntary delisting from BSE - scanx.trade [scanx.trade]",
+    "government_policy_changes": "(2026-12-08) Kotak Securities Adjusts BSE's Price Target to 4,400 Indian Rupees - www.marketscreener.com [www.marketscreener.com]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-02) BSE approves reclassification of SJ Corporation promoters to public - scanx.trade [scanx.trade]",
-    "promoter_activity": "(2026-12-02) BSE approves reclassification of SJ Corporation promoters to public - scanx.trade [scanx.trade]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from TaxGuru publication."
     },
     {
-      "date": "2026-12-02",
-      "headline": "BSE approves reclassification of SJ Corporation promoters to public - scanx.trade",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHB3aEZVS3hIRDdYOEQybEV2bjhxWjhUVlFiWm1CU3FhVWhyVWhMdXdjdFdqYmZNNHJOOExFT2ZkNFNnQUFhT3hlUlhpSXNVc1NlN1NiQm1zbUJSa2p5OHlGeGM1TEE4dTZub0ZWOWxvWTIweW5zTDNtcm0tZ2FpQ2JnN3BGUVMwYzJCZkY3QnR4ZFRiMmdtS0pyaThxM3pveWNYTjhoX2dLOG5sU1BYTjdvSjJ1VVdfanc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-02. Corporate development in Institutional & Promoter Activity.",
+      "date": "2026-12-08",
+      "headline": "Kotak Securities Adjusts BSE's Price Target to 4,400 Indian Rupees - www.marketscreener.com",
+      "category": "Government Policy & Regulatory",
+      "source_name": "www.marketscreener.com",
+      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0lPN0dFYW9rLTVjUnBoWmU2YVdpMWhzcl9XdWxMQW5xN05VYnJsa3JtdE1qYldFcEJrRmR5ejB4WDhLcWFxMmpWX0RaUHN1Mnl4cl85S2pUTTZoWG1CVm1md1JjOV8ydURSTTJkQ3Zld0d1OGZTMmJLYUZscHc4bzlCTmQ1MEhObWFqWjRIQzZINUk2cXRZYjZKTzBwS3lTWndWX0Ztb3BxMzdoZmpJeVhQWnZ3WWd6WDhB?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by www.marketscreener.com on 2026-12-08. Corporate development in Government Policy & Regulatory.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
+      "hidden_implications": "Information verified directly from www.marketscreener.com publication."
     }
   ]
 }

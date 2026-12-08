@@ -2,11 +2,11 @@
   "ticker": "NSE:ORIENTTECH",
   "company_name": "Orient Technologies Limited",
   "sector": "IT & Telecom",
-  "news_found": false,
-  "ltp": 199.34,
-  "change": 2.04,
-  "change_percent": 1.03,
-  "prev_close": 197.3,
+  "news_found": true,
+  "ltp": 204.23,
+  "change": 4.89,
+  "change_percent": 2.45,
+  "prev_close": 199.34,
   "fifty_two_week_high": 464,
   "fifty_two_week_low": 177.71,
   "currency": "INR",
@@ -16,11 +16,28 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-08) Orient Technologies wins ₹76.20 crore NPCI server supply order - scanx.trade [scanx.trade]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-08",
+      "headline": "Orient Technologies wins ₹76.20 crore NPCI server supply order - scanx.trade",
+      "category": "Order Inflows & Contracts",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTU94OGh6YlJlMUtNZ0VTUVRMTDIyQ19abktpVWNnODAwa3hjWjNkQTRWRks5ZEtGSk1LWDlZSVpBb0YzVjBfWHRFMnpXYkhKMnVOSEc3TGt5UGp1UmpSMkVacWt3N2pVUlByUVRDVXhnWTh0NnU5aEhhY21oaHJacFVaallaMG05UWQxd3NreUZ2T094Wm9SVnRhdV8zbWNUa0wyVHZ4UmlqU0tlTmpvQlNNaw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    }
+  ]
 }

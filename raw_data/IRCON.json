@@ -3,10 +3,10 @@
   "company_name": "Ircon International Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 106.93,
-  "change": -0.64,
-  "change_percent": -0.59,
-  "prev_close": 107.57,
+  "ltp": 106.96,
+  "change": 0.03,
+  "change_percent": 0.03,
+  "prev_close": 106.93,
   "fifty_two_week_high": 186.44,
   "fifty_two_week_low": 95.76,
   "currency": "INR",
@@ -18,7 +18,7 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "(2026-12-04) Ircon International Stock Price Forecast. Should You Buy IRCON.NS? - StockInvest.us [StockInvest.us]",
-    "management_commentary": "(2026-12-01) Afcons Infra shares jump 13% on value unlocking hopes after Tata Sons board initiates listing process - The Economic Times [The Economic Times]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -38,22 +38,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from StockInvest.us publication."
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Afcons Infra shares jump 13% on value unlocking hopes after Tata Sons board initiates listing process - The Economic Times",
-      "category": "Management & Strategy",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRXRnMFZUeHdnU0tFbVRWLXQyZmZaa2lpTE90UEx1RzQ2TFJnTnd1NmpOSGVZeE1VWDE2aWhCYkoyY0RncURieHhxczRWWjZydjFrRG9sMFdwSTkyUDJPZEtvcWZxU2NNS0o5VzdhVldwaFhiZzFGb0ljYldGUlZvcDBnaEs0T2MxUkppY0dNYm9SQ2lZejRWbUhJT1FwZFFoQnF4andwSUh1cU1pcnptOEphckk4eUUtWlJ5WW9aSHlPWmcyMi13NzNhU2hHaklWMjZYaEdpTjBXZlJWQVYyQmJsTXcwUlFFY0ZINk45TWhXNTNua1MwOFpvcXJNLUtJU184T9IBigJBVV95cUxPVVhPcS1DVHpkVm9acnRLWlk3Nmh3YWFJdUl4b0NnUUdJUWZWejUta2lNSzZaeFdOWTJ1SVY3d1RXMTREYW5LbzhzQ0RBUW1odlI4OWcybV9SZEl2TFYyUi1OaDRJc09xaG5XRWtTbWdBN0dvdkg4VDJpZjlQSlBuNmUtX0gtNHhrZ1o5SGFTZThsVHlEaUxfQ0g5eXV3YkdQeHhNaXNjUVBYTUUtcEpadDJ2amZYNHR6Nkl0elhUNExlQXM3SV9aM3NENk04MlpESGdtbHJsczdEYzB4YlJEd29XMmYzLWxpbVBvdVd2Z2RhdWR1ZU1IenpHYmlYRjdRWDF4Q3QxYTJpdw?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-01. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }
