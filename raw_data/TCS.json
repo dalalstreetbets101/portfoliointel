@@ -11,10 +11,10 @@
   "fifty_two_week_low": 1976.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-07) IT gains amid AI pains! Infosys, TCS, Coforge, other stocks jump up to 6% as AI worries mount after Nvidia - The Economic Times [The Economic Times]",
+    "direct_company_news": "(2026-12-07) TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo [Kotak Neo]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-07) What Is TCS Tax? 2026 Rates, LRS Limit and How to Claim Refund - Value Research [Value Research]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -57,19 +57,19 @@
     },
     {
       "date": "2026-12-07",
-      "headline": "IT gains amid AI pains! Infosys, TCS, Coforge, other stocks jump up to 6% as AI worries mount after Nvidia - The Economic Times",
-      "category": "Strategic Corporate News",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZ0JuU0ctR0xfMTR3SmJSM3dKc05DMDRkaDQ1dmdtaGtNYlFDeERmend6T2lfOXI0SVo5dWVQeGxKSUZSNWZVdjBkUE5KbG85U1h1dmM4eUhwWE1TWHlxRFJlOW5iTVNndzFjUlNaWTE5U2dwaDVNcUxiZFVhMU9iR1lEVk9peFotZmpmZ0d1cEZ3cU8zeXAwQzlfMDJTemR5TG1Tcnp2aDJ3ZEhVRUJTUDRTZ1NCTFdhR1RsYVlYTVpiSGIyVUJnOUxoeW83VEFEajN3akMxY29IaFctS21jbUk2WkxveDhvNGZxUG56Ul94NHZnaEMzaDQ3ellieXhncDNWakNvNVBrVTFsQnZ5MGpBdGtGdkRxb3BkcUVB0gGjAkFVX3lxTE1XRHJVSmwxTVJpaGRPbGt1Si0tZDgzckk4UTlKMW5fZExkMWtPWTVvZndUSzRQYUhwZ0JhYWVHNHNNVHRiSTJRdnFQckR3dVZhY2F3ZVpGYzNOb1JLX0pCZDl1eFBJVXd2TXRoR09FN3Yza1ljSmZLOGl5Qk5CZnVFU3Rkb3BCemZLVHI0MzZMOVdVcEZidnFEb09Hb2RhVWxzbEFuUGdHd2h0ZERUM2U3NzFUYnY1UWZNd24ya19KTzZlRFRWbWQxajNfbjZpeDl0dElwZU9DOUhfYmMyai0zem83Ykt2YU8ycnF1aUhuNFc4T2w4X2xZUzZsUHNuT2JuS05nSFNRMEFwR085SjNfOFBrcGRhLXgtaGtwRnNwd1BjSQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-07. Corporate development in Strategic Corporate News.",
+      "headline": "What Is TCS Tax? 2026 Rates, LRS Limit and How to Claim Refund - Value Research",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Value Research",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUY2OURjVlp0LU9rRy0yT3plbjRuU2VtcE5UcTdqYkZjajlYaGktUklrcGxnOGtiUjI1bmlic3d3WE90a2dhYTBJYnNja0JXWjZBaVJSMy1ZbTlySWV4UW9ubUdSQlBaTVBobTVsTGM4QWRKTV9PR09EZ1ZkWm8xQw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Value Research on 2026-12-07. Corporate development in Government Policy & Regulatory.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
+      "hidden_implications": "Information verified directly from Value Research publication."
     }
   ]
 }

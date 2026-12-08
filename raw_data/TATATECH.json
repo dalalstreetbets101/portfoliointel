@@ -11,7 +11,7 @@
   "fifty_two_week_low": 507.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-03) Tata Technologies Limited (NSE:TATATECH) Re-Files Q2 FY27 Results, Figures Unchanged - Kalkine India [Kalkine India]",
+    "direct_company_news": "(2026-12-03) Tata Sons forms two-member team to prepare for IPO, eyes H2 2027 listing - Fortune India [Fortune India]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-04",
+      "headline": "PVR Inox, LIC Housing Finance among Carnelian Smallcap Fund's top 10 stock holdings in November - The Economic Times",
+      "category": "Strategic Corporate News",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZkhlVVpkdTBhLUkyeE5ERThlWC1vWmtVRG9mU3kxNmNZekd4c3lHQ3NuTUVLM3pENzBieUdPb0FRb042UFJsMm13RE40LUZSVVBxUUdHdEktalpTWm95elI4b0t0U3lQaWdRSTE4NU92ZTAwNVpxOUxmUnZDa09FcWVKNUdVUGg1Yjg4TmxkdzA4dlppRWgtQ3VBaVJOM3NVUGl5ckt0V285WkI3dDQ0UHc5dFM0bDc0ZDNPeXJMODB0XzhLSXN0ajR4ZU10WElfbm9SQ3ZUcXlBb0wxN25mb0R5WUc1aVZmNzE5d3MtRlhwcFBDcnZzVWVYTEZrQVZVNnh4UnFJM0RBVlhTa0h1ZGg0RnpPZlpQSG9tUg?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Economic Times on 2026-12-04. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Economic Times publication."
+    },
     {
       "date": "2026-12-03",
       "headline": "Tata Sons forms core group of senior execs for IPO, aims for H2 2027 listing - The Hindu",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Fortune India publication."
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Tata Technologies Limited (NSE:TATATECH) Re-Files Q2 FY27 Results, Figures Unchanged - Kalkine India",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS2h5V2I2RHZVdjhxOC1jZURLMm9ubjNmcXNtbDdiMlVNMGhoLWx2aVk3N1k2TENYZ0dQY185NGhVc1c4NW1pZktERklpbHBUQW9QeE9ZRF9rY3VfRXR0czB2S1RlZXZyWWFod0VmQnZLcXFwTDRNNmxKUWFIWUstUTBMdDdqY1ZFSWxjVjRmaUhpNTd5Q3FZT2pwNXVPMlEtd1NSUXRLMXRHTVFhMERMbUlBUkUyS2FxYnlKZ3U1clpnZGRoQVEyOVZKa1FDdUF2N1pFbWNoc3ZIS1hEWFpuQS0yd2g4ZW03WHU4a3liM3hKQzRXSkVN?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kalkine India on 2026-12-03. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
     }
   ]
 }
