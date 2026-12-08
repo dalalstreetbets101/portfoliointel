@@ -763,22 +763,6 @@ const stockData = [
         "hidden_implications": "Information verified directly from Outlook Money publication."
       },
       {
-        "date": "2026-12-06",
-        "headline": "9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right? - TIKR.com",
-        "category": "Strategic Corporate News",
-        "source_name": "TIKR.com",
-        "source_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjJEby03MXdvTEVEOHpvSUI2V2Y5dXFNUkpjU2gwSkQ3Qk02eWFJZkw4OXk1bXhIT0x6dWZpQ2k2SEVuOXhwb3RQUmtrNFZJNHl6b3k0U1hLY21DZXdvNTRtaEdOck1FWHoxVHpPeHJNNnBzUDNwM3BzeGlCYzhVZWRTZFh5Wm5GUGFtN0cwZUstcXZyZEE?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by TIKR.com on 2026-12-06. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from TIKR.com publication."
-      },
-      {
         "date": "2026-12-08",
         "headline": "HDFC Bank's Rakesh Singh Resigns, Exit In Feb 2027 - BW Marketing World",
         "category": "Management & Strategy",
@@ -793,6 +777,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from BW Marketing World publication."
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right? - TIKR.com",
+        "category": "Strategic Corporate News",
+        "source_name": "TIKR.com",
+        "source_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjJEby03MXdvTEVEOHpvSUI2V2Y5dXFNUkpjU2gwSkQ3Qk02eWFJZkw4OXk1bXhIT0x6dWZpQ2k2SEVuOXhwb3RQUmtrNFZJNHl6b3k0U1hLY21DZXdvNTRtaEdOck1FWHoxVHpPeHJNNnBzUDNwM3BzeGlCYzhVZWRTZFh5Wm5GUGFtN0cwZUstcXZyZEE?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by TIKR.com on 2026-12-06. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from TIKR.com publication."
       }
     ],
     "canvas_categories": {
@@ -901,6 +901,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-04",
+        "headline": "Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "category": "Financial Performance & Results",
+        "source_name": "NDTV Profit",
+        "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rR05jZUVyVklxT2lTU1ByOW9pdzlmcnVnV2hCMUpYeHBsYTVlMk5hQTZscXdiNmIzdzJ3UDEzSmdGNDRsQ2hjWmFfM2sxblRYdUN5RVhXc2VTamhnYzNaTXpJUER1bnZQWEhPVGE2NA?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by NDTV Profit on 2026-12-04. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from NDTV Profit publication."
+      },
+      {
         "date": "2026-12-08",
         "headline": "Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo",
         "category": "Strategic Corporate News",
@@ -931,26 +947,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Equitypandit publication."
-      },
-      {
-        "date": "2026-12-07",
-        "headline": "Nifty IT Climbs 3% As Infosys, LTM Lead Sectoral Rally - TradingView",
-        "category": "Strategic Corporate News",
-        "source_name": "TradingView",
-        "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0ZQZFZEZlBnRUJhWlAxbzhMWWd3dV9ybVBLelV4QXpza1lWNzdVZHBwQTJmR3BfbkVyXzc3ZmRhZjROS2NmUXo0eGw4d2FtWExIMjNLcDYwV0p6dUxtb1NNVERoV2d5VVVDQ240alYxdmZyOWZuZE13akg0VWJjWkZMNjhaLVlxcXA5RFl0Si02YmtUZWphYmtTb0xJaTF0UThQQ3c3N3hLLS10N0E?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by TradingView on 2026-12-07. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from TradingView publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-07) Nifty IT Climbs 3% As Infosys, LTM Lead Sectoral Rally - TradingView [TradingView]",
+      "direct_company_news": "(2026-12-04) INFY Outlook for the Week - Equitypandit [Equitypandit]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -1010,30 +1010,30 @@ const stockData = [
         "hidden_implications": "Information verified directly from scanx.trade publication."
       },
       {
-        "date": "2026-12-07",
-        "headline": "IOCL, OVL and Oil India join India-Canda discussions on deeper energy trade and investment ties - Business Today",
-        "category": "Capex & Expansion",
-        "source_name": "Business Today",
-        "source_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY0MxWTNrU0QtSUhtdi1VbHk5c2syUmUtX0pHSHRUX0NWTEJGX0xyV0NlWEdFajF0ZkdraHNJVEpNNXRsSXFtMnh5Q2FHQXp5VEFhMTU4NVRGOXk4aFpBWXduMDNRbzg3czg1a1lqVjZHQnM5V1YwYlpQRFlGMmJCWHQ4VkJQUjYwRkdzMW9XSTNTRjJzY2MwaWltTHRoQlQ2c2ZpWURRMlBZcU5mY0h4QTNyNnY1Vm5pMGxpSk96ZHN3UDZFa0tYdEgwVlJ2WEE0RnE0SC0wSi01d0VnUnRIMlhNNXo2WHlOcjEyWtIB8gFBVV95cUxOR1RaRXFVQkljY0I1ZVRNNk1uUk9KWWtBQVBFZFlaR1lYNDlkQXJ4bjNLZ1dPYXdTUXBGMzlpUmo1ck40X2U5Tkh0Qmg3YUUxTWNFcHJGSXA2NHluQTRJdXU3U29nOEpxSmF4eTNnVnVUZHVlN2xRbUxBQkRpM0dkRV9CbTlYb2lBc1UxWHNKY3pjcnBSUUJITnNJU3NJTXBmTFVaV0g0ajVzbnRmVzdMRjk1RzAtaGRVTW5EdzdwYi1SYk83ckdDN293a3YtS0VTMVc3QTFkT1lONzFhNjR4OVpPWmRUMkZXQi1CTHVIcDgxUQ?oc=5",
+        "date": "2026-12-04",
+        "headline": "Is IOCL Hiring Junior Engineers? PIB Fact Check Cautions Job Seekers - Outlook Money",
+        "category": "Strategic Corporate News",
+        "source_name": "Outlook Money",
+        "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGRHLThEeDlMVGd1VUQxbE5GSmdNMkwtUm9hWkZwWDFoODR3WkRTamd5ekhzaXRralRSV0RYU1Vwdk1BYWtnZ0RoNUw2UFhBUEY5SlFzT0hDT3FfWTBPcjJkRTNZVUVmRXUtY204X3hQR2FCY2puMW5qUldvREFqSDNLcmcyMmdDeFc0cG0tT29UazA1bnlMejZYX2Qxc1Q2aHhz0gGwAUFVX3lxTE5XcDBpWFlRUHk4XzFpUFU0WThnbTRXTmMxbEtrTEx4cm1TUHg5NnBnbzkzazRWTy1iSUdpRzFGSkpsZTM5cFB2QWhTeWkzMGYwRjZvcjMxTXpnVzZDNlpUX3pZdE5XRG43UU1ySGlfVzV0WWFuRVBHWGx0NldpSkxPaURpUExzUEhSRlQ3YXc1VndYMVVXZHVMOFVkSHpBdmlpRklrOERSRFVHck9MbFdl?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Business Today on 2026-12-07. Corporate development in Capex & Expansion.",
+        "short_term_impact": "Reported by Outlook Money on 2026-12-04. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Business Today publication."
+        "hidden_implications": "Information verified directly from Outlook Money publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-12-04) Is IOCL Hiring Junior Engineers? PIB Fact Check Cautions Job Seekers - Outlook Money [Outlook Money]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "(2026-12-05) Indian Oil Corporation board approves projects worth ₹16,649 crore - scanx.trade [scanx.trade]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-07) IOCL, OVL and Oil India join India-Canda discussions on deeper energy trade and investment ties - Business Today [Business Today]",
+      "demand_cycle_changes": "(2026-12-07) Indian Oil Corporation (IOC) Approves ₹16,649 Crore Expansion Plan, Led by Green Ammonia Project; Shares Rise - Kotak Neo [Kotak Neo]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -1050,26 +1050,10 @@ const stockData = [
     "fifty_two_week_high": 186.44,
     "fifty_two_week_low": 95.76,
     "news_found": true,
-    "sentiment": "Bearish",
-    "risk_level": "Medium",
+    "sentiment": "Neutral",
+    "risk_level": "Low",
     "action_required": "Hold/Monitor",
     "developments": [
-      {
-        "date": "2026-12-08",
-        "headline": "Ircon International consolidated net profit falls 44% in Q1FY27 - scanx.trade",
-        "category": "Financial Performance & Results",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU25HQnlyVXpOOVJtX3diX1dfZFBzOE13d2drSEtGU1NlM1BMUWU0QlZscEdwcjhJVWxRUTdvVm81bjZwRjZTSUxTUUxKTk16NGY1ZmpXX1lsblNJdTBXQ0RTdkpMbDg1T0txNGw4ajlDME5TcTF3eVNVdnFLOWpkYUp5bVBaN0ZMZDNvUlc3RVF6LTlZSmNsaG50dlRmLWxyQUJSeUNXN3d4V2RFbTFLd0dTYjdpc1d5eFBjWlZfMUZ1UQ?oc=5",
-        "sentiment": "Bearish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bearish",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Near-term market volatility or earnings/regulatory headwind.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
       {
         "date": "2026-12-04",
         "headline": "Ircon International Stock Price Forecast. Should You Buy IRCON.NS? - StockInvest.us",
@@ -1088,7 +1072,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-08) Ircon International consolidated net profit falls 44% in Q1FY27 - scanx.trade [scanx.trade]",
+      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -1116,22 +1100,6 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
-        "date": "2026-12-08",
-        "headline": "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend - scanx.trade",
-        "category": "Corporate Action & M&A",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Corporate Action & M&A.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
-      {
         "date": "2026-12-05",
         "headline": "IREDA Board Approves Up to ₹2,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo",
         "category": "Management & Strategy",
@@ -1146,6 +1114,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Kotak Neo publication."
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend - scanx.trade",
+        "category": "Corporate Action & M&A",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Corporate Action & M&A.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       },
       {
         "date": "2026-12-05",
@@ -1499,6 +1483,22 @@ const stockData = [
       },
       {
         "date": "2026-12-07",
+        "headline": "Telangana signs investment MOUs with Megha Engineering and Olectra Greentech - The Hans India",
+        "category": "Capex & Expansion",
+        "source_name": "The Hans India",
+        "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSGNKTmhnS2EwYm9seXA4SnVxcVdWQWd2VGF6TGcydV9YeHB4NjZERk8zWUg1dWdETWdZWTJpRkhLRmt0OGVjSUZrLUhWWGprNS1zb053TmpxX28tSHpBT3p4NVowRFc4NFNiemplaURaM2RHeDFCN09oMHBBMUNiMExpcGJ6ZDBLMzlmV25RNkNYOVUtUy0xRXZ6MWFJbFM4Qmd4THNncnF3S2dTYlZpampRTEVFZDA0MGxQd192WkhybW5xUF9veWJtVFBRN3NS0gHWAUFVX3lxTE9NaTl1QnBZNnFXWGtEbTU1c29NQWR5OHdfZm5RQ2JkSWlKd3JTV2tZTFd3SVNKYlVfS3YxanpJSkwwQTlWTVhYUWZHSG9tS0pKMEpRSXB1WUU5S3RkUzhyamoxdENMRkVOZkZ1eFJzcEVyakZXQ2dhbEhVdmdta2ZOY2JzMWxiWG9TS3N0emZ3NW52M0xVb01FV29WSjBBR0hjYmxkVjhUaGRYZ0FwS25BM0VNYVFsRHFiaG1rUXpyT21Ud1Uxckg3Y1FXeFM2SGNHN3RoMUE?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by The Hans India on 2026-12-07. Corporate development in Capex & Expansion.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from The Hans India publication."
+      },
+      {
+        "date": "2026-12-07",
         "headline": "Olectra Greentech Parent MEIL Group Advances Telangana Infrastructure Project Agreement - Sahi",
         "category": "Strategic Corporate News",
         "source_name": "Sahi",
@@ -1512,22 +1512,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Sahi publication."
-      },
-      {
-        "date": "2026-12-07",
-        "headline": "Invest Telangana Global Summit begins with investment proposals worth ₹1.35 lakh crore - The Hindu",
-        "category": "Capex & Expansion",
-        "source_name": "The Hindu",
-        "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkZBN0RiM1RmSnE3V0xXM0dNcThhdTc5R1JhTmRtWlp0aVBGb1MyM3NESmhjdDd6c3ktMS13dGRUTzJ1RFMwZXZvX0RxZWoyZHYySXYyNFR2RFVSUUd2UnJzRHpkTFFnM25hb0g3QTdFczFsRGktZWVOd0ZwMkExbWdVRG4zZk42TDI5clE4NGsxMzlpU0g4Z2tyVmc0ODQ2OVJwc3VfbElnSF9GN25kVlAyV0ZOU3llZWNGOTVlOFJvYUNZdDFiSmNrYm9zTjFGM1E4ZzFvMGt0ekkwM1BFQk1CSVkzRUpt0gHvAUFVX3lxTE5iNl9BOGZIMmtQSTF0UEVkZUF4VXI5M1JvYjVFQXdueld3T3JrbzBtSXRodlVnYUNGQjBzYzB5Qll1ejhnQVhtQUZ0RHg3QmRVREJsMFlNcGRfZ0RKV1ZHS3R2UGppTUhKSHFUc1R1RU1YOWJwb3UzV2lod1Y5azFLaG1ySEdFZlZyVkI4d29pUzlwTWszWXI4ckZYY0x6d2hfWm1YVmQ5LVBDRF9FUTlHRW1jeldfWGlBMkJkdmphamNiZm5TQlh6V3FyYXVGdGNoZUhVMGZyQS1NcWVVTXZRcFRMaUJjVzZIT21vSlpV?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The Hindu on 2026-12-07. Corporate development in Capex & Expansion.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The Hindu publication."
       }
     ],
     "canvas_categories": {
@@ -1537,7 +1521,7 @@ const stockData = [
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-07) Invest Telangana Global Summit begins with investment proposals worth ₹1.35 lakh crore - The Hindu [The Hindu]",
+      "demand_cycle_changes": "(2026-12-07) Telangana signs investment MOUs with Megha Engineering and Olectra Greentech - The Hans India [The Hans India]",
       "management_commentary": "(2026-12-08) Trucks to drive next wave of EV adoption: Olectra Greentech MD Subramanian - Business Standard [Business Standard]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -1740,6 +1724,22 @@ const stockData = [
         "hidden_implications": "Information verified directly from TradingView publication."
       },
       {
+        "date": "2026-12-07",
+        "headline": "Stock Picks Today: Eternal, Poonawalla Fincorp, Syrma, Jio Platforms, Adani Ports And More On Brokerages' Radar - NDTV Profit",
+        "category": "Financial Performance & Results",
+        "source_name": "NDTV Profit",
+        "source_link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQSFJYdVRRV05lc1B1R0xDTWNGV29MR0I3bVlkc2t1aVlvNHpVMXFPRmFnNV9qSG5XMHJ6UDJqYlVWLXBYdUdhUzR4Q1pyU3VIUW1MaDNSOHFKNDFHeFB2bWNySnpaN2czVW5TdnM0bW5wcm8wZEV3aWtYbW51TUhEdUM1dUZqVFc2eUFsVlJqbDltUUJIbGNDSGlZQXNwNEM0b19WZi1Wdy1LanZDZVlDaEZfamFBMHhxQ3gzMlFJc1lrc3VCZDlVeFU3X2NjNnlpWTFkT0pLSWlSZWVWSU1ROXlJc05xc3FabWZ6LXpEZ3hKV2JfOHUxaXVjV1pOaHJvcm9NMXhkcFgyN3p6WUdYb0VyOEV0Sl8xQzdZNFNUb9IBpwJBVV95cUxNOENueDFwTEVUYWlPTjJSQTAxZGF1cVl4VXdDYnFETVBFMDltMVk3RVdYRTYtYXVxY1A4Zkd4cUFIN1NDTENTcDdKcTBzS09PYTJ0b1VMZ29DWXltaktzRkxqaWNCTjZ6bm1lUU5Vb0JCOFhrWXZqSnctUldNelJTZ3JBRWVCSWhmV3AwdldRQnhfalBwZW9zcFE4eG9DMGxOTWNWMnNPMkd2T0JtTEUyc1ozUmRieXZ2OExFZ0piMVo2VkoxZGd4ZVNPOXlnc1IwZzlnS3oxS2RNc1JFbWppQU12MExIZFJCSWJVelF3Zi1ENlRPZ1dNS1BoaEVZUUZlOEpnT09oTWo1OUdHaERENjBVUjAyZUtHUlM5SGNBV1BfamZDRkJB?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by NDTV Profit on 2026-12-07. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from NDTV Profit publication."
+      },
+      {
         "date": "2026-12-04",
         "headline": "Poonawalla Fincorp allots ₹3,000 crore QIP at 4.83% discount - Multibagg AI",
         "category": "Government Policy & Regulatory",
@@ -1754,26 +1754,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Multibagg AI publication."
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "Poonawalla Fincorp QIP Allotment Rs 30,000 Million Details - Kalkine India",
-        "category": "Strategic Corporate News",
-        "source_name": "Kalkine India",
-        "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2MzLS1zRnpPM3lOcFh4LTRKcndMQ0J1VVdFVEpGQ3AxUTJta08zTFpFUzFZX2ZrNllBQ0lYSExpTkhpd0tIVDFrN2tjWVFWUHlaMWtCamlHTzI5REdGOVhCcUNhYm9OZENRWmx3cGstQlFRLUdYMnJuRWwwRzExWHpha1I4LXZqeE5GcmRldzdtXzFCV1RzUGZYdldKOHF4VU5ya1N4aGd2U3R1a2tlaW44cjhMUWNQN0hRNGw2dS1QMnpyRFhUWERn?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Kalkine India on 2026-12-04. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Kalkine India publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-04) Poonawalla Fincorp QIP Allotment Rs 30,000 Million Details - Kalkine India [Kalkine India]",
+      "direct_company_news": "(2026-12-07) Stock Picks Today: Eternal, Poonawalla Fincorp, Syrma, Jio Platforms, Adani Ports And More On Brokerages' Radar - NDTV Profit [NDTV Profit]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "(2026-12-04) Poonawalla Fincorp allots ₹3,000 crore QIP at 4.83% discount - Multibagg AI [Multibagg AI]",
@@ -1861,29 +1845,29 @@ const stockData = [
         "hidden_implications": "Information verified directly from Indian Infrastructure Magazine publication."
       },
       {
-        "date": "2026-12-08",
-        "headline": "Five Consecutive Losses Push Railtel Corporation of India Ltd to a New 52-Week Low - MarketsMojo",
-        "category": "Strategic Corporate News",
-        "source_name": "MarketsMojo",
-        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTlJoZFJHN3FSdlZSSFA4VVp3QjJKUmUzVmVaT2JDdWd6czVDdnBBTXYtNFhBelplZk1Rbk5YZDJudHQ0ajNWdlRxdEx5Z1BvX1RjaTcwNWxPXzZ4Q1V3djV4Z2lPYTZoZXRSZUZfeC1Ka2dRWTJyaXNUck80NXpEekRjUm5ob0hWcUh0ZjV2Nm11SHBCX21UZXZ1WjdGbDFfQ2t1V2dnNV9pMnh4dHZDLUx0M1FMQm1lVF9ERkRiOA?oc=5",
-        "sentiment": "Bearish",
+        "date": "2026-12-04",
+        "headline": "RailTel Wins Rs 1.46 Billion Order for Northern Railway Network - Urban Acres",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Urban Acres",
+        "source_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96Tzg0NDlUX1pLRTBwZnU5bFBxeVNqU1hMOVE2UGk5MTBQWlZibUhEQ0daTDFCeW9rM0tnSjRZVDdwLXNSajBNRE1fYS04UlE4Zy05NjhpdkN6cjc0YzVKTllNR1FWNGNRMlBfM1dJV2Y0SnF3QjhQWGhB?oc=5",
+        "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by MarketsMojo on 2026-12-08. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by Urban Acres on 2026-12-04. Corporate development in Order Inflows & Contracts.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bearish",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Near-term market volatility or earnings/regulatory headwind.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from MarketsMojo publication."
+        "hidden_implications": "Information verified directly from Urban Acres publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-08) Five Consecutive Losses Push Railtel Corporation of India Ltd to a New 52-Week Low - MarketsMojo [MarketsMojo]",
+      "direct_company_news": "(2026-12-05) Tech Query: Indian Renewable Energy Development Agency (IREDA), HFCL, Rashi Peripherals, RailTel Corporation of India - What is the outlook? Where are these stocks headed? - BusinessLine [BusinessLine]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-04) RailTel bags Rs 1.46 billion Northern Railway order for setting up data and voice network - Indian Infrastructure Magazine [Indian Infrastructure Magazine]",
+      "order_inflow_changes": "(2026-12-04) RailTel Wins Rs 1.46 Billion Order for Northern Railway Network - Urban Acres [Urban Acres]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2323,29 +2307,29 @@ const stockData = [
         "hidden_implications": "Information verified directly from HDFC Sky publication."
       },
       {
-        "date": "2026-12-08",
-        "headline": "Tata Power secures 654-MW contracts for India pumped hydro project - Asian Power",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Asian Power",
-        "source_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTRzSWVpaTVwc05lSHpzdDY1UDZ2amJ1SXVibDYxQnEyVTVGQ1ozZGtlU2hLR1U0RmJzb1hPaF9aNmJhNmJLREUwXzBvWFVOMlEwRWlWaWc0cjk3SGZoUF9IVmxyY1dvbTlCSDUzYlVLWGlody1qbTRnZU05ZHE1R2lOT0NlUzB0OXVqSlQ5eXRsZG02T2Ytck5KTnRva1Fi?oc=5",
+        "date": "2026-12-04",
+        "headline": "TATAPOWER Outlook for the Week - Equitypandit",
+        "category": "Strategic Corporate News",
+        "source_name": "Equitypandit",
+        "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRU0ZqT1YyRlBJZVdaeXNtYmtuNnhnQ2IwbUNRN1E2MUNSay15X01XOWdIRldqWFFIRnBlREZuOEpNck5uNVg3bk9rQ0dlSUhhV3QtTHpHYUVNZGhZVjdkNWg0V3ZTVUdjYkFJYw?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Asian Power on 2026-12-08. Corporate development in Order Inflows & Contracts.",
+        "short_term_impact": "Reported by Equitypandit on 2026-12-04. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Asian Power publication."
+        "hidden_implications": "Information verified directly from Equitypandit publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-03) Tata Power Secures 330 MW Pumped Hydro Storage Project From SJVN; Shares Fall 0.18% - HDFC Sky [HDFC Sky]",
+      "direct_company_news": "(2026-12-04) TATAPOWER Outlook for the Week - Equitypandit [Equitypandit]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-08) Tata Power secures 654-MW contracts for India pumped hydro project - Asian Power [Asian Power]",
+      "order_inflow_changes": "(2026-12-03) Tata Power Secures 2,640 MWh SJVN Contract for 1,000 MW Bhivpuri Pumped Hydro Project - Saur Energy [Saur Energy]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2369,35 +2353,19 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-08",
-        "headline": "Tata Technologies shares free of encumbrance in FY26 - scanx.trade",
-        "category": "Government Policy & Regulatory",
+        "headline": "Tata Technologies engages global investors in Singapore on Dec 7-8 - scanx.trade",
+        "category": "Capex & Expansion",
         "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlZ5QXpZcnFLV3M3Nlk1ZXFfczNhaWxqa191YlBKbk14TlV6R1VrejYzc25DbHVBQWtEMmRieVhjMFc0NHFTbDRnUVJHUnZ1LTg3bVQtUVdGUDlRMVdFVW5STTE3SDBaX19oQzI4bTQ0WF9pVlhacy1Pc253b05UYW1USjRkdk9LY29HM3NKUlpwenk3c1JtNzJJa2MtQ2RzUjRGVGtCbDZuR05pVkE?oc=5",
+        "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0hybW1yaHNXSHoyTVJhWnBDdk1Hd1p1TUM0UmNnS3BvRVNoV0NBZktmWkIzRkp6UmpOaXg1RzRjR3VsWGZpZmlWbFcxbHNVM0ZIc0Zka1RoSnBZZnotb0J4amFERVdlZU9iUXV2bXhnVXJEbUNZeUFuejJBTlBFWEJjRTFLeEl0Vm5waUdST1pJM0VtX2NBZERxT2Z3RFQ4OC1waHd0SF96Y3RtZDlEaFdOLVhGX1Rx?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Government Policy & Regulatory.",
+        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Capex & Expansion.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "PVR Inox, LIC Housing Finance among Carnelian Smallcap Fund's top 10 stock holdings in November - The Economic Times",
-        "category": "Strategic Corporate News",
-        "source_name": "The Economic Times",
-        "source_link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZkhlVVpkdTBhLUkyeE5ERThlWC1vWmtVRG9mU3kxNmNZekd4c3lHQ3NuTUVLM3pENzBieUdPb0FRb042UFJsMm13RE40LUZSVVBxUUdHdEktalpTWm95elI4b0t0U3lQaWdRSTE4NU92ZTAwNVpxOUxmUnZDa09FcWVKNUdVUGg1Yjg4TmxkdzA4dlppRWgtQ3VBaVJOM3NVUGl5ckt0V285WkI3dDQ0UHc5dFM0bDc0ZDNPeXJMODB0XzhLSXN0ajR4ZU10WElfbm9SQ3ZUcXlBb0wxN25mb0R5WUc1aVZmNzE5d3MtRlhwcFBDcnZzVWVYTEZrQVZVNnh4UnFJM0RBVlhTa0h1ZGg0RnpPZlpQSG9tUg?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The Economic Times on 2026-12-04. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The Economic Times publication."
       },
       {
         "date": "2026-12-03",
@@ -2414,16 +2382,32 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from The Hindu publication."
+      },
+      {
+        "date": "2026-12-03",
+        "headline": "Tata Sons forms two-member team to prepare for IPO, eyes H2 2027 listing - Fortune India",
+        "category": "Strategic Corporate News",
+        "source_name": "Fortune India",
+        "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWmxQSWUtdGktUERNbFZqaHZBMFVyOU5rOTFZQTd2S2ZfalJJdDFtX0NQUS1EWWlyUHpvdUNtZy1icFVmS3BONldrWjUtQlZSQm5KZGcwR1J0ZGlSTkdoZy1TV3ZHNVdfei1ZRmVjYVgxR3RnYklELTVZSUZZeXVwREZtZFpyN2hCcTNrdDNVdHA1M3ZSOTFSVnZhaTROajkya0M2bVdoX05xRDNpd0hTQjJhR1JrS3B0T1E2ODF30gHLAUFVX3lxTFBVZk5mTndOcUxzdlo5QkZQSzR0QWgtc0dzOTVtTHhNaU1fQUcta1FfNVpMYWo0OUdvSlhrS2pNMmdVMzB0WjdEQ2twMDMwMzk1Z0Z2THY2aG5MemhKZHhrRTc2M2RjWE92b3YxWGFGSDFHNUlRX3pGZEQzQzZhRU5jVEtHN1QxU2pDWTRzdXNBakRqcHJ0M1FCWHhQNE5ybzR5cXFWSDA0eGZhVDBSejNaNUhzXzV2QURXSVNFRWFIR1NKMkJ3amVZcUxB?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Fortune India on 2026-12-03. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Fortune India publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-03) Tata Sons forms core group of senior execs for IPO, aims for H2 2027 listing - The Hindu [The Hindu]",
+      "direct_company_news": "(2026-12-03) Tata Sons forms two-member team to prepare for IPO, eyes H2 2027 listing - Fortune India [Fortune India]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-08) Tata Technologies shares free of encumbrance in FY26 - scanx.trade [scanx.trade]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+      "demand_cycle_changes": "(2026-12-08) Tata Technologies engages global investors in Singapore on Dec 7-8 - scanx.trade [scanx.trade]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -2615,22 +2599,6 @@ const stockData = [
       },
       {
         "date": "2026-12-08",
-        "headline": "Titagarh Rail Systems confirms no new encumbrance on promoter shares in FY26 - scanx.trade",
-        "category": "Institutional & Promoter Activity",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSnRrN1ZudnlwdTdXT3JHc09aOHBEd3ljYUlzbHFqS1h5dmoyMzdMR1F6YzF0dUxDTzExQXRHMTR1R1duX1o4enNCMTFyUjRqOTN6U2dYeGRVMThEd1RFWDdDUjRqdkFPanNUQVljUXdmYmxvdDJJbnV0aXJmQll0QVNpVWRNNWFGYklBTFBydVFKM2VYUkV4emI1WmtBeDJ4eUFncFFFcVliOG53ak43ck16blQyWE83ODFNMlYzNE1VWmdZNkx4UUlwQ25jUQ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Institutional & Promoter Activity.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
-      {
-        "date": "2026-12-08",
         "headline": "INDIAN NAVY COMMISSIONS DSC A21, THE SECOND INDIGENOUS DIVING SUPPORT CRAFT - www.pib.gov.in",
         "category": "Capex & Expansion",
         "source_name": "www.pib.gov.in",
@@ -2646,33 +2614,49 @@ const stockData = [
         "hidden_implications": "Information verified directly from www.pib.gov.in publication."
       },
       {
-        "date": "2026-12-02",
-        "headline": "Titagarh Rail Systems Secures ₹82.31 Cr Pune Metro Maintenance Contract for 34 Rakes - Metro Rail News",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Metro Rail News",
-        "source_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMUncwVHYwOUlYOXNjVGhzbzQxTnUyY2dLc2d4Qy02X0pXMzM2SUNQVUMtazNVT3FDLXFISTdWbm5WaExWSHJ1c2pSMWFZY2FaS29leENjbHlLalhqQ21Lb29ZcnZLWGxjQlRtVGdab2VZOUJFWF8xVzlJcHI5ZGs?oc=5",
+        "date": "2026-12-08",
+        "headline": "Titagarh Rail Systems subsidiary commissions second diving craft for Indian Navy - scanx.trade",
+        "category": "Corporate Action & M&A",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkcwS1U2aUVYbVp2RXVscms1dVR5Tno5d1p0R0NibDdwSWlvczBKSV8yNUZRLUVfSHl5bUROT1hJQ2hGMGc1UzdrSVBCb3FZQ2gzU2sxN3BRZmZfeEVHdVN6VkNiOHRnenJfclU4SVFZbXRwSUdOeU90UjJVdk1YTDQ0blJYWlpoSVVGcVkyeTFudjdtVFNjVE40SEFKenM1bC1sUDlDaTdGWVZYUERaYmJjaFlZMm1FQU1RSlVn?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Metro Rail News on 2026-12-02. Corporate development in Order Inflows & Contracts.",
+        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Corporate Action & M&A.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Metro Rail News publication."
+        "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "ASSOCHAM appoints Titagarh Rail Systems' Umesh Chowdhary as president designate, Astral's Sandeep Engineer as VP - Fortune India",
+        "category": "Management & Strategy",
+        "source_name": "Fortune India",
+        "source_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaFpzaXpWOEdrRW4zTmE3eUMwQWNLQ0xVSWw4dVRFUHcyYjNnWFFaNS05aF9pM1dJTXRQcEtybEtUcFhNdlU2WXpidHBOT1hQeTZqWGZYb01yOE9uc1FSd1J1VGxudXJCVkdmaTJ0N2wzNnRWRk8wT3VwRmNKR3V0X3dxaW5lcFJfblZBSTlJczhIM2NHZnk0elBQMEx4Qm04ZHBtaWhoc3h3M3FYdU9pMnU4MW1yOVk2VF8xeC1iemZ6dENmMUZSQnA5QUYyNWhnYWJNMWM0d0VuMTRmYXVpTGhpVk9Zd9IB8wFBVV95cUxPeHpHc1ZSb0dnbnJsVVowaVV1a2JCc1BIUGI0MTR1TDZLbExzS05TeGVMQTZTMmN4RGl3UnNubzBQaHRBaWgyV09TeFNUS2t0SDR4QjhUaEtEWHRMOE9BNFoxeWJ5WThyODZHbFdiZWFYTUF2YXhmaFJCM0wwaWUybGx4aUpUb3c3NlAwTnhRcFJVMU0xd3pONmo3TXNmbF9qb2ZrZ2V3NEdhcG1DQnlmNTdMTXNPTS1NZmxBSVo4X2ZNOG5IS0doeHY3WkNFOWo1S3N3SUs4M1dQcXo2Tzd4V3gwMjNxRUJydWhaV05uU1NTeE0?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Fortune India on 2026-12-08. Corporate development in Management & Strategy.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Fortune India publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-12-08) Titagarh Rail Systems subsidiary commissions second diving craft for Indian Navy - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-02) Titagarh Rail Systems Secures ₹82.31 Cr Pune Metro Maintenance Contract for 34 Rakes - Metro Rail News [Metro Rail News]",
+      "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "(2026-12-08) INDIAN NAVY COMMISSIONS DSC A21, THE SECOND INDIGENOUS DIVING SUPPORT CRAFT - www.pib.gov.in [www.pib.gov.in]",
-      "management_commentary": "Quarterly guidance and management strategic updates.",
-      "institutional_activity": "(2026-12-08) Titagarh Rail Systems confirms no new encumbrance on promoter shares in FY26 - scanx.trade [scanx.trade]",
-      "promoter_activity": "(2026-12-08) Titagarh Rail Systems confirms no new encumbrance on promoter shares in FY26 - scanx.trade [scanx.trade]"
+      "management_commentary": "(2026-12-08) ASSOCHAM appoints Titagarh Rail Systems' Umesh Chowdhary as president designate, Astral's Sandeep Engineer as VP - Fortune India [Fortune India]",
+      "institutional_activity": "FII/DII holding changes and block trading trends.",
+      "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
   },
   {
@@ -2752,22 +2736,6 @@ const stockData = [
         "hidden_implications": "Information verified directly from Kotak Neo publication."
       },
       {
-        "date": "2026-12-08",
-        "headline": "Tata Technologies shares free of encumbrance in FY26 - scanx.trade",
-        "category": "Government Policy & Regulatory",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlZ5QXpZcnFLV3M3Nlk1ZXFfczNhaWxqa191YlBKbk14TlV6R1VrejYzc25DbHVBQWtEMmRieVhjMFc0NHFTbDRnUVJHUnZ1LTg3bVQtUVdGUDlRMVdFVW5STTE3SDBaX19oQzI4bTQ0WF9pVlhacy1Pc253b05UYW1USjRkdk9LY29HM3NKUlpwenk3c1JtNzJJa2MtQ2RzUjRGVGtCbDZuR05pVkE?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
-      {
         "date": "2026-12-03",
         "headline": "Tata Motors expands scrappage network with 15,000-vehicle Jamshedpur facility - Manufacturing Today India",
         "category": "Capex & Expansion",
@@ -2782,13 +2750,29 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Manufacturing Today India publication."
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Tata Sons IPO: From Tata Steel to Tata Power, who could sell shares? - India Today",
+        "category": "Strategic Corporate News",
+        "source_name": "India Today",
+        "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeXFjdy1TWjlxSUNNYXBueGNfdG9tZ29aTDFUZ2RZMzRDSTEtSHZDTnJkaUZBcDVydWoyZ01MeWcwQzdQZzYtODdSYlYtSDEzUXlRd29qZ044WDlxcTdrN040RW1nSFNtMFJBcnZDMnZnTGdqOWwwdEZqVmlvT3hWRnd4NGZNUk9ybzFaRDhwSU9vZnNoM2t2QTg4MkpBY2xlR3MzR0lQbjk1WHF5RUZtQU1SWmpad2habDdUVHFaWEdVYWlZb0RkOERKYnNod3o2SE5FeTBpNHUtUl9ZaWY1VGtYcFHSAeQBQVVfeXFMT3lxY3ctU1o5cUlDTWFwbnhjX3RvbWdvWkwxVGdkWTM0Q0kxLUh2Q05yZGlGQXA1cnVqMmdNTHlnMEM3UGc2LTg3UmJWLUgxM1F5UXdvamdOOFg5cXE3azdONEVtZ0hTbTBSQXJ2QzJ2Z0xnajlsMHRGalZpb094VkZ3eDRmTVJPcm8xWkQ4cElPb2ZzaDNrdkE4ODJKQWNsZUdzM0dJUG45NVhxeUVGbUFNUlpqWndoWmw3VFRxWlhHVWFpWW9EZDhESmJzaHd6NkhORXkwaTR1LVJfWWlmNVRrWHBR?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by India Today on 2026-12-08. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from India Today publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-12-08) Tata Sons IPO: From Tata Steel to Tata Power, who could sell shares? - India Today [India Today]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-08) Tata Technologies shares free of encumbrance in FY26 - scanx.trade [scanx.trade]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "(2026-12-03) Tata Motors expands scrappage network with 15,000-vehicle Jamshedpur facility - Manufacturing Today India [Manufacturing Today India]",
@@ -2890,6 +2874,22 @@ const stockData = [
         "hidden_implications": "Information verified directly from Kalkine India publication."
       },
       {
+        "date": "2026-12-06",
+        "headline": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade",
+        "category": "Order Inflows & Contracts",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by scanx.trade on 2026-12-06. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
         "date": "2026-12-08",
         "headline": "Green Stocks Dec 8- Rumours Trump News As Stocks Make Their Moves - Saur Energy",
         "category": "Strategic Corporate News",
@@ -2904,22 +2904,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Saur Energy publication."
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "Rs 5,500-cr order book: CareEdge reaffirms CARE A+ rating for Waaree Renewable, check stock reaction - Business Today",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Business Today",
-        "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQXpIa0UzWHRWNHRPVThTRzNPc3VyUEdYZTFiWVdnWGwwQmU2MjF0bHBQTFlSbUI1TW9VYmYtZ3laTEZNcElzbUZfQ2d4TEczaXlBUXZiVkt0U1doOU1HdkdmVjZLcVpkZ0FRQktoTzJ2X0EwR0t0d1N0MEZEM0M2UF8zTjJjVEItS3AwckdnYmJ2aFN5UUFvR1Vpc2pDeGJVNnNLNngySTNhcEhybTNna0pfX2VtbzFmbGR1ZGp0TmtVV3VqNEdKUjdfV1pEQk9fZ0M0NndsRnhSQXFtWVhYbkwydkJES0x4aWFOUFY3R0dXbTNGNXNzRGVPSdIBgAJBVV95cUxOYnBOQ0FGZTQ3MFZVNHJ2RFcybXV3bGVkM2hkRHhvSDZWeno0SHBGZkhNejJMbEdBclIzdDFpODZQN1g1dVF5M3FVSFBXczN1NzY4WWZMNldhLXNjZ1E4ZndURzlqLU5MLU8wbDBOUXFGNzlCdFFYUm5SSkNYVlhPdDlFanpMb0NCWnZueGxPYnI4WkNaT21LT3RKQmRYaGc0N1J0NUpsN0lXZFM1RUFqcVF0MG53WlhPbU1uNmlzaDJyNTUwaDg5ek5qYzAyb2N5N1NkWFN2bmxNeWsyQ1MtM1FlcERyeEd3TDlNaGY4UW9rU1NmRUIyQXdCbk1oUk1L?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Business Today on 2026-12-04. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Business Today publication."
       }
     ],
     "canvas_categories": {
@@ -2928,7 +2912,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-04) Rs 5,500-cr order book: CareEdge reaffirms CARE A+ rating for Waaree Renewable, check stock reaction - Business Today [Business Today]",
+      "order_inflow_changes": "(2026-12-06) Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade [scanx.trade]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",

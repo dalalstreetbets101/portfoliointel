@@ -17,7 +17,7 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-07) Invest Telangana Global Summit begins with investment proposals worth ₹1.35 lakh crore - The Hindu [The Hindu]",
+    "demand_cycle_changes": "(2026-12-07) Telangana signs investment MOUs with Megha Engineering and Olectra Greentech - The Hans India [The Hans India]",
     "management_commentary": "(2026-12-08) Trucks to drive next wave of EV adoption: Olectra Greentech MD Subramanian - Business Standard [Business Standard]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -41,6 +41,22 @@
     },
     {
       "date": "2026-12-07",
+      "headline": "Telangana signs investment MOUs with Megha Engineering and Olectra Greentech - The Hans India",
+      "category": "Capex & Expansion",
+      "source_name": "The Hans India",
+      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSGNKTmhnS2EwYm9seXA4SnVxcVdWQWd2VGF6TGcydV9YeHB4NjZERk8zWUg1dWdETWdZWTJpRkhLRmt0OGVjSUZrLUhWWGprNS1zb053TmpxX28tSHpBT3p4NVowRFc4NFNiemplaURaM2RHeDFCN09oMHBBMUNiMExpcGJ6ZDBLMzlmV25RNkNYOVUtUy0xRXZ6MWFJbFM4Qmd4THNncnF3S2dTYlZpampRTEVFZDA0MGxQd192WkhybW5xUF9veWJtVFBRN3NS0gHWAUFVX3lxTE9NaTl1QnBZNnFXWGtEbTU1c29NQWR5OHdfZm5RQ2JkSWlKd3JTV2tZTFd3SVNKYlVfS3YxanpJSkwwQTlWTVhYUWZHSG9tS0pKMEpRSXB1WUU5S3RkUzhyamoxdENMRkVOZkZ1eFJzcEVyakZXQ2dhbEhVdmdta2ZOY2JzMWxiWG9TS3N0emZ3NW52M0xVb01FV29WSjBBR0hjYmxkVjhUaGRYZ0FwS25BM0VNYVFsRHFiaG1rUXpyT21Ud1Uxckg3Y1FXeFM2SGNHN3RoMUE?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Hans India on 2026-12-07. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Hans India publication."
+    },
+    {
+      "date": "2026-12-07",
       "headline": "Olectra Greentech Parent MEIL Group Advances Telangana Infrastructure Project Agreement - Sahi",
       "category": "Strategic Corporate News",
       "source_name": "Sahi",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Sahi publication."
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Invest Telangana Global Summit begins with investment proposals worth ₹1.35 lakh crore - The Hindu",
-      "category": "Capex & Expansion",
-      "source_name": "The Hindu",
-      "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkZBN0RiM1RmSnE3V0xXM0dNcThhdTc5R1JhTmRtWlp0aVBGb1MyM3NESmhjdDd6c3ktMS13dGRUTzJ1RFMwZXZvX0RxZWoyZHYySXYyNFR2RFVSUUd2UnJzRHpkTFFnM25hb0g3QTdFczFsRGktZWVOd0ZwMkExbWdVRG4zZk42TDI5clE4NGsxMzlpU0g4Z2tyVmc0ODQ2OVJwc3VfbElnSF9GN25kVlAyV0ZOU3llZWNGOTVlOFJvYUNZdDFiSmNrYm9zTjFGM1E4ZzFvMGt0ekkwM1BFQk1CSVkzRUpt0gHvAUFVX3lxTE5iNl9BOGZIMmtQSTF0UEVkZUF4VXI5M1JvYjVFQXdueld3T3JrbzBtSXRodlVnYUNGQjBzYzB5Qll1ejhnQVhtQUZ0RHg3QmRVREJsMFlNcGRfZ0RKV1ZHS3R2UGppTUhKSHFUc1R1RU1YOWJwb3UzV2lod1Y5azFLaG1ySEdFZlZyVkI4d29pUzlwTWszWXI4ckZYY0x6d2hfWm1YVmQ5LVBDRF9FUTlHRW1jeldfWGlBMkJkdmphamNiZm5TQlh6V3FyYXVGdGNoZUhVMGZyQS1NcWVVTXZRcFRMaUJjVzZIT21vSlpV?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Hindu on 2026-12-07. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Hindu publication."
     }
   ]
 }

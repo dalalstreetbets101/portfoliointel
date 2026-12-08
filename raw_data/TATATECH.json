@@ -11,13 +11,13 @@
   "fifty_two_week_low": 507.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-03) Tata Sons forms core group of senior execs for IPO, aims for H2 2027 listing - The Hindu [The Hindu]",
+    "direct_company_news": "(2026-12-03) Tata Sons forms two-member team to prepare for IPO, eyes H2 2027 listing - Fortune India [Fortune India]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-08) Tata Technologies shares free of encumbrance in FY26 - scanx.trade [scanx.trade]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-08) Tata Technologies engages global investors in Singapore on Dec 7-8 - scanx.trade [scanx.trade]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -25,35 +25,19 @@
   "developments": [
     {
       "date": "2026-12-08",
-      "headline": "Tata Technologies shares free of encumbrance in FY26 - scanx.trade",
-      "category": "Government Policy & Regulatory",
+      "headline": "Tata Technologies engages global investors in Singapore on Dec 7-8 - scanx.trade",
+      "category": "Capex & Expansion",
       "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlZ5QXpZcnFLV3M3Nlk1ZXFfczNhaWxqa191YlBKbk14TlV6R1VrejYzc25DbHVBQWtEMmRieVhjMFc0NHFTbDRnUVJHUnZ1LTg3bVQtUVdGUDlRMVdFVW5STTE3SDBaX19oQzI4bTQ0WF9pVlhacy1Pc253b05UYW1USjRkdk9LY29HM3NKUlpwenk3c1JtNzJJa2MtQ2RzUjRGVGtCbDZuR05pVkE?oc=5",
+      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0hybW1yaHNXSHoyTVJhWnBDdk1Hd1p1TUM0UmNnS3BvRVNoV0NBZktmWkIzRkp6UmpOaXg1RzRjR3VsWGZpZmlWbFcxbHNVM0ZIc0Zka1RoSnBZZnotb0J4amFERVdlZU9iUXV2bXhnVXJEbUNZeUFuejJBTlBFWEJjRTFLeEl0Vm5waUdST1pJM0VtX2NBZERxT2Z3RFQ4OC1waHd0SF96Y3RtZDlEaFdOLVhGX1Rx?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Government Policy & Regulatory.",
+      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "PVR Inox, LIC Housing Finance among Carnelian Smallcap Fund's top 10 stock holdings in November - The Economic Times",
-      "category": "Strategic Corporate News",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZkhlVVpkdTBhLUkyeE5ERThlWC1vWmtVRG9mU3kxNmNZekd4c3lHQ3NuTUVLM3pENzBieUdPb0FRb042UFJsMm13RE40LUZSVVBxUUdHdEktalpTWm95elI4b0t0U3lQaWdRSTE4NU92ZTAwNVpxOUxmUnZDa09FcWVKNUdVUGg1Yjg4TmxkdzA4dlppRWgtQ3VBaVJOM3NVUGl5ckt0V285WkI3dDQ0UHc5dFM0bDc0ZDNPeXJMODB0XzhLSXN0ajR4ZU10WElfbm9SQ3ZUcXlBb0wxN25mb0R5WUc1aVZmNzE5d3MtRlhwcFBDcnZzVWVYTEZrQVZVNnh4UnFJM0RBVlhTa0h1ZGg0RnpPZlpQSG9tUg?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-04. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     },
     {
       "date": "2026-12-03",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Hindu publication."
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Tata Sons forms two-member team to prepare for IPO, eyes H2 2027 listing - Fortune India",
+      "category": "Strategic Corporate News",
+      "source_name": "Fortune India",
+      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWmxQSWUtdGktUERNbFZqaHZBMFVyOU5rOTFZQTd2S2ZfalJJdDFtX0NQUS1EWWlyUHpvdUNtZy1icFVmS3BONldrWjUtQlZSQm5KZGcwR1J0ZGlSTkdoZy1TV3ZHNVdfei1ZRmVjYVgxR3RnYklELTVZSUZZeXVwREZtZFpyN2hCcTNrdDNVdHA1M3ZSOTFSVnZhaTROajkya0M2bVdoX05xRDNpd0hTQjJhR1JrS3B0T1E2ODF30gHLAUFVX3lxTFBVZk5mTndOcUxzdlo5QkZQSzR0QWgtc0dzOTVtTHhNaU1fQUcta1FfNVpMYWo0OUdvSlhrS2pNMmdVMzB0WjdEQ2twMDMwMzk1Z0Z2THY2aG5MemhKZHhrRTc2M2RjWE92b3YxWGFGSDFHNUlRX3pGZEQzQzZhRU5jVEtHN1QxU2pDWTRzdXNBakRqcHJ0M1FCWHhQNE5ybzR5cXFWSDA0eGZhVDBSejNaNUhzXzV2QURXSVNFRWFIR1NKMkJ3amVZcUxB?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Fortune India on 2026-12-03. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Fortune India publication."
     }
   ]
 }

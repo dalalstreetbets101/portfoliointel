@@ -11,10 +11,10 @@
   "fifty_two_week_low": 251.5,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-08) Tata Sons IPO: From Tata Steel to Tata Power, who could sell shares? - India Today [India Today]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-08) Tata Technologies shares free of encumbrance in FY26 - scanx.trade [scanx.trade]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "(2026-12-03) Tata Motors expands scrappage network with 15,000-vehicle Jamshedpur facility - Manufacturing Today India [Manufacturing Today India]",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
-      "date": "2026-12-08",
-      "headline": "Tata Technologies shares free of encumbrance in FY26 - scanx.trade",
-      "category": "Government Policy & Regulatory",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlZ5QXpZcnFLV3M3Nlk1ZXFfczNhaWxqa191YlBKbk14TlV6R1VrejYzc25DbHVBQWtEMmRieVhjMFc0NHFTbDRnUVJHUnZ1LTg3bVQtUVdGUDlRMVdFVW5STTE3SDBaX19oQzI4bTQ0WF9pVlhacy1Pc253b05UYW1USjRkdk9LY29HM3NKUlpwenk3c1JtNzJJa2MtQ2RzUjRGVGtCbDZuR05pVkE?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
       "date": "2026-12-03",
       "headline": "Tata Motors expands scrappage network with 15,000-vehicle Jamshedpur facility - Manufacturing Today India",
       "category": "Capex & Expansion",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Manufacturing Today India publication."
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Tata Sons IPO: From Tata Steel to Tata Power, who could sell shares? - India Today",
+      "category": "Strategic Corporate News",
+      "source_name": "India Today",
+      "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeXFjdy1TWjlxSUNNYXBueGNfdG9tZ29aTDFUZ2RZMzRDSTEtSHZDTnJkaUZBcDVydWoyZ01MeWcwQzdQZzYtODdSYlYtSDEzUXlRd29qZ044WDlxcTdrN040RW1nSFNtMFJBcnZDMnZnTGdqOWwwdEZqVmlvT3hWRnd4NGZNUk9ybzFaRDhwSU9vZnNoM2t2QTg4MkpBY2xlR3MzR0lQbjk1WHF5RUZtQU1SWmpad2habDdUVHFaWEdVYWlZb0RkOERKYnNod3o2SE5FeTBpNHUtUl9ZaWY1VGtYcFHSAeQBQVVfeXFMT3lxY3ctU1o5cUlDTWFwbnhjX3RvbWdvWkwxVGdkWTM0Q0kxLUh2Q05yZGlGQXA1cnVqMmdNTHlnMEM3UGc2LTg3UmJWLUgxM1F5UXdvamdOOFg5cXE3azdONEVtZ0hTbTBSQXJ2QzJ2Z0xnajlsMHRGalZpb094VkZ3eDRmTVJPcm8xWkQ4cElPb2ZzaDNrdkE4ODJKQWNsZUdzM0dJUG45NVhxeUVGbUFNUlpqWndoWmw3VFRxWlhHVWFpWW9EZDhESmJzaHd6NkhORXkwaTR1LVJfWWlmNVRrWHBR?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by India Today on 2026-12-08. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from India Today publication."
     }
   ]
 }
