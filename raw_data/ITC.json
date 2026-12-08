@@ -11,7 +11,7 @@
   "fifty_two_week_low": 252.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-04) ITC Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "(2026-12-02) Happiest Minds Gets CCI Nod for ITC Infotech Merger Deal - Multibagg AI [Multibagg AI]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -19,8 +19,8 @@
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-04) Herbert Smith Freehills Kramer advises BAT on sale of remaining stake in ITC Hotels - Legal Desire [Legal Desire]",
-    "promoter_activity": "(2026-12-04) Herbert Smith Freehills Kramer advises BAT on sale of remaining stake in ITC Hotels - Legal Desire [Legal Desire]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
@@ -40,36 +40,36 @@
       "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
-      "date": "2026-12-04",
-      "headline": "ITC Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xeDVkak5VUEp4dFd2RFJ0d01LakZ2X05GbVdCUS1EdjdRdlZBU1RSOFdoQzlsbHZFMkszZlJVUExMZUFXR3BZb1R3NWpFdElkNWRyc1AzYVFTLXh2WXNkUjNrSHBnUkNs?oc=5",
+      "date": "2026-12-03",
+      "headline": "ITC Infotech Merger With Happiest Minds Clears Indian Antitrust Review - Securities.io",
+      "category": "Corporate Action & M&A",
+      "source_name": "Securities.io",
+      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelJjNGVFbjBpYzNlWTNWb0FmTG9RVDlwVWRGejF3REdkcTVhOC0yTjVRNVZ0cC1qSXlVaE9oWXVtY2FRZlJPdmZuN2NoaG94b3FkcFR3OHliY1AtanVQbUQyM3YxeGY1enFHYjBxTDk4VWUzbHlJa3E2czZHQ3hjUTRodmVkZ1ZDWEtRd0pqRUlqQ1A4d3cxQ2FDUFgtUQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-04. Corporate development in Financial Performance & Results.",
+      "short_term_impact": "Reported by Securities.io on 2026-12-03. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
+      "hidden_implications": "Information verified directly from Securities.io publication."
     },
     {
-      "date": "2026-12-04",
-      "headline": "Herbert Smith Freehills Kramer advises BAT on sale of remaining stake in ITC Hotels - Legal Desire",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "Legal Desire",
-      "source_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUNOVkl0ZzRJM09CVWNib05QSmV5aUNiTmY5LVBGTk1XSlNjY1R5NVJkNXg1UVUtaWhWUk9EREl6elphR08tcmd5NUpYalcxNzJNVFRReUNKbWhyRnpZek1MaVpxbWdBUGZLT2hFb1VIOFNHVlhRdGVxTEUxQUszSFZiRXB6X1FzMWRzMHV4SXpHSTBweGxZbVVQMjFGZGpFeW0yQ3h1RVJrYnhp?oc=5",
+      "date": "2026-12-02",
+      "headline": "Happiest Minds Gets CCI Nod for ITC Infotech Merger Deal - Multibagg AI",
+      "category": "Corporate Action & M&A",
+      "source_name": "Multibagg AI",
+      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGxoSVhPeWlXdDR4ajdQejl2MGdXV1FiUTVDMThMZTFXY0VmWk13TjREdlJ6cWpLNG9EeUd3azZOUXFaRmh5SVNlZUF3T2s2R2tWV2RSdWNrUDV6QzJ2N0VSallOcGNIRk40bS0zOVpJSnpKSlVBS0FaQlJrNVozNEt4TjlGY3JiN2Vwcjdqa19CbVl1WGVyR3d5TzY4b1NoQjNpRGRmeG1vSkU?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Legal Desire on 2026-12-04. Corporate development in Institutional & Promoter Activity.",
+      "short_term_impact": "Reported by Multibagg AI on 2026-12-02. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Legal Desire publication."
+      "hidden_implications": "Information verified directly from Multibagg AI publication."
     }
   ]
 }

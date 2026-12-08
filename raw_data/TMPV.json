@@ -11,34 +11,18 @@
   "fifty_two_week_low": 251.5,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-01) Auto dispatches in November see a mixed bag on y-o-y basis - TradingView [TradingView]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-08) Tata Technologies shares free of encumbrance in FY26 - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-08) TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas - Moneycontrol.com [Moneycontrol.com]",
+    "demand_cycle_changes": "(2026-12-03) Tata Motors expands scrappage network with 15,000-vehicle Jamshedpur facility - Manufacturing Today India [Manufacturing Today India]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "(2026-12-07) Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin - Kotak Neo [Kotak Neo]",
     "promoter_activity": "(2026-12-07) Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin - Kotak Neo [Kotak Neo]"
   },
   "developments": [
-    {
-      "date": "2026-12-08",
-      "headline": "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas - Moneycontrol.com",
-      "category": "Capex & Expansion",
-      "source_name": "Moneycontrol.com",
-      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONElITjVnYUxNRnFoWE1OSHVmVzY0MmpHbWN6RlN5RngwQTBTQkR6T3BVRk91M2tjaVhfUXZOTmFSdjVLQzNhSXkzQ3hjUmwzbUprajFDYW1idVNjekVPWFJEV0ZOWDAzMS04RF9NV1FObjJjRHU5bWh5bThuTExRdjFDR19oQVdrbHcyRzh3cTJjSzNVVmdSRVNCUUhOWkRYc2NJd3FzTzRFLWh6dGc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Moneycontrol.com on 2026-12-08. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
-    },
     {
       "date": "2026-12-07",
       "headline": "Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin - Kotak Neo",
@@ -56,20 +40,36 @@
       "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
-      "date": "2026-12-01",
-      "headline": "Auto dispatches in November see a mixed bag on y-o-y basis - TradingView",
-      "category": "Financial Performance & Results",
-      "source_name": "TradingView",
-      "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanFjaXdOVE1zSkEzeXU2N3RHSEJFcEpkd3FaM044bU5BM0pvVG9ULXktN0s3VXFPaERVcjVrcVdfYVdmMy04Z0NNSkpCenFseXhzTWFabEp3NFJLSXo3Tzd0eDhVYzREUUJmak5QbUE4cURST1lQSVFySWNDR2pHQ3JLM0VIcThVbE91czJoNHhkSnd6Y05ZYXFDTUJ1d0dVeXh6NlpjdU56eEZ6RlVBN1RTcDNRdw?oc=5",
+      "date": "2026-12-08",
+      "headline": "Tata Technologies shares free of encumbrance in FY26 - scanx.trade",
+      "category": "Government Policy & Regulatory",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlZ5QXpZcnFLV3M3Nlk1ZXFfczNhaWxqa191YlBKbk14TlV6R1VrejYzc25DbHVBQWtEMmRieVhjMFc0NHFTbDRnUVJHUnZ1LTg3bVQtUVdGUDlRMVdFVW5STTE3SDBaX19oQzI4bTQ0WF9pVlhacy1Pc253b05UYW1USjRkdk9LY29HM3NKUlpwenk3c1JtNzJJa2MtQ2RzUjRGVGtCbDZuR05pVkE?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by TradingView on 2026-12-01. Corporate development in Financial Performance & Results.",
+      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Government Policy & Regulatory.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from TradingView publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Tata Motors expands scrappage network with 15,000-vehicle Jamshedpur facility - Manufacturing Today India",
+      "category": "Capex & Expansion",
+      "source_name": "Manufacturing Today India",
+      "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGhLWk1KR2xNaDZZcDhoR0VVWWFVLVUxaDdTaHVpRkdFZlBYQUNIYWtaUVR0aWJCUmd4U1dFX3JZLXZfSWg5eFdyUXhOSWZPQmNWRFVkYk5Ma0ZYRC1oSHJfNWdLQkdQRW1WVUZEOGRycjlmYjBfYW1iN3R1d0ItZ05TdzYyNm5CcFI4WkIydEUyRmtDVV9rWF92SDRnVVZobnpmY3pzdFRPbWFqcGNYZ19KVmtBcVk?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Manufacturing Today India on 2026-12-03. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Manufacturing Today India publication."
     }
   ]
 }

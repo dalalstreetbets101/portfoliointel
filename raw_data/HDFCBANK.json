@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from Outlook Money publication."
     },
     {
-      "date": "2026-12-08",
-      "headline": "HDFC Bank's Rakesh Singh Resigns, Exit In Feb 2027 - BW Marketing World",
-      "category": "Management & Strategy",
-      "source_name": "BW Marketing World",
-      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXB2T0JzVldZaGVFY0tCV1pXMEFwZHctcmVfY0VsYk9ic2t6RkZBbkRSdDlhM2R0WHllVno2dXdkWWZtYlNoZmhYMDhkREpSbnA0azdJNnlGZ0JzeEwxUnEwTWFhTTkzcThVb1VIUm8zVktNdDljd0ZvallrMzNVMWRJbTVpajhuX184V0R4RXkzTzFZaHppUGRVZXY1MUZsbkZvQnhlOA?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by BW Marketing World on 2026-12-08. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from BW Marketing World publication."
-    },
-    {
       "date": "2026-12-06",
       "headline": "9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right? - TIKR.com",
       "category": "Strategic Corporate News",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from TIKR.com publication."
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "HDFC Bank's Rakesh Singh Resigns, Exit In Feb 2027 - BW Marketing World",
+      "category": "Management & Strategy",
+      "source_name": "BW Marketing World",
+      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXB2T0JzVldZaGVFY0tCV1pXMEFwZHctcmVfY0VsYk9ic2t6RkZBbkRSdDlhM2R0WHllVno2dXdkWWZtYlNoZmhYMDhkREpSbnA0azdJNnlGZ0JzeEwxUnEwTWFhTTkzcThVb1VIUm8zVktNdDljd0ZvallrMzNVMWRJbTVpajhuX184V0R4RXkzTzFZaHppUGRVZXY1MUZsbkZvQnhlOA?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by BW Marketing World on 2026-12-08. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from BW Marketing World publication."
     }
   ]
 }
