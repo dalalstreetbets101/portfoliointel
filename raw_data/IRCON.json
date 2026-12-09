@@ -3,15 +3,15 @@
   "company_name": "Ircon International Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 106.96,
-  "change": 0.03,
-  "change_percent": 0.03,
-  "prev_close": 106.93,
+  "ltp": 107.8,
+  "change": 0.84,
+  "change_percent": 0.79,
+  "prev_close": 106.96,
   "fifty_two_week_high": 186.44,
   "fifty_two_week_low": 95.76,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-08) Ircon International consolidated net profit falls 44% in Q1FY27 - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-08",
+      "headline": "Ircon International consolidated net profit falls 44% in Q1FY27 - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU25HQnlyVXpOOVJtX3diX1dfZFBzOE13d2drSEtGU1NlM1BMUWU0QlZscEdwcjhJVWxRUTdvVm81bjZwRjZTSUxTUUxKTk16NGY1ZmpXX1lsblNJdTBXQ0RTdkpMbDg1T0txNGw4ajlDME5TcTF3eVNVdnFLOWpkYUp5bVBaN0ZMZDNvUlc3RVF6LTlZSmNsaG50dlRmLWxyQUJSeUNXN3d4V2RFbTFLd0dTYjdpc1d5eFBjWlZfMUZ1UQ?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
     {
       "date": "2026-12-04",
       "headline": "Ircon International Stock Price Forecast. Should You Buy IRCON.NS? - StockInvest.us",

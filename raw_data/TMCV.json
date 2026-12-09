@@ -2,16 +2,16 @@
   "ticker": "NSE:TMCV",
   "company_name": "Tata Motors Commercial Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
-  "ltp": 419.55,
-  "change": -5.25,
-  "change_percent": -1.24,
-  "prev_close": 424.8,
+  "news_found": false,
+  "ltp": 421.6,
+  "change": 2.05,
+  "change_percent": 0.49,
+  "prev_close": 419.55,
   "fifty_two_week_high": 509,
-  "fifty_two_week_low": 353.5,
+  "fifty_two_week_low": 357.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-02) Tata group shares surge up to 12% on Tata Sons listing hopes - The New Indian Express [The New Indian Express]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-02",
-      "headline": "Tata group shares surge up to 12% on Tata Sons listing hopes - The New Indian Express",
-      "category": "Strategic Corporate News",
-      "source_name": "The New Indian Express",
-      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVFNfR3RYMk9WQzdWbEc0TUM0THJYSWlLMVRxMU9vbTNJbHJpUWYtZERYeXQ1OG9OQzRlYzdfb2c1Z0lWWFRhUHpYZy1Cb0NFQWpqbXNtNXRpTmNicDB2NXlxbWYzU2l4OHJfc1BGMi1haUljLVRGdTUyeGVINVdMRm1MaDFtMHNSdzVPUERLU3l0djRCRVpmaGRaUzJ1WmRJbWUzUHI2WERqTHRpSzIxTTZ2Y9IBwAFBVV95cUxPbkdRWEE5VFZFZWlTR0NPcWVLUU9aYTlXaERnQWtFb29USEZZVGNJYUY4Z2YyZkJFOHhzTGl3aDZkUVc5QzFwWGJoMU82dnR6SzEtbjFoUC1ZQ0xGOGdNLU9OZ3RDUVRmYlFpeWliUm9fbGZJdy1ZVldEbGtOcGUzS1J6WUZESGhZSlpMQUJVNU1GZmJKY25WT0dZZjlEa05FRlF1UGZuNzR4UWpYMHVpaTd6bGMzaGxjLWJCZUdUeDY?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The New Indian Express on 2026-12-02. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The New Indian Express publication."
-    }
-  ]
+  "developments": []
 }

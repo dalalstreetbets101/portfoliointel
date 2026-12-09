@@ -3,26 +3,42 @@
   "company_name": "State Bank of India",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 1123,
-  "change": -6.8,
-  "change_percent": -0.6,
-  "prev_close": 1129.8,
+  "ltp": 1132.5,
+  "change": 9.5,
+  "change_percent": 0.85,
+  "prev_close": 1123,
   "fifty_two_week_high": 1234.7,
   "fifty_two_week_low": 933.9,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-09) ICICI Prudential, SBI Funds Said to Buy Into Adani Power Sale - Bloomberg.com [Bloomberg.com]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-04) Bank holidays in December: SBI, HDFC, ICICI branches to be closed on 17 days this month; Check full RBI calendar here - Livemint [Livemint]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-07) Got 'AAA' rating, yet SBI terminated him over 'misconduct'; Bombay HC orders reinstatement - The Times of India [The Times of India]",
+    "order_inflow_changes": "(2026-12-06) Two more bank staff held in gold loan fraud case in Bhubaneswar - The New Indian Express [The New Indian Express]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-09",
+      "headline": "ICICI Prudential, SBI Funds Said to Buy Into Adani Power Sale - Bloomberg.com",
+      "category": "Strategic Corporate News",
+      "source_name": "Bloomberg.com",
+      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTFqVDI2TkRyanBPaEZDRWNndjRkMUJSYUdPam5aalJpVjVzWDdTU2x4WGllWk9janJ0MWpLdnJyb2FIR0pGa2pybWdKaXFDMDBFU0dMTVJDd0ZUXzNSTC13Y3hxU0Fralc1UVNkNE84cWZ0NDNidXdzb3p4ZnN5UUh5UGlyZFp3WjB0dFRnTnQ1cVo2U19TbEJyMGJJV2dWc0xyYkFmeGI3UEhXYzg0VDIwMlFhaUl4NUxwS3kzZE5QQQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Bloomberg.com on 2026-12-09. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Bloomberg.com publication."
+    },
     {
       "date": "2026-12-04",
       "headline": "Bank holidays in December: SBI, HDFC, ICICI branches to be closed on 17 days this month; Check full RBI calendar here - Livemint",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The New Indian Express publication."
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Got 'AAA' rating, yet SBI terminated him over 'misconduct'; Bombay HC orders reinstatement - The Times of India",
-      "category": "Order Inflows & Contracts",
-      "source_name": "The Times of India",
-      "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX3NteGYxSmxOWGZlZGNaeDVpMUZKXzYyNE5lendjZE50UkdXVjk5VHZZeDVPTG8tcWZESWhkLTJPdnIzRXRydG8tU2VqeDl3Nmt0OXFCbE4ySGd6VTI0M0RoeUI5WGNLeU5xdXIzUHFKeGZQWlZhVVR0Z29ZX2pOOW14NldGN2h1Q0cwdFlock1VNFFubXotY1ZGel9tbmJQaDR5UWV4MmtkNlhaemp6MkE2RHFzZTRKQVFibkl6TUIxTFp2SDlrWl9Ld0M1VUE0R2JjWUZLbGJtb3lQOWJ0YXVrMkc3V0huZkk0ZzJ30gHzAUFVX3lxTFAxZXRtYjRjclM0NmswWnl2VW9XVTRLYXdwc2MtaVBjZ0dYQlVmX2tQZUpHZjFYREIzNGs2TUFJaVl6OXY4bXViOHVWZ04xSHVyYXlUc1FzUmpHVmlLMzBrNEw4a2oyODVSRVdCTy1mRnppcTZSR21heDNtRzNLU0ZiOXc4VzNxaktPZXNnbUpoeko1ejhyaFZfWVVTNzNROUgzUVNXTHZXYVJQZndVWVlfU3ZLRjhwMFNUSXp3d0NLbk9hWC1hbmNHRnZKQXh5N0lKNGttQ1NVcTdmWHdjYzY2THZJNUFYTzNtQTR4SkY0d3o2OA?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Times of India on 2026-12-07. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Times of India publication."
     }
   ]
 }
