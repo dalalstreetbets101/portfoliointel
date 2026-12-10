@@ -3,21 +3,21 @@
   "company_name": "ITC Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 300.95,
-  "change": 0.45,
-  "change_percent": 0.15,
+  "ltp": 301.1,
+  "change": 0.6,
+  "change_percent": 0.2,
   "prev_close": 300.5,
   "fifty_two_week_high": 409.5,
   "fifty_two_week_low": 252.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-03) ITC Infotech Merger With Happiest Minds Clears Indian Antitrust Review - Securities.io [Securities.io]",
+    "direct_company_news": "(2026-12-08) ITC Hotels Posts Q1 Gains, Advances Expansion Strategy - https://safariindia.com/ [https://safariindia.com/]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-09) A pinch of salt against anaemia: ITC’s Aashirvaad Iron Shakti Salt wins Maternal & Child Nutrition Product.. - ET HealthWorld [ET HealthWorld]",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-04) Itc Stock Price Forecast. Should You Buy ITC.NS? - StockInvest.us [StockInvest.us]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from ET HealthWorld publication."
     },
     {
-      "date": "2026-12-03",
-      "headline": "ITC Infotech Merger With Happiest Minds Clears Indian Antitrust Review - Securities.io",
-      "category": "Corporate Action & M&A",
-      "source_name": "Securities.io",
-      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelJjNGVFbjBpYzNlWTNWb0FmTG9RVDlwVWRGejF3REdkcTVhOC0yTjVRNVZ0cC1qSXlVaE9oWXVtY2FRZlJPdmZuN2NoaG94b3FkcFR3OHliY1AtanVQbUQyM3YxeGY1enFHYjBxTDk4VWUzbHlJa3E2czZHQ3hjUTRodmVkZ1ZDWEtRd0pqRUlqQ1A4d3cxQ2FDUFgtUQ?oc=5",
+      "date": "2026-12-04",
+      "headline": "Itc Stock Price Forecast. Should You Buy ITC.NS? - StockInvest.us",
+      "category": "Capex & Expansion",
+      "source_name": "StockInvest.us",
+      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDWGdaZ3dYUzdEWDJtb0Q0S1N2RHJKZHJGQk9UUnd2X29XbGJWc1ZLN1hSSTV4UWMzU3JLUXVUSHpPZW1IOFVnMVpfVQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Securities.io on 2026-12-03. Corporate development in Corporate Action & M&A.",
+      "short_term_impact": "Reported by StockInvest.us on 2026-12-04. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Securities.io publication."
+      "hidden_implications": "Information verified directly from StockInvest.us publication."
     }
   ]
 }

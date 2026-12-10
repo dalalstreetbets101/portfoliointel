@@ -1,8 +1,8 @@
-const systemHealth = {
+﻿const systemHealth = {
     "message":  "System is fully operational.",
-    "lastRun":  "2026-12-10 03:53:01",
-    "lastResearchUpdate":  "2026-12-10 03:53:01",
-    "schedulerAppState":  "Ready",
+    "lastRun":  "2026-12-10 18:02:15",
+    "lastResearchUpdate":  "2026-12-10 18:01:06",
+    "schedulerAppState":  "Running",
     "schedulerDirectState":  "Ready",
     "status":  "Healthy",
     "rawFilesAgeHours":  0

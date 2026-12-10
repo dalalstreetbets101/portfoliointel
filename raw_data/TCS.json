@@ -3,9 +3,9 @@
   "company_name": "Tata Consultancy Services Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 2665.3,
-  "change": -27.7,
-  "change_percent": -1.03,
+  "ltp": 2670.1,
+  "change": -22.9,
+  "change_percent": -0.85,
   "prev_close": 2693,
   "fifty_two_week_high": 3350,
   "fifty_two_week_low": 1976.8,
@@ -18,11 +18,27 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-09) TCS wins deal to modernise Bureau of Indian Standards digital portal - ET Telecom [ET Telecom]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-09) BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform - The Hindu [The Hindu]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-08",
+      "headline": "TCS selected as the first systems integrator to bring Mistral’s Crash Dynamics model to global auto-makers - Tata Consultancy Services",
+      "category": "Strategic Corporate News",
+      "source_name": "Tata Consultancy Services",
+      "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVUZWZzhMSE52M1R4VWVOYlR0MHc4TFJsbVloS19MVTZicDlQNTlhbjNmQkpDS3J6enVwUGJKRFBOS3kyeGQ1QW8yR2xNTEswZHZCRGtjWHdEbzUxaVJVNjg0RXd4MkNmOG85SVZtYXNPNU9JZTBmdDRvR3BoSDNMUTFRalNvMW5lM2pzTDR3ZlpMX0hLYmE4OEtNUnM1UnVkc3d1UTdNTE5QUkdSUmxLcTZwTEJsc2pUV0JrT2Yxd0pWV2JudzZIX1JXdGhKS2xuTGtYNmYwZV9RbDdvdzY4?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Tata Consultancy Services on 2026-12-08. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Tata Consultancy Services publication."
+    },
     {
       "date": "2026-12-04",
       "headline": "TCS Outlook for the Week - Equitypandit",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from ET Telecom publication."
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform - The Hindu",
-      "category": "Management & Strategy",
-      "source_name": "The Hindu",
-      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjAzZUhOenZPSThVTEM0RXZDOTUwem5KcDhGZHltY1RPYXpoTEJNd3Z6ZUtVMS1sN1kwZHdaZWJuSDVTLWRvaDZTS0toMTdaRGVnS0hVc2RiRl9KUm9KZjhVODJjYWQ2SmNWS3ZVM2k2WE9OVlAyT0xKQWdoRDBXRkgzV0IzZk83V1R2dlFmcHJYYmFuYjgxRzVSQlBJNlZndk9UVUhtazZPTGFKemRXZExneHh1eDJWZ3VyWjExOUx4X0VHdlRBRHBlTlJ6OThaekRuYkhDUzjSAd8BQVVfeXFMT3NYcHdac19NbEUtRWVFWFVBWDBuTGlzRDFXV19rN3ZtSGIxQ3RCc2RwUTZVeGhWbnV6b3NNak1aOG91VEhneUlnX09PNXpISkg3UlFjOTZTdkpFZ0plTXRLNjdkZzhjRlM2aHdpMGRPb0Q4dlc3cHZfSHdxS1liWENyMUl1cC0tVko2OXExNWNka3dmV3FNVHRDNnhYejRkclYxclV1X2FmMzJvR2hKZnZ0Z1ZWaTVoQkNKYmVYdzFoaEg1WU1Zek5RLTZHOHE2WTg4ZS12a3VWTmZPc1hmSQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Hindu on 2026-12-09. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Hindu publication."
     }
   ]
 }
