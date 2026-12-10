@@ -2,7 +2,7 @@
   "ticker": "NSE:PNGJL",
   "company_name": "P N Gadgil Jewellers Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
+  "news_found": false,
   "ltp": 588.75,
   "change": 1.65,
   "change_percent": 0.28,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 503,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-08) P N Gadgil Jewellers PNGJL Q3 FY27 Store Expansion - Kalkine India [Kalkine India]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,54 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-08",
-      "headline": "P N Gadgil Jewellers Plans 10 New Retail Stores in Q3 FY27; Shares Rise 0.98% - HDFC Sky",
-      "category": "Financial Performance & Results",
-      "source_name": "HDFC Sky",
-      "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X29rRkdfQzY2YmttZl84Z1RJeGQ3WlE2UzJ3QzhpREZ6NWdJRjZUZGZGUGJHVGRpLVZTb1UzMm1BSF9jY1Y1NHRkRG45aEhDQmZzRE02Tmh2dUtRR1dnOXE3N1NrdEdCT1hTYjNyLUcxeDd1Snc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by HDFC Sky on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from HDFC Sky publication."
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "P N Gadgil Jewellers plans 10 new stores in Q3FY27 - scanx.trade",
-      "category": "Financial Performance & Results",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR09qdjRIMjZZMmxiOFZ1VzJUVk5QXzE0VFRyYmxoN0hRT0FCWGYwVURxLWY5OWVQRUV6OGRNQ2NhQmYtZ1VwTlF1N195VzY4dmlOZ2VrcG5BWXl5cVJVeEQtUkZuMnpRLXdTRXZaN0ZaWVV3TG95YXdNUldUNlYxcl9yd2lCR2g1blBBeUFJUGduREpIbm85UHdRbzlJaG1NV1U2NEoyYUVwMmV5Z0oySzlPTTJsaGNad3VNNE82LXo?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "P N Gadgil Jewellers PNGJL Q3 FY27 Store Expansion - Kalkine India",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMExIb0RXYkZfazhtR2xjRHQ4akc5TVpIMFVGZW9ZQW9sbFI2QnNPVUo1U1Y5MzA4djVCRF9KSk05SFkxejhQTTRaRDRaZFEtajJiY20yV2VOMzdOdzdGTkFwZ3NZRnozLW84ejh0ZDBHVkVFUjRQUkZRM3g2MHJ1Y0RaMTB1aW9qZktoeUlwWTQ4UU1LNDdia0g4QWFvYVBmSmVQMXp5dVBNNnBVQ3BtWnE5Vm52UQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kalkine India on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
-    }
-  ]
+  "developments": []
 }

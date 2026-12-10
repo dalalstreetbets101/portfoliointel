@@ -11,7 +11,7 @@
   "fifty_two_week_low": 267.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-08) Birlasoft fixes July 10 record date for ₹4 final dividend - scanx.trade [scanx.trade]",
+    "direct_company_news": "(2026-12-04) BSOFT Outlook for the Week - Equitypandit [Equitypandit]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-08",
+      "headline": "Birlasoft fixes July 10 record date for ₹4 final dividend - scanx.trade",
+      "category": "Corporate Action & M&A",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0doZ3dWbmNIREpaeUVpTlZJLTUtZUZDU2xzY2VWMGk1SXdVbHA2WHlIZVRJNDhUT0owSEYtWko5YXgyMkt3dUsyODFhZk5pYkNFWndZcnY4RXIyOElDNUZTbjVfQnhmNDRnR0pSbW5oMEpIM2ZqVDlpdE9HX0Y4UFBMb2lmeldpU0trWUtHVzVsRHkxakVlYjlMX2lKS3hOREJITjRDUnVteHU3c0ZGbW4xQ0FzS1k?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
     {
       "date": "2026-12-08",
       "headline": "Madhavan Hariharan Takes Charge as CEO and Managing Director of Birlasoft - https://hrtoday.in/",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Equitypandit publication."
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Birlasoft fixes July 10 record date for ₹4 final dividend - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0doZ3dWbmNIREpaeUVpTlZJLTUtZUZDU2xzY2VWMGk1SXdVbHA2WHlIZVRJNDhUT0owSEYtWko5YXgyMkt3dUsyODFhZk5pYkNFWndZcnY4RXIyOElDNUZTbjVfQnhmNDRnR0pSbW5oMEpIM2ZqVDlpdE9HX0Y4UFBMb2lmeldpU0trWUtHVzVsRHkxakVlYjlMX2lKS3hOREJITjRDUnVteHU3c0ZGbW4xQ0FzS1k?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }
