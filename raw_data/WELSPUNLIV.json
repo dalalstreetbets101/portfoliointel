@@ -3,11 +3,11 @@
   "company_name": "Welspun Living Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 290.95,
-  "change": -0.95,
-  "change_percent": -0.33,
-  "prev_close": 291.9,
-  "fifty_two_week_high": 295.95,
+  "ltp": 284.5,
+  "change": -6.45,
+  "change_percent": -2.22,
+  "prev_close": 290.95,
+  "fifty_two_week_high": 293.9,
   "fifty_two_week_low": 107.1,
   "currency": "INR",
   "canvas_categories": {
@@ -24,22 +24,6 @@
   },
   "developments": [
     {
-      "date": "2026-12-08",
-      "headline": "Welspun Living's Nevada unit hits full production, targets $60m FY27 revenue - scanx.trade",
-      "category": "Financial Performance & Results",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNREtBdnZkNzl0SDREVW5IR0FMVlNWUFloaTBzTzMxaHd4dVNpUlJLUlRwangxcDJFV0ZGb3dsajdtZzNsWTVvVVZ4enFsbTVYV3RQZEtMd1QzZmc1cktweXVqRGFEUmZfWEx2RlVTV2REODdBYVRLYXdwSUltX2FKNmNSel83UC1CZFBhV2FfaDBteXJkZnVCR3VENVh3Uk5ka2pkV2pPSm1nTGxVVFVyaDVzdUVmWkpueUJTVko5TEc3MzhPY0oyWURfTWc0ekg3cW03VkJQTEMyS2UzMDdRamtGZWsxVE5SWXFmLTFn?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
       "date": "2026-12-10",
       "headline": "Textile Stocks Rally: Kitex, Gokaldas Exports, Indo Count, Welspun Living Gain Up To 33% In A Month - Kotak Neo",
       "category": "Strategic Corporate News",
@@ -54,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kotak Neo publication."
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Welspun Living's Nevada unit hits full production, targets $60m FY27 revenue - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNREtBdnZkNzl0SDREVW5IR0FMVlNWUFloaTBzTzMxaHd4dVNpUlJLUlRwangxcDJFV0ZGb3dsajdtZzNsWTVvVVZ4enFsbTVYV3RQZEtMd1QzZmc1cktweXVqRGFEUmZfWEx2RlVTV2REODdBYVRLYXdwSUltX2FKNmNSel83UC1CZFBhV2FfaDBteXJkZnVCR3VENVh3Uk5ka2pkV2pPSm1nTGxVVFVyaDVzdUVmWkpueUJTVko5TEc3MzhPY0oyWURfTWc0ekg3cW03VkJQTEMyS2UzMDdRamtGZWsxVE5SWXFmLTFn?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
       "date": "2026-12-08",

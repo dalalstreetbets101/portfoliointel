@@ -3,10 +3,10 @@
   "company_name": "Indian Renewable Energy Development Agency Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 120.48,
-  "change": -0.85,
-  "change_percent": -0.7,
-  "prev_close": 121.33,
+  "ltp": 118.06,
+  "change": -2.42,
+  "change_percent": -2.01,
+  "prev_close": 120.48,
   "fifty_two_week_high": 149.48,
   "fifty_two_week_low": 98.78,
   "currency": "INR",
@@ -17,15 +17,30 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-05) IREDA Board Approves Up to ₹2,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo [Kotak Neo]",
+    "demand_cycle_changes": "(2026-12-04) IREDA secures $100 million ECB facility from SBI - TradingView [TradingView]",
+    "management_commentary": "(2026-12-05) IREDA Board Approves Up to \u20b92,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo [Kotak Neo]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
+      "date": "2026-12-11",
+      "headline": "Indian Renewable Energy Development Agency Ltd - 544026 - Disclosure Under Regulation 30(5) Of The SEBI LODR Regulations, 2015",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dbb3e14e-3731-4a6f-8939-70a1b10845f1.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 544026.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
       "date": "2026-12-05",
-      "headline": "IREDA Board Approves Up to ₹2,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo",
+      "headline": "IREDA Board Approves Up to \u20b92,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo",
       "category": "Management & Strategy",
       "source_name": "Kotak Neo",
       "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWWFOTW8teGc5LUZkWDNvZWplZHpmNmswMEVfeE9LLVhNcXhKVjFSNkxiSWlxSzc1N1MxVWM3S1otbDRpZkdnS3NnOUVOa29FcG9vOFBkSlFIQjJiZU1WYzg0VWllMzRVUHI1cjZTRDEwaHA5ZHc4aUJ6c3ZnRnFPY3BQWjQwT0tjakZsR2ltSzhtVThGTlRZUllhaFhreHpJQ1Q5cjQwUjNLNG1Db3hYc2p4QzVRb3NZd3dJUEJ2cDNQLWhCQVVOVFhMNEk1dTR4eXJ3a3Zn?oc=5",
@@ -38,22 +53,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kotak Neo publication."
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
       "date": "2026-12-05",
@@ -70,6 +69,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from BusinessLine publication."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "IREDA secures $100 million ECB facility from SBI - TradingView",
+      "category": "Capex & Expansion",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVHVyNUY0MVF4c1dpY3R4bWpaeWt6R0txQklmNXFPQndRaExUa242NmhobWFEOHRpRzNGRHhhUzh3WklSbV9oZTluaDlyWVFrYVJyTDZOQzlfYmhGcGRpajdIRkpqYmdoMWtQeTdMMVBnZ055NjVRMFBsNm1HNW0wb2x3SnJyc0ZNWTdVNTN6WWpSQW91aW9UM0JfbTJTNEdteGpUZXFRbw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by TradingView on 2026-12-04. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
     }
   ]
 }

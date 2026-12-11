@@ -3,15 +3,15 @@
   "company_name": "Black Box Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 1126.05,
-  "change": 8.6,
-  "change_percent": 0.77,
-  "prev_close": 1117.45,
-  "fifty_two_week_high": 1165,
+  "ltp": 1088.1,
+  "change": -37.95,
+  "change_percent": -3.37,
+  "prev_close": 1126.05,
+  "fifty_two_week_high": 1148.7,
   "fifty_two_week_low": 444.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-07) Black Box Shares Soar 15% on AI & Data Center Boom - Rediff MoneyWiz [Rediff MoneyWiz]",
+    "direct_company_news": "(2026-12-08) Black Box releases Q1FY27 earnings call audio recording - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "(2026-12-07) Black Box shares surge 15% after Rs 74 crore block deal; biggest single-day gain in over 3 years - Moneycontrol.com [Moneycontrol.com]"
   },
   "developments": [
+    {
+      "date": "2026-12-07",
+      "headline": "Black Box Shares Jump on AI, Data Center Demand & Block Deals - Rediff MoneyWiz",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "Rediff MoneyWiz",
+      "source_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkkzV19BY0pSWnZkNWYwNkVvM3ZidTJDVUtQelZQTndXQzZabDM5VVppUGViOTJGWjliQ2VDdVQtb3dGWERRT2FVeVQ5ck9kaUxCLTJ4Z1g2NWVoaE9NM1VUcndxQ0dGMHZubUlxcUFjQ3dvbEg5ZjJsd2hGdDE5UXZWTEVqZmpkUUltYkNnMDdOMTZVb2tqclI3Um5JYXVq0gGmAUFVX3lxTFBPMjFGejBnT2VVSFVJQ1pMOFhNVmNRUzNxVXJDYnpzZl9mcl8tOG82RjZmTkZiU3YtYTlKY19JMlFkRkpZZkhoSmhhc2ZXZTFaYXhnYi1tbFdCdU45T2ZOU3VIMkhUU0o4SlJqVzVfWjhTT2FQZjc1QUR5NXpGaTRIY0tTX3hYd0hzSXl4SXU5N1Fqb1lqbWEtN09IMmVEeE1KV1JUeVE?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Rediff MoneyWiz on 2026-12-07. Corporate development in Institutional & Promoter Activity.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Rediff MoneyWiz publication."
+    },
     {
       "date": "2026-12-08",
       "headline": "Black Box releases Q1FY27 earnings call audio recording - scanx.trade",
@@ -38,22 +54,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Black Box Shares Soar 15% on AI & Data Center Boom - Rediff MoneyWiz",
-      "category": "Strategic Corporate News",
-      "source_name": "Rediff MoneyWiz",
-      "source_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkkzV19BY0pSWnZkNWYwNkVvM3ZidTJDVUtQelZQTndXQzZabDM5VVppUGViOTJGWjliQ2VDdVQtb3dGWERRT2FVeVQ5ck9kaUxCLTJ4Z1g2NWVoaE9NM1VUcndxQ0dGMHZubUlxcUFjQ3dvbEg5ZjJsd2hGdDE5UXZWTEVqZmpkUUltYkNnMDdOMTZVb2tqclI3Um5JYXVq0gGmAUFVX3lxTFBPMjFGejBnT2VVSFVJQ1pMOFhNVmNRUzNxVXJDYnpzZl9mcl8tOG82RjZmTkZiU3YtYTlKY19JMlFkRkpZZkhoSmhhc2ZXZTFaYXhnYi1tbFdCdU45T2ZOU3VIMkhUU0o4SlJqVzVfWjhTT2FQZjc1QUR5NXpGaTRIY0tTX3hYd0hzSXl4SXU5N1Fqb1lqbWEtN09IMmVEeE1KV1JUeVE?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Rediff MoneyWiz on 2026-12-07. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Rediff MoneyWiz publication."
     },
     {
       "date": "2026-12-07",
