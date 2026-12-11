@@ -3,10 +3,10 @@
   "company_name": "Indian Renewable Energy Development Agency Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 120.48,
-  "change": -0.85,
-  "change_percent": -0.7,
-  "prev_close": 121.33,
+  "ltp": 118.03,
+  "change": -2.45,
+  "change_percent": -2.03,
+  "prev_close": 120.48,
   "fifty_two_week_high": 149.48,
   "fifty_two_week_low": 98.78,
   "currency": "INR",
@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-08) IREDA Signs USD 100 Mn SBI Loan Deal As Profit Growth Stalls - TradingView [TradingView]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-12-05) IREDA Board Approves Up to ₹2,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo [Kotak Neo]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
-      "date": "2026-12-08",
-      "headline": "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
       "date": "2026-12-05",
       "headline": "Tech Query: Indian Renewable Energy Development Agency (IREDA), HFCL, Rashi Peripherals, RailTel Corporation of India - What is the outlook? Where are these stocks headed? - BusinessLine",
       "category": "Strategic Corporate News",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from BusinessLine publication."
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "IREDA Signs USD 100 Mn SBI Loan Deal As Profit Growth Stalls - TradingView",
+      "category": "Order Inflows & Contracts",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjdldlhzcWtVczdrUV82bEt2MC1LajFkdTVBWXNHOTAxejNWZ1dTTXo5M1RtUzRJV25WZVBicWhpZ2JyWEtnRTBOTzNUeVh2M3lUdXkxMDlseVN5OEY0SE5aNkhnWkFtODlndEEwdFZFQ01VSmc5blVHbmdreHhkZW4wMDJ6Tzh6UFV5TDQwQjRZZzBJSlUyZEZ0d3MydnNGOHQ0cUxZQ3d5eEszMzFVcnV0NWpNR2VN?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by TradingView on 2026-12-08. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
     }
   ]
 }

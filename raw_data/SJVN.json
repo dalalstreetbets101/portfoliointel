@@ -3,10 +3,10 @@
   "company_name": "SJVN Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 53.87,
-  "change": -0.21,
-  "change_percent": -0.39,
-  "prev_close": 54.08,
+  "ltp": 52.98,
+  "change": -0.89,
+  "change_percent": -1.65,
+  "prev_close": 53.87,
   "fifty_two_week_high": 88.8,
   "fifty_two_week_low": 46.08,
   "currency": "INR",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-03) Tata Power secures 40-year SJVN contract for 330-MW storage plant - Business Standard [Business Standard]",
+    "order_inflow_changes": "(2026-12-08) Avaada wins SJVN award for 260-MW pumped-storage hydro project in India - Renewables Now [Renewables Now]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-09",
+      "headline": "SJVN Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "Financial Performance & Results",
+      "source_name": "NDTV Profit",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QR0lFMnB0anF6OWRZdWVBNExiRDR5eDcxZ1ItOUR3ZnJnLXdKSnNFRGNTOXZra09QNEVFWG9qOGV5RVh4aFhFdUFKOXBoYTM0RTI4N2lqZ3BjemIwWHBhN0tqLTFyel9NZVFn?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by NDTV Profit on 2026-12-09. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from NDTV Profit publication."
+    },
     {
       "date": "2026-12-09",
       "headline": "Avaada secures 260-MW pumped hydro project from SJVN - Asian Power",
@@ -40,36 +56,20 @@
       "hidden_implications": "Information verified directly from Asian Power publication."
     },
     {
-      "date": "2026-12-03",
-      "headline": "Tata Power wins 330 MW pumped storage capacity from SJVN - ET EnergyWorld",
+      "date": "2026-12-08",
+      "headline": "Avaada wins SJVN award for 260-MW pumped-storage hydro project in India - Renewables Now",
       "category": "Order Inflows & Contracts",
-      "source_name": "ET EnergyWorld",
-      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1AxMGpfSW1qcEliaWdWbDN0SmsxS1RhNWVjTE5FU0NQazhjUkVfYjF1Vmw4SVpXMmp2X1BBVS0zTVFnbTAycWxXb1pJTWlpdmhwbHZOSndMeThDWnZiVEJrT0tTR1dfaUpKYVdWdFlLOFU1VFpEeTZMVnduWG41bVNfY0d1a1hjeWMxY091cUlEZThRVG50NmFZellGT2FKal9EVGlyM0VWTDY4U2tEU2FQMWZLQk9Jb19KNzYtYWxCTG_SAcgBQVVfeXFMUGZwS1BJYUk1UzRqTU5qc0hDN19vLUZQRDhBcjVuVVZGTU1RM0FfSG0wY3hHOE1fQThqRVR4VGpNalItdmdNYWFONDFOdm43ZHBadTdrQktLZmw0V29ISFBpZ3gzbkNtbnNReHJFMWgxTVI5bHFreGpyRkwxUl9sVXo3VlFOY2tyRVRnZjJrWFdOaDh2VWJmUTJjNjZ0X2pLQVlVSWxfZG1CYm9QeWlHdk5lVVo3S05mMmhJaTFnSS1wNExtbS13N1g?oc=5",
+      "source_name": "Renewables Now",
+      "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGtZMk1YYUxCbVcwem14c3kwOFJYZmRfc1o3ekQ2TGpkTHd4QnZiTXhndzdBSEg1TkNGSWZlQWkxRUxPMUdEb2kyVE1jT3loOXB0WlNoM2RWRUlJVjFsTlQ5VnFnbS1KTHJvVldZdW1SRmxZMDVWZUE4UWN5X3ZQaTJhU3UyVlBpM1V6bXV6VU8wc2VDbTFOVTJwd05mbHRpUHAwZTUzYkluTDFqTjAyTA?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by ET EnergyWorld on 2026-12-03. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by Renewables Now on 2026-12-08. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from ET EnergyWorld publication."
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Tata Power secures 40-year SJVN contract for 330-MW storage plant - Business Standard",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3FYRldSX0tFekVUOU1RelFLbWhLdVZNSFBxTkFDUmRBTTBBcmlYb2MtbkNsQkhtMjl5bVJMMGVqVU9pdDJjSklRczNLQldOV1RUdFcyenVmTVp0aUpMMkdXbnpETXhKdU8zOWFkODY3SWtVQl91OFhVWDlscm50MHFWR2lJME1WMlFkZnB1bHZvSG83YU1UOU8yUHFOMUxSWFVRYmtqTkhyX3g5MHg2Tzc0WGZHRkZQTTRLVE1uYTZLdmlYeUE1UnlIdjFSYlHSAdQBQVVfeXFMTVRQZ05Na1JySkxVZllIMExjWnpyR2RyZFRFeHpvM0xMRmZwMU9RV0JJOW9aU2tmMVZraDh6aUpZMGd4LU5tMWdNb29OQ3FHVTZITHhydU5JNkkyTU4xNzZqenkwUG14QlR6V3FPM1B5MlczWFdiRWlyakVVWkphTkZ5dGI4LU5UTENlQzZiWVlaTWJvbXpoOGdHRnhCdUFhU2x0dllCM0NpQV9wWUtpN3hCSXg0c1pNZ2Z3NmozQllQX0pYLUh1R2pIdjZFam51NkkzOVM?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Business Standard on 2026-12-03. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
+      "hidden_implications": "Information verified directly from Renewables Now publication."
     }
   ]
 }

@@ -3,42 +3,26 @@
   "company_name": "Housing and Urban Development Corporation Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 149.49,
-  "change": -3.29,
-  "change_percent": -2.15,
-  "prev_close": 152.78,
+  "ltp": 149.98,
+  "change": 0.49,
+  "change_percent": 0.33,
+  "prev_close": 149.49,
   "fifty_two_week_high": 235.5,
   "fifty_two_week_low": 141.81,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-06) HUDCO to discuss Q1FY27 results in earnings call on July 28 - scanx.trade [scanx.trade]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-08) Adani secures Rs 5,000 crore HUDCO loan for Dharavi redevelopment - The Indian Express [The Indian Express]",
+    "order_inflow_changes": "(2026-12-09) Adani Group Gets Rs 5,000 Cr HUDCO Loan For Dharavi Project - TradingView [TradingView]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-06",
-      "headline": "HUDCO to discuss Q1FY27 results in earnings call on July 28 - scanx.trade",
-      "category": "Financial Performance & Results",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3VhQzhsUDZIbnozZ0lyWXd5S3lwVGpyMWJDdVQwaE0zbXNWVG1ubFdEZHJlREpPM3VGNmZMczBHZDFlQkMyU002VGZSTXBQTmVXMGgyNzVGd1ViY0VfT045NW1PQVF3TnZrVkEtbXAzZGd1U2FoRTlxLTlJMEVlR0dRVmZZeHZSNTlWbTN3S3Nnc1B3djZOS1RsRVdURXZWaGUtNU92d1VHaVJpTlJ3cEQ1VE1LYzQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-06. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
     {
       "date": "2026-12-08",
       "headline": "Adani's Dharavi redevelopment lands $540M HUDCO loan for Phase I - Dealroom",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Indian Express publication."
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Adani Group Gets Rs 5,000 Cr HUDCO Loan For Dharavi Project - TradingView",
+      "category": "Order Inflows & Contracts",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUU5uMnotcHc1a3NkTjN5TUVIZVVTZmc1dVhTaW53Xy1DVHpEQTB0TEN2N1hSRVprc3lWMVc0RGFPQW5RWnllTGFZSFRXZ0FpeVBqbUJWd0N5ZFprbXRMN2hGWUk2Z2hOV3l2QTYteTViQWVjb2FZVEdkYlFleGFnenQ2TDFsdXA1WDhnSkh5MVAzTHBjcFlXMzlZMmVrQXlVVDcwOTVGMjJhaFV0SEhtWEpFXzZod1E?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by TradingView on 2026-12-09. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
     }
   ]
 }
