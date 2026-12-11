@@ -3,9 +3,9 @@
   "company_name": "Embassy Developments Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 48.25,
-  "change": -0.48,
-  "change_percent": -0.99,
+  "ltp": 48.5,
+  "change": -0.23,
+  "change_percent": -0.47,
   "prev_close": 48.73,
   "fifty_two_week_high": 75.97,
   "fifty_two_week_low": 39.46,
@@ -14,13 +14,13 @@
     "direct_company_news": "(2026-12-09) Embassy Developments Eyes GDV Of Rs 2,000 Crore From Its Approximately 18-Acre Premium Residential Project In Whitefield, Bengaluru - Outlook Business [Outlook Business]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-09) Embassy Developments targets ₹2,000 Cr GDV from ~18-acre Whitefield project - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-12-09) Embassy Developments Targets GDV Of 20 Bln Rupees From Residential Project In Bengaluru - TradingView [TradingView]",
-    "institutional_activity": "(2026-12-04) Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India [Kalkine India]",
-    "promoter_activity": "(2026-12-04) Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India [Kalkine India]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Outlook Business publication."
     },
     {
-      "date": "2026-12-04",
-      "headline": "Embassy Developments Promoter Acquires 2,48,000 Shares Through Open Market - Kalkine India",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "Kalkine India",
-      "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbEd6dkF5b3dXUkwyUEstaE9YcVlEaVBsS0pkcmFfZ2VfNTFCYWZ3cnd5eVFPdkM1cDFrdWtNT2p0S0ZwVktVblRnT0x3NFg1MHo0djBDT3BneUtzZWVFVjY1ZGI0eXp5LU1BM3Q1eWZhbjQzbEp2QjAxZjdqWm45RlVtZ0RpeF96UzdRcEpCd19oWVBGTnBGelhmZ2tvQ2VKeU55Xy1EZmtVbFdrRTEtU09SUmtoOHI1Y0x5VENsX01pTVRCcERjZnZOMExNYVc0d3kydmhqZ1dQalkyeUR4dFlDRjcydnpqTnpkRkFnUTF1dnJZaVRlLXdXdTJpNC1zVW1F?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kalkine India on 2026-12-04. Corporate development in Institutional & Promoter Activity.",
+      "date": "2026-12-09",
+      "headline": "Embassy Developments targets ₹2,000 Cr GDV from ~18-acre Whitefield project - scanx.trade",
+      "category": "Government Policy & Regulatory",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONE5mbGtZTFduVkNKQXREa1ZLUGpCRFpUUWNsT3BXVjNvbHN5VHR2VFp0eS1nTzhvTzVwLUNLQ2ZIZUJTdjdLcGwydlpQUWNoMWNFalZ5YXdEcERFMTZ3YjN0dkN0cG5KMVdwOEFsSkM3Q25JY2JxNDlEMHpZdUxhTTJhbm1xNGNvSEx0OXNUSWVQOVpsZW9OR0NfNHpBbVE0MC1ZdUN5WUhnWGxURWQzWm85Y1ducWpaSlNJ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-09. Corporate development in Government Policy & Regulatory.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine India publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

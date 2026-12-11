@@ -3,9 +3,9 @@
   "company_name": "Olectra Greentech Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 1013.25,
-  "change": 12.2,
-  "change_percent": 1.22,
+  "ltp": 1015.6,
+  "change": 14.55,
+  "change_percent": 1.45,
   "prev_close": 1001.05,
   "fifty_two_week_high": 1556,
   "fifty_two_week_low": 866.6,
@@ -16,8 +16,8 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-10) Olectra Greentech Reports 8,000 Unit Electric Bus Order Book and Production Expansion - Sahi [Sahi]",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "demand_cycle_changes": "(2026-12-07) Telangana signs investment MOUs with Megha Engineering and Olectra Greentech - The Hans India [The Hans India]",
     "management_commentary": "(2026-12-09) Trucks to drive next wave of EV adoption: Olectra Greentech MD | Business Standard - newspaper - Magzter [Magzter]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Magzter publication."
     },
     {
-      "date": "2026-12-10",
-      "headline": "Olectra Greentech Reports 8,000 Unit Electric Bus Order Book and Production Expansion - Sahi",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Sahi",
-      "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkxqcTBrY0JGRmxlWmZhWGphTXBzU3FpWUZhTzhGMjJpVVJ1T2FqNk12WDdUbm56WU9QMXZrcWZXOHJjRE1DalBjTHFzandwNGQyc0xxT3BBbHFzZWNiaHg4RlIxWjM2Q21BTmw5RzVaT0ZkVjNnLUdCR3pUbXhMdXFOTmIwNGNxX1R6Y2V6OWpidzhFcjZuaWZnQWpsTzRPRnB6TnduOUpkRFFaUHh2OQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Sahi on 2026-12-10. Corporate development in Order Inflows & Contracts.",
+      "date": "2026-12-07",
+      "headline": "Telangana signs investment MOUs with Megha Engineering and Olectra Greentech - The Hans India",
+      "category": "Capex & Expansion",
+      "source_name": "The Hans India",
+      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSGNKTmhnS2EwYm9seXA4SnVxcVdWQWd2VGF6TGcydV9YeHB4NjZERk8zWUg1dWdETWdZWTJpRkhLRmt0OGVjSUZrLUhWWGprNS1zb053TmpxX28tSHpBT3p4NVowRFc4NFNiemplaURaM2RHeDFCN09oMHBBMUNiMExpcGJ6ZDBLMzlmV25RNkNYOVUtUy0xRXZ6MWFJbFM4Qmd4THNncnF3S2dTYlZpampRTEVFZDA0MGxQd192WkhybW5xUF9veWJtVFBRN3NS0gHWAUFVX3lxTE9NaTl1QnBZNnFXWGtEbTU1c29NQWR5OHdfZm5RQ2JkSWlKd3JTV2tZTFd3SVNKYlVfS3YxanpJSkwwQTlWTVhYUWZHSG9tS0pKMEpRSXB1WUU5S3RkUzhyamoxdENMRkVOZkZ1eFJzcEVyakZXQ2dhbEhVdmdta2ZOY2JzMWxiWG9TS3N0emZ3NW52M0xVb01FV29WSjBBR0hjYmxkVjhUaGRYZ0FwS25BM0VNYVFsRHFiaG1rUXpyT21Ud1Uxckg3Y1FXeFM2SGNHN3RoMUE?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Hans India on 2026-12-07. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Sahi publication."
+      "hidden_implications": "Information verified directly from The Hans India publication."
     }
   ]
 }

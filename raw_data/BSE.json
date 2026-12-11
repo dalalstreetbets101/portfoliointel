@@ -3,18 +3,18 @@
   "company_name": "BSE Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 4038.8,
-  "change": -0.2,
-  "change_percent": 0,
+  "ltp": 4086.3,
+  "change": 47.3,
+  "change_percent": 1.17,
   "prev_close": 4039,
   "fifty_two_week_high": 4446.8,
   "fifty_two_week_low": 2377.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-06) BSE Ltd – Share Price, Fundamentals & Ratios - Multibagg AI [Multibagg AI]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-08) Kotak Securities Adjusts BSE's Price Target to 4,400 Indian Rupees - www.marketscreener.com [www.marketscreener.com]",
+    "government_policy_changes": "(2026-12-09) Hubtown gets NSE, BSE in-principle nod for ₹600 crore QIP - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
-      "date": "2026-12-06",
-      "headline": "BSE Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
-      "category": "Strategic Corporate News",
-      "source_name": "Multibagg AI",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vSTNvOXlmN29ZcDhBRExWNVBoa0ZiVldxTHU1a1VQaWxHMWVJTVN3TEhYTFBMbWN4ZGVuVXRld0NLZDhhTXhuNzUyMTJSWm9MdjVFU3hmTzMzbmVyemc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Multibagg AI on 2026-12-06. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Multibagg AI publication."
-    },
-    {
       "date": "2026-12-08",
       "headline": "Kotak Securities Adjusts BSE's Price Target to 4,400 Indian Rupees - www.marketscreener.com",
       "category": "Government Policy & Regulatory",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from www.marketscreener.com publication."
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Hubtown gets NSE, BSE in-principle nod for ₹600 crore QIP - scanx.trade",
+      "category": "Government Policy & Regulatory",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEpWZ3BNU0VlcHEtdXVfaHgzaHdEVzFtQ0hSRGhYU2phdUpsZnpOdFNaSFJqUlpoNlIzS25nc09XMURzZ2VJNlZ1NzhDeXlKM1JwS09qaDdLRm9hUkVPNjZ4QmdFa1hVNUFBaS0tRUhxajNGX0VXN2d2VFVWNC1IRlhSSVdFNGlGR2J4ZXRmOHd5NTE1QkJybDlGYmtLUjR3Qlpud2hsWF8?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-09. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

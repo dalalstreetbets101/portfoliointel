@@ -3,9 +3,9 @@
   "company_name": "Waaree Renewable Technologies Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 715.1,
-  "change": -5.8,
-  "change_percent": -0.8,
+  "ltp": 715.8,
+  "change": -5.1,
+  "change_percent": -0.71,
   "prev_close": 720.9,
   "fifty_two_week_high": 1202,
   "fifty_two_week_low": 653.75,
@@ -16,29 +16,13 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-07) Waaree Renewable Technologies Subsidiary APSPL Bank Loan Ratings Upgraded to A+/Stable - Kalkine India [Kalkine India]",
+    "order_inflow_changes": "(2026-12-10) Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade [scanx.trade]",
     "demand_cycle_changes": "(2026-12-07) UGC NET December 2026: NTA opens exam city change facility, check process - Business Standard [Business Standard]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-10",
-      "headline": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade",
-      "category": "Order Inflows & Contracts",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-10. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
     {
       "date": "2026-12-07",
       "headline": "UGC NET December 2026: NTA opens exam city change facility, check process - Business Standard",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kalkine India publication."
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade",
+      "category": "Order Inflows & Contracts",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-10. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

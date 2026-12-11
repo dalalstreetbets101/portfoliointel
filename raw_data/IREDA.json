@@ -3,9 +3,9 @@
   "company_name": "Indian Renewable Energy Development Agency Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 118.06,
-  "change": -2.42,
-  "change_percent": -2.01,
+  "ltp": 118.15,
+  "change": -2.33,
+  "change_percent": -1.93,
   "prev_close": 120.48,
   "fifty_two_week_high": 149.48,
   "fifty_two_week_low": 98.78,
@@ -17,8 +17,8 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-04) IREDA secures $100 million ECB facility from SBI - TradingView [TradingView]",
-    "management_commentary": "(2026-12-05) IREDA Board Approves Up to \u20b92,994 Crore QIP With 3.76% Dilution Cap: What It Means for PSU Shares - Kotak Neo [Kotak Neo]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "management_commentary": "(2026-12-05) IREDA board approves up to \u20b92,994 crore fundraising through QIP. What does it mean for PSU shares? - Livemint [Livemint]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -56,6 +56,22 @@
     },
     {
       "date": "2026-12-05",
+      "headline": "IREDA board approves up to \u20b92,994 crore fundraising through QIP. What does it mean for PSU shares? - Livemint",
+      "category": "Management & Strategy",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxON3pPMWpuU0JqcExvY3VwWklRYmd3a1UzRjZvUk5WV0VCRUhYYnc1cGxWZEotbmV1d0Z6bTduY3BGbE1pRDBMN2JNa0g2MDFpbWFhbHhwVlRZcmFRRUNtVVp3c2Y5dG9YM2o3N0FmQVlLb2dmR21wRlpROHdYeFFZZmFuZkY2WF9XMmlJd2dRSjduQUdLX0poWm9feGpBbV82bGVKWHJ1XzM1MUIwWG5HbEhFYWRHYUE5U2ZyRFlGX095QmZhUE5WeUZBTC1DN04wTWdHNXBxNmJVZHR1YWlFU29CUXJhY190WHBFRzR3SVo4aWlBMkpZTzdvRFbSAYICQVVfeXFMTS1ybklqQ1MyQXpEY25pUm5ESVRBNDNuUkxlMzZ6dmZ4di1qOTlfTkVlNnY5V2FQTTBsS1IzZW01dHNiNTJQWGlIV3Q4X3BtSGFHU1JyTHVKWUtCVThuZW03X25DWXpqalhhUHd1dkRpeF9JSE5NUl91NTZSRVJ0WTZWbnRqVVJSd3Fjd0tlOGhaSFNrcUFNUFBSQUo2UzZrQi1EZGJEYi1teDdNR0doMjRMdmQxQjZkNXV5T0JuTDZyQTlRbVJDeUp6T0k2S2VtXzZQcmFkeGpBQVVqT1BRbktmbS0tenJIc0dmOG9aSDdST3l0ekJrUnhYYWliWHQ0MVNn?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Livemint on 2026-12-05. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
+    {
+      "date": "2026-12-05",
       "headline": "Tech Query: Indian Renewable Energy Development Agency (IREDA), HFCL, Rashi Peripherals, RailTel Corporation of India - What is the outlook? Where are these stocks headed? - BusinessLine",
       "category": "Strategic Corporate News",
       "source_name": "BusinessLine",
@@ -69,22 +85,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from BusinessLine publication."
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "IREDA secures $100 million ECB facility from SBI - TradingView",
-      "category": "Capex & Expansion",
-      "source_name": "TradingView",
-      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVHVyNUY0MVF4c1dpY3R4bWpaeWt6R0txQklmNXFPQndRaExUa242NmhobWFEOHRpRzNGRHhhUzh3WklSbV9oZTluaDlyWVFrYVJyTDZOQzlfYmhGcGRpajdIRkpqYmdoMWtQeTdMMVBnZ055NjVRMFBsNm1HNW0wb2x3SnJyc0ZNWTdVNTN6WWpSQW91aW9UM0JfbTJTNEdteGpUZXFRbw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by TradingView on 2026-12-04. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from TradingView publication."
     }
   ]
 }
