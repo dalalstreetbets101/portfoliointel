@@ -3,9 +3,9 @@
   "company_name": "Housing and Urban Development Corporation Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 149.98,
-  "change": 0.49,
-  "change_percent": 0.33,
+  "ltp": 150.58,
+  "change": 1.09,
+  "change_percent": 0.73,
   "prev_close": 149.49,
   "fifty_two_week_high": 235.5,
   "fifty_two_week_low": 141.81,
@@ -25,22 +25,6 @@
   "developments": [
     {
       "date": "2026-12-08",
-      "headline": "Adani's Dharavi redevelopment lands $540M HUDCO loan for Phase I - Dealroom",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Dealroom",
-      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUZKZW5fRUVpVDk0LVNOTUk4WGRLVXB4N1lCSFRjaXhjLXU2WnFabTJKOVdmZHdlclFNX2Z6WkliTkotcjNXbVB3UE9xWUQ1RDRpem03RUU3YU15LTJVU0FyUTE4UmtiVHhLQTM1bXBjWEFUX3RmazIyOW1BZ3BiRXgyenJ0VFh2RVFZb2FHMHlvY2FzcEZUbkNTN28tUQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Dealroom on 2026-12-08. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Dealroom publication."
-    },
-    {
-      "date": "2026-12-08",
       "headline": "Adani secures Rs 5,000 crore HUDCO loan for Dharavi redevelopment - The Indian Express",
       "category": "Order Inflows & Contracts",
       "source_name": "The Indian Express",
@@ -54,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Indian Express publication."
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Adani's Dharavi redevelopment lands $540M HUDCO loan for Phase I - Dealroom",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Dealroom",
+      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUZKZW5fRUVpVDk0LVNOTUk4WGRLVXB4N1lCSFRjaXhjLXU2WnFabTJKOVdmZHdlclFNX2Z6WkliTkotcjNXbVB3UE9xWUQ1RDRpem03RUU3YU15LTJVU0FyUTE4UmtiVHhLQTM1bXBjWEFUX3RmazIyOW1BZ3BiRXgyenJ0VFh2RVFZb2FHMHlvY2FzcEZUbkNTN28tUQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Dealroom on 2026-12-08. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Dealroom publication."
     },
     {
       "date": "2026-12-09",

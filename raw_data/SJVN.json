@@ -25,22 +25,6 @@
   "developments": [
     {
       "date": "2026-12-09",
-      "headline": "SJVN Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QR0lFMnB0anF6OWRZdWVBNExiRDR5eDcxZ1ItOUR3ZnJnLXdKSnNFRGNTOXZra09QNEVFWG9qOGV5RVh4aFhFdUFKOXBoYTM0RTI4N2lqZ3BjemIwWHBhN0tqLTFyel9NZVFn?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-09. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-09",
       "headline": "Avaada secures 260-MW pumped hydro project from SJVN - Asian Power",
       "category": "Corporate Action & M&A",
       "source_name": "Asian Power",
@@ -54,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Asian Power publication."
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Avaada wins 260 MW pumped hydro project in India from SJVN - energynews.pro",
+      "category": "Order Inflows & Contracts",
+      "source_name": "energynews.pro",
+      "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkFxZEcyV2liU2JMcXJOS01aT09xeC04SXVZenpabXFqb09uNjdhMzNUdFhIZ1hvVWwteHJyR21nenhxQjNReXVTNUZrWFY1TW5jSHlUSHg2VUdQeUUtM3hXMU9Zd0tfdHc4WDRTNkJ6Y2hLVXJ3Y0hBYWQzR1lNaHhQc2V3TDZxc1djQw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by energynews.pro on 2026-12-11. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from energynews.pro publication."
     },
     {
       "date": "2026-12-08",

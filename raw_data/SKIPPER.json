@@ -2,16 +2,16 @@
   "ticker": "NSE:SKIPPER",
   "company_name": "Skipper Ltd",
   "sector": "Power & Renewables",
-  "news_found": true,
-  "ltp": 505.25,
-  "change": -7.55,
-  "change_percent": -1.47,
+  "news_found": false,
+  "ltp": 504.7,
+  "change": -8.1,
+  "change_percent": -1.58,
   "prev_close": 512.8,
   "fifty_two_week_high": 616.8,
   "fifty_two_week_low": 327.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-08) Skipper Q1FY27 net profit rises 26.5% to ₹565M on infra surge - scanx.trade [scanx.trade]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-08",
-      "headline": "Skipper Q1FY27 net profit rises 26.5% to ₹565M on infra surge - scanx.trade",
-      "category": "Financial Performance & Results",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNU9YQzN3OGs2TzlReDhHZDRSWUkxcHVXdkozTXZiU21HeWJHVlBxM0dpMk5NRzlmWTFZc3dOTGs4QTVkQ2hSNW9VTWFaUFQ1Z1BHQll1R3EySm5Oc2hXYUExbjVLalU2ZENGTG9NUVZkb19KM0ZnVmttXzNXeXlHcmJlQUtPcHZzLUxtZVFrcmNkM3U3RDNLWEVTcjZ3dXVhc1p4OHZkSlRoa3cwcThhZnNyNjliaUgyYk9UTEVn?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    }
-  ]
+  "developments": []
 }
