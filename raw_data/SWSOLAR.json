@@ -2,7 +2,7 @@
   "ticker": "NSE:SWSOLAR",
   "company_name": "Sterling and Wilson Renewable Energy Ltd",
   "sector": "Power & Renewables",
-  "news_found": true,
+  "news_found": false,
   "ltp": 159.6,
   "change": -2.88,
   "change_percent": -1.77,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 135.02,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-07) Sushil Kumar Tripathi Joins Sterling And Wilson As CHRO - BW People [BW People]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-07",
-      "headline": "Sushil Kumar Tripathi Joins Sterling And Wilson As CHRO - BW People",
-      "category": "Financial Performance & Results",
-      "source_name": "BW People",
-      "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbi1nYlI1bGZpZ2djWXhtYnBieFpJUFRKbkg1LWlCamlXUFJNUGJfNjhYR0ZLQ1BfcDBqaVNWblp5UUVXZ3JKNDdXRlU0NzJwWjh3Y1J3WjREdFdiNnBtQUFFZTF0Z1d2VGt4VE5ieDh0cXBnNFBjRkFGOHBqbE54N1BQbmtoNENEc2xhQklqQjR2S0E2ZHc0N3pR?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by BW People on 2026-12-07. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from BW People publication."
-    }
-  ]
+  "developments": []
 }

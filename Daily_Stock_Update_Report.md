@@ -31,19 +31,18 @@
 | **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` RailTel shares jump over 4% after bagging Rs 525 crore order from Indian Navy - TradingView |
 | **NSE:RELIANCE**<br>Reliance Industries Ltd | 3 | Bullish | Low | `Financial Performance & Results` Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail... - Moneycontrol.com |
 | **NSE:SBIN**<br>State Bank of India | 3 | Bullish | Low | `Government Policy & Regulatory` Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar - Livemint |
-| **NSE:SJVN**<br>SJVN Ltd | 3 | Bullish | Low | `Corporate Action & M&A` Avaada secures 260-MW pumped hydro project from SJVN - Asian Power |
-| **NSE:TATAPOWER**<br>Tata Power Company Ltd | 3 | Neutral | Low | `Institutional & Promoter Activity` LIC raises stake in Tata Power to over 7% from 5% - ET EnergyWorld |
+| **NSE:SJVN**<br>SJVN Ltd | 3 | Bullish | Low | `Corporate Action & M&A` NLC India subsidiary signs 12-year battery storage deal with SJVN - CNBC TV18 |
+| **NSE:TATAPOWER**<br>Tata Power Company Ltd | 3 | Neutral | Low | `Order Inflows & Contracts` Tata Power secures 654-MW contracts for India pumped hydro project - Asian Power |
 | **NSE:TATATECH**<br>Tata Technologies Ltd | 3 | Neutral | Low | `Capex & Expansion` Tata Technologies engages global investors in Singapore on Dec 7-8 - scanx.trade |
-| **NSE:TCS**<br>Tata Consultancy Services Limited | 3 | Bearish | Medium | `Strategic Corporate News` TCS selected as the first systems integrator to bring Mistral’s Crash Dynamics model to global auto-makers - Tata Consultancy Services |
+| **NSE:TCS**<br>Tata Consultancy Services Limited | 3 | Bullish | Low | `Strategic Corporate News` TCS selected as the first systems integrator to bring Mistral’s Crash Dynamics model to global auto-makers - Tata Consultancy Services |
 | **NSE:TITAGARH**<br>Titagarh Rail Systems Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Titagarh Rail Systems targets 200 metro cars in FY27, order book at ₹28,600 crore - scanx.trade |
 | **NSE:TMPV**<br>Tata Motors Passenger Vehicles Ltd | 3 | Bullish | Low | `Capex & Expansion` TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas - Moneycontrol.com |
 | **NSE:WAAREERTL**<br>Waaree Renewable Technologies Ltd | 3 | Neutral | Low | `Order Inflows & Contracts` Waaree Renewable Technologies Subsidiary APSPL Bank Loan Ratings Upgraded to A+/Stable - Kalkine India |
 | **NSE:WELSPUNLIV**<br>Welspun Living Ltd | 3 | Bullish | Low | `Strategic Corporate News` Textile Stocks Rally: Kitex, Gokaldas Exports, Indo Count, Welspun Living Gain Up To 33% In A Month - Kotak Neo |
 | **NSE:ADCINDIA**<br>ADC India Communications Ltd | 1 | Neutral | Low | `Financial Performance & Results` Watchlist 2027: 2 debt-free smallcaps with 30%+ ROCE and 30%+ 5-year profit CAGR - The Financial Express |
-| **NSE:BCPL**<br>BCPL Railway Infrastructure Ltd | 1 | Bullish | Low | `Order Inflows & Contracts` BCPL Railway Infra becomes lowest bidder for ₹25.04 Cr Eastern Railway order - scanx.trade |
-| **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 1 | Neutral | Low | `Financial Performance & Results` Sushil Kumar Tripathi Joins Sterling And Wilson As CHRO - BW People |
 | **NSE:TEMBO**<br>Tembo Global Industries Ltd | 1 | Neutral | Low | `Financial Performance & Results` Tembo FY26 net profit rises 80% to ₹98cr on strong revenue - scanx.trade |
 | **NSE:VPRPL**<br>Vishnu Prakash R Punglia Ltd | 1 | Neutral | Low | `Government Policy & Regulatory` Vishnu Prakash R Punglia board approves ₹1 billion fully convertible warrants - scanx.trade |
+| **NSE:BCPL**<br>BCPL Railway Infrastructure Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 | **NSE:CONART**<br>Conart Engineers Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 | **NSE:DCI**<br>DC Infotech and Communication Limited | 0 | Neutral | Low | No major developments in the last 7 days. |
 | **NSE:LIKHITHA**<br>Likhitha Infrastructure Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
@@ -51,6 +50,7 @@
 | **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 | **NSE:PPL**<br>Prakash Pipes Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 | **NSE:SKIPPER**<br>Skipper Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
+| **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 | **NSE:TMCV**<br>Tata Motors Commercial Vehicles Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 
 ---
@@ -99,13 +99,7 @@
 
 ### Ticker: NSE:BCPL - Name: BCPL Railway Infrastructure Ltd (LTP: ₹64.38)
 
-**A. News Summary:**
-- **Headline:** BCPL Railway Infra becomes lowest bidder for ₹25.04 Cr Eastern Railway order - scanx.trade
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-11 | **Source:** [scanx.trade](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjZMSnZ2aTdzSUNxNTRFU3dKMTJvbUNmWUE2RmxGVWw2eDVHVEQ4c0MxTlFoek1QX21TZXBOdEQ5YTFPR25fNVpFdERVUkk2N0J6ZC0ydEdYZTJmcWJLNXpPUnA4d0h4RXNTMldILTY5YVVCZXFpM2ZHT1lqN2hhMDNFa3B3QXZKRXFYRGU0X29qTkw4U3VZWlZzbmlKalNTNUU1RHhBbXAwVTZIY3l4N242Tkhnak5iQlJnNVpRakdCVkNu?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by scanx.trade on 2026-12-11. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+> **News Status:** No direct company news reported in the last 7 days. Stale developments older than 1 week are automatically archived/purged.
 
 ---
 
@@ -688,19 +682,19 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today
-- **Category:** `Government Policy & Regulatory`
-- **Date:** 2026-12-11 | **Source:** [India Today](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRzVvbXlyc05sdG1KUk8zNzNrQlA2R1luRkhVVUJKdk1VaWpQVjY3dlB1MlVUcTlNTTVsV2htLVBsSmFrRVEzTjZhWTVnc0xleUdVRERGWlRBTmE5NUVSOW5ORHF1aWRnQncyRnF4VHYybGtJM3B1aWxOeEhDNlFFSE1WbHVCX3Nuemc3ZE8wc1Jwb2JIWWVuZ3lUbFQ2X0JZNjNHSkdHOWZmRUlmSldPc2Zsc0E2MEtZS2pkMDltVWVBd1VQTm43T2dDZDZEVTJmNy1uNUk4cWxLZGUxcWVVYXVGZzhsOGt3QjVyS1VMUmRfUkx0NllRWmppQlhxd9IBgwJBVV95cUxNaVRtd29Vb3RqZldBYm5HN1hUczdDWGpDc09uRVhCZ0U3TEJicE9mZERKYjdEbHpCSHhPaWlweXhlbFRuWDFCTGJPQWR1OGhsX0VPd2lwUWQ0QjRLbGdPQkgzdmFOWlQ0M2JQc2hEeTRnRHFBa1FiQmdpeWhNc0FJOU9ldlYxdWxRenl3S0l0b2syaVZBOUxZUEFhWFYzVjJ6TDBjRERNVWY5SDVYOTY4OXRGQ0c3QWNScy02NDBid25TdTJydFNGb0owS09PdElrNHBMRWpwRTVwRkNFbkE2U2Jpa2Z1RjdDcVhOS3dPTk9fSEljcXgzdy1PcjEtMTdBbldj?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by India Today on 2026-12-11. Corporate development in Government Policy & Regulatory.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** Reliance Industries Says Settlement Agreement Has Been Executed Between Co, India Govt - TradingView
 - **Category:** `Strategic Corporate News`
 - **Date:** 2026-12-11 | **Source:** [TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRTNGOVRWYlF6ZC1iTlZnZlhVWXdtOXdVNGxpZ3RybmRua2R4WktuUnB1R1pWUk53OVdkbjlZYkpxdWJRY25Pc0hHM0dPNXZ1TXpDUlI3LUlCLVpEUkJSOWJkV1BDNzk5bDFTbW9ENzN2ZnZwQVQ1VnYzNWNzWi1oM25TNXlHalQ5MHFyQlFLYW5ER3pLY1l6d2NBMUR3NWp0S08yVzBmOXhhaHlVQ3dlWGh5SGxVTy1vOGtyWjF2YkxFVE81UTNxLWxneHJla0ROdE9vY0Y5bmMzTUxqWWhsMDhYZVlXT1JvbFpN?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by TradingView on 2026-12-11. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today
+- **Category:** `Government Policy & Regulatory`
+- **Date:** 2026-12-11 | **Source:** [India Today](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRzVvbXlyc05sdG1KUk8zNzNrQlA2R1luRkhVVUJKdk1VaWpQVjY3dlB1MlVUcTlNTTVsV2htLVBsSmFrRVEzTjZhWTVnc0xleUdVRERGWlRBTmE5NUVSOW5ORHF1aWRnQncyRnF4VHYybGtJM3B1aWxOeEhDNlFFSE1WbHVCX3Nuemc3ZE8wc1Jwb2JIWWVuZ3lUbFQ2X0JZNjNHSkdHOWZmRUlmSldPc2Zsc0E2MEtZS2pkMDltVWVBd1VQTm43T2dDZDZEVTJmNy1uNUk4cWxLZGUxcWVVYXVGZzhsOGt3QjVyS1VMUmRfUkx0NllRWmppQlhxd9IBgwJBVV95cUxNaVRtd29Vb3RqZldBYm5HN1hUczdDWGpDc09uRVhCZ0U3TEJicE9mZERKYjdEbHpCSHhPaWlweXhlbFRuWDFCTGJPQWR1OGhsX0VPd2lwUWQ0QjRLbGdPQkgzdmFOWlQ0M2JQc2hEeTRnRHFBa1FiQmdpeWhNc0FJOU9ldlYxdWxRenl3S0l0b2syaVZBOUxZUEFhWFYzVjJ6TDBjRERNVWY5SDVYOTY4OXRGQ0c3QWNScy02NDBid25TdTJydFNGb0owS09PdElrNHBMRWpwRTVwRkNFbkE2U2Jpa2Z1RjdDcVhOS3dPTk9fSEljcXgzdy1PcjEtMTdBbldj?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by India Today on 2026-12-11. Corporate development in Government Policy & Regulatory.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -736,6 +730,14 @@
 ### Ticker: NSE:SJVN - Name: SJVN Ltd (LTP: ₹52.98)
 
 **A. News Summary:**
+- **Headline:** NLC India subsidiary signs 12-year battery storage deal with SJVN - CNBC TV18
+- **Category:** `Corporate Action & M&A`
+- **Date:** 2026-12-11 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEV5Y0xjNDVTMVUxcHd3SXQwdlRQYUZNbzRodG9QYlN1dVVQbzYya2FiNExBckhkS0JwVmlZMFljeVlNSFJfeWIxMDFNc1hzcjB1VWZ1ejNlcVQwdDJCOVpWbVUtZnRrWWlCdEJVbzUxa1oyaUt0V3ZCUjVWeVJqODlxRFJHUUdhdDZQdzlHRG9SZ05HcU1XNDBaSVMzNXBHVW9fX20yUl9icEozVkVXcnZzZkxfTF9aWEw5a2tEb9IBxAFBVV95cUxOdzFDZlUzZGZCRGdRbEp4clVGTmlLOWh2VFlDV045dWRwVXMydnVGNjRHUVhoZzRRYXZpY2FMZHZEWHZEN1RmUGVZSERqd0VsSjlENE5PMmVOeE5Fd0ZlSlhPUmxBZkl0WXBYUGhsRllheVBtZWlzWEt0ZGRPRVFrblNNdl9yZm4yNFpxSGs5dFBGNU9CMGR3WDJfQUdHTjRJUlpwSW9oM0Zkbk1sRC01aGktdVVVdWFKWkdHNVFEeW9CQnFn?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by CNBC TV18 on 2026-12-11. Corporate development in Corporate Action & M&A.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** Avaada secures 260-MW pumped hydro project from SJVN - Asian Power
 - **Category:** `Corporate Action & M&A`
 - **Date:** 2026-12-09 | **Source:** [Asian Power](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQW1fX2NNRjM1bGFNdWVyaGU2WmIwX3FiZ1VLbTEwUEJadkpBbnpROU41SVd3dzVPVWlEU0JqcmQ4N1Z4aVROSnd1QWp1dHlxZWtLUnJfcXRPNTBvRk9UTWZfTzhpQnhsVmtPX2tjdk9zaWZZOGFqMWxtd2RUWHB4Y1FtSGI4LVZOZkYxZQ?oc=5)
@@ -751,14 +753,6 @@
 - **Short-Term Impact:** Reported by Renewables Now on 2026-12-08. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** NLC India Says Unit Executes Battery Energy Storage Purchase Agreement With SJVN - TradingView
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-11 | **Source:** [TradingView](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb0M5TkluaGcyWjR5NGxOQzAtQkJCbzZHU21zWkNuenJpMXl0Y2YydHdZQ3lHcDFPVjdxbi0tSGJ0U2NGS0tQNGtlMFl6YlpuS19xanFQWHlGTkRVTkplZmVWYmg3Z2Z1aV9lTkdtNWZHVGdraDFpdnNHSk1QX2pYM2xmYUIwSEJYT1pDbXNTQzlwYU9KZzRtZVhEVW1lQmoyUFF0MUJiN0h1OWk0ZjAxakFBMHVPTzJQc09lLUJmRjRCZU1pN1NtQTV6MWJwdVpsUzdDaFF6U3JLNDFTeS1MeVJkTGY?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by TradingView on 2026-12-11. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:SKIPPER - Name: Skipper Ltd (LTP: ₹504.7)
@@ -769,25 +763,11 @@
 
 ### Ticker: NSE:SWSOLAR - Name: Sterling and Wilson Renewable Energy Ltd (LTP: ₹159.6)
 
-**A. News Summary:**
-- **Headline:** Sushil Kumar Tripathi Joins Sterling And Wilson As CHRO - BW People
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-07 | **Source:** [BW People](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbi1nYlI1bGZpZ2djWXhtYnBieFpJUFRKbkg1LWlCamlXUFJNUGJfNjhYR0ZLQ1BfcDBqaVNWblp5UUVXZ3JKNDdXRlU0NzJwWjh3Y1J3WjREdFdiNnBtQUFFZTF0Z1d2VGt4VE5ieDh0cXBnNFBjRkFGOHBqbE54N1BQbmtoNENEc2xhQklqQjR2S0E2ZHc0N3pR?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by BW People on 2026-12-07. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+> **News Status:** No direct company news reported in the last 7 days. Stale developments older than 1 week are automatically archived/purged.
 
 ---
 
 ### Ticker: NSE:TATAPOWER - Name: Tata Power Company Ltd (LTP: ₹328.3)
-
-**A. News Summary:**
-- **Headline:** LIC raises stake in Tata Power to over 7% from 5% - ET EnergyWorld
-- **Category:** `Institutional & Promoter Activity`
-- **Date:** 2026-12-11 | **Source:** [ET EnergyWorld](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1F4SnA3Q0FjS2hlMXk3d2paY0FZZFlldXc2VEo4UmVDdV9WSmxqM1hCVXNBQXZTeEZEY3ZHWUF1TlBqNG1nSFNaYVdlQWpzSVNoalpnUFJBLTJQTTNEV1c2NjY2YUcyNVBxRDVIRUxPcFFVdGRrVnVnRnJsNGF1STh1TTczajlGbkZjaXZUeDVfaWNCX1I0UG9XdXhfSHJLckpWQ3hJbkpZencyNnRWT21n0gG3AUFVX3lxTE04X2NkWkR2a3U2OHFYNElzZEhQVWhIWFVMS0hEeUFUdEszYUxHMlgxb0RRcVZsc2U5aGhtODl0RTNKQ1pBVkJBZV9MUlhLSk12S0RMTHVDbEpnb3VhTEFudExGaFJEZ1MwZ25qMTdWaWNYX3l6OXFSZ0hCZldZVDkyd0R3aUsxZEl1TjZxQm1lOExrVFVtM01nOFNyazI0ODZjeUhLVkpuN0ZyRjhlZjlTbTFsWkVDRQ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by ET EnergyWorld on 2026-12-11. Corporate development in Institutional & Promoter Activity.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Tata Power secures 654-MW contracts for India pumped hydro project - Asian Power
@@ -803,6 +783,14 @@
 - **Date:** 2026-12-07 | **Source:** [Kotak Neo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2t5QUwtLUl4NE5DZ1hTUFFWOTVPLTBDczdSbTV4NVZvQ0pXVXF3TS1IcVJFZWNZdUpzYW5tZVZSVUxBbHBpbmc2YlBGam00NkJBMThBbFlWNURWbHotMmlGdzhkVExhR2FQdmVKejMwaWd3cGk1TkkwZmhEV0dod25mMTYwRmdWbEJvVFBiS0I3Sm9fSTNXQkhOakhYT1JmNkhyWnpBNUNMd3ZVNVpSSFFsb2VBU25CdVVzaWdXWWMxbW9PNldaenBOUmpuY1hIREI1bGZR?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by Kotak Neo on 2026-12-07. Corporate development in Institutional & Promoter Activity.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** LIC raises stake in Tata Power to 7% after buying additional 2% over one year - CNBC TV18 - LinkedIn
+- **Category:** `Institutional & Promoter Activity`
+- **Date:** 2026-12-11 | **Source:** [LinkedIn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEgwTUVmUW4wZnV4dG9YV05Mb1BtUmYtYVJyQzFrZy1YM3RfQUx5S3N6OWNoV0tvRF9vc1FEMzlndUk1TWp3cWM0Z0lhb3NtQk5VQkZZTUNwdDBKRFhpZUlRdlh2WUxSbWduUmRtb3kxUzBTeWZfTDVMSTZsN1FOdlF1c1liSHk3WDcxa1ZWb0wzY1RLUVREcjlhMGFEU2drVVNZdk9xaHFUY1hIVU82d2dMSS1tSUk?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by LinkedIn on 2026-12-11. Corporate development in Institutional & Promoter Activity.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -846,11 +834,11 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** TCS Secures Multi-Year AI-Led IT Deal With Agfa; Shares Fall 0.19% - HDFC Sky
+- **Headline:** TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo
 - **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-10 | **Source:** [HDFC Sky](https://news.google.com/rss/articles/CBMicEFVX3lxTE51WmtScTdqbkh3Ym0xLUVGTnlXSDlMWUdtcE5DcWtoYk9wdGNlaGJZNFQ2bkFYVTNCYklxbXo1bUNxYzVhdDFBZ1U2aFpaNWVJWjhhYmFaa3hUV3NWNGxDOUd2RGFnZU5iNy1UeGptWUE?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bearish
-- **Short-Term Impact:** Reported by HDFC Sky on 2026-12-10. Corporate development in Strategic Corporate News.
+- **Date:** 2026-12-07 | **Source:** [Kotak Neo](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Kotak Neo on 2026-12-07. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**

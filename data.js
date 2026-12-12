@@ -132,35 +132,18 @@ const stockData = [
     "prev_close": 64.03,
     "fifty_two_week_high": 92,
     "fifty_two_week_low": 59.1,
-    "news_found": true,
-    "sentiment": "Bullish",
+    "news_found": false,
+    "sentiment": "Neutral",
     "risk_level": "Low",
-    "action_required": "Accumulate on dips",
-    "developments": [
-      {
-        "date": "2026-12-11",
-        "headline": "BCPL Railway Infra becomes lowest bidder for ₹25.04 Cr Eastern Railway order - scanx.trade",
-        "category": "Order Inflows & Contracts",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjZMSnZ2aTdzSUNxNTRFU3dKMTJvbUNmWUE2RmxGVWw2eDVHVEQ4c0MxTlFoek1QX21TZXBOdEQ5YTFPR25fNVpFdERVUkk2N0J6ZC0ydEdYZTJmcWJLNXpPUnA4d0h4RXNTMldILTY5YVVCZXFpM2ZHT1lqN2hhMDNFa3B3QXZKRXFYRGU0X29qTkw4U3VZWlZzbmlKalNTNUU1RHhBbXAwVTZIY3l4N242Tkhnak5iQlJnNVpRakdCVkNu?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-11. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      }
-    ],
+    "action_required": "Hold/Monitor",
+    "developments": [],
     "canvas_categories": {
       "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-11) BCPL Railway Infra becomes lowest bidder for ₹25.04 Cr Eastern Railway order - scanx.trade [scanx.trade]",
+      "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -1831,22 +1814,6 @@ const stockData = [
       },
       {
         "date": "2026-12-11",
-        "headline": "Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today",
-        "category": "Government Policy & Regulatory",
-        "source_name": "India Today",
-        "source_link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRzVvbXlyc05sdG1KUk8zNzNrQlA2R1luRkhVVUJKdk1VaWpQVjY3dlB1MlVUcTlNTTVsV2htLVBsSmFrRVEzTjZhWTVnc0xleUdVRERGWlRBTmE5NUVSOW5ORHF1aWRnQncyRnF4VHYybGtJM3B1aWxOeEhDNlFFSE1WbHVCX3Nuemc3ZE8wc1Jwb2JIWWVuZ3lUbFQ2X0JZNjNHSkdHOWZmRUlmSldPc2Zsc0E2MEtZS2pkMDltVWVBd1VQTm43T2dDZDZEVTJmNy1uNUk4cWxLZGUxcWVVYXVGZzhsOGt3QjVyS1VMUmRfUkx0NllRWmppQlhxd9IBgwJBVV95cUxNaVRtd29Vb3RqZldBYm5HN1hUczdDWGpDc09uRVhCZ0U3TEJicE9mZERKYjdEbHpCSHhPaWlweXhlbFRuWDFCTGJPQWR1OGhsX0VPd2lwUWQ0QjRLbGdPQkgzdmFOWlQ0M2JQc2hEeTRnRHFBa1FiQmdpeWhNc0FJOU9ldlYxdWxRenl3S0l0b2syaVZBOUxZUEFhWFYzVjJ6TDBjRERNVWY5SDVYOTY4OXRGQ0c3QWNScy02NDBid25TdTJydFNGb0owS09PdElrNHBMRWpwRTVwRkNFbkE2U2Jpa2Z1RjdDcVhOS3dPTk9fSEljcXgzdy1PcjEtMTdBbldj?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by India Today on 2026-12-11. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from India Today publication."
-      },
-      {
-        "date": "2026-12-11",
         "headline": "Reliance Industries Says Settlement Agreement Has Been Executed Between Co, India Govt - TradingView",
         "category": "Strategic Corporate News",
         "source_name": "TradingView",
@@ -1860,6 +1827,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from TradingView publication."
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today",
+        "category": "Government Policy & Regulatory",
+        "source_name": "India Today",
+        "source_link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRzVvbXlyc05sdG1KUk8zNzNrQlA2R1luRkhVVUJKdk1VaWpQVjY3dlB1MlVUcTlNTTVsV2htLVBsSmFrRVEzTjZhWTVnc0xleUdVRERGWlRBTmE5NUVSOW5ORHF1aWRnQncyRnF4VHYybGtJM3B1aWxOeEhDNlFFSE1WbHVCX3Nuemc3ZE8wc1Jwb2JIWWVuZ3lUbFQ2X0JZNjNHSkdHOWZmRUlmSldPc2Zsc0E2MEtZS2pkMDltVWVBd1VQTm43T2dDZDZEVTJmNy1uNUk4cWxLZGUxcWVVYXVGZzhsOGt3QjVyS1VMUmRfUkx0NllRWmppQlhxd9IBgwJBVV95cUxNaVRtd29Vb3RqZldBYm5HN1hUczdDWGpDc09uRVhCZ0U3TEJicE9mZERKYjdEbHpCSHhPaWlweXhlbFRuWDFCTGJPQWR1OGhsX0VPd2lwUWQ0QjRLbGdPQkgzdmFOWlQ0M2JQc2hEeTRnRHFBa1FiQmdpeWhNc0FJOU9ldlYxdWxRenl3S0l0b2syaVZBOUxZUEFhWFYzVjJ6TDBjRERNVWY5SDVYOTY4OXRGQ0c3QWNScy02NDBid25TdTJydFNGb0owS09PdElrNHBMRWpwRTVwRkNFbkE2U2Jpa2Z1RjdDcVhOS3dPTk9fSEljcXgzdy1PcjEtMTdBbldj?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by India Today on 2026-12-11. Corporate development in Government Policy & Regulatory.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from India Today publication."
       }
     ],
     "canvas_categories": {
@@ -1968,6 +1951,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-11",
+        "headline": "NLC India subsidiary signs 12-year battery storage deal with SJVN - CNBC TV18",
+        "category": "Corporate Action & M&A",
+        "source_name": "CNBC TV18",
+        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEV5Y0xjNDVTMVUxcHd3SXQwdlRQYUZNbzRodG9QYlN1dVVQbzYya2FiNExBckhkS0JwVmlZMFljeVlNSFJfeWIxMDFNc1hzcjB1VWZ1ejNlcVQwdDJCOVpWbVUtZnRrWWlCdEJVbzUxa1oyaUt0V3ZCUjVWeVJqODlxRFJHUUdhdDZQdzlHRG9SZ05HcU1XNDBaSVMzNXBHVW9fX20yUl9icEozVkVXcnZzZkxfTF9aWEw5a2tEb9IBxAFBVV95cUxOdzFDZlUzZGZCRGdRbEp4clVGTmlLOWh2VFlDV045dWRwVXMydnVGNjRHUVhoZzRRYXZpY2FMZHZEWHZEN1RmUGVZSERqd0VsSjlENE5PMmVOeE5Fd0ZlSlhPUmxBZkl0WXBYUGhsRllheVBtZWlzWEt0ZGRPRVFrblNNdl9yZm4yNFpxSGs5dFBGNU9CMGR3WDJfQUdHTjRJUlpwSW9oM0Zkbk1sRC01aGktdVVVdWFKWkdHNVFEeW9CQnFn?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by CNBC TV18 on 2026-12-11. Corporate development in Corporate Action & M&A.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from CNBC TV18 publication."
+      },
+      {
         "date": "2026-12-09",
         "headline": "Avaada secures 260-MW pumped hydro project from SJVN - Asian Power",
         "category": "Corporate Action & M&A",
@@ -1998,26 +1997,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Renewables Now publication."
-      },
-      {
-        "date": "2026-12-11",
-        "headline": "NLC India Says Unit Executes Battery Energy Storage Purchase Agreement With SJVN - TradingView",
-        "category": "Corporate Action & M&A",
-        "source_name": "TradingView",
-        "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb0M5TkluaGcyWjR5NGxOQzAtQkJCbzZHU21zWkNuenJpMXl0Y2YydHdZQ3lHcDFPVjdxbi0tSGJ0U2NGS0tQNGtlMFl6YlpuS19xanFQWHlGTkRVTkplZmVWYmg3Z2Z1aV9lTkdtNWZHVGdraDFpdnNHSk1QX2pYM2xmYUIwSEJYT1pDbXNTQzlwYU9KZzRtZVhEVW1lQmoyUFF0MUJiN0h1OWk0ZjAxakFBMHVPTzJQc09lLUJmRjRCZU1pN1NtQTV6MWJwdVpsUzdDaFF6U3JLNDFTeS1MeVJkTGY?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by TradingView on 2026-12-11. Corporate development in Corporate Action & M&A.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from TradingView publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-11) NLC India Says Unit Executes Battery Energy Storage Purchase Agreement With SJVN - TradingView [TradingView]",
+      "direct_company_news": "(2026-12-09) Avaada secures 260-MW pumped hydro project from SJVN - Asian Power [Asian Power]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2067,30 +2050,13 @@ const stockData = [
     "prev_close": 162.48,
     "fifty_two_week_high": 260.8,
     "fifty_two_week_low": 135.02,
-    "news_found": true,
+    "news_found": false,
     "sentiment": "Neutral",
     "risk_level": "Low",
     "action_required": "Hold/Monitor",
-    "developments": [
-      {
-        "date": "2026-12-07",
-        "headline": "Sushil Kumar Tripathi Joins Sterling And Wilson As CHRO - BW People",
-        "category": "Financial Performance & Results",
-        "source_name": "BW People",
-        "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbi1nYlI1bGZpZ2djWXhtYnBieFpJUFRKbkg1LWlCamlXUFJNUGJfNjhYR0ZLQ1BfcDBqaVNWblp5UUVXZ3JKNDdXRlU0NzJwWjh3Y1J3WjREdFdiNnBtQUFFZTF0Z1d2VGt4VE5ieDh0cXBnNFBjRkFGOHBqbE54N1BQbmtoNENEc2xhQklqQjR2S0E2ZHc0N3pR?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by BW People on 2026-12-07. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from BW People publication."
-      }
-    ],
+    "developments": [],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-07) Sushil Kumar Tripathi Joins Sterling And Wilson As CHRO - BW People [BW People]",
+      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2117,22 +2083,6 @@ const stockData = [
     "risk_level": "Low",
     "action_required": "Hold/Monitor",
     "developments": [
-      {
-        "date": "2026-12-11",
-        "headline": "LIC raises stake in Tata Power to over 7% from 5% - ET EnergyWorld",
-        "category": "Institutional & Promoter Activity",
-        "source_name": "ET EnergyWorld",
-        "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1F4SnA3Q0FjS2hlMXk3d2paY0FZZFlldXc2VEo4UmVDdV9WSmxqM1hCVXNBQXZTeEZEY3ZHWUF1TlBqNG1nSFNaYVdlQWpzSVNoalpnUFJBLTJQTTNEV1c2NjY2YUcyNVBxRDVIRUxPcFFVdGRrVnVnRnJsNGF1STh1TTczajlGbkZjaXZUeDVfaWNCX1I0UG9XdXhfSHJLckpWQ3hJbkpZencyNnRWT21n0gG3AUFVX3lxTE04X2NkWkR2a3U2OHFYNElzZEhQVWhIWFVMS0hEeUFUdEszYUxHMlgxb0RRcVZsc2U5aGhtODl0RTNKQ1pBVkJBZV9MUlhLSk12S0RMTHVDbEpnb3VhTEFudExGaFJEZ1MwZ25qMTdWaWNYX3l6OXFSZ0hCZldZVDkyd0R3aUsxZEl1TjZxQm1lOExrVFVtM01nOFNyazI0ODZjeUhLVkpuN0ZyRjhlZjlTbTFsWkVDRQ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by ET EnergyWorld on 2026-12-11. Corporate development in Institutional & Promoter Activity.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from ET EnergyWorld publication."
-      },
       {
         "date": "2026-12-08",
         "headline": "Tata Power secures 654-MW contracts for India pumped hydro project - Asian Power",
@@ -2164,6 +2114,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Kotak Neo publication."
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "LIC raises stake in Tata Power to 7% after buying additional 2% over one year - CNBC TV18 - LinkedIn",
+        "category": "Institutional & Promoter Activity",
+        "source_name": "LinkedIn",
+        "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEgwTUVmUW4wZnV4dG9YV05Mb1BtUmYtYVJyQzFrZy1YM3RfQUx5S3N6OWNoV0tvRF9vc1FEMzlndUk1TWp3cWM0Z0lhb3NtQk5VQkZZTUNwdDBKRFhpZUlRdlh2WUxSbWduUmRtb3kxUzBTeWZfTDVMSTZsN1FOdlF1c1liSHk3WDcxa1ZWb0wzY1RLUVREcjlhMGFEU2drVVNZdk9xaHFUY1hIVU82d2dMSS1tSUk?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by LinkedIn on 2026-12-11. Corporate development in Institutional & Promoter Activity.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from LinkedIn publication."
       }
     ],
     "canvas_categories": {
@@ -2175,8 +2141,8 @@ const stockData = [
       "order_inflow_changes": "(2026-12-08) Tata Power secures 654-MW contracts for India pumped hydro project - Asian Power [Asian Power]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
-      "institutional_activity": "(2026-12-07) Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin - Kotak Neo [Kotak Neo]",
-      "promoter_activity": "(2026-12-07) Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin - Kotak Neo [Kotak Neo]"
+      "institutional_activity": "(2026-12-11) LIC raises stake in Tata Power to 7% after buying additional 2% over one year - CNBC TV18 - LinkedIn [LinkedIn]",
+      "promoter_activity": "(2026-12-11) LIC raises stake in Tata Power to 7% after buying additional 2% over one year - CNBC TV18 - LinkedIn [LinkedIn]"
     }
   },
   {
@@ -2267,9 +2233,9 @@ const stockData = [
     "fifty_two_week_high": 3350,
     "fifty_two_week_low": 1976.8,
     "news_found": true,
-    "sentiment": "Bearish",
-    "risk_level": "Medium",
-    "action_required": "Hold/Monitor",
+    "sentiment": "Bullish",
+    "risk_level": "Low",
+    "action_required": "Accumulate on dips",
     "developments": [
       {
         "date": "2026-12-08",
@@ -2288,20 +2254,20 @@ const stockData = [
         "hidden_implications": "Information verified directly from Tata Consultancy Services publication."
       },
       {
-        "date": "2026-12-10",
-        "headline": "TCS Secures Multi-Year AI-Led IT Deal With Agfa; Shares Fall 0.19% - HDFC Sky",
+        "date": "2026-12-07",
+        "headline": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
         "category": "Strategic Corporate News",
-        "source_name": "HDFC Sky",
-        "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51WmtScTdqbkh3Ym0xLUVGTnlXSDlMWUdtcE5DcWtoYk9wdGNlaGJZNFQ2bkFYVTNCYklxbXo1bUNxYzVhdDFBZ1U2aFpaNWVJWjhhYmFaa3hUV3NWNGxDOUd2RGFnZU5iNy1UeGptWUE?oc=5",
-        "sentiment": "Bearish",
+        "source_name": "Kotak Neo",
+        "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5",
+        "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by HDFC Sky on 2026-12-10. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by Kotak Neo on 2026-12-07. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bearish",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Near-term market volatility or earnings/regulatory headwind.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from HDFC Sky publication."
+        "hidden_implications": "Information verified directly from Kotak Neo publication."
       },
       {
         "date": "2026-12-09",
@@ -2321,7 +2287,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-10) TCS Secures Multi-Year AI-Led IT Deal With Agfa; Shares Fall 0.19% - HDFC Sky [HDFC Sky]",
+      "direct_company_news": "(2026-12-07) TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo [Kotak Neo]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
