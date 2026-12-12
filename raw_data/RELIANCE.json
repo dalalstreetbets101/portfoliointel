@@ -11,7 +11,7 @@
   "fifty_two_week_low": 1152.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-07) Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail... - Moneycontrol.com [Moneycontrol.com]",
+    "direct_company_news": "(2026-12-11) Reliance Industries Says Settlement Agreement Has Been Executed Between Co, India Govt - TradingView [TradingView]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-11) Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today [India Today]",
@@ -41,22 +41,6 @@
     },
     {
       "date": "2026-12-11",
-      "headline": "Reliance Industries settles KG-D6 gas dispute with Centre for ₹16,371 crore - ET EnergyWorld",
-      "category": "Government Policy & Regulatory",
-      "source_name": "ET EnergyWorld",
-      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZTloTE9fbkd5TXVTM1ZWSUxIcWpWbU5FTXI3eEV2NGpGVXRGbXB1V0F0LTdiVE42X2t0cWJaVkJTLVdLLUswM0tCdEo1aVRsSlJHODlNZTZfTWswRDhHV251OHdsTjU1d2ZYMFItdjF6dnNtdEM1NGgteWRQdHVTYllkWFRtd1JsNjdjNTY3VHFmZzNjYnNab1E3alROYUhLV3VXNEZRQVhpam16dUp3aHV5a0h0ZExYanRuT3FCTTV5LU1fVm54T3JGVnZWQjdYSHl1NkQtTFg3OGRy0gHiAUFVX3lxTE5DaDZEQ0N2MGdob2VuQnlVTG1DMnVEcU5LUlpHRUVHYi1sdU1YY3VfRWZ1UTNvQjJlbEwwWTJkcHZWOUNxdEhvSG5qc3dRZWpVWGRsTk9SYlRZVEJKRjd2d3VYLW1VcVJzRE9pQjVZLWwxYU5tVUNoeXR5WndSSm40aUo4SjQyaGw5NW5QLWUxcjR6aVdCUVFFUHNoWVdNVElqUFJzM09nYktRQ0otamM3QTBwUnhXOUFhMlhfcUV5OG81MkIwa3gzUHNPSW5uQ09qS1BpUllXSlFxZjhvUllSZVE?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by ET EnergyWorld on 2026-12-11. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from ET EnergyWorld publication."
-    },
-    {
-      "date": "2026-12-11",
       "headline": "Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today",
       "category": "Government Policy & Regulatory",
       "source_name": "India Today",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from India Today publication."
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Reliance Industries Says Settlement Agreement Has Been Executed Between Co, India Govt - TradingView",
+      "category": "Strategic Corporate News",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRTNGOVRWYlF6ZC1iTlZnZlhVWXdtOXdVNGxpZ3RybmRua2R4WktuUnB1R1pWUk53OVdkbjlZYkpxdWJRY25Pc0hHM0dPNXZ1TXpDUlI3LUlCLVpEUkJSOWJkV1BDNzk5bDFTbW9ENzN2ZnZwQVQ1VnYzNWNzWi1oM25TNXlHalQ5MHFyQlFLYW5ER3pLY1l6d2NBMUR3NWp0S08yVzBmOXhhaHlVQ3dlWGh5SGxVTy1vOGtyWjF2YkxFVE81UTNxLWxneHJla0ROdE9vY0Y5bmMzTUxqWWhsMDhYZVlXT1JvbFpN?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by TradingView on 2026-12-11. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
     }
   ]
 }

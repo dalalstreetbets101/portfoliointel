@@ -3,9 +3,9 @@
   "company_name": "Welspun Living Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 283.5,
-  "change": -7.45,
-  "change_percent": -2.56,
+  "ltp": 284.9,
+  "change": -6.05,
+  "change_percent": -2.08,
   "prev_close": 290.95,
   "fifty_two_week_high": 295.95,
   "fifty_two_week_low": 107.1,
@@ -17,7 +17,7 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-07) Welspun plans to add 10 crore towels a year at new Gujarat plant - Maritime Gateway [Maritime Gateway]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -41,22 +41,6 @@
     },
     {
       "date": "2026-12-08",
-      "headline": "Welspun Living's Nevada unit hits full production, targets $60m FY27 revenue - scanx.trade",
-      "category": "Financial Performance & Results",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNREtBdnZkNzl0SDREVW5IR0FMVlNWUFloaTBzTzMxaHd4dVNpUlJLUlRwangxcDJFV0ZGb3dsajdtZzNsWTVvVVZ4enFsbTVYV3RQZEtMd1QzZmc1cktweXVqRGFEUmZfWEx2RlVTV2REODdBYVRLYXdwSUltX2FKNmNSel83UC1CZFBhV2FfaDBteXJkZnVCR3VENVh3Uk5ka2pkV2pPSm1nTGxVVFVyaDVzdUVmWkpueUJTVko5TEc3MzhPY0oyWURfTWc0ekg3cW03VkJQTEMyS2UzMDdRamtGZWsxVE5SWXFmLTFn?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-08",
       "headline": "Can Welspun Living's ₹3,200 Cr Capex Propel Revenue to ₹15,000 Cr and Boost Margins? - FlipItMoney",
       "category": "Financial Performance & Results",
       "source_name": "FlipItMoney",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from FlipItMoney publication."
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Welspun plans to add 10 crore towels a year at new Gujarat plant - Maritime Gateway",
+      "category": "Capex & Expansion",
+      "source_name": "Maritime Gateway",
+      "source_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QN1FrUHN2VzJ4QUw3WUNCRVZQUGwxV2hwS0F3bHY3eGdiR09Qc3NsbE40dENHOEtDMkthMlVTTXlYakZsbEQyNFJOQkFqSGVaQUk0MEVLN3FfWWR0RHV2dnNubkxhWDd0dWJBU3F4YmlLN3llOTR0VW5n?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Maritime Gateway on 2026-12-07. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Maritime Gateway publication."
     }
   ]
 }

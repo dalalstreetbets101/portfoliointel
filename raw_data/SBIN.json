@@ -14,15 +14,31 @@
     "direct_company_news": "(2026-12-11) TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore - Kotak Neo [Kotak Neo]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-12) Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar - Livemint [Livemint]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-10) SBI undertakes operational re-engineering to simplify processes as it deploys GenAI, says MD - bfsi.economictimes.indiatimes.com [bfsi.economictimes.indiatimes.com]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-12",
+      "headline": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar - Livemint",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdnFsSGc1TmRaLTVfdGwwN3BGWFJlcE5zMnJuRVBLa05DY3lZREVxdnJmOXBSQkhHR2hDRU5NX2hNU3hTTWdQdW9tOGlUZE1DSzR1XzVld1p1MWdQX1FBQUR0QVVIRFdhbnR1M2wwaHBWRWNKR1JBRWs4SE91c2c3QzcyNTVrRWZTVDFEY3lKalpBUEpuNzQtb1BCVGt3OE5pbUdVSC1tOGJpRDd1ZWZKYnVYSXB3ZFFQNVVPTEZwWVlBSGQyN0x3UDV0UTlSUGFnR2JTYWplUnhWVjJ0RWpqaVh5VGJzMHExQTNGWUZhTGFCM09FN2hTZ1VOZ3VELTTSAYQCQVVfeXFMUF9TM2t2Vk92X0F4UjhqSC1TY3FXWlpUS2M5bmJReVo1d2k0eGJzMDZUNWx5WXdKaVZocldaMmxadkQtdXhZcFltZ0VPUWMxTVN2clBxZGh3WjhEQ1lIaEhtNHgtYWFzdXJURnRkaEw2aHk3bWk1UUNqanI1ay1MR3NJMllxYmVEU1RVUzNKOFE1S1dHLXRDMzBHNFBpT1NTQ2RzaS1pdHFkZ3d1QVRQaXVNeVBNTHo4TGtWLXYzdGoyMWdXSTlWS1k5RkJScnB3Zkw1QmdRUk9RbkEtejA2OGVYX2c0cFk4TWpTWjQwU2JOdTdKRFZORzVlU3AtaHB3TXVoWGY?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Livemint on 2026-12-12. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
     {
       "date": "2026-12-09",
       "headline": "ICICI Prudential, SBI Funds Said to Buy Into Adani Power Sale - Bloomberg",
@@ -38,22 +54,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Bloomberg publication."
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "SBI undertakes operational re-engineering to simplify processes as it deploys GenAI, says MD - bfsi.economictimes.indiatimes.com",
-      "category": "Management & Strategy",
-      "source_name": "bfsi.economictimes.indiatimes.com",
-      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQkRaNDdCRE5YYk5WMXF2TUZwVVRnSUQwTHJNa3czLURVTDl1VVMyWGg0TUtRLV9ub0hTaXZNcXl5MTJSTzhXRGxyYWV3XzlkRUhRY21CeEwzbmRoQnl4R2tfaWo0S0VlcC1WaG13NGJoajcyX1d3YUpNXzQta3o5RnhNbnhRM0dzMTV6cWc3dE5GZERYY3ZDUmgzSXZFTFFPTnpDSjVsUjZmLXg3OUxKOUYwVUQwOXFGSElYOGx1bUphaTQ0LXo3RnEtUkZHbWNBM2hEUENkMm9hRUp2cFB2SjNITUEwdXfSAewBQVVfeXFMTzl4NkVaWWhOTmZxV3A3bThlRTRjV1U2ZWxnMV9SZmNTMGRXMU5GVnFqQnI2cWNJV2RXZjdrM0Y3RHh0bFNXNkQzRV9TQ09BMzlTdVRTd05VZlhqZktFWEo5dmhJZy1YdzJGOFdUMEI5TmtEUjFBR3J2OF9MVnBHMkd1QjV2MjNBQnBRMER2S2F0eTF5UjJFNGpNSjVCZVZqc3ZycmpEekxwWVM3OXFoUTIzVlc2OHBqUl9HNEtSUXZPNkR1aWlaS0ZPeGR0TG91dXZCSG9COXNmLXRVRmVaLW13X1lmNDVQM2kyTXY?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by bfsi.economictimes.indiatimes.com on 2026-12-10. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from bfsi.economictimes.indiatimes.com publication."
     },
     {
       "date": "2026-12-11",

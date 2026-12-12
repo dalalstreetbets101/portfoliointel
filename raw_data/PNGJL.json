@@ -3,15 +3,15 @@
   "company_name": "P N Gadgil Jewellers Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 578.65,
-  "change": -15.85,
-  "change_percent": -2.67,
+  "ltp": 575.1,
+  "change": -19.4,
+  "change_percent": -3.26,
   "prev_close": 594.5,
   "fifty_two_week_high": 736.4,
   "fifty_two_week_low": 503,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-08) P N Gadgil Jewellers Reports Q3 FY 2026-27 Retail Store Expansion Plan - TipRanks [TipRanks]",
+    "direct_company_news": "(2026-12-08) P N Gadgil Jewellers PNGJL Q3 FY27 Store Expansion - Kalkine India [Kalkine India]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-08",
+      "headline": "P N Gadgil Jewellers Plans 10 New Retail Stores in Q3 FY27; Shares Rise 0.98% - HDFC Sky",
+      "category": "Financial Performance & Results",
+      "source_name": "HDFC Sky",
+      "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X29rRkdfQzY2YmttZl84Z1RJeGQ3WlE2UzJ3QzhpREZ6NWdJRjZUZGZGUGJHVGRpLVZTb1UzMm1BSF9jY1Y1NHRkRG45aEhDQmZzRE02Tmh2dUtRR1dnOXE3N1NrdEdCT1hTYjNyLUcxeDd1Snc?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by HDFC Sky on 2026-12-08. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from HDFC Sky publication."
+    },
     {
       "date": "2026-12-08",
       "headline": "P N Gadgil Jewellers plans 10 new stores in Q3FY27 - scanx.trade",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kalkine India publication."
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "P N Gadgil Jewellers Reports Q3 FY 2026-27 Retail Store Expansion Plan - TipRanks",
-      "category": "Financial Performance & Results",
-      "source_name": "TipRanks",
-      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3Q3VVZOcFlOdEN0LTNlbjdlWTNKT3pfV0xNT3lYRTVLSVRDSG5KRjU1WTNOb1p2TURlUlN3X3JNZ2Fkai1NbFV3VjRYamE0ckJUNlpTTlpPak5YM2tWcVZ6YTFNX2RQMWFmUTRZRG9kdS1lTmZCc0RiWlRMTkstR2xoYV9MQnB6WXBuRE5qM2w5bElaYXliUHA3SkdNVDNHQjQxVl9GUTRSRW9XZXFXQmdtRWgyQl9zb0VNWVhlNA?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by TipRanks on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from TipRanks publication."
     }
   ]
 }

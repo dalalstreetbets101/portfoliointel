@@ -3,9 +3,9 @@
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 242.97,
-  "change": 0.02,
-  "change_percent": 0.01,
+  "ltp": 243.88,
+  "change": 0.93,
+  "change_percent": 0.38,
   "prev_close": 242.95,
   "fifty_two_week_high": 391,
   "fifty_two_week_low": 220.06,
@@ -16,29 +16,13 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-11) RailTel Bags ₹525.31 Cr Navy Order; Shares Rise 0.51% - HDFC Sky [HDFC Sky]",
+    "order_inflow_changes": "(2026-12-11) RailTel wins ₹525 crore order to maintain Indian Navy communication network - Business Standard [Business Standard]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-11",
-      "headline": "RailTel Corporation of India Ltd receives order worth Rs. 525.31 crore | EquityBulls - Howl.Link",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Howl.Link",
-      "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hdk1ZeXlUOGx4NnFoVnYwanZVbnJTa0FScWNfVXRtNHZPQWlSQVJWanpaRzNMOF9ISmJv?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Howl.Link on 2026-12-11. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Howl.Link publication."
-    },
     {
       "date": "2026-12-11",
       "headline": "RailTel shares jump over 4% after bagging Rs 525 crore order from Indian Navy - TradingView",
@@ -57,7 +41,7 @@
     },
     {
       "date": "2026-12-11",
-      "headline": "RailTel Bags ₹525.31 Cr Navy Order; Shares Rise 0.51% - HDFC Sky",
+      "headline": "RailTel Secures ₹525.31 Crore Indian Navy Order; Shares Rise 0.51% - HDFC Sky",
       "category": "Order Inflows & Contracts",
       "source_name": "HDFC Sky",
       "source_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SazZhdDFYVGk3Z1VEQnNPUzdTdkxVNF9OSENIS0ZPQnlQWURKTWZsOEwyWUJyaTZJZHU1YXdoQ2FDcDV1UFFQa0NOTnFWeVhSSzd1LXdxMm1DZVItY0FYYTlleUt0YTV1VEFxWjZFUEZFSEdkRjJac2NvNGM?oc=5",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from HDFC Sky publication."
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "RailTel wins ₹525 crore order to maintain Indian Navy communication network - Business Standard",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Business Standard",
+      "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbTNkaXFNM3VBU1VPQXhpY3llemloTnMzZTlfdFBkWVA1cWRnZVF2MkF5V3NYMnUtWkRQNDNpWkJuN1NwTjdicFBsTms1YmVDaW1QMGduUUhrbDl1Wk5IVEU0UDVSUVEtVFAzby04QzI3SFI0LVRxTG5xS1FrSHJtbWI2RTY3Vk5DSE8yV0JmUFRnRjJYREpfOWF5T01NZTU0M1o4VTZnNEZhMVlaQnRsanNueElxWlZCaFh6RzRyNEV3ZHR3aFc1c0M3NkxoM0VVd2lWNUpQQzFzSXfSAeABQVVfeXFMUHN3cDRENE5rbkR1RDRZNDNoVlJjUnp5MUlHRXFKeWpXQTVWYk8wZ1BUbTN1SEhKNFhmY3pYVlA1ZW1HakFWclhoXy14d2V0LWRPVkVYMUw0MHROdi1wc3MwOWFxWm0wZUdXUVpUWGlrWDdaaUNjZWR2MGpneklLeGlMN2N0WUxLS1hpeURuLXJSaC1sNWczcEpDNlVNWnpuWmt1ZnpqdzNFRk80MktHZDljNGpNM1c5V29wUEFxRTV1Wko0UHhVY0FVUWRZS2oxYU9GbmRGZHNMcWFfRzFoWnc?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Business Standard on 2026-12-11. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Business Standard publication."
     }
   ]
 }
