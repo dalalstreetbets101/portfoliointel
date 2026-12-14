@@ -2,16 +2,16 @@
   "ticker": "NSE:TMPV",
   "company_name": "Tata Motors Passenger Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
-  "ltp": 266.65,
-  "change": 8.65,
-  "change_percent": 3.35,
-  "prev_close": 258,
+  "news_found": false,
+  "ltp": 262.8,
+  "change": -3.85,
+  "change_percent": -1.44,
+  "prev_close": 266.65,
   "fifty_two_week_high": 408,
   "fifty_two_week_low": 251.5,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-08) Tata Motors PV Shares Slide Over 8% As Company Slips To Loss In Q2 - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,54 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-07",
-      "headline": "Buy, Sell Or Hold: Paras Defence, Tata Motors PV, Tata Steel, Hyundai And Shriram Finance — Ask Profit - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTh5Tk91eTVEZGdidE9RYjJDVGJNSlhsdkVyUVFndkI3MVpGcWxjaGZEN3dwR3BkbVE1MDBhbGRKM1VZRkZUZy1SekNCaEJCelNRamVlOTh2c2dSQkxEeG9qRlJiSlVDYk5iOWpyS2lfUHN1N2VpdG9JMzJyTHpuVVlxdk1nMThzLUhZQ1M2OV93LWZKa0pwVHZKaWdQamRZN2NoeVJIanl6UFJwVTlURzdVbkxsNTlvTWtvREVHZW44ZjM3WXAzazY2MU1IOUVMd1dmMmFR0gHeAUFVX3lxTE5RbE5aQmJGcHRnTGlOY0tKSVZ0eV9tQ3pIRVN2T2g0Umh5aE9ZUF90MzRDcmp1MVA1VGl2dTh5YUp5YTJ3VEN3clRxZG52dXlnRUlxSE8xMjlSQ1lZcTZ2MVctek8wUGQtUmoxdWNXMGZqaEV4Yk1sUHdranNXeUZycU1PRXhzM3NYMnZvaDRkc0REcFBVdVhNRUs3aExlSy00QU5PQllMYllIcWJrblRRdm5GQ0luQ3N4Yl8yVm5JcmtfeFdVRnBRdmx2cTdSZ3plOW1rdzc3RnFKSkk5UQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-07. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZU4tOFlHQkNsQXhMdVYtWUlLZHRjOUZyWE1yWHlkSDB4MFJBelc2cWw1ME9Ob01kaTYzVUoyZm5LcFI4R0U2VmUwd1FaZEpIVHB0TXpnMEZXVXhWRjRJWGQ5Nkp3djU5dVBZY0dRRmRZb09xc05DWWRubWJYb0RvS3dCTDhJNzhDZmFnWU12aGVJOVdvalY0blNJM3YzSXpycUNJWWw5aEhOZ1ktS3BtNTFCOXJoTVJUZGQtbDlBUVVVLTJ2R2t2RExPV0JZdTBBMmpyYzlyX3F2VGQ2dWhwNFk3SjZSQTDSAe8BQVVfeXFMTlNDdDZMRXZJa1puVUhZVmtiMVAybl9seXR0NDBoX0k1dUh1R0d0UEpTS0Y0WkhicmtmZkFWd1dRNmJrbUd2V2R1VmxFUlpHejZIdVhjWnd3RnVoTEptTWE4RUlRYTVfeGg0cGYwMzVZSDU4UGNmWUJzT2t3MHpNMXhZcnZMS3VwWEE1cGN5NnJzbEo4NVp6aDB4U3dlVWhzSnlnM1JkUC1QVnhEeHBNbExBaFdBLXp6SUZ5VS00djRSVUN0RGgtNW5XRkhUS29mSnBsNDVwUzRNY1lSN1FvX2hkNm5rQ1lZSWlNRi1ZdVk?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-11. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Tata Motors PV Shares Slide Over 8% As Company Slips To Loss In Q2 - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVNwdFBwX2Jpc0ZjRjEtbnRMTnBudVpORUE0TUFraVFoTWt3eDBOM1VqQlFxUjJpSlJuU1R4MjRaalBSbzRjQmExRkdQN0JGYUdZbUd0OElHdE81RzBPOUhSSGVTc0QwVm5RRWM0UjVNMjBOUnFWdkpMNzhOTmVjMUk0cGxwc3hCaGZqZWxkSm9OSW5jLXFJXzBaUlg0by16UGd5VnJ1WHNsMzhfS1HSAbYBQVVfeXFMT2RBdmZtaEYyM2QtQzlNZXFKQ0tjRGVyQXAxazU5MnNvSnhsSWhJOXFmeXZFMU1uRktXcEQzRF9tblNCcXVJOHVFTWVuWWktOWVxVDc4OVgzLVctZzh2dnN3NFhLSVpCSFE2Y1VUamRTcGxROHBMcTljUmtqeUYtRDBGdllIWWpzeTZlSGJRbG1ldE1mLVJfYXBGTDhqRG55TlQyRzJrMWtDMjF6c3VWeUFONldaS0E?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    }
-  ]
+  "developments": []
 }

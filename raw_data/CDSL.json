@@ -3,15 +3,15 @@
   "company_name": "Central Depository Services (India) Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 1391.2,
-  "change": -42.7,
-  "change_percent": -2.98,
-  "prev_close": 1433.9,
+  "ltp": 1426.9,
+  "change": 35.7,
+  "change_percent": 2.57,
+  "prev_close": 1391.2,
   "fifty_two_week_high": 1524,
   "fifty_two_week_low": 1116.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-06) Street signs: Invits seek liquidity boost, demat babies, and IPO rush - Business Standard [Business Standard]",
+    "direct_company_news": "(2026-12-10) BSE approves listing of 41,17,160 Royal Cushion Vinyl shares under merger - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-10) ITAT Mumbai Partly Allows CDSL's Appeal: Deletes PF Disallowance Due to EPFO Portal Outage, Duplicate MAT Adjustment and Section 37 Addition, Directs TDS Credit Reconciliation - TaxCorp AI [TaxCorp AI]",
@@ -24,20 +24,20 @@
   },
   "developments": [
     {
-      "date": "2026-12-11",
-      "headline": "CDSL Shares Tumble Nearly 5% as Demat Openings Cool Off - Equitypandit",
-      "category": "Strategic Corporate News",
-      "source_name": "Equitypandit",
-      "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEI3UUE5MWpraVh4bTZFSktXQUFLbzVtM2lkak9XMlBPSHdVVWxPdDk3YkdKQ1NtTVhsVVRXOE8xamZOX085enJ0aTloVW56NzVDRWtOb1BaX3lBdTZpeG5tbjZ2QzRsaXFIUEZzd3V3eVVQNzBRMHpILV91MzEzanZ1Q2dsWVlYdzdLVg?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Equitypandit on 2026-12-11. Corporate development in Strategic Corporate News.",
+      "date": "2026-12-13",
+      "headline": "CDSL declares ₹12.75 dividend, fixes record date for FY26 - scanx.trade",
+      "category": "Corporate Action & M&A",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkRRNVFqY0hoOGh5ZWoyRFNCa0phWTlSV3dYQ3dwWnlRclJCNTdDVTVmVzV1WDF3Mk1pcE83T1hYM3NWdF9hNE85dlBQNGo0SEhBblJTeEI0MzZKTmQyODZ2N0xndUVxMTk1c000UDFvT3BRTmdEa293LWFxbmFReWU3TmtldFRBS2lqUHIyTnFzZm5MUF9tZ3VGQnpvYWZhcDlHRDlR?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-13. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Equitypandit publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
       "date": "2026-12-10",
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from TaxCorp AI publication."
     },
     {
-      "date": "2026-12-06",
-      "headline": "Street signs: Invits seek liquidity boost, demat babies, and IPO rush - Business Standard",
-      "category": "Strategic Corporate News",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMURiOFRWenlsWlhwaDFKS1loUlpydmNFeFNxdkFTWjNlajVqRDRJZkJxOW5sOGNFVmxSbjcwbmtzbmQ2U0o3NmlSWWN6VkpXV0ZwLWtWdlJianRNNXRxWmQxN2cyc0FCRVJ4TGV6cGNlZ0ZoX2JXalZiMjFQaWdSYzVIRV9QY3N2QlNQZVZMcllIWUhWZkJDZTZBN0hBS3RoNUVpdHJGUEJteTBsYi0yLXNXbzhqQk5wemJ5Y1VjUFZQTGJCWlQtQVlEYWpuQdIB0wFBVV95cUxQNVBTWDI4bDU2M1l5d0x5NUlCQWxyZ3VMc1VBazJjUkl3TVBZcnp0bUNVZzJLZDRZM3lTd0l3RE8wV0c3MEZvYTMxaHVoeldkd1g2cmJ0NFV0OG8yMXRSRDhONVE0SGRoTnVNakJwTGpwdUFJX1VxLWZaWGNEQmhBSklHRnl5elBmNnlKWUlLTGJramFYeEx5WGFnREx3WkQxQ1NIOXFycGpfVlFIZEN6Szk2Vk5RbXNEVjJkdmNaeDJYNjJncTdCaXpYVkZxQm5fd2U0?oc=5",
+      "date": "2026-12-10",
+      "headline": "BSE approves listing of 41,17,160 Royal Cushion Vinyl shares under merger - scanx.trade",
+      "category": "Corporate Action & M&A",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0tTeG1rVzY4Z25JbThZR3RXMVdzcDV2RXlkeFRraUxLQ2x2YnJtWlNVZFpPenZyTnpPazN0VjRxUmF3VW9nQ1hES1hRekZxT2hIVkFMTXBEQkVCTm1UYVNCY0tMelJkS2p2MEFEOHZ5WFJuNXdVUlUzNGY2RlFaMEZQSlVUcnhKUXlhOEw2Qk5GeTdUSHRhMXIyR0RnMFkzQzFqVm9TSUpEUENVX05POGh1UE1UQUNOcTBaY1UwbDJXZkk2U2c?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Business Standard on 2026-12-06. Corporate development in Strategic Corporate News.",
+      "short_term_impact": "Reported by scanx.trade on 2026-12-10. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

@@ -3,10 +3,10 @@
   "company_name": "Tata Power Company Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 328.3,
-  "change": 2.55,
-  "change_percent": 0.78,
-  "prev_close": 325.75,
+  "ltp": 328.5,
+  "change": 0.2,
+  "change_percent": 0.06,
+  "prev_close": 328.3,
   "fifty_two_week_high": 464.9,
   "fifty_two_week_low": 319.1,
   "currency": "INR",
@@ -19,8 +19,8 @@
     "order_inflow_changes": "(2026-12-08) Tata Power secures 654-MW contracts for India pumped hydro project - Asian Power [Asian Power]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-11) LIC raises stake in Tata Power to 7% after buying additional 2% over one year - CNBC TV18 - LinkedIn [LinkedIn]",
-    "promoter_activity": "(2026-12-11) LIC raises stake in Tata Power to 7% after buying additional 2% over one year - CNBC TV18 - LinkedIn [LinkedIn]"
+    "institutional_activity": "(2026-12-11) LIC buys 2% stake in Tata Power over a year, raises holding to 7.02% - Business Standard [Business Standard]",
+    "promoter_activity": "(2026-12-11) LIC buys 2% stake in Tata Power over a year, raises holding to 7.02% - Business Standard [Business Standard]"
   },
   "developments": [
     {
@@ -57,19 +57,19 @@
     },
     {
       "date": "2026-12-11",
-      "headline": "LIC raises stake in Tata Power to 7% after buying additional 2% over one year - CNBC TV18 - LinkedIn",
+      "headline": "LIC buys 2% stake in Tata Power over a year, raises holding to 7.02% - Business Standard",
       "category": "Institutional & Promoter Activity",
-      "source_name": "LinkedIn",
-      "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEgwTUVmUW4wZnV4dG9YV05Mb1BtUmYtYVJyQzFrZy1YM3RfQUx5S3N6OWNoV0tvRF9vc1FEMzlndUk1TWp3cWM0Z0lhb3NtQk5VQkZZTUNwdDBKRFhpZUlRdlh2WUxSbWduUmRtb3kxUzBTeWZfTDVMSTZsN1FOdlF1c1liSHk3WDcxa1ZWb0wzY1RLUVREcjlhMGFEU2drVVNZdk9xaHFUY1hIVU82d2dMSS1tSUk?oc=5",
+      "source_name": "Business Standard",
+      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdlBxU2pqLVBNMHBRaWtxbC05S1N6eTJjcnd3OHJaZ3VBWllQcnBtYXJhWDh3YjZQQjhpbTA4T2RmbVFYRnctbl9BZDNnRHJVZVpwUjNudGNvdDV5UGxxR05CM3lqRG45OG51cVR1NzZndTdYM2VpZ2NBdWNxV0o5UFV2VGdCUWx3ay1hMXZ4eFBXTl9zbHNhQUp6d3hPNGh1blRLdXE3RE1FTC04ejVjZHN4MDVxQ0oyUmxwS3lBQWstTHVJbkd6aWkwcTQ2NlXSAdQBQVVfeXFMUDNlX2RBMng3X0x5dERnNTZ6dDM4aTdtcWNXQndaYkhOY0JUd3RZMDdKR3ItRjQ2NzczckREMzBCaFFaOTJ6OC1aaDRtRlFVVFpObEdRZWFfdGJiZGphbXlEcEdlLWpkR0gtMlZQd0xyVHpRX0N0NmJYa3otSEZ2dFhiWXZ3dHRDaE90NHRjbGM3UHNxSmZCOURwNm9VR2RfeDRNOF90ZEo1SkdSZ216S2xXNGZFRmZUV3d2eHljMWF5N3ZZSHZGYUhxcS13dndzZDNFMlo?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by LinkedIn on 2026-12-11. Corporate development in Institutional & Promoter Activity.",
+      "short_term_impact": "Reported by Business Standard on 2026-12-11. Corporate development in Institutional & Promoter Activity.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from LinkedIn publication."
+      "hidden_implications": "Information verified directly from Business Standard publication."
     }
   ]
 }
