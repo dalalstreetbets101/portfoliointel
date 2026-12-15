@@ -2,11 +2,11 @@
   "ticker": "NSE:SKIPPER",
   "company_name": "Skipper Ltd",
   "sector": "Power & Renewables",
-  "news_found": false,
-  "ltp": 497.05,
-  "change": -8.2,
-  "change_percent": -1.62,
-  "prev_close": 505.25,
+  "news_found": true,
+  "ltp": 500.45,
+  "change": 3.4,
+  "change_percent": 0.68,
+  "prev_close": 497.05,
   "fifty_two_week_high": 616.8,
   "fifty_two_week_low": 327.05,
   "currency": "INR",
@@ -18,9 +18,42 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "management_commentary": "(2026-12-14) Skipper Names Sushil Kumar Beriwal As Infra Division CEO, Industry Veteran Takes Charge After 31 Years With - Free Press Journal [Free Press Journal]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-14",
+      "headline": "Skipper Limited Appoints Sushil Kumar Beriwal as CEO of Infra Division Effective December 14, 2026 - Kalkine Media",
+      "category": "Management & Strategy",
+      "source_name": "Kalkine Media",
+      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVF9ZQzBBd3hmdHc4MHJIQ1k2dWd2RVFCZzlCYVgtSkRvUERIUWlLWktXdENkUlhSbXkyU1Ryd2EwcERXTDgzZ2gzc25rTW96cWZabWtIRGlPSDkwdVJKSGlLMGtNUDRVbFZaYXk5ekliWXh5aUVUNXhOX3VQY1BTTEtQUk1ESGthWF9OY0FpLThTR2N2SDYwS052TExCcTJDQ19IbGVWZkJYMzlFci1OOFBmOTdYTnhFQ2ZSZTFHNUU0NmNXd2s3R1p3NzRaV0VhcEZDZnNDQ3R1Y2My?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Kalkine Media on 2026-12-14. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kalkine Media publication."
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Skipper Names Sushil Kumar Beriwal As Infra Division CEO, Industry Veteran Takes Charge After 31 Years With - Free Press Journal",
+      "category": "Management & Strategy",
+      "source_name": "Free Press Journal",
+      "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYmZjV05SaXA0LVl3eWRaaXFIRHJfbFJxTjhrOGpRYzJ1LWp4WW9pVno1Wm9YbllDWUkwMkF3d1lpb3BZZUk3WXpZTmo5V0E2N2NVdDBvZjFOWUtfUV82c3lWT2t3R0c2a2lUa2pmTlJtVjdqTGh2c1NmcW5OSG1aeEF3RXVLeWMtTVI5ZmZHdUtEOHN4VGh0YUd1alVGdllqajVMaEI3N2dPdEJ2OENqUE53aVRpelpuWUxzdEdlVnZtdlREX2JhUmpxdDktcjJ4dzFkMEVKNl91bVZ6M1BmMFYwN3RKSkZn0gHuAUFVX3lxTE1kWUNFZExBaFJ3RFFDX2tyVmJoM3FqSEtrMjcyZGxGTFB2djJlZ3B4V3hEaEh6empLUmRKLXdzUXZsRXlCRl81cVA1RjdvQmZKZzFsWG1SY0VoTk5zUkhSbHF0emV5eHRMRXpFbFctb1pPc3hzeEhCRXN6X0IyNVVBQmFhV0RTdWt6LWZCYWYwZzBmd1g1a191T3FjazZhOUZVb3lUa3lrTGJCMlBfS0tmU3p0ZWNfR1dCUm5ZdkZ1bVo2VjZnNWEzVERSNDYycXZablhYb0tlWWtpaHY1T29PeW43ZTdkQmtqR3lOSEE?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Free Press Journal on 2026-12-14. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Free Press Journal publication."
+    }
+  ]
 }

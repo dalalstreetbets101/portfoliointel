@@ -3,10 +3,10 @@
   "company_name": "BCPL Railway Infrastructure Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 63.15,
-  "change": -0.64,
-  "change_percent": -1,
-  "prev_close": 63.79,
+  "ltp": 63.01,
+  "change": -0.14,
+  "change_percent": -0.22,
+  "prev_close": 63.15,
   "fifty_two_week_high": 92,
   "fifty_two_week_low": 59.1,
   "currency": "INR",
@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-11) BCPL Railway Infra becomes lowest bidder for ₹25.04 Cr Eastern Railway order - scanx.trade [scanx.trade]",
+    "order_inflow_changes": "(2026-12-14) RITES Wins ₹27.54 Crore Western Railway Order for Third-Party Inspection | EquityBulls - Howl.Link [Howl.Link]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -24,20 +24,20 @@
   },
   "developments": [
     {
-      "date": "2026-12-11",
-      "headline": "BCPL Railway Infra becomes lowest bidder for ₹25.04 Cr Eastern Railway order - scanx.trade",
+      "date": "2026-12-14",
+      "headline": "RITES Wins ₹27.54 Crore Western Railway Order for Third-Party Inspection | EquityBulls - Howl.Link",
       "category": "Order Inflows & Contracts",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjZMSnZ2aTdzSUNxNTRFU3dKMTJvbUNmWUE2RmxGVWw2eDVHVEQ4c0MxTlFoek1QX21TZXBOdEQ5YTFPR25fNVpFdERVUkk2N0J6ZC0ydEdYZTJmcWJLNXpPUnA4d0h4RXNTMldILTY5YVVCZXFpM2ZHT1lqN2hhMDNFa3B3QXZKRXFYRGU0X29qTkw4U3VZWlZzbmlKalNTNUU1RHhBbXAwVTZIY3l4N242Tkhnak5iQlJnNVpRakdCVkNu?oc=5",
+      "source_name": "Howl.Link",
+      "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vZzN3Y0JIUUtmM0hMcU9kR1J0ajY4TngzbFhrQkNqRE96a2tObnpqMDF3WUFPaEFtN1dZ?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-11. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by Howl.Link on 2026-12-14. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
+      "hidden_implications": "Information verified directly from Howl.Link publication."
     }
   ]
 }
