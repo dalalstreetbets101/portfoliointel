@@ -3,10 +3,10 @@
   "company_name": "Sterling and Wilson Renewable Energy Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 155.13,
-  "change": -4.68,
-  "change_percent": -2.93,
-  "prev_close": 159.81,
+  "ltp": 153.31,
+  "change": -1.82,
+  "change_percent": -1.17,
+  "prev_close": 155.13,
   "fifty_two_week_high": 260.8,
   "fifty_two_week_low": 135.02,
   "currency": "INR",
@@ -17,7 +17,7 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-14) GST Clarity: Supreme Court clarifies GST treatment of pre-2019 solar EPC contracts - Renewable Watch [Renewable Watch]",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-15) Sterling and Wilson (NSE:SWSOLAR) Issues IEPF Share Transfer Notice: What Equity Investors Should Know - Kalkine Media [Kalkine Media]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -54,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Renewable Watch publication."
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Sterling and Wilson (NSE:SWSOLAR) Issues IEPF Share Transfer Notice: What Equity Investors Should Know - Kalkine Media",
+      "category": "Capex & Expansion",
+      "source_name": "Kalkine Media",
+      "source_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSnZ6XzNfT2VaaW1PbUktZG1xVXgzMEQzSjFCV0hYVDUwUUVvd0ZDVEljbWx2TFRDQUFEaGtqSzJSd1hhMVUtTWdwNHlkWWlEakRyc0wxOEMya0djQVlEdjBYZjIxd05OZ1JzdTk4Yk1fZjJTdHpYWEVoYzNnQkUyWUhQWUNaQTc2QlNOUDF6WVVZb2x5Qk1rNVJIbE51czgwTWRWQmZaNFZJYzlvTHlCd2YyZm1WeERnaVQzVlRjaGExNGpwOUZiSXNKYkpBeDRHd3M5Q3cycU1qSFJaWGc?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kalkine Media on 2026-12-15. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kalkine Media publication."
     }
   ]
 }

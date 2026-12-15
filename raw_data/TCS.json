@@ -3,10 +3,10 @@
   "company_name": "Tata Consultancy Services Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 2614.5,
-  "change": -32.1,
-  "change_percent": -1.21,
-  "prev_close": 2646.6,
+  "ltp": 2630,
+  "change": 15.5,
+  "change_percent": 0.59,
+  "prev_close": 2614.5,
   "fifty_two_week_high": 3350,
   "fifty_two_week_low": 1976.8,
   "currency": "INR",
@@ -16,9 +16,9 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-09) Tata Consultancy Services: TCS wins deal to modernise Bureau of Indian Standards digital portal - ET Telecom [ET Telecom]",
+    "order_inflow_changes": "(2026-12-09) TCS bags deal to modernise BIS portal - BusinessLine [BusinessLine]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-09) BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform - The Hindu [The Hindu]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from ET Telecom publication."
     },
     {
+      "date": "2026-12-09",
+      "headline": "TCS bags deal to modernise BIS portal - BusinessLine",
+      "category": "Order Inflows & Contracts",
+      "source_name": "BusinessLine",
+      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVFTbjYxOF96TWZZR1F5XzZ5djJ6RHBQM0xGaTNpTFU4SXFlV25JT0ROMTZzd3J4bXUwdmJtR0hEeHFkTHZfdU9ZWm9OY2lfVkNjNWtrRkxib19SVE5KSklxSW1JMmtEcVhuVHdkOTZuWnFjY0d1Q1hjNHQtdGJqRGRibVpQQUVxTWpQWjZUYlFzLXFjSFlGQ3N3RHQ3YVh3YVlKUkg4WdIBrgFBVV95cUxNWlJsYWJSc2dIYnRSWEI5VnZqWUppTVQ2c0dfSXhxb1BhOGg0YXl2YllYYktfQUNsSnliM0U3eDQ3XzN4ZDZEbzZpM1cyZEhWNGlqR3ltR29tSFNwR1h5Y3NhQnc1NWt2eTBRVEROc05fQ1dWdk9TX3owMlFXZGM1eXliUlM3WWdkWU9RLV9mWFVTd1lnT3BwZ3lhck0zU2FyVk9NYVhqZ0d2V2kyLUE?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by BusinessLine on 2026-12-09. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from BusinessLine publication."
+    },
+    {
       "date": "2026-12-10",
       "headline": "TCS Secures Multi-Year AI-Led IT Deal With Agfa; Shares Fall 0.19% - HDFC Sky",
       "category": "Strategic Corporate News",
@@ -54,22 +70,6 @@
       "risks": "Near-term market volatility or earnings/regulatory headwind.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from HDFC Sky publication."
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform - The Hindu",
-      "category": "Management & Strategy",
-      "source_name": "The Hindu",
-      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjAzZUhOenZPSThVTEM0RXZDOTUwem5KcDhGZHltY1RPYXpoTEJNd3Z6ZUtVMS1sN1kwZHdaZWJuSDVTLWRvaDZTS0toMTdaRGVnS0hVc2RiRl9KUm9KZjhVODJjYWQ2SmNWS3ZVM2k2WE9OVlAyT0xKQWdoRDBXRkgzV0IzZk83V1R2dlFmcHJYYmFuYjgxRzVSQlBJNlZndk9UVUhtazZPTGFKemRXZExneHh1eDJWZ3VyWjExOUx4X0VHdlRBRHBlTlJ6OThaekRuYkhDUzjSAd8BQVVfeXFMT3NYcHdac19NbEUtRWVFWFVBWDBuTGlzRDFXV19rN3ZtSGIxQ3RCc2RwUTZVeGhWbnV6b3NNak1aOG91VEhneUlnX09PNXpISkg3UlFjOTZTdkpFZ0plTXRLNjdkZzhjRlM2aHdpMGRPb0Q4dlc3cHZfSHdxS1liWENyMUl1cC0tVko2OXExNWNka3dmV3FNVHRDNnhYejRkclYxclV1X2FmMzJvR2hKZnZ0Z1ZWaTVoQkNKYmVYdzFoaEg1WU1Zek5RLTZHOHE2WTg4ZS12a3VWTmZPc1hmSQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Hindu on 2026-12-09. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Hindu publication."
     }
   ]
 }

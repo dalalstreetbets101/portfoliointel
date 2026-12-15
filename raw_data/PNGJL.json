@@ -2,16 +2,16 @@
   "ticker": "NSE:PNGJL",
   "company_name": "P N Gadgil Jewellers Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
-  "ltp": 573.25,
-  "change": -5.4,
-  "change_percent": -0.93,
-  "prev_close": 578.65,
+  "news_found": false,
+  "ltp": 578.05,
+  "change": 4.8,
+  "change_percent": 0.84,
+  "prev_close": 573.25,
   "fifty_two_week_high": 736.4,
   "fifty_two_week_low": 503,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-08) P N Gadgil Jewellers outlines Q3 FY 2026-27 expansion with 10 new store openings - Business Upturn [Business Upturn]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,38 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-08",
-      "headline": "P N Gadgil Jewellers (NSE:PNGJL) Unveils Q3 FY27 Plan to Add 10 New Stores, Aiming for 90 Outlets by Year-End - Kalkine Media",
-      "category": "Financial Performance & Results",
-      "source_name": "Kalkine Media",
-      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLXNDYnQ5bzZoM1VmcExZd0YzaVRIMGFjN00wNUhfTmV4SGtNZm9EY0xQQkJmZFEwS25FdHlCTnBJSjU4bmdzbzhuV1JzLTItVEMtZnBEWjlNZXNKeGtOQTVHVEhBcEN1LTF6eU5WaEREM2E4QTZRUkZVYXlwN2ROOTBRWU4zdmI3dndPMnQwd0VUWTJaT0tNV0l1OS1DWndldlZDNTI5eFhiMFZyYU5ZZ2RRZGN3SzM1aDFUMkRqUmpZNnI3WUNUYzBpem1lMDc3d3pINWYycDNGUU5sMm11MDhncFBQaHM?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kalkine Media on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kalkine Media publication."
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "P N Gadgil Jewellers outlines Q3 FY 2026-27 expansion with 10 new store openings - Business Upturn",
-      "category": "Financial Performance & Results",
-      "source_name": "Business Upturn",
-      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0pOVlhNWVJNTFFnV2lRbGxUd19mNFNGemJmRHNmWEUzcFJ0Tlh0V0t5Mzd0dmZWb3Zsd2g1U3RBdng3N2dDRkZkdmx5aGxjZlVpOVdfekJ3SVRzZlBQWkRUN0hoRTNTS1BOXzJpZ3dGWTdlc2dCRkgyT2VRcnhQaEsxc3dvWTFlekpPSTFyY1d4aS0yeFhyNnRKZ0J3SVN6UnJzLWtmVk1tOGN5NnVmNHVMbDdlSnpI?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Business Upturn on 2026-12-08. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Upturn publication."
-    }
-  ]
+  "developments": []
 }
