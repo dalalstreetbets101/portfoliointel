@@ -2,16 +2,16 @@
   "ticker": "NSE:ADCINDIA",
   "company_name": "ADC India Communications Ltd",
   "sector": "IT & Telecom",
-  "news_found": true,
-  "ltp": 2099.5,
-  "change": 0.85,
-  "change_percent": 0.04,
+  "news_found": false,
+  "ltp": 2099.2,
+  "change": 0.55,
+  "change_percent": 0.03,
   "prev_close": 2098.65,
   "fifty_two_week_high": 2678.35,
   "fifty_two_week_low": 1172.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-14) Tikona Communication Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-14",
-      "headline": "Tikona Communication Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXhRWWtGOGVtOEw3d0U2UURmRlVxT2xxTGFsT202NTkxTzcxMXdVRzhHTmdBMjFMWUV6UWlRWEp1XzF3bkE5dFVqeUh2VnRlbVhtTUdDYUEwdVd2N0tkTzhNN0p1bS1pa1lmV2c2WnhJcVJiQzA4bUhTRU1URjUwcERrZw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-14. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    }
-  ]
+  "developments": []
 }

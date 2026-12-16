@@ -3,15 +3,15 @@
   "company_name": "Central Depository Services (India) Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 1406.9,
-  "change": -11.1,
-  "change_percent": -0.78,
+  "ltp": 1403.3,
+  "change": -14.7,
+  "change_percent": -1.04,
   "prev_close": 1418,
   "fifty_two_week_high": 1524,
   "fifty_two_week_low": 1116.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-13) CDSL declares ₹12.75 dividend, fixes record date for FY26 - scanx.trade [scanx.trade]",
+    "direct_company_news": "(2026-12-14) Union Budget 2027 buzz: Angel One, BSE, CAMS, CDSL shares rise up to 7%; here's what triggered the rally - Business Today [Business Today]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-10) ITAT Mumbai Partly Allows CDSL's Appeal: Deletes PF Disallowance Due to EPFO Portal Outage, Duplicate MAT Adjustment and Section 37 Addition, Directs TDS Credit Reconciliation - TaxCorp AI [TaxCorp AI]",
@@ -23,22 +23,6 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-13",
-      "headline": "CDSL declares ₹12.75 dividend, fixes record date for FY26 - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkRRNVFqY0hoOGh5ZWoyRFNCa0phWTlSV3dYQ3dwWnlRclJCNTdDVTVmVzV1WDF3Mk1pcE83T1hYM3NWdF9hNE85dlBQNGo0SEhBblJTeEI0MzZKTmQyODZ2N0xndUVxMTk1c000UDFvT3BRTmdEa293LWFxbmFReWU3TmtldFRBS2lqUHIyTnFzZm5MUF9tZ3VGQnpvYWZhcDlHRDlR?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-13. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
     {
       "date": "2026-12-15",
       "headline": "CDSL, Max Financial & Coromandel among top stocks to buy; check price targets - Business Today",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from TaxCorp AI publication."
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Union Budget 2027 buzz: Angel One, BSE, CAMS, CDSL shares rise up to 7%; here's what triggered the rally - Business Today",
+      "category": "Strategic Corporate News",
+      "source_name": "Business Today",
+      "source_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQem9xV1poWlFLMjJ5U3Zub1ZnZ1BLZTBxSGRvb0VidXI4RFRXVjFNMFQ5SXROdDE0N1Q1al9NcGxkS0tDczJHcHNkSjI1NTZldDlLRTNHZzhOTDlWemNEVl9lcHpVTEg2V1R6Z0dZSFNYdEZVQmxpakZyZ3huQkt2Z05LSTZweElhYXBhaDYtQzJSWHBxS2JCeS0wQy1ZYjBjM3pkeDBfT2V4R0VYVE1uNDdhTGR2SkxlVXdmTnNQRm9teUJTN0RHRVpZVUM2SnpXUHBHVVU5ejVKSjhpXzFSN2xpdkxIQXZrdHY1QmRPUTFVZ9IB9wFBVV95cUxQSnZTcndRdkdmRnk5OHQyOVVyamlZbnNISEZTNmR2Y3kzM0lSUjNRRmQ0NTFQb2dkWkRIelVTU0FjZEVtRktxek5tM3I3UzFOaVdOMjdfekYwRGsyNjJyNkpndG9TYWF2SmlZeHJxcVRlQnpvTGljZ3E3c1kyOHk3SElRZU13QXRmeHBrT3QtaEdrSVNtdVpyR2hCVktsbEdITE93Y0xtU0RJV1BZNGZSSk45T1VQMlA0ZGQ5UnlFY2hSWlRLQ1BfY1RJN0pUc21Vb3NwNVpNOGxkVTZ0Q0tXRjZNQlVTRUNESnB0TmFnYnJzczRpazVn?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Business Today on 2026-12-14. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Business Today publication."
     }
   ]
 }
