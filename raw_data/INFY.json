@@ -3,15 +3,15 @@
   "company_name": "Infosys Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 1164.1,
-  "change": -25.1,
-  "change_percent": -2.11,
-  "prev_close": 1189.2,
+  "ltp": 1127.8,
+  "change": -36.3,
+  "change_percent": -3.12,
+  "prev_close": 1164.1,
   "fifty_two_week_high": 1728,
   "fifty_two_week_low": 980.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-14) Former HCLTech CEO Vineet Nayar calls for 2% of corporate dividends to be invested in startups to build India’s next TCS, Infosys - Moneycontrol.com [Moneycontrol.com]",
+    "direct_company_news": "(2026-12-11) Infosys Ltd – Share Price, Fundamentals & Ratios - Multibagg AI [Multibagg AI]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -41,6 +41,22 @@
     },
     {
       "date": "2026-12-11",
+      "headline": "TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore - Kotak Neo",
+      "category": "Corporate Action & M&A",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0p0S0lMUG01ZVp0MzlKbDh3S1FENzE5cE40a3lWSGVVR2trWGJPTWhNVGxuRWJOVG00aGIwSlloNTNrM0dGbnNvcjVwcjRkZVBZMFpJWkozYXZBLXprcl9zUVFRblVET0g4andQQnc5QWpyUms3ZzBPRVZ1T0MwT1plcEJJYktBWHBFNWhiQW5KbHVQVmtMZWZxalhpTnp2STBUSDVCLTFZVVlMR010OTg3NDRjeGNTLWpPTTZwYTBJY1JqTER3bHFKN2RmMUhXbkNJSnk3TQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-12-11. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
+    },
+    {
+      "date": "2026-12-11",
       "headline": "Infosys Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
       "category": "Strategic Corporate News",
       "source_name": "Multibagg AI",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Multibagg AI publication."
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Former HCLTech CEO Vineet Nayar calls for 2% of corporate dividends to be invested in startups to build India’s next TCS, Infosys - Moneycontrol.com",
-      "category": "Corporate Action & M&A",
-      "source_name": "Moneycontrol.com",
-      "source_link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQZGp6dm1qM0ZBa2NjdzR0Z1hBZDFXWTZnTnhEX084Q0JVMTlrZWpvUkZ6cGxUc0cwS19yYm0tTjV5UWk3Z2hiX0J6OVpMZlhrRVhIOXI5R016eGRXYm5sYlVVQzl0cFR2NjZhakxkNms4MkxjQnhhMk5WMGU0VUdIX3E5VTZCTmVZQ3R3Y3d1cUZ6bG8xSTZBalBrNTRza1R3cHhsSEJqSU52SmkxWVZ5ZVJNS3hLZ3VTUVA2VkRLdFJsYlpUSTE0US1BeFhMT3o2ejJBb3pWRk9NbjVCdnozbXJkMmEyUG5pOTdiSHZjZXNSNDBtQ01MUzA5SVE0NEFLMEhWZmFTRTVxeHFaV2xQbkp5c2dSU0hJSVpiU0I1eXoyZw?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Moneycontrol.com on 2026-12-14. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
     }
   ]
 }

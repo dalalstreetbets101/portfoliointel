@@ -3,10 +3,10 @@
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 234.66,
-  "change": -7.27,
-  "change_percent": -3.01,
-  "prev_close": 241.93,
+  "ltp": 231.36,
+  "change": -3.3,
+  "change_percent": -1.41,
+  "prev_close": 234.66,
   "fifty_two_week_high": 391,
   "fifty_two_week_low": 220.06,
   "currency": "INR",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-14) RailTel secures order worth Rs 5.25 billion from Indian Navy to maintain its communication network - tele.net [tele.net]",
+    "order_inflow_changes": "(2026-12-11) RailTel wins ₹525 crore order to maintain Indian Navy communication network - Business Standard [Business Standard]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-11",
+      "headline": "RailTel Corporation shares jump 4% on securing order worth ₹525 crore from Indian Navy - Upstox",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Upstox",
+      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNmhVcllJaHpJSUYtU3N0Z1NBcXlHczlla3Etb0xZN2xfeXh1amM5S19SQ0pTTW1yeDl4SUJnbHFqUnRKOU5Qa1c5UkxBeHBVdXpWaHAwanlWaVM3R0RYNU95RjR1eUVzeFV0U25Xc0l1N3l0SllJdHhXMjM5QzJqQUc0SEZ3R1hZczJnblNNTVpYYTkxZVFYODdWVzNRS0xRbnNzd28xdTAtX19EZGNnVHYxVVpGcGp4M0lOWWpFeDNXdGVjam9hdFRLcU1wcjVnM21rU3Y5bkpfenpy?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Upstox on 2026-12-11. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Upstox publication."
+    },
     {
       "date": "2026-12-11",
       "headline": "RailTel shares jump over 4% after bagging Rs 525 crore order from Indian Navy - TradingView",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Business Standard publication."
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "RailTel secures order worth Rs 5.25 billion from Indian Navy to maintain its communication network - tele.net",
-      "category": "Order Inflows & Contracts",
-      "source_name": "tele.net",
-      "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOG0xbkstODdBam0yUjZ1MHE4RUEzejI2a2hKUzZ3bWF1STRUbWpwSlZxVXpUZEg2NndjM2xUS2N5bW5LLXJreFgxSXV0ZWpST2tjRE1qVXNzVXFyTXNhdFl1UHVhYzV2RnBpbTBnZmJIUzM5MDU3amZyRWhYVGl0VXgydnhVNTQ3Z1pCM3ItNHFhX3VTNkc2OF9fWFI2cEtLS0taWUdnVlUzRkQ2VEY2YXF3N2R4LV9vbDAtbUlyUkpZMFBieGthYW5lSXducmFZWkhUcElIVQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by tele.net on 2026-12-14. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from tele.net publication."
     }
   ]
 }

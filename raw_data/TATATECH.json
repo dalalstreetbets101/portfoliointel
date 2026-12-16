@@ -3,15 +3,15 @@
   "company_name": "Tata Technologies Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 697.35,
-  "change": -6.65,
-  "change_percent": -0.94,
-  "prev_close": 704,
+  "ltp": 695.6,
+  "change": -1.75,
+  "change_percent": -0.25,
+  "prev_close": 697.35,
   "fifty_two_week_high": 891,
   "fifty_two_week_low": 507.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-11) LTM Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "(2026-12-15) Half Yearly Results, Half yearly Earnings for Cura Tech - The Economic Times [The Economic Times]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from yespress.io publication."
     },
     {
-      "date": "2026-12-11",
-      "headline": "LTM Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "date": "2026-12-15",
+      "headline": "Half Yearly Results, Half yearly Earnings for Cura Tech - The Economic Times",
       "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JOHNxdzItSlRmWk1DbUNiY1dKeDBmMHBIVlNIbFNmMHB3SlRLajdDLUlBRWdray1BbHNGenpzVWxHcE1wS1FQWlNfWDE5R2RjOFJudV9uekR5RUtVS0lYa1ZEUHlBNmxM?oc=5",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNXVndiQlJwZTdGR21sQllIMkYxNXpicDA3d1Z5aFoyNGpwT1RPMk9ZbTdTUmhuUUl1RERmV3d5VmVSdU9xdzNZUUxrUXhPakdMUi0xd01HTEdGYnBoa3RrWGlPX2lSS05IMHdyQ28xQkEtRXVmLXUtQUtUWUJ6YUw1dG5rWEJLdF9JRE9YZkNHeUhC?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-11. Corporate development in Financial Performance & Results.",
+      "short_term_impact": "Reported by The Economic Times on 2026-12-15. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
+      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }
