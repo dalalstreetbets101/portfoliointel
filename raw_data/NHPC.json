@@ -11,33 +11,64 @@
   "fifty_two_week_low": 68.79,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-13) NHPC fixes Aug 12 record date for ₹0.21 dividend per share in FY26 - scanx.trade [scanx.trade]",
+    "direct_company_news": "(2026-12-16) NHPC completes merger of Jalpower Corporation - PSU Watch [PSU Watch]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-15) NHPC CMD lauds Sewa-II Power Station for achieving 104% Plant Availability Factor - Whispers in the Corridors [Whispers in the Corridors]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-12-11) IMDH Mokokchung receives advanced life support ambulance from NHPC - MokokchungTimes.com [MokokchungTimes.com]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
-      "date": "2026-12-13",
-      "headline": "NHPC fixes Aug 12 record date for ₹0.21 dividend per share in FY26 - scanx.trade",
+      "date": "2026-12-16",
+      "headline": "NHPC Ltd - 533098 - Effective Date Of Scheme Of Amalgamation Of Jalpower Corporation Limited With NHPC Limited",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8cfdb5d6-d038-4661-8728-440846d3c396.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 533098.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "NHPC fixes Aug 12 record date for \u20b90.21 dividend per share in FY26 - scanx.trade",
       "category": "Corporate Action & M&A",
       "source_name": "scanx.trade",
       "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbnExWVFHOG82VWVvV19zZGVVM016VUQ0Zm1YRGRTR05tRVVua2RRMzRuRlBWZTNCTFdMbWszWHE2M3dHUW5ycldYNk1ibFRqb1RBTjd4V2xNWnV0bWU3RzJaZFlxM1JwcVhzQmNGdnFzaU5rTmt0Qk1oSnFINXQ3Wkc3NEhpMEZ1RUNQdlBsOFh0cjgxVVVHZXplYkU0ejM2S2tRbUpuSEctcHdJZWQ5R3VQUHU1SEJJT3paRXE1dw?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-13. Corporate development in Corporate Action & M&A.",
+      "short_term_impact": "Reported by scanx.trade on 2026-12-15. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "NHPC completes merger of Jalpower Corporation - PSU Watch",
+      "category": "Corporate Action & M&A",
+      "source_name": "PSU Watch",
+      "source_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVTZSYzJyaUlTQUZudFVyaHpBQ3pnTllrRWh6Nzh2N0UxUmprSU5oN2doMjl1T29mSWNsOTRZc1pqcHhGc3hZaE80R1JBeXEyVkh3dnVjdUxWcWVPRmlFcHJmZ05kTXI0d2hQRUpRREhRYkZ5ZE1VS0ZLb0tDUE82d0hfRGbSAZIBQVVfeXFMT0NOMFEwbHRRbVZOSVpjTzlhdkRnQ2MzUEtNamhuanh0QnI1Z0gyWUtzMTNkay16MjBvMFJNUkFUc012QWNTcTJGQ0ozRXA5d3pPN1BKVWc4enJ6SWFRNW9JbEUyb2p4NEtPOTRGNDJsb1J2UGhpYU1IQlp1elg1cjl1UGROTFBQd25iR3JteDBIUUE?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by PSU Watch on 2026-12-16. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from PSU Watch publication."
     },
     {
       "date": "2026-12-11",
@@ -54,22 +85,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from MokokchungTimes.com publication."
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "NHPC CMD lauds Sewa-II Power Station for achieving 104% Plant Availability Factor - Whispers in the Corridors",
-      "category": "Capex & Expansion",
-      "source_name": "Whispers in the Corridors",
-      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcUVTNGszM2Q1bC1PRDZVX2FKSGpHNlVPbGRDRE9vMkNYT1g0OUpsdFp1OWZKc0dOS25RdjZvemk3VmwyYVVWdFBaRW9oeVVLWlUtcDZFV3dHazBZQWxtQVFUV1dvM2pyYTBlajJsZ2hyUTMyRWxrNmlZQVpfbTJnVjhBNDh5VDRfQnRVbU1CVW9HY0V2X1Z4ck9YaVM5Mm51eS03OENzdjNiNTVGMEZzZFE2a256aGZzUVBF?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Whispers in the Corridors on 2026-12-15. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Whispers in the Corridors publication."
     }
   ]
 }

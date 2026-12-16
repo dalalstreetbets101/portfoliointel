@@ -11,10 +11,10 @@
   "fifty_two_week_low": 98.78,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-14) IREDA vs HUDCO Share: P/E, P/B, Dividend Yield and Q2 FY27 - Univest [Univest]",
+    "direct_company_news": "(2026-12-16) Why Corporate Bond Issuances Are Set To Surge In Q4 - Rediff.com [Rediff.com]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-11) IREDA Names Officials for Materiality Disclosures Under SEBI Rules - PSU Connect [PSU Connect]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Univest publication."
     },
     {
-      "date": "2026-12-11",
-      "headline": "IREDA Names Officials for Materiality Disclosures Under SEBI Rules - PSU Connect",
-      "category": "Government Policy & Regulatory",
-      "source_name": "PSU Connect",
-      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNllfeXlqUXdGUmEzaTdKemxGUFNjM1pIVmQ1d1hua0xaSTBuRW5NMk5JdjloSkl4WXJMdnkxbGV3cVp2TFFCT2wyMV9NUlA3NS1pdkdRRnhHV2UwRk5MVGZCXzVkbjZmSlNXRlpLdjJ0WUtpOThwUHRES0NpdS1Xd0hwMkozV01qVzY4cVdqV1dreFZGMDc1XzQ4Vkk3cGN2RlhVeTRCVDBQeWM?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by PSU Connect on 2026-12-11. Corporate development in Government Policy & Regulatory.",
+      "date": "2026-12-16",
+      "headline": "Why Corporate Bond Issuances Are Set To Surge In Q4 - Rediff.com",
+      "category": "Financial Performance & Results",
+      "source_name": "Rediff.com",
+      "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUTNZc0pzaEZzUmNBSnlraVhwdWtqUlFMcThwdFVrTG9kVDdFczhWMllXYndpWVpHR2VFeUFWc0tqQm9vbGdyOHVacDNmY0xaRFp2OFBWZFpiNGQzZnhGSHJpZXpwQS1ZN2xoQzJRdGJCZHBhMlhuLVpoSmdneFN1akFtYzRUQkpURzJkeXJUUUVrRkdTY0dJMVNUeGhTWFBvME5FMWttNGdlY2dwQU5UVXNUQ28yM1dmYXVzWVhaN21RV29JRGpr0gHKAUFVX3lxTFB4d0M0YmQ2emUxQjk2V2RIcENfOWktZ1Z3Qkx4dHY3Y3l1OFNNWXhMUFVERXVBVWt0c0dBdGFtOVdWQlNicEtjeEV2aFRFV0RMdjE3b0dGMFlfeVpkTl92bThya2t1Y0tERjhMdUpIZFQxX2VwenI1emxwd01SZG1DSm9zdzE1VDRnY2VsUWxoM3ltNmxZb2otME53ZHBtaWctM3lyQzRrRUdQNmZzOVRhMnJrMWJHem80Z1VNOUg3SmZ3RTFFTHZJaUE?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Rediff.com on 2026-12-16. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from PSU Connect publication."
+      "hidden_implications": "Information verified directly from Rediff.com publication."
     }
   ]
 }
