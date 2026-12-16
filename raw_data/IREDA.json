@@ -3,15 +3,15 @@
   "company_name": "Indian Renewable Energy Development Agency Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 118.87,
-  "change": -2.43,
-  "change_percent": -2,
-  "prev_close": 121.3,
+  "ltp": 117.34,
+  "change": -1.53,
+  "change_percent": -1.29,
+  "prev_close": 118.87,
   "fifty_two_week_high": 149.48,
   "fifty_two_week_low": 98.78,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-14) PSU stocks today, December 14: PNB, Union Bank fall over 3%, Canara Bank down 2.94%; IREDA jumps 3.39% - Business Upturn [Business Upturn]",
+    "direct_company_news": "(2026-12-14) IREDA vs HUDCO Share: P/E, P/B, Dividend Yield and Q2 FY27 - Univest [Univest]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-11) IREDA Names Officials for Materiality Disclosures Under SEBI Rules - PSU Connect [PSU Connect]",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-15",
+      "headline": "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend - scanx.trade",
+      "category": "Corporate Action & M&A",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-15. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
     {
       "date": "2026-12-14",
       "headline": "IREDA vs HUDCO Share: P/E, P/B, Dividend Yield and Q2 FY27 - Univest",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from PSU Connect publication."
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "PSU stocks today, December 14: PNB, Union Bank fall over 3%, Canara Bank down 2.94%; IREDA jumps 3.39% - Business Upturn",
-      "category": "Strategic Corporate News",
-      "source_name": "Business Upturn",
-      "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNkVlWUlLckV6TEpYR2NuanZXUDZWSmtsN25xanIySHcxSTMxNTRTTER6akdRN0Fhanl0MC1WOVdpU2lHSEsydnFQemRGcDFPaWQ2UWFYYVgxdklpZlg0M01Kc1hFQm01U2g5ZGI3RDVHdUQ4Y3ZRT0hyT3FfR0NETVpGYlJkblZSRGhPbVRqejYzUFRXLUczazNpejNHMlFzcFdESjJPa0xKWG1aUXVocFRzWFJxa2xRT1B6dmkzcHlZc1VydXFSM2w1NFFYeVNESnpmV29xNm01Rmc?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Business Upturn on 2026-12-14. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Upturn publication."
     }
   ]
 }

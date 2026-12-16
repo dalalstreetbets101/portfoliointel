@@ -2,11 +2,11 @@
   "ticker": "NSE:PNGJL",
   "company_name": "P N Gadgil Jewellers Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
-  "ltp": 578.05,
-  "change": 4.8,
-  "change_percent": 0.84,
-  "prev_close": 573.25,
+  "news_found": true,
+  "ltp": 570,
+  "change": -8.05,
+  "change_percent": -1.39,
+  "prev_close": 578.05,
   "fifty_two_week_high": 736.4,
   "fifty_two_week_low": 503,
   "currency": "INR",
@@ -14,7 +14,7 @@
     "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-15) PNG Jewellers launches YOOU, targets 100 stores by 2030 - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-15",
+      "headline": "PNG Jewellers launches YOOU, targets 100 stores by 2030 - scanx.trade",
+      "category": "Government Policy & Regulatory",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGI3aHFLb1pTbjV4aW5nT1dEbEh6a0dJZ2VMemtDTkZlZHlwbWMtbFRjNFhiWEw4SUJrdTdja1haQnhWY0JZZUxsMzl2OXFfUTBEYmdCOURucnJiNERpVTcyUXJOZ1Uwd1E0dHp6YUJUN3Q2ZUFKc0l1d25VOW93T1hwUC1rbTY5bGQ5Q0pyVHB1dmFwSlZaOW5pVlNFVWV5Y2JHSnZvTVNjeUdqeXpWNQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-15. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    }
+  ]
 }

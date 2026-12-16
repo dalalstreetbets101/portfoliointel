@@ -3,15 +3,15 @@
   "company_name": "SJVN Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 55.2,
-  "change": 3.24,
-  "change_percent": 6.24,
-  "prev_close": 51.96,
+  "ltp": 53.84,
+  "change": -1.36,
+  "change_percent": -2.46,
+  "prev_close": 55.2,
   "fifty_two_week_high": 88.8,
   "fifty_two_week_low": 46.08,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-13) SJVN promotes Vikas Sharma, Manmeet Gupta to Executive Director roles - scanx.trade [scanx.trade]",
+    "direct_company_news": "(2026-12-14) NLC India Renewables Signs 265 MW BESS Agreement with SJVN - Energetica India Magazine [Energetica India Magazine]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from Equitymaster publication."
     },
     {
-      "date": "2026-12-09",
-      "headline": "Avaada secures 260-MW pumped hydro project from SJVN - Asian Power",
-      "category": "Corporate Action & M&A",
-      "source_name": "Asian Power",
-      "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQW1fX2NNRjM1bGFNdWVyaGU2WmIwX3FiZ1VLbTEwUEJadkpBbnpROU41SVd3dzVPVWlEU0JqcmQ4N1Z4aVROSnd1QWp1dHlxZWtLUnJfcXRPNTBvRk9UTWZfTzhpQnhsVmtPX2tjdk9zaWZZOGFqMWxtd2RUWHB4Y1FtSGI4LVZOZkYxZQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Asian Power on 2026-12-09. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Asian Power publication."
-    },
-    {
       "date": "2026-12-13",
       "headline": "SJVN promotes Vikas Sharma, Manmeet Gupta to Executive Director roles - scanx.trade",
       "category": "Corporate Action & M&A",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "NLC India Renewables Signs 265 MW BESS Agreement with SJVN - Energetica India Magazine",
+      "category": "Corporate Action & M&A",
+      "source_name": "Energetica India Magazine",
+      "source_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXR2ejVEQmp4TkxHSG9VZmE2bldFQVdwU25fQ0dNOEdNT2xhVTVpTmowelRqNDNpdDE1NjlRellsZk1pcGE1UmpHeW9wU282WGs1TFdSNXgzaWpNakhDRkQ0ZVI2dnB6LUNUMUcxc0d0LWIwQlRsUHVsUDRuY2prRkJRRW1VWExLcEFhU3RWWFFOZ242Mnc?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Energetica India Magazine on 2026-12-14. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Energetica India Magazine publication."
     }
   ]
 }

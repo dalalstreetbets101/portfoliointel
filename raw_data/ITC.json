@@ -3,10 +3,10 @@
   "company_name": "ITC Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 299.1,
-  "change": -1.5,
-  "change_percent": -0.5,
-  "prev_close": 300.6,
+  "ltp": 300.4,
+  "change": 1.3,
+  "change_percent": 0.43,
+  "prev_close": 299.1,
   "fifty_two_week_high": 409.5,
   "fifty_two_week_low": 252.8,
   "currency": "INR",
@@ -40,22 +40,6 @@
       "hidden_implications": "Information verified directly from Multibagg AI publication."
     },
     {
-      "date": "2026-12-14",
-      "headline": "Welcomhotel by ITC Hotels Madhuban Dehradun Appoints New Exec. Chef - https://safariindia.com/",
-      "category": "Management & Strategy",
-      "source_name": "https://safariindia.com/",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hVHI4OUIxNEtCUnE3cHJlb2FHWjZGZEJIck9IV1FCSlh0eTMxZERkOGZwUkY0WnBtQl9qdE5XcWNpazlpTDRsZWRPdVVycDJyUkZBbmR3WUpKSEMzcnVRNU1Rc08zZTE1Y1haZEx5cXZ0Zw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by https://safariindia.com/ on 2026-12-14. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from https://safariindia.com/ publication."
-    },
-    {
       "date": "2026-12-11",
       "headline": "50 Years Of ITC Hotels: Where Indian Food, Culture And Hospitality Meet - Outlook Traveller",
       "category": "Strategic Corporate News",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Outlook Traveller publication."
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Welcomhotel by ITC Hotels Madhuban Dehradun Appoints New Exec. Chef - https://safariindia.com/",
+      "category": "Management & Strategy",
+      "source_name": "https://safariindia.com/",
+      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hVHI4OUIxNEtCUnE3cHJlb2FHWjZGZEJIck9IV1FCSlh0eTMxZERkOGZwUkY0WnBtQl9qdE5XcWNpazlpTDRsZWRPdVVycDJyUkZBbmR3WUpKSEMzcnVRNU1Rc08zZTE1Y1haZEx5cXZ0Zw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by https://safariindia.com/ on 2026-12-14. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from https://safariindia.com/ publication."
     }
   ]
 }
