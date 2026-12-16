@@ -430,6 +430,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-15",
+        "headline": "Ceigall India commissions 23 MW of solar capacity in Maharashtra - ET EnergyWorld",
+        "category": "Capex & Expansion",
+        "source_name": "ET EnergyWorld",
+        "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXQ2UW1UYnBSeVdSenByWmdRZ1J4MnhHQUtYZE03V1lwWjhfbjE5RGF0enZQUTVONlNXc0FqMFV0aVVGVG5zVndiaW5pQ1RpbW1kd2lmOVFlbFgwR3ZtbVpUM3c4X3EzMm1uamtYck51MmlrU2kzWG1xeUVQTzhYTG9WRVh3Q09TMUJzdjNXejdNWFhPSXcwMDlDaVFKa3BDOVdfWE9HXzdsTUdVTloxelR4dHJtYmpTQWo2N2EtdzdJQnY0OTJudGVUTUliQdIB0wFBVV95cUxNRllFTHhpeFB0ZldJNDZWZHZzVHpOZ2NyRE8zZjVGdXVBa2tHODV0MGREUHBfMEY5VHRFdE82TVU3LThOSGlwSEZ3eENaUGMxa2Jra0x1MzZjSTN1THZBQW5mbVZIWDBLYXg1VTh4WTVZdnRQMkVMaFdOSzk3MUtJYzhnckMxdGdyQnhBWnFmT1lYWlZyWVY0NGNFWF80MW1QR0IybW10QlFHZW0yV0VldFkya0tjVlRlVVVBcmpSUXhTVlJBTkh4c2lQRTlMZVZpU3Jn?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by ET EnergyWorld on 2026-12-15. Corporate development in Capex & Expansion.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from ET EnergyWorld publication."
+      },
+      {
         "date": "2026-12-13",
         "headline": "Ceigall India Q1FY27 net profit rises 24% on EBITDA surge - scanx.trade",
         "category": "Financial Performance & Results",
@@ -460,22 +476,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Energetica India Magazine publication."
-      },
-      {
-        "date": "2026-12-15",
-        "headline": "Ceigall India commissions 23 MW of solar capacity in Maharashtra - ET EnergyWorld",
-        "category": "Capex & Expansion",
-        "source_name": "ET EnergyWorld",
-        "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXQ2UW1UYnBSeVdSenByWmdRZ1J4MnhHQUtYZE03V1lwWjhfbjE5RGF0enZQUTVONlNXc0FqMFV0aVVGVG5zVndiaW5pQ1RpbW1kd2lmOVFlbFgwR3ZtbVpUM3c4X3EzMm1uamtYck51MmlrU2kzWG1xeUVQTzhYTG9WRVh3Q09TMUJzdjNXejdNWFhPSXcwMDlDaVFKa3BDOVdfWE9HXzdsTUdVTloxelR4dHJtYmpTQWo2N2EtdzdJQnY0OTJudGVUTUliQdIB0wFBVV95cUxNRllFTHhpeFB0ZldJNDZWZHZzVHpOZ2NyRE8zZjVGdXVBa2tHODV0MGREUHBfMEY5VHRFdE82TVU3LThOSGlwSEZ3eENaUGMxa2Jra0x1MzZjSTN1THZBQW5mbVZIWDBLYXg1VTh4WTVZdnRQMkVMaFdOSzk3MUtJYzhnckMxdGdyQnhBWnFmT1lYWlZyWVY0NGNFWF80MW1QR0IybW10QlFHZW0yV0VldFkya0tjVlRlVVVBcmpSUXhTVlJBTkh4c2lQRTlMZVZpU3Jn?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by ET EnergyWorld on 2026-12-15. Corporate development in Capex & Expansion.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from ET EnergyWorld publication."
       }
     ],
     "canvas_categories": {
@@ -485,7 +485,7 @@ const stockData = [
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-15) Ceigall India commissions 23 MW of solar capacity in Maharashtra - ET EnergyWorld [ET EnergyWorld]",
+      "demand_cycle_changes": "(2026-12-15) Ceigall India Commissions 23 MW of Solar Capacity in Maharashtra - Energetica India Magazine [Energetica India Magazine]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -669,22 +669,6 @@ const stockData = [
       },
       {
         "date": "2026-12-12",
-        "headline": "HDFC Bank says duplicate SMS alerts for November transactions were due to technical error - Telegraph India",
-        "category": "Strategic Corporate News",
-        "source_name": "Telegraph India",
-        "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObGFfOG5yd0ptV0F1TzlyQXBaMmNZeFZHeF9WVzNQOXhFdG94RXVHZnM0SHNzODRUR1VhZ3JoZmJ0bDdwM0ZhM0FNcWQwUGdqVDdienhHN2xCNDgwd1lheGs1RElaNVNzcGZLM1l5SmxhSVJNNmJMb3A2QVJPQjd4OW1kLUhWNjBxMF96OW5sQmVLUnNoN2tTYWtGT3FvWXdfdEFiTVdETjl3UkxINkc2UmZjcFR4ZEFybkJFbF9OU0FDalRyRGpoeTFZenZGaThGaG5iT3N2WmnSAd4BQVVfeXFMTllKX1puaDJ6STVCVEh3T0ZudzRnbkE3SEdMTEVxS2FFMkdJb2kzOVFvQkRmS09LRXZKSmJyRkQ1cmpva1Z4R1MzRDBvTlR5aG5fYWtKMms5ekp5aDBwQVFQXzRYYnpwQjNoc25rQUthU0pPcTVFRjlBb3BsRFNhVmJ2cm5rQjlscG93VTRRVzdPRTV6N0dfdjJldFNiMXI3enVNRUZZNE4tWjZwSldHSlJZcndPZE5TTW9YWnkyRUIwU2FRbXVmRGg1ejJVMkF3aC1xMmZpaXdFTFFuQXRn?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Telegraph India on 2026-12-12. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Telegraph India publication."
-      },
-      {
-        "date": "2026-12-12",
         "headline": "HDFC Bank glitch caused duplicate SMS alerts - The Times of India",
         "category": "Strategic Corporate News",
         "source_name": "The Times of India",
@@ -698,10 +682,26 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from The Times of India publication."
+      },
+      {
+        "date": "2026-12-12",
+        "headline": "HDFC Bank says duplicate SMS alerts for November transactions were due to technical error - Telegraph India",
+        "category": "Strategic Corporate News",
+        "source_name": "Telegraph India",
+        "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObGFfOG5yd0ptV0F1TzlyQXBaMmNZeFZHeF9WVzNQOXhFdG94RXVHZnM0SHNzODRUR1VhZ3JoZmJ0bDdwM0ZhM0FNcWQwUGdqVDdienhHN2xCNDgwd1lheGs1RElaNVNzcGZLM1l5SmxhSVJNNmJMb3A2QVJPQjd4OW1kLUhWNjBxMF96OW5sQmVLUnNoN2tTYWtGT3FvWXdfdEFiTVdETjl3UkxINkc2UmZjcFR4ZEFybkJFbF9OU0FDalRyRGpoeTFZenZGaThGaG5iT3N2WmnSAd4BQVVfeXFMTllKX1puaDJ6STVCVEh3T0ZudzRnbkE3SEdMTEVxS2FFMkdJb2kzOVFvQkRmS09LRXZKSmJyRkQ1cmpva1Z4R1MzRDBvTlR5aG5fYWtKMms5ekp5aDBwQVFQXzRYYnpwQjNoc25rQUthU0pPcTVFRjlBb3BsRFNhVmJ2cm5rQjlscG93VTRRVzdPRTV6N0dfdjJldFNiMXI3enVNRUZZNE4tWjZwSldHSlJZcndPZE5TTW9YWnkyRUIwU2FRbXVmRGg1ejJVMkF3aC1xMmZpaXdFTFFuQXRn?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Telegraph India on 2026-12-12. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Telegraph India publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-12) HDFC Bank glitch caused duplicate SMS alerts - The Times of India [The Times of India]",
+      "direct_company_news": "(2026-12-12) HDFC Bank says duplicate SMS alerts for November transactions were due to technical error - Telegraph India [Telegraph India]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -1129,29 +1129,29 @@ const stockData = [
         "hidden_implications": "Information verified directly from Multibagg AI publication."
       },
       {
-        "date": "2026-12-16",
-        "headline": "Iron screw found in sealed Bingo! packet, ITC ordered to pay Rs 40,005 by Odisha consumer panel - The New Indian Express",
-        "category": "Order Inflows & Contracts",
-        "source_name": "The New Indian Express",
-        "source_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS1V0QkFZSVpHQkpOWG5jNVZ3ZXN2SEc4Rzl5cmJwTG9KMzR6eGxoV19Oam9YOHhXM0hZekYwRDRfcGl6VF85Q19Mb0YzRkloaWZ0bXZRQmtEUGZiY2J2R2NiUkpDSzhpZE1TWTQySWFOQkhjc284ZlA5MWJKUXlZSC1jUnRvcm1PZk1Ka29Kb0s2ZjI2Vzc0QlZUUTh1SzFYeDJzVmIzZF90a0JKdllFTzlwcnlUV3dhajJMNV9OZ1huV1ZwcDN0N2FEVUE4VnFYRENEeUFsUGVmdlY3S0F5TFhZNEltQdIB8wFBVV95cUxNOUFkSUtoM3N4THdiUUQ0QzhCd0ptN2FRS2dDWmFDeWNoNWdLZnFDRDlMcTlaYUVmUUlMckgzQXJwTWVRdHdnY0s1WTNfb21XVTc3cnZFMFlNeEJ4dmJ1akdYTlZmd0c4ZkMxZFM1Uy1iLXpLdnlIWDNnZWRXaElTS3pzUFl0bHJJX0JVYWFDLTQ3bkRINVNNZjZtN0V5Y3J3YWsxZzlXUW8xbUtNbTlhWHdmaWQ0VV9HTTNVMnliSUhORkR5QWtRVkU0bUpoZWkzQmlxdDI4LWhYbjAzNWdMdHdOUlFjUThqTHBFUFVYR3ZtVGs?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by The New Indian Express on 2026-12-16. Corporate development in Order Inflows & Contracts.",
+        "date": "2026-12-11",
+        "headline": "50 Years Of ITC Hotels: Where Indian Food, Culture And Hospitality Meet - Outlook Traveller",
+        "category": "Strategic Corporate News",
+        "source_name": "Outlook Traveller",
+        "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVDNOZjJJVE12UFo1MnBqd0lfVWpoOExvOU1reWpRdE9ZUWV6Y0w4UHBoUDYtOFVoeGRsWkVrc0w1V2VQYUZPNnhTbTd3MTlVbUVUMGY4R05vQXN4LTB3RG40SkM0eVA0bGI2Q1ZIZTRGTjl0Y1ZPT21TODFDTURoTlZiS0tjVnFMZnU2RzFJTkNVUFRrc3VSc1ZTUE1ocjZ6Q3RsQThlNWNUOVXSAbgBQVVfeXFMTm1xVTJLYW5leGZIOTY2azludXpOS25WLWZpYkZ6UmRFTGd3MzZDNHd2NGZfSm9MNlhqS3JFMHlTMnBrUG5Fc2lSN0NBdVVEUjRXcUFUU2t5eEc2M0VIQjZkV0tDTGFrNjdaLU1VNE9ycnd2ckpIdkktSG5FX19CSmc1MXBVSjNTS1kwaGJ6WTJkSXV1S2hNT3FTX0kyM1RYZlhMM3ViMnVpWE43SEVvUk1aWUpiV2xqcg?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Outlook Traveller on 2026-12-11. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from The New Indian Express publication."
+        "hidden_implications": "Information verified directly from Outlook Traveller publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-14) ITC Ltd Completes 11% Happiest Minds Stake Acquisition - Multibagg AI [Multibagg AI]",
+      "direct_company_news": "(2026-12-11) 50 Years Of ITC Hotels: Where Indian Food, Culture And Hospitality Meet - Outlook Traveller [Outlook Traveller]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-16) Iron screw found in sealed Bingo! packet, ITC ordered to pay Rs 40,005 by Odisha consumer panel - The New Indian Express [The New Indian Express]",
+      "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -1190,22 +1190,6 @@ const stockData = [
       },
       {
         "date": "2026-12-16",
-        "headline": "Jio Financial Services Limited reports CCI, RBI clearance for BofA - Multibagg AI",
-        "category": "Government Policy & Regulatory",
-        "source_name": "Multibagg AI",
-        "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMU9qME1oOFByRDRJeGJLeXdZX1VrNXdVYl94ZVNXM0V5Z0stZDhkUnFFd3ZPTERVWEQtRVNDcmd4MUZYZUItMDMxOWx5RXR6SVgySDI2cXFuVUc4OUh6cUprQ3IwN1BTR1MxbzFqbEgxSC1ld0ZDZ2ZZZlhCc3VETmtzQUticlpJUDBCRFNTdzE5c2lLQ3hlVGpHMGx6Zw?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Multibagg AI on 2026-12-16. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Multibagg AI publication."
-      },
-      {
-        "date": "2026-12-16",
         "headline": "CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo",
         "category": "Institutional & Promoter Activity",
         "source_name": "Kotak Neo",
@@ -1221,20 +1205,36 @@ const stockData = [
         "hidden_implications": "Information verified directly from Kotak Neo publication."
       },
       {
-        "date": "2026-12-15",
-        "headline": "CCI approves Bank of America's ₹18,268 crore investment for up to 49.9% stake in Jio Credit - bfsi.economictimes.indiatimes.com",
-        "category": "Capex & Expansion",
-        "source_name": "bfsi.economictimes.indiatimes.com",
-        "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2VJUngxSnBKT3lRUEZodk9qYnpBd2ZranQxUXZ4VmV2cEJPM002a0VuUkI5MDhzY3Y0VWg0ejc2b0MwNXRYaGlQdlhRMTY2RVNRTDJHeHlhbmF1NHphWmliTEcyMG1RajBwSzQ5a19kMXJWM2lnWFpuUG1hbzVNc0NBaEFsYVplXzNDWEEtTEF6Z0Y5WUM4VkpOWkJuc1VpMFVPMUtrUHZtUmZmbGJmQ1lHUGlYSzRyY0V4LWZobWwwMmRVUkJSZ3VTSGJlSGNkNGdMSDlFME15dXVtLXlXS0RB0gHnAUFVX3lxTE1pRGVScUhTaEgwTDR3cHRnLXlSSlNXTk9QVHdiXzBFVFdDS3gyTUpYTE1aR0c3ZGFTMldzMy1ubGRvOTUzQzJEcV9QbWtpVkpERTJiYTBHTUtSVDhDejhoUUdqVzdTR0FzZEYxVldxWDIzS2JCZFFDYUZLSTFGb1hKYXRfdHJlRFNMQ3ByTUwxNDdQRlBicE42X0ZBcEI4aVJuOENlUk1ORVk0WXcwdUxLQ1NjaGsxbFJ4WldYZGkyV1h2cVhOLWV2Z19ZZUR1WEFsR19VbTBRN0d5OGhNR0tBTU1GMWp0Zw?oc=5",
+        "date": "2026-12-16",
+        "headline": "Jio Financial Services Limited reports CCI, RBI clearance for BofA - Multibagg AI",
+        "category": "Government Policy & Regulatory",
+        "source_name": "Multibagg AI",
+        "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMU9qME1oOFByRDRJeGJLeXdZX1VrNXdVYl94ZVNXM0V5Z0stZDhkUnFFd3ZPTERVWEQtRVNDcmd4MUZYZUItMDMxOWx5RXR6SVgySDI2cXFuVUc4OUh6cUprQ3IwN1BTR1MxbzFqbEgxSC1ld0ZDZ2ZZZlhCc3VETmtzQUticlpJUDBCRFNTdzE5c2lLQ3hlVGpHMGx6Zw?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by bfsi.economictimes.indiatimes.com on 2026-12-15. Corporate development in Capex & Expansion.",
+        "short_term_impact": "Reported by Multibagg AI on 2026-12-16. Corporate development in Government Policy & Regulatory.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from bfsi.economictimes.indiatimes.com publication."
+        "hidden_implications": "Information verified directly from Multibagg AI publication."
+      },
+      {
+        "date": "2026-12-14",
+        "headline": "Jio Financial Services executives attend Boston investor roadshow - scanx.trade",
+        "category": "Capex & Expansion",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmZEdERIVmpWQ0t1ek9VZjN3eG9nMlpldmtVbEc3OFhEdWlMcjdVMThoN1Y5NE54b3IxZjF5LUVreUZxb0FIdTF2NnVvY2k4bWRRU3ozRDRLcHlNUHVBU1paZzdHYURybTRGMUJ2WUlDb2RzeVRuRGtwQWRuWHE0dERHa2ZrekZiOXptZkhzSUw2MTI2TnV5eEFxMlhKUWpQX1Y4N192VldKMXg0Q08ydUJUbk4xbjROSkk3Y0c1TXhJTFdVQjM4?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by scanx.trade on 2026-12-14. Corporate development in Capex & Expansion.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
@@ -1244,7 +1244,7 @@ const stockData = [
       "government_policy_changes": "(2026-12-16) Jio Financial Services Limited reports CCI, RBI clearance for BofA - Multibagg AI [Multibagg AI]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-15) CCI approves Bank of America's ₹18,268 crore investment for up to 49.9% stake in Jio Credit - bfsi.economictimes.indiatimes.com [bfsi.economictimes.indiatimes.com]",
+      "demand_cycle_changes": "(2026-12-14) Jio Financial Services executives attend Boston investor roadshow - scanx.trade [scanx.trade]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "(2026-12-16) CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo [Kotak Neo]",
       "promoter_activity": "(2026-12-16) CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo [Kotak Neo]"
@@ -1479,22 +1479,6 @@ const stockData = [
         "hidden_implications": "Information verified directly from scanx.trade publication."
       },
       {
-        "date": "2026-12-16",
-        "headline": "Transline revenue grew 80.44% CAGR, led by public clients - Multibagg AI",
-        "category": "Financial Performance & Results",
-        "source_name": "Multibagg AI",
-        "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGpfWXpDLW5oWWNoMU5rUnI0eFY0cll3MWlqQUpwSFBEUGN6SUxjZzRmZFRzTk9laHdKZTVNVXUtYlhJTnlXY1VURmJhbVBMbTYtNVNORHVBR3VuU3A5NFN1dXhxNGJoSmhmb1Axd1ZMcHdiVThqdnpyaUFKRnF2c1hORC1McnRHaU42X1VYWHdaYU9jb0VRRExTTVluT2poakdJ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Multibagg AI on 2026-12-16. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Multibagg AI publication."
-      },
-      {
         "date": "2026-12-15",
         "headline": "Transline Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
         "category": "Strategic Corporate News",
@@ -1509,10 +1493,26 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from IPO Watch publication."
+      },
+      {
+        "date": "2026-12-16",
+        "headline": "Transline revenue grew 80.44% CAGR, led by public clients - Multibagg AI",
+        "category": "Financial Performance & Results",
+        "source_name": "Multibagg AI",
+        "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGpfWXpDLW5oWWNoMU5rUnI0eFY0cll3MWlqQUpwSFBEUGN6SUxjZzRmZFRzTk9laHdKZTVNVXUtYlhJTnlXY1VURmJhbVBMbTYtNVNORHVBR3VuU3A5NFN1dXhxNGJoSmhmb1Axd1ZMcHdiVThqdnpyaUFKRnF2c1hORC1McnRHaU42X1VYWHdaYU9jb0VRRExTTVluT2poakdJ?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Multibagg AI on 2026-12-16. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Multibagg AI publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-15) Transline Technologies IPO Date, Review, Price, Allotment Details - IPO Watch [IPO Watch]",
+      "direct_company_news": "(2026-12-16) Transline revenue grew 80.44% CAGR, led by public clients - Multibagg AI [Multibagg AI]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -1750,20 +1750,20 @@ const stockData = [
         "hidden_implications": "Information verified directly from TradingView publication."
       },
       {
-        "date": "2026-12-14",
-        "headline": "RailTel secures order worth Rs 5.25 billion from Indian Navy to maintain its communication network - tele.net",
+        "date": "2026-12-11",
+        "headline": "RailTel wins ₹525 crore order to maintain Indian Navy communication network - Business Standard",
         "category": "Order Inflows & Contracts",
-        "source_name": "tele.net",
-        "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOG0xbkstODdBam0yUjZ1MHE4RUEzejI2a2hKUzZ3bWF1STRUbWpwSlZxVXpUZEg2NndjM2xUS2N5bW5LLXJreFgxSXV0ZWpST2tjRE1qVXNzVXFyTXNhdFl1UHVhYzV2RnBpbTBnZmJIUzM5MDU3amZyRWhYVGl0VXgydnhVNTQ3Z1pCM3ItNHFhX3VTNkc2OF9fWFI2cEtLS0taWUdnVlUzRkQ2VEY2YXF3N2R4LV9vbDAtbUlyUkpZMFBieGthYW5lSXducmFZWkhUcElIVQ?oc=5",
+        "source_name": "Business Standard",
+        "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbTNkaXFNM3VBU1VPQXhpY3llemloTnMzZTlfdFBkWVA1cWRnZVF2MkF5V3NYMnUtWkRQNDNpWkJuN1NwTjdicFBsTms1YmVDaW1QMGduUUhrbDl1Wk5IVEU0UDVSUVEtVFAzby04QzI3SFI0LVRxTG5xS1FrSHJtbWI2RTY3Vk5DSE8yV0JmUFRnRjJYREpfOWF5T01NZTU0M1o4VTZnNEZhMVlaQnRsanNueElxWlZCaFh6RzRyNEV3ZHR3aFc1c0M3NkxoM0VVd2lWNUpQQzFzSXfSAeABQVVfeXFMUHN3cDRENE5rbkR1RDRZNDNoVlJjUnp5MUlHRXFKeWpXQTVWYk8wZ1BUbTN1SEhKNFhmY3pYVlA1ZW1HakFWclhoXy14d2V0LWRPVkVYMUw0MHROdi1wc3MwOWFxWm0wZUdXUVpUWGlrWDdaaUNjZWR2MGpneklLeGlMN2N0WUxLS1hpeURuLXJSaC1sNWczcEpDNlVNWnpuWmt1ZnpqdzNFRk80MktHZDljNGpNM1c5V29wUEFxRTV1Wko0UHhVY0FVUWRZS2oxYU9GbmRGZHNMcWFfRzFoWnc?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by tele.net on 2026-12-14. Corporate development in Order Inflows & Contracts.",
+        "short_term_impact": "Reported by Business Standard on 2026-12-11. Corporate development in Order Inflows & Contracts.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Bullish",
         "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from tele.net publication."
+        "hidden_implications": "Information verified directly from Business Standard publication."
       },
       {
         "date": "2026-12-11",
@@ -1811,6 +1811,22 @@ const stockData = [
     "action_required": "Hold/Monitor",
     "developments": [
       {
+        "date": "2026-12-11",
+        "headline": "Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today",
+        "category": "Government Policy & Regulatory",
+        "source_name": "India Today",
+        "source_link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRzVvbXlyc05sdG1KUk8zNzNrQlA2R1luRkhVVUJKdk1VaWpQVjY3dlB1MlVUcTlNTTVsV2htLVBsSmFrRVEzTjZhWTVnc0xleUdVRERGWlRBTmE5NUVSOW5ORHF1aWRnQncyRnF4VHYybGtJM3B1aWxOeEhDNlFFSE1WbHVCX3Nuemc3ZE8wc1Jwb2JIWWVuZ3lUbFQ2X0JZNjNHSkdHOWZmRUlmSldPc2Zsc0E2MEtZS2pkMDltVWVBd1VQTm43T2dDZDZEVTJmNy1uNUk4cWxLZGUxcWVVYXVGZzhsOGt3QjVyS1VMUmRfUkx0NllRWmppQlhxd9IBgwJBVV95cUxNaVRtd29Vb3RqZldBYm5HN1hUczdDWGpDc09uRVhCZ0U3TEJicE9mZERKYjdEbHpCSHhPaWlweXhlbFRuWDFCTGJPQWR1OGhsX0VPd2lwUWQ0QjRLbGdPQkgzdmFOWlQ0M2JQc2hEeTRnRHFBa1FiQmdpeWhNc0FJOU9ldlYxdWxRenl3S0l0b2syaVZBOUxZUEFhWFYzVjJ6TDBjRERNVWY5SDVYOTY4OXRGQ0c3QWNScy02NDBid25TdTJydFNGb0owS09PdElrNHBMRWpwRTVwRkNFbkE2U2Jpa2Z1RjdDcVhOS3dPTk9fSEljcXgzdy1PcjEtMTdBbldj?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by India Today on 2026-12-11. Corporate development in Government Policy & Regulatory.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from India Today publication."
+      },
+      {
         "date": "2026-12-16",
         "headline": "Buy, Sell Or Hold: BHEL, Reliance Industries, Trent, Eternal, GAIL And Vishal Mega Mart — Ask Profit - NDTV Profit",
         "category": "Financial Performance & Results",
@@ -1828,42 +1844,26 @@ const stockData = [
       },
       {
         "date": "2026-12-11",
-        "headline": "Reliance settles decade-old KG-D6 gas dispute: Case explained in 5 points - India Today",
+        "headline": "Reliance Industries settles KG-D6 gas dispute with Centre for ₹16,371 crore - ET EnergyWorld",
         "category": "Government Policy & Regulatory",
-        "source_name": "India Today",
-        "source_link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRzVvbXlyc05sdG1KUk8zNzNrQlA2R1luRkhVVUJKdk1VaWpQVjY3dlB1MlVUcTlNTTVsV2htLVBsSmFrRVEzTjZhWTVnc0xleUdVRERGWlRBTmE5NUVSOW5ORHF1aWRnQncyRnF4VHYybGtJM3B1aWxOeEhDNlFFSE1WbHVCX3Nuemc3ZE8wc1Jwb2JIWWVuZ3lUbFQ2X0JZNjNHSkdHOWZmRUlmSldPc2Zsc0E2MEtZS2pkMDltVWVBd1VQTm43T2dDZDZEVTJmNy1uNUk4cWxLZGUxcWVVYXVGZzhsOGt3QjVyS1VMUmRfUkx0NllRWmppQlhxd9IBgwJBVV95cUxNaVRtd29Vb3RqZldBYm5HN1hUczdDWGpDc09uRVhCZ0U3TEJicE9mZERKYjdEbHpCSHhPaWlweXhlbFRuWDFCTGJPQWR1OGhsX0VPd2lwUWQ0QjRLbGdPQkgzdmFOWlQ0M2JQc2hEeTRnRHFBa1FiQmdpeWhNc0FJOU9ldlYxdWxRenl3S0l0b2syaVZBOUxZUEFhWFYzVjJ6TDBjRERNVWY5SDVYOTY4OXRGQ0c3QWNScy02NDBid25TdTJydFNGb0owS09PdElrNHBMRWpwRTVwRkNFbkE2U2Jpa2Z1RjdDcVhOS3dPTk9fSEljcXgzdy1PcjEtMTdBbldj?oc=5",
+        "source_name": "ET EnergyWorld",
+        "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZTloTE9fbkd5TXVTM1ZWSUxIcWpWbU5FTXI3eEV2NGpGVXRGbXB1V0F0LTdiVE42X2t0cWJaVkJTLVdLLUswM0tCdEo1aVRsSlJHODlNZTZfTWswRDhHV251OHdsTjU1d2ZYMFItdjF6dnNtdEM1NGgteWRQdHVTYllkWFRtd1JsNjdjNTY3VHFmZzNjYnNab1E3alROYUhLV3VXNEZRQVhpam16dUp3aHV5a0h0ZExYanRuT3FCTTV5LU1fVm54T3JGVnZWQjdYSHl1NkQtTFg3OGRy0gHiAUFVX3lxTE5DaDZEQ0N2MGdob2VuQnlVTG1DMnVEcU5LUlpHRUVHYi1sdU1YY3VfRWZ1UTNvQjJlbEwwWTJkcHZWOUNxdEhvSG5qc3dRZWpVWGRsTk9SYlRZVEJKRjd2d3VYLW1VcVJzRE9pQjVZLWwxYU5tVUNoeXR5WndSSm40aUo4SjQyaGw5NW5QLWUxcjR6aVdCUVFFUHNoWVdNVElqUFJzM09nYktRQ0otamM3QTBwUnhXOUFhMlhfcUV5OG81MkIwa3gzUHNPSW5uQ09qS1BpUllXSlFxZjhvUllSZVE?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by India Today on 2026-12-11. Corporate development in Government Policy & Regulatory.",
+        "short_term_impact": "Reported by ET EnergyWorld on 2026-12-11. Corporate development in Government Policy & Regulatory.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from India Today publication."
-      },
-      {
-        "date": "2026-12-11",
-        "headline": "Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation - Live Law",
-        "category": "Government Policy & Regulatory",
-        "source_name": "Live Law",
-        "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYU9nOTFYZVJFZmgzRFNyei01QmRnTWNEM0JwZVhmcWFLMF81WHZBSjd4VXpRQXc5Z0xKYm45YW9VY0RDdDBROFVNdnJzcmd3WnlZTVNvaUNlWHFCT05FYm1vdGFCM3U2eFRlS2VoUTQzNDdWV3JBRDhCeTZGWFVDS1RUcHd6V05yUWtvdW84UzYzdVp3RGJLRWt3bjdzSzJoR01tdlZCMEVwN0k0SUY1M285b1BVMXYwYnRsNGJYSnU5d05BTnBIc2V6b3NKTXfSAdQBQVVfeXFMTjJQOGdkT2xoSHBQb0FDa2V5bElZVm10VzlmRmhCbm16ZDNZX0xObWwtbUNrSjdzdUczYU9aYm83Y0djb013cW5lYU1NZlpZMVE5MEs3OXU0YjdnbWZuVC0xQkkwTFhtNFRpdWw4YVVkSzk2MTNJSWxYWkZnVFpxdURRa2NlN2tMSmppYzFGVXZUQ2htTTZuRkFkNEpjRk1ndXE4cWR3TnJHYXlSVmRocFVHTEMwWjRNUmg4WTh3M3E3T2lKTGlVSF9VLVEtX1VRbGxsVWU?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Live Law on 2026-12-11. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Live Law publication."
+        "hidden_implications": "Information verified directly from ET EnergyWorld publication."
       }
     ],
     "canvas_categories": {
       "direct_company_news": "(2026-12-16) Buy, Sell Or Hold: BHEL, Reliance Industries, Trent, Eternal, GAIL And Vishal Mega Mart — Ask Profit - NDTV Profit [NDTV Profit]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-11) Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation - Live Law [Live Law]",
+      "government_policy_changes": "(2026-12-11) Reliance Industries settles KG-D6 gas dispute with Centre for ₹16,371 crore - ET EnergyWorld [ET EnergyWorld]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -1904,22 +1904,6 @@ const stockData = [
         "hidden_implications": "Information verified directly from Business Standard publication."
       },
       {
-        "date": "2026-12-15",
-        "headline": "Vodafone Idea Share Price Rises Over 3% in Early Trade After SBI Issues Loan Sanction Letter for ₹35,000 Crore Funding Package - Kotak Neo",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Kotak Neo",
-        "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeDZQUmllNHlrMEFMVWZRRklWdDNtVUY5bTFJWjA5U0pVQWdhTUZCNnQyQm94Q0ozTGJHZWVnMERlckNubllOMnJWbXp2QTdkX2w0TklJVXNEVXFMRG9HQzJYaUEyaXRlNDNlTC01cWFDdzhYUkVDUF95YU16Z1BXb1JnaHFGaEhJSmpuWUxmang5Q3JHTGxINlkxdkVKNHlocWwtRVJhNDdZQkNzRXhyQm5Ubmh6T1pjVG4xX25ESjJZcXFUaWlNQjMwT2ZZZ09kTTZlREdYUUJFMHkyekZlNDdmZ0NzeXhtR1UtUWVLazZiSTRjZEQxcUZwX2hwZWtRZGc?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Kotak Neo on 2026-12-15. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Kotak Neo publication."
-      },
-      {
         "date": "2026-12-16",
         "headline": "Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book - Reuters",
         "category": "Capex & Expansion",
@@ -1934,6 +1918,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Reuters publication."
+      },
+      {
+        "date": "2026-12-15",
+        "headline": "Vodafone Idea Share Price Rises Over 3% in Early Trade After SBI Issues Loan Sanction Letter for ₹35,000 Crore Funding Package - Kotak Neo",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Kotak Neo",
+        "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeDZQUmllNHlrMEFMVWZRRklWdDNtVUY5bTFJWjA5U0pVQWdhTUZCNnQyQm94Q0ozTGJHZWVnMERlckNubllOMnJWbXp2QTdkX2w0TklJVXNEVXFMRG9HQzJYaUEyaXRlNDNlTC01cWFDdzhYUkVDUF95YU16Z1BXb1JnaHFGaEhJSmpuWUxmang5Q3JHTGxINlkxdkVKNHlocWwtRVJhNDdZQkNzRXhyQm5Ubmh6T1pjVG4xX25ESjJZcXFUaWlNQjMwT2ZZZ09kTTZlREdYUUJFMHkyekZlNDdmZ0NzeXhtR1UtUWVLazZiSTRjZEQxcUZwX2hwZWtRZGc?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Kotak Neo on 2026-12-15. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Kotak Neo publication."
       }
     ],
     "canvas_categories": {
@@ -2075,23 +2075,23 @@ const stockData = [
       },
       {
         "date": "2026-12-15",
-        "headline": "Skipper Limited Signs Agreement to Acquire Sansha Fastener Private Limited | EquityBulls - Howl.Link",
+        "headline": "Skipper Limited Signs Agreement to Acquire Sansha Fastener Private Limited - EquityBulls",
         "category": "Strategic Corporate News",
-        "source_name": "Howl.Link",
-        "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UMmZyUXA2aDZOWkNoa2hhT2ZqRl84T2NCQ1BseTRNZDczUnZxN0FsaTg1TGlXR0ZoRHIw?oc=5",
+        "source_name": "EquityBulls",
+        "source_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMEgtUVNwY1pILVJxdU5tTVd3UU15QXhILXBpdkk2S0VvNXlteW5sZml2dldjWXFYT0JIb1Y4dUQ3Uzk3TmRLOXRNaVdMYjFSeGdYXzhqUDhJS3Vwc0ZTZXVZUTVhcVA5MmxIcHp5ZHh1dWZBblBCbGdDeFdSUDc1VGNrYjJpbWMxbm9lQ0xrQ290cVY1M1Z3dVR5UQ?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Howl.Link on 2026-12-15. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by EquityBulls on 2026-12-15. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Howl.Link publication."
+        "hidden_implications": "Information verified directly from EquityBulls publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-15) Skipper Limited Signs Agreement to Acquire Sansha Fastener Private Limited | EquityBulls - Howl.Link [Howl.Link]",
+      "direct_company_news": "(2026-12-15) Skipper Limited Signs Agreement to Acquire Sansha Fastener Private Limited - EquityBulls [EquityBulls]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2114,8 +2114,8 @@ const stockData = [
     "fifty_two_week_high": 260.8,
     "fifty_two_week_low": 135.02,
     "news_found": true,
-    "sentiment": "Neutral",
-    "risk_level": "Low",
+    "sentiment": "Bearish",
+    "risk_level": "Medium",
     "action_required": "Hold/Monitor",
     "developments": [
       {
@@ -2152,29 +2152,29 @@ const stockData = [
       },
       {
         "date": "2026-12-15",
-        "headline": "Sterling & Wilson Q2FY27 results: Net profit turns positive to ₹16.82 crore - scanx.trade",
-        "category": "Financial Performance & Results",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm51VW9KSk9WaVhpT2E2QUJMY0U4aDVOcG9KTEdyTXhHR1k0clRkd2tnenBXOVBNRTI3MzB6RjNiWl8xcDY4S1R3aEhGRUpOUl9RcnpEdGRsOUdtMEQ5WkdEV2V3Q0tSaEZLM1BhZkpjZ2JqQjlLTFplS2tET19GRThacTdzeWpTc0NGa2RKdWRrR2pCM0xFYm1pSHdPS1ZnNnhoa0hhU0lwcTBLc0lrRzcwWFc4TWg3M1FCRVFjV3l3UXc?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-15. Corporate development in Financial Performance & Results.",
+        "headline": "Sterling and Wilson (NSE:SWSOLAR) Issues IEPF Share Transfer Notice: What Equity Investors Should Know - Kalkine Media",
+        "category": "Capex & Expansion",
+        "source_name": "Kalkine Media",
+        "source_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSnZ6XzNfT2VaaW1PbUktZG1xVXgzMEQzSjFCV0hYVDUwUUVvd0ZDVEljbWx2TFRDQUFEaGtqSzJSd1hhMVUtTWdwNHlkWWlEakRyc0wxOEMya0djQVlEdjBYZjIxd05OZ1JzdTk4Yk1fZjJTdHpYWEVoYzNnQkUyWUhQWUNaQTc2QlNOUDF6WVVZb2x5Qk1rNVJIbE51czgwTWRWQmZaNFZJYzlvTHlCd2YyZm1WeERnaVQzVlRjaGExNGpwOUZiSXNKYkpBeDRHd3M5Q3cycU1qSFJaWGc?oc=5",
+        "sentiment": "Bearish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Kalkine Media on 2026-12-15. Corporate development in Capex & Expansion.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
+        "thesis_impact": "Bearish",
         "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
+        "risks": "Near-term market volatility or earnings/regulatory headwind.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
+        "hidden_implications": "Information verified directly from Kalkine Media publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-15) Sterling & Wilson Q2FY27 results: Net profit turns positive to ₹16.82 crore - scanx.trade [scanx.trade]",
+      "direct_company_news": "(2026-12-10) Sterling and Wilson IPO Date, Price Band, Issue Size - IPO Watch [IPO Watch]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "(2026-12-14) GST Clarity: Supreme Court clarifies GST treatment of pre-2019 solar EPC contracts - Renewable Watch [Renewable Watch]",
-      "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+      "demand_cycle_changes": "(2026-12-15) Sterling and Wilson (NSE:SWSOLAR) Issues IEPF Share Transfer Notice: What Equity Investors Should Know - Kalkine Media [Kalkine Media]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -2365,6 +2365,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-16",
+        "headline": "India-EU FTA: TCS To Aurobindo Pharma - 10 Stocks With Big Europe Exposure To Watch On Thursday - NDTV Profit",
+        "category": "Financial Performance & Results",
+        "source_name": "NDTV Profit",
+        "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM3Nxd3hNUGstRTlQT3F0RG52dWZpUllTWlItam1TZWR5cTFsWmNGUWMxSEZRbmhoZWg1UVQ4bEdlUWRtTFBHRThyWHpWeWNWcVBhT04wcFhWMllDYTRyVjBEbzdiTDRDQjBnd25pRi1NYnktRXpBemNEMlV1ZGVUSU1sRjJORXJhQnh1WkZSdkF2czF6cUQ0VTRnWHBlWFM0SGJxc1dSTXBkbkNDNGhOTkpPbUhPbUJtVU5MMFRSaVAzeVdaSDF0eG5FQzl2ZzFqRHpBRW1VVHhyaXlNaFlZckd3N2_SAewBQVVfeXFMT1FaTmE4SkpGMnk3SjRmUDgzQ2NkdEVBLXQ2dGozX1FTNjlpTkZLUGZLN3Y4YjYySXNpLTVMMDFFZG1SOTlKdTRjaFVrM294OUpGTEJCcTF6RThhZ3pITThQWHl5cWZnZW13NFR3NzR5TkRFWl9Yd3hIVVdiaDlESzFNazJ6aExoZ2NVTWVvcjJmTlhQUTlBclg2ZkpwSjZMSklIMy1sVnVPakdrVENsNWdqb0ZLSzNBLTZfdzVTNTlOQ090eHg2c21BU3pSZUhBMjhmMWpWTVlzQVo2dnZadTdyN3MwOGRPaW5Mckc?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by NDTV Profit on 2026-12-16. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from NDTV Profit publication."
+      },
+      {
         "date": "2026-12-11",
         "headline": "TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore - Kotak Neo",
         "category": "Corporate Action & M&A",
@@ -2395,26 +2411,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Kotak Neo publication."
-      },
-      {
-        "date": "2026-12-16",
-        "headline": "India-EU FTA: TCS To Aurobindo Pharma - 10 Stocks With Big Europe Exposure To Watch On Thursday - NDTV Profit",
-        "category": "Financial Performance & Results",
-        "source_name": "NDTV Profit",
-        "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM3Nxd3hNUGstRTlQT3F0RG52dWZpUllTWlItam1TZWR5cTFsWmNGUWMxSEZRbmhoZWg1UVQ4bEdlUWRtTFBHRThyWHpWeWNWcVBhT04wcFhWMllDYTRyVjBEbzdiTDRDQjBnd25pRi1NYnktRXpBemNEMlV1ZGVUSU1sRjJORXJhQnh1WkZSdkF2czF6cUQ0VTRnWHBlWFM0SGJxc1dSTXBkbkNDNGhOTkpPbUhPbUJtVU5MMFRSaVAzeVdaSDF0eG5FQzl2ZzFqRHpBRW1VVHhyaXlNaFlZckd3N2_SAewBQVVfeXFMT1FaTmE4SkpGMnk3SjRmUDgzQ2NkdEVBLXQ2dGozX1FTNjlpTkZLUGZLN3Y4YjYySXNpLTVMMDFFZG1SOTlKdTRjaFVrM294OUpGTEJCcTF6RThhZ3pITThQWHl5cWZnZW13NFR3NzR5TkRFWl9Yd3hIVVdiaDlESzFNazJ6aExoZ2NVTWVvcjJmTlhQUTlBclg2ZkpwSjZMSklIMy1sVnVPakdrVENsNWdqb0ZLSzNBLTZfdzVTNTlOQ090eHg2c21BU3pSZUhBMjhmMWpWTVlzQVo2dnZadTdyN3MwOGRPaW5Mckc?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by NDTV Profit on 2026-12-16. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from NDTV Profit publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-16) India-EU FTA: TCS To Aurobindo Pharma - 10 Stocks With Big Europe Exposure To Watch On Thursday - NDTV Profit [NDTV Profit]",
+      "direct_company_news": "(2026-12-16) Accenture Q1 Results Tomorrow as Infosys, TCS and Other IT Stocks Face Selling Pressure - Kotak Neo [Kotak Neo]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2625,29 +2625,29 @@ const stockData = [
       },
       {
         "date": "2026-12-16",
-        "headline": "Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for a new vehicle manufacturing unit in Sanand - Howl.Link",
-        "category": "Strategic Corporate News",
-        "source_name": "Howl.Link",
-        "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TU1hkeHZwVnZ2M0NDMEZZWmN6UjAtODFyNHdMMmU0ZkE1ajNpOWZNVlh1YkdmTU9qcENj?oc=5",
+        "headline": "Tata Motors PV shares in focus as company to invest ₹4,000 crore in new plant; stock down 30% in 2026 - Livemint",
+        "category": "Capex & Expansion",
+        "source_name": "Livemint",
+        "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY0ZnTlcwajFLTnd3ZnpTX0NidEsxSnU2QmdLbzM3SGFOZUFkcmlMOE1zY08zSWEyMzNRdGRScHNweEY0OS02R3Y0VWt6SmdIbHpkdGpROWlTaFRKVzQxS0lVU2NhNlNXdUVVRnRWaUNIdVRWcUNnZVAtWEZ6OXI3NEhtV3RyY3dLeFc3ZWE1bXNmQkNIdzB1YXNsbVJfLVdQRjFhc194UDFzQ21WNzd1cVl5SFZQUmRZVzNwWDJmY2xUTVhHZnJQc3ROZnRPeE1yeUhTZ2pVTF9ZRTVBWVJzamx3RzV6VElu0gHuAUFVX3lxTFA2eE12ZlVQYXRkVXRsc1F4NUtaMXhsbndkMGUzYzMxd19aMm5MTU1yMlExT1JuNDRhQnlrV3NmV21RSVl3VVFzV09aY3M0OFYxRk9SMjB2Nnl2MWpiU0lZZUdvRmxlbEJsTGFjOUxVVllpdER2dHVTVUdhM1gwNGIwZjJqemFIOTJLQmduZXhhSFAtTVQ2QVZHWTAzYWNpYUJnRkZsUUc5WFRRdjBrM3ZydUtocWpEOGVHVUt4OWNFaDU1bTZ3Zk5WRHA5TV9kZlNyMGRYUUpEakVkLUpSbExCXzEyUDlCR3lJNnpicGc?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Howl.Link on 2026-12-16. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by Livemint on 2026-12-16. Corporate development in Capex & Expansion.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Howl.Link publication."
+        "hidden_implications": "Information verified directly from Livemint publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-16) Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for a new vehicle manufacturing unit in Sanand - Howl.Link [Howl.Link]",
+      "direct_company_news": "(2026-12-16) Tata Motors PV Signs ₹4,000 Crore MoU With Gujarat For New Sanand Manufacturing Unit - ACKO Drive [ACKO Drive]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-16) India's Tata Motors PV to invest $435 million in new plant in expansion push - Reuters [Reuters]",
+      "demand_cycle_changes": "(2026-12-16) Tata Motors PV shares in focus as company to invest ₹4,000 crore in new plant; stock down 30% in 2026 - Livemint [Livemint]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -2746,20 +2746,20 @@ const stockData = [
         "hidden_implications": "Information verified directly from scanx.trade publication."
       },
       {
-        "date": "2026-12-12",
-        "headline": "Waaree Renewable Technologies names Madhavan Raghavan CEO, reshuffles board - CNBC TV18",
+        "date": "2026-12-15",
+        "headline": "Ex-L&T, Tata Projects Executive Madhavan Raghavan appointed Waaree Renewable Technologies CEO - Whispers in the Corridors",
         "category": "Management & Strategy",
-        "source_name": "CNBC TV18",
-        "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORThQYklfbVlhTlNUSk4zWkM0dlBtUnAxTGljX0hVNUZNNmFVZmN5dFR1bUZ2czNGSmRHSmRJS0oxcTItVlhrd2lZQnBJWXo3Vllvc3RsQTlOT1pfMlF3WVMyWXRGSXVaZmFNM3o3SHkwelJIX0F5T0I5aENjTWlKZjRGVklOX0dQTmhNeU1CTGJEbndsU0Z6Z2ZSTVF0blBOMWJyWWdEeVFfclUxak5ud2RfQVhWZXFJWFQyTUk4anptUnlNc2ZHTDdNRDRXaEdEcWdLX1dBY0N6Q0N0N29ySUlFOFZqMmc4TnRXajFWUU9iSmw5Q25HekhaV3lER3Bj0gGGAkFVX3lxTE5FRFk2LWYzOGw1c2VocnQ2enN3Y0NSdW9OdlFPNUN6T3k1bmhsX0w1S0dHLW5ESDJZUDVkYi1aTWRmQUJFMHRpYmFKQVcwRXhmSUZGSkVvS3B3SGg5QTY3V3ZsaHp4MWJLbHQzSW91c2huVnFJeHFhTDhlRFBPcmJfR3d1ZGsyQ1RYeG0wemdoWUNWdzlNMXhwYmVkd3ZMRjZ6aXE1N1g1bDh6WEZndWwxSGl0YjlGRU5YdG5ZMDJpaUxWSUtTN2MxQXdrN3k1WVY5U1ZCWWVRMW1FSVFhdVNIT1dqa204UjRUQXJjcGgtOEZBSUl5aldyamo0SlRNNDF6YWlTZFE?oc=5",
+        "source_name": "Whispers in the Corridors",
+        "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0M5VUxfUXcyVElzOWxCai1LT0k4bFl5TTl4LWY4S1M5Qmp6OGxmU1Yxc3NSTFcwQ2trMkRaYjgzQUJKTnE5Ym92X1dOZUd3akVyN2Q5Um5sTnpxYVRRbG1tbFRDc0VraUUzX0Z4TkR4eEJZR1lYejhLWVJSOGlnbWQ3TDIxZ2ZJWHlnbGo2NXlHU2kxb28wNzBsWEhvMmwzdkxLakJYdGlzSEtacjFmbFZkSnhnNkljTFk5cDlsYzl0Zjg4SmZFVVltOHQ?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by CNBC TV18 on 2026-12-12. Corporate development in Management & Strategy.",
+        "short_term_impact": "Reported by Whispers in the Corridors on 2026-12-15. Corporate development in Management & Strategy.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from CNBC TV18 publication."
+        "hidden_implications": "Information verified directly from Whispers in the Corridors publication."
       }
     ],
     "canvas_categories": {
@@ -2770,7 +2770,7 @@ const stockData = [
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-      "management_commentary": "(2026-12-12) Waaree Renewable Technologies names Madhavan Raghavan CEO, reshuffles board - CNBC TV18 [CNBC TV18]",
+      "management_commentary": "(2026-12-15) Ex-L&T, Tata Projects Executive Madhavan Raghavan appointed Waaree Renewable Technologies CEO - Whispers in the Corridors [Whispers in the Corridors]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
