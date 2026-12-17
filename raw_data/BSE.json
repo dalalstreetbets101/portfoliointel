@@ -25,22 +25,6 @@
   "developments": [
     {
       "date": "2026-12-17",
-      "headline": "IIFL Adjusts BSE's Price Target to 4,700 Indian Rupees - www.marketscreener.com",
-      "category": "Government Policy & Regulatory",
-      "source_name": "www.marketscreener.com",
-      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHduVzlfLXVTcWxpY2RjRnRtb1hlaTdqSGdYYzYzb3RheWJydFM0bnVPNjJHaGRHNFA4a3FWTU5CM0NuVEJSLXZ2VTVzUzZ2eVdObGZEX3RzSDA5cVdFVDZTV3liMkpGYmJWR1dtaEJQVHRmU1dwcm1nelpkMWtGR09LeWdBMTBHSERLT2tDdkYxMUpFN2tHZEZqeDFxUzc4YXpFSGc1T1VVZDg?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by www.marketscreener.com on 2026-12-17. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from www.marketscreener.com publication."
-    },
-    {
-      "date": "2026-12-17",
       "headline": "TANFAC Industries lists shares on NSE to expand investor reach - Indian Chemical News",
       "category": "Capex & Expansion",
       "source_name": "Indian Chemical News",
@@ -54,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Indian Chemical News publication."
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "IIFL Adjusts BSE's Price Target to 4,700 Indian Rupees - www.marketscreener.com",
+      "category": "Government Policy & Regulatory",
+      "source_name": "www.marketscreener.com",
+      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHduVzlfLXVTcWxpY2RjRnRtb1hlaTdqSGdYYzYzb3RheWJydFM0bnVPNjJHaGRHNFA4a3FWTU5CM0NuVEJSLXZ2VTVzUzZ2eVdObGZEX3RzSDA5cVdFVDZTV3liMkpGYmJWR1dtaEJQVHRmU1dwcm1nelpkMWtGR09LeWdBMTBHSERLT2tDdkYxMUpFN2tHZEZqeDFxUzc4YXpFSGc1T1VVZDg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by www.marketscreener.com on 2026-12-17. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from www.marketscreener.com publication."
     },
     {
       "date": "2026-12-15",
