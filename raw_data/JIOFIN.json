@@ -17,12 +17,27 @@
     "government_policy_changes": "(2026-12-16) Jio Financial Services Limited reports CCI, RBI clearance for BofA - Multibagg AI [Multibagg AI]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-17) Jio Financial Services invests \u20b9101 crore in BlackRock joint venture - scanx.trade [scanx.trade]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-16) CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo [Kotak Neo]",
-    "promoter_activity": "(2026-12-16) CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo [Kotak Neo]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-17",
+      "headline": "Jio Financial Services Ltd - 543940 - Announcement under Regulation 30 (LODR)-Acquisition",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5e7bebb-3de5-4a2b-b59b-22ded8c2b64b.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 543940.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
     {
       "date": "2026-12-17",
       "headline": "Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma - The Economic Times",
@@ -40,20 +55,20 @@
       "hidden_implications": "Information verified directly from The Economic Times publication."
     },
     {
-      "date": "2026-12-16",
-      "headline": "CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "Kotak Neo",
-      "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVDVMeENJU0pXTlNrQ0c3WU5IVEI4TFpieE9MeUN1czRrV1FZQUtLc2lJbTJxeVZmc2thVThXSmh3VjFRVTlxVU5rYmFtbWFQYUxHdXZKeFpYWE5zUi1Bc2JJSGxySDRFcG5nY2dLeFdGd2dIeTZNQ0hVLVQ0anhlblJSWWVja3h2X2ROOWZvaGszQVdwOFRsUGs4UDFTWWlTT0FjM2JXakVKWWJwQjJpSWQ3Yl9wLVVBU1JVWGJweUM3Ulc3UXdGUmRLdGRadzA5S0l5RzM1eFYwZ2pwZkJyRUltZktrcXlCV1VoVkpR?oc=5",
+      "date": "2026-12-17",
+      "headline": "Jio Financial Services invests \u20b9101 crore in BlackRock joint venture - scanx.trade",
+      "category": "Capex & Expansion",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHlGS2FZQmRYdkZVMjBKQjgwVUpVTnVwZk5UMVRLSm1icktsRUJ6REk3ak1zeTZ4aVZXZHZYOVZFZU1OVTFEdnpIT3pfR3ExMVVMb1B2RmlwVnlUZTlueENLSDFzU3l5TXNHVk9CaF9Oa0didzZEa05FSUttT3AwWDFsUlJRR1JCNU9CdWdYUGxwX3c3YXFTQTBSYmhlT1RvZnRkMFFfUHF2NlJZQ25ORlAxYmxtc0JQQUYyUUxR?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Kotak Neo on 2026-12-16. Corporate development in Institutional & Promoter Activity.",
+      "short_term_impact": "Reported by scanx.trade on 2026-12-17. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kotak Neo publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     },
     {
       "date": "2026-12-16",

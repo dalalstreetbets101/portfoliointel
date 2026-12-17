@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-11) RailTel Secures ₹525.31 Crore Indian Navy Order; Shares Rise 0.51% - HDFC Sky [HDFC Sky]",
+    "order_inflow_changes": "(2026-12-11) RailTel shares jump over 4% after bagging Rs 525 crore order from Indian Navy - TradingView [TradingView]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-11",
+      "headline": "RailTel Corporation shares jump 4% on securing order worth ₹525 crore from Indian Navy - Upstox",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Upstox",
+      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNmhVcllJaHpJSUYtU3N0Z1NBcXlHczlla3Etb0xZN2xfeXh1amM5S19SQ0pTTW1yeDl4SUJnbHFqUnRKOU5Qa1c5UkxBeHBVdXpWaHAwanlWaVM3R0RYNU95RjR1eUVzeFV0U25Xc0l1N3l0SllJdHhXMjM5QzJqQUc0SEZ3R1hZczJnblNNTVpYYTkxZVFYODdWVzNRS0xRbnNzd28xdTAtX19EZGNnVHYxVVpGcGp4M0lOWWpFeDNXdGVjam9hdFRLcU1wcjVnM21rU3Y5bkpfenpy?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Upstox on 2026-12-11. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Upstox publication."
+    },
     {
       "date": "2026-12-11",
       "headline": "RailTel wins ₹525 crore order to maintain Indian Navy communication network - Business Standard",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from TradingView publication."
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "RailTel Secures ₹525.31 Crore Indian Navy Order; Shares Rise 0.51% - HDFC Sky",
-      "category": "Order Inflows & Contracts",
-      "source_name": "HDFC Sky",
-      "source_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SazZhdDFYVGk3Z1VEQnNPUzdTdkxVNF9OSENIS0ZPQnlQWURKTWZsOEwyWUJyaTZJZHU1YXdoQ2FDcDV1UFFQa0NOTnFWeVhSSzd1LXdxMm1DZVItY0FYYTlleUt0YTV1VEFxWjZFUEZFSEdkRjJac2NvNGM?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by HDFC Sky on 2026-12-11. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from HDFC Sky publication."
     }
   ]
 }

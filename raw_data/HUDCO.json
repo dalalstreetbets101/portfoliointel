@@ -11,12 +11,12 @@
   "fifty_two_week_low": 141.81,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-14) IREDA vs HUDCO Share: P/E, P/B, Dividend Yield and Q2 FY27 - Univest [Univest]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-10) Adani secures INR 5,000 crore HUDCO loan for Dharavi redevelopment - PropNewsTime [PropNewsTime]",
+    "order_inflow_changes": "(2026-12-12) Adani’s Dharavi Redevelopment Project Secures Rs. 5,000 Crore Loan from HUDCO - Realty Plus Magazine [Realty Plus Magazine]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Realty Plus Magazine publication."
     },
     {
-      "date": "2026-12-10",
-      "headline": "Adani secures INR 5,000 crore HUDCO loan for Dharavi redevelopment - PropNewsTime",
-      "category": "Order Inflows & Contracts",
-      "source_name": "PropNewsTime",
-      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdNTjBEZ1h6dmtnYWtlREoxdUV3SGZFdHBCTl9OWDlSNXVPZHdtNVEyLTdlenU3cHZkRmJ1VE5kQWVzZW03Vy1CTF8zZlBjdkVFWDctZUlUZWNFSlNkYzBqd1RjTGZiX2Z0ZDNHaFJEX1NZdEJFUjhSMDNaeW5LcVpCcEpMdU9RWkRRNFdNUW5xa0dydHdGVUpVZTJONlNVdHNhVFBfdFRqa0hGaUFjQXh1eDFpNEdhS3c?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by PropNewsTime on 2026-12-10. Corporate development in Order Inflows & Contracts.",
+      "date": "2026-12-14",
+      "headline": "IREDA vs HUDCO Share: P/E, P/B, Dividend Yield and Q2 FY27 - Univest",
+      "category": "Financial Performance & Results",
+      "source_name": "Univest",
+      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WcUhyTkhsTTlLaFBlM0JNLVBHbTFOdTFkSmxpbnlRajMwd0hieTduY0ludDZYN3BMMVhYUElpN1lGTXYwQk5CdlR3SW5BSjNUc1lZT01TQlhGWXVpNTJid2I2NmxwMGM?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Univest on 2026-12-14. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from PropNewsTime publication."
+      "hidden_implications": "Information verified directly from Univest publication."
     }
   ]
 }
