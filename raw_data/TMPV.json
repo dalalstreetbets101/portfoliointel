@@ -3,10 +3,10 @@
   "company_name": "Tata Motors Passenger Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 257.45,
-  "change": -4.15,
-  "change_percent": -1.59,
-  "prev_close": 261.6,
+  "ltp": 254,
+  "change": -3.45,
+  "change_percent": -1.34,
+  "prev_close": 257.45,
   "fifty_two_week_high": 408,
   "fifty_two_week_low": 251.5,
   "currency": "INR",
@@ -17,7 +17,7 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-16) Tata Motors Passenger Vehicles signs $435 million investment pact with Gujarat state for new plant - BusinessLine [BusinessLine]",
+    "demand_cycle_changes": "(2026-12-16) Tata Motors PV to invest ₹4,000 cr in new manufacturing unit in Sanand - Business Standard [Business Standard]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -40,36 +40,36 @@
       "hidden_implications": "Information verified directly from Reuters publication."
     },
     {
-      "date": "2026-12-16",
-      "headline": "Tata Motors PV shares in focus as company to invest ₹4,000 crore in new plant; stock down 30% in 2026 - Livemint",
+      "date": "2026-12-17",
+      "headline": "Tata Motors PV Share Declines as Company Announces ₹4,000 Crore Sanand Plant Amid US Curbs on Chinese Cars - Kotak Neo",
       "category": "Capex & Expansion",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY0ZnTlcwajFLTnd3ZnpTX0NidEsxSnU2QmdLbzM3SGFOZUFkcmlMOE1zY08zSWEyMzNRdGRScHNweEY0OS02R3Y0VWt6SmdIbHpkdGpROWlTaFRKVzQxS0lVU2NhNlNXdUVVRnRWaUNIdVRWcUNnZVAtWEZ6OXI3NEhtV3RyY3dLeFc3ZWE1bXNmQkNIdzB1YXNsbVJfLVdQRjFhc194UDFzQ21WNzd1cVl5SFZQUmRZVzNwWDJmY2xUTVhHZnJQc3ROZnRPeE1yeUhTZ2pVTF9ZRTVBWVJzamx3RzV6VElu0gHuAUFVX3lxTFA2eE12ZlVQYXRkVXRsc1F4NUtaMXhsbndkMGUzYzMxd19aMm5MTU1yMlExT1JuNDRhQnlrV3NmV21RSVl3VVFzV09aY3M0OFYxRk9SMjB2Nnl2MWpiU0lZZUdvRmxlbEJsTGFjOUxVVllpdER2dHVTVUdhM1gwNGIwZjJqemFIOTJLQmduZXhhSFAtTVQ2QVZHWTAzYWNpYUJnRkZsUUc5WFRRdjBrM3ZydUtocWpEOGVHVUt4OWNFaDU1bTZ3Zk5WRHA5TV9kZlNyMGRYUUpEakVkLUpSbExCXzEyUDlCR3lJNnpicGc?oc=5",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXRvU2diY28tbnlQUU5tSGhNREtCeDg3ckt0Z25YNF9ZSGJ4azNDMXFuZVdtdDQ3R2hHb1F3VlllakFQQ0FDY0M4MF8xaGtHdXBLa28zNGF5S3pDaDR1LWNZQXRvaTYzVXNwQ3psSXpLWmRicmVweHl0OWl2MEtidUhSMHMyVEdUcUJzYlA4R3RDdWV0ajZ3bzJqWHFDWS05YkNVR3FjRDlBLTlKdnlXNzJ5TFpYS0gtLWhObGhQS1M3dG5LbFVZRmVtZlRtSHpRdldDTGpqa2hWQQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Livemint on 2026-12-16. Corporate development in Capex & Expansion.",
+      "short_term_impact": "Reported by Kotak Neo on 2026-12-17. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
       "date": "2026-12-16",
-      "headline": "Tata Motors Passenger Vehicles signs $435 million investment pact with Gujarat state for new plant - BusinessLine",
+      "headline": "Tata Motors PV to invest ₹4,000 cr in new manufacturing unit in Sanand - Business Standard",
       "category": "Capex & Expansion",
-      "source_name": "BusinessLine",
-      "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTEV6RDRDVm9vczJIOGVjVnNiOFc3amtZM1N5WU5jSzRHdjVLN0MzOFg5MmEwZlBJYUp4ZWQtRHVFSlliX29LZEN1LU5vdzQzWF9oNEdXT3lTVU9KZ0U5MGFtYVFsTkxjVU1RYm5RdmNkZ1pHMDdQa1Jjc0JoQXRuRk5vUF9oZ0U0NUdjTDBsUDEzbXYzMktlelhMVlk0bW9vbnhOLUI2REppTmZRbmdjck5MZGpodnNIU2Y1ZnFWVHJoVG1EendJZWU4TzNjaHNkeWNRYVpZdmNIcGFCNjZiVExaeV83TDVrWURHbHdBLXF1MXFBUGl30gH-AUFVX3lxTE9OZlBPVnVFcE1QU1JlNTBnUVB4dzZ3Vi1peDE4aHpFV1BuLWhGMi1KZzFhNGNrZVZoNmFwRXRibnBwWlJvV3IxVDZuYzlxOElMMXBKNEN0VUNYcDBiNl9XdG5RMkNHQThUa1IzNThBUUVTaVU1cnB6WlNCT21lMElSeFIybkU3T1BuMlVmSFNQbDlqMHpMRFVNWlY5Z1EyWnhMZ00xRHBSMzAwNGdlYy1jM0Jua0lwV0JkRHVCSVlXLW1vRWJvQThhQkM3M3k5VlY5cDBwejdjVTd4VFI1enZRTm1qM1ExQnBjTlZXVE9raFQtcHJKRlpER0tTQzdB?oc=5",
+      "source_name": "Business Standard",
+      "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjNCNVc5N1VZT2V6TmtJUUh4aWZ0MmlQbWJyVjk2VlZ0UE1RRHpvUnNkZEhoMnMxUzB6RG5uMjBfNFdNakl6SzhmOXJNNTNRMUZoR1RTWnJRdGdkaFF1ZEVQNDJWektmRkNqSGl4Z19BTFdoVUhzTUxhbnNIRzVjRkNQQkd3YnJEeldCVWpWWDBKRVM1RXEyVEd6TmZjbXh3N0NDblZJeEtXaVQySVFMVFFsNWg5d3Q3dzJydWxiU2VYcUd4YTRGemp3QXo1OG5ycmRpWU5YWdIB3AFBVV95cUxPTXBYckxJbmdmQjduWWdwMDR0Vm95bmhvd2xzZVBFeFdiWF9TV19UOVVNWnVENE5YTHFyaE1NbzJsb3dUV3VpU2hmekxJQVRaQUpHSVVINzNOSXItSFhiQ2M0dlhBeDlfRWw5ZHF4TC1IX1I0VVA2Y2FWYUJOVHR5V1pKcGE5NWY4dDlFV3N4WkhINVh6YWlCRHE5UjIzZzlGVmNKS3FHN3JaU0RkanN1UzdFMjFjb01HaWdTb0tteEtpa3V4blZsX2hIR09wenBocXV1VFNoSTNZQnJz?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by BusinessLine on 2026-12-16. Corporate development in Capex & Expansion.",
+      "short_term_impact": "Reported by Business Standard on 2026-12-16. Corporate development in Capex & Expansion.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from BusinessLine publication."
+      "hidden_implications": "Information verified directly from Business Standard publication."
     }
   ]
 }

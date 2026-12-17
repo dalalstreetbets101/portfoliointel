@@ -2,11 +2,11 @@
   "ticker": "NSE:PPL",
   "company_name": "Prakash Pipes Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
-  "ltp": 202.93,
-  "change": -2.59,
-  "change_percent": -1.26,
-  "prev_close": 205.52,
+  "news_found": true,
+  "ltp": 202.27,
+  "change": -0.66,
+  "change_percent": -0.33,
+  "prev_close": 202.93,
   "fifty_two_week_high": 334.4,
   "fifty_two_week_low": 163.21,
   "currency": "INR",
@@ -14,7 +14,7 @@
     "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-17) He claimed a ₹2 crore capital loss after selling 4.3 lakh shares; Taxman rejected it but ITAT allowed. Here's why - Dailyhunt [Dailyhunt]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -22,5 +22,38 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-17",
+      "headline": "He claimed a ₹2 crore capital loss after selling 4.3 lakh shares; Taxman rejected it but ITAT allowed. Here's why - Upstox",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Upstox",
+      "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOExGelJJMDdiMjlzbjVhN1dEYlpnV0hMSWRzVnNaWlk4UlB3ZVdUUVZyc1B0YXY4SV8tcUNVYmRibm1qcktadHV4bXFOSm92UEp3SlF4Z2J0MFMyWUFWcEN6M3R4UXBYRE1qYXlqSUk2c1dmVmVDNERQZFFrMkk5UWhLb1JhenNINURsZS00VmtDV1ZSb0NfOFlHbzFzNzUydnhaRms2T3RpVURPd2hKTTN2MEFOY200dmpKZDkxOGJ1VllsY1UzWFpMd2RGcVhrWEdzeVpxSGd4V0pqZEFtVm81NV9xbW9KMU5ObXo2Wk00NkFjcGhqa3N6cXlXYWsx?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Upstox on 2026-12-17. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Upstox publication."
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "He claimed a ₹2 crore capital loss after selling 4.3 lakh shares; Taxman rejected it but ITAT allowed. Here's why - Dailyhunt",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Dailyhunt",
+      "source_link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQ0tzUGVjRVcwOWJkN2hGdkZLQURzWHk4cWpzcGR4VUd5OWpSckdfT0l4NGEyTXUxb0FnT1JOTV9PbHVQYVZBVHZFN3hfTzJWRWF3Y2Jhck5lSlJYOHlZWnZ1azl6UzAyY1FWclRheTRySUVDTldnZVVYdTlpb1dsZTVucTRLVlJya2ZBVlhoN28zcUFpdWlWOENtTmR0Mlo4M2QwNUJIYWd2SEo2Z2VwN1JfYW1yblJpYzRoLTlfcjJMTnhnclp1OUstbUlyY00tMFpzbmNRSU56VV9jSEZqLWMxYS1lUVQwYkU3UTRpQ3FtM29xX21Fd3drbUJKVzdZQ2VWbDNpZFdiczN2WURyRjV3bTY5T28?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Dailyhunt on 2026-12-17. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Dailyhunt publication."
+    }
+  ]
 }

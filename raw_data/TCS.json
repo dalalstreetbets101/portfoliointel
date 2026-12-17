@@ -3,10 +3,10 @@
   "company_name": "Tata Consultancy Services Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 2562.1,
-  "change": -67.9,
-  "change_percent": -2.58,
-  "prev_close": 2630,
+  "ltp": 2495,
+  "change": -67.1,
+  "change_percent": -2.62,
+  "prev_close": 2562.1,
   "fifty_two_week_high": 3350,
   "fifty_two_week_low": 1976.8,
   "currency": "INR",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-12) TCS wins multi-year Agfa deal to transform global IT operations with AI - Indian Television Dot Com [Indian Television Dot Com]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-17",
+      "headline": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked - Livemint",
+      "category": "Corporate Action & M&A",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOX3JfNlBOMm55MW9ER2xVeGUwRmFPN0ZfOXY4RDBwY0VHODlvV3Y4VENrbDkyU1FzMTg5UVBrSGZGOEI1bFNyeWRhTzZubV9nbkVRY1BOb1ZLSEp4dnd2STVDWkV1ZDRycDdhcEhleTdqbjZUcnRHN09ScEpnYkpWbDlMTGpycTM4dEZ3dTNyZnZ3RVNVdXZKSWFtOHdxbGhES3MwVXlhSTRhNFRQUFFSb000b05IOUNyZUM2Z0pNRzM5U2syYTF5NG16YXZiUzVvNnp0MC1PNFNOb2NVNXpHdlU3T1hhdThXRmFDZmh2dFdreHowUVNXdTE5cnJrRFh2Z0kycVpydlBMYkxHMFRn0gGUAkFVX3lxTE5EMWRZdmZESjZFajVZcmM4SUtZVmc0MWxLbkZ4ZUhSandWSThVTHFEb3lwMUtXcXFwZFNYSnFwOVRpN2pYbkpJMkZDSXA1RUdnOTNwSTYzcmwzRE01c0RyWU9MR2FkQ1dqd0ZBU3BzVTMxZHBNY2xueC05ZTVhc2hsVnJoSENkTzhmTWZvRHlISUtZbHo1VUFBVGI2ZTYwTUNpRElvWmhjOFZ0S3c1WnZxOU5vbHgwWHNBMGxxbFFzbS1ZNUdsaG9EN01lSXIzNjlMMjMtY2Rvc1dmc2dUVVhNT2xGcGNNTjJrZWY5MWxjQkhKZjhvQzhFZHJwbTItZmlmR1c4cU5nOHZQTjlBUHd4c2pRSg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Livemint on 2026-12-17. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
     {
       "date": "2026-12-11",
       "headline": "TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore - Kotak Neo",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kotak Neo publication."
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "TCS wins multi-year Agfa deal to transform global IT operations with AI - Indian Television Dot Com",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Indian Television Dot Com",
-      "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMkx6d2VldlpPYTkxSmMyMXV6T0RXVjU0emdYTGxvaHVlVmY4enp4RkNic1lPamk0X29MTUVLWVJIMURHS3hOemZMSG5NSkx5QUM4Q2duenZ3clRIRFVkaS1UckVpd0paMDlSWHpwUHMtTUd0cDNXakN3dUp5S2ZOZlJWbElndVVVUUpKdVlfeV9iWHlwS3RfSHBhNXZIaG9UZlNpYzNZbEQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Indian Television Dot Com on 2026-12-12. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Indian Television Dot Com publication."
     }
   ]
 }
