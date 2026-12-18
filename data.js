@@ -149,9 +149,9 @@ const stockData = [
     "fifty_two_week_high": 92,
     "fifty_two_week_low": 59.1,
     "news_found": true,
-    "sentiment": "Bullish",
+    "sentiment": "Neutral",
     "risk_level": "Low",
-    "action_required": "Accumulate on dips",
+    "action_required": "Hold/Monitor",
     "developments": [
       {
         "date": "2026-12-17",
@@ -168,22 +168,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from The Economic Times publication."
-      },
-      {
-        "date": "2026-12-14",
-        "headline": "RITES Wins ₹27.54 Crore Western Railway Order for Third-Party Inspection | EquityBulls - Howl.Link",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Howl.Link",
-        "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vZzN3Y0JIUUtmM0hMcU9kR1J0ajY4TngzbFhrQkNqRE96a2tObnpqMDF3WUFPaEFtN1dZ?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Howl.Link on 2026-12-14. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Howl.Link publication."
       }
     ],
     "canvas_categories": {
@@ -192,7 +176,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-14) RITES Wins ₹27.54 Crore Western Railway Order for Third-Party Inspection | EquityBulls - Howl.Link [Howl.Link]",
+      "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "(2026-12-17) BCPL Railway Infra Investor Analysis | StockIQ - The Economic Times [The Economic Times]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -214,6 +198,22 @@ const stockData = [
     "risk_level": "Low",
     "action_required": "Accumulate on dips",
     "developments": [
+      {
+        "date": "2026-12-18",
+        "headline": "Why are BSE shares up 7.6%? Brokerages raise price targets - BusinessLine",
+        "category": "Management & Strategy",
+        "source_name": "BusinessLine",
+        "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZUR1T0NxeFJUYzV0MG1oRENPd2FMd1gyenptamdWeWhaZ1djdzlCY0t3UHI1MXZON3EyT2xVbUlxTWExa0dKNVkwdHoxeWNITkQ5NHJLU3BIQmNRUlN3eHNycGxMMVdtZzFFVU9feGNXbUxQYWpYOUJaYUZvYmFTWnVTMVRIcnNBeFJEdVVNUkN3MllLSkF5SHRxNHVtc04zeE1NamJYUjZBcEF5RnpYTmc4UzJycXBMR3hJcnNybGJVYzB3NXRXVmxpdjk5MnfSAdYBQVVfeXFMUDdDd3dSVThDNU1Pdm5oREc0ZnNWVFhtT3lYeG40QTlhQ01FaXFsVW1lcnYwcFdncmxCWGxLN2lNb1NIREdHdnROWmdDc0ZLelA3ZzRQSDRIVDBJZXN4d21JbDRNQVdQM3VHNXdKbFM4TWd6ZVVnaWtIVVNGZHZNeDF1Q01CNmtKblR6Y0l6N2dvWWZWQTJvbTQ5bUdDUTI3MGZHdTRZZnZxVXp0cU44cnNHVFNqSGZVQnBHUzM3U2NsbHY1WmdXVWR6REVMQnp3cGZMR1dNdw?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by BusinessLine on 2026-12-18. Corporate development in Management & Strategy.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from BusinessLine publication."
+      },
       {
         "date": "2026-12-18",
         "headline": "BSE shares jump 7.6% as brokerages raise targets after pricing revision - TradingView",
@@ -245,22 +245,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from www.marketscreener.com publication."
-      },
-      {
-        "date": "2026-12-17",
-        "headline": "TANFAC Industries lists shares on NSE to expand investor reach - Indian Chemical News",
-        "category": "Capex & Expansion",
-        "source_name": "Indian Chemical News",
-        "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVFyWGVuNWJHaVF2Mlc5LUNVQmp0Y3BWakh4TU1YTUZyd2hQOWpJNzBHSGtxaGZxQWc1VUl0YUhKODRpZFh2YmZiLWdXVFdxY0V0dzQ0NWpHZ3RRWlJ6emM4a0h1RngtYUM4Q3Z3R01iZmo0Zm44WTQ0bEwxaGROOVYwdGk0YWk3ekJtSHA1cmF5YjNyQ1U3UXU0a0lGNDRyeVk3NUUzSVlUdHBZaDd0M9IBtwFBVV95cUxPc1UtTEpHRkx0aWMzNi1sY01DeW51ejJLT09tOTV6TzBTdmxsb0lYeEE4azV0SGgzTEl2b3FqU29uZElhLVFZZ2JNYkl5MlBia2JiRkxXcHFKaVRjNWxjZkVPdjNkdmQ0enNVZWtrSHB0Rk15SHBtZDdYM09zTjRqSTYzSTJXTzZXU3d4NkwzRjQ5bmphQWpiaWhXckVXVFN4NncxX2s1RmFidkFwLWdXMUNRUm0wdG8?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Indian Chemical News on 2026-12-17. Corporate development in Capex & Expansion.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Indian Chemical News publication."
       }
     ],
     "canvas_categories": {
@@ -270,7 +254,7 @@ const stockData = [
       "government_policy_changes": "(2026-12-17) IIFL Adjusts BSE's Price Target to 4,700 Indian Rupees - www.marketscreener.com [www.marketscreener.com]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-17) TANFAC Industries lists shares on NSE to expand investor reach - Indian Chemical News [Indian Chemical News]",
+      "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "(2026-12-18) BSE shares jump 7.6% as brokerages raise targets after pricing revision - TradingView [TradingView]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -1731,22 +1715,6 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
-        "date": "2026-12-14",
-        "headline": "Cyril Amarchand Mangaldas advises the placement agents on the QIP of Poonawalla Fincorp Limited - SCC Online",
-        "category": "Government Policy & Regulatory",
-        "source_name": "SCC Online",
-        "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOE5RQTFPak9uLU1XUU9WZ0M5VGUwUlB0cTZaYnE5cGxvV1pXc2twd3RTQ0ljMWVLM3Q1OGxmMGF2S2JhNTJvNGRMTVQ4bFAtY0RJUnpEX3M3akZLelkzWjVhbXUwSGx4eENtZ1lqYUJMOGI2a3hzMzFTUjl4WkVHWHVhRUdoaE1meThsaWkwSzVvOFF5Rlo1bWoxWURqUGlOYklyQTRaS3VvWjRBOUV5TWtsbV9LUkxEZDkzVHdB?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by SCC Online on 2026-12-14. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from SCC Online publication."
-      },
-      {
         "date": "2026-12-12",
         "headline": "SAM Advises Poonawalla Fincorp On ₹30,000 mn QIP and ₹5,000 mn Preferential Issue - LawBeat",
         "category": "Strategic Corporate News",
@@ -1777,19 +1745,35 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Business Standard publication."
+      },
+      {
+        "date": "2026-12-14",
+        "headline": "Buzzing Stocks: Sun Pharma gains 2% as Nomura maintains Buy; Poonawalla Fincorp rises after block deal - TradingView",
+        "category": "Institutional & Promoter Activity",
+        "source_name": "TradingView",
+        "source_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWmVETzIyeExVeVZWQ3VxaXVLbktlaVhCaXN6WERsQmlxeVpWbldCeGViSnVuR3hWTDljZ0lBRm9LSk5ycVR6SGo3djJUazhCSVA0U3FRQXRUQ2FmS0dCVUpHdzBNSUpZd25wdUtpeDNLU2NNNndMSG5WbEVtcUdjYTZhdUEyWXZqN1hEdkNjNy1hMnVpTnVfOVVFb2tjTS0yMUV1WXFvRUZXeS1RRmRUVkQwcWlnN25SVjB2S191VGVyU2FaelF1cm9KaUszSXoycm83ZnV3aHNyYTVad09HU0dwT3daT1N6dDRCNlM0WkhzbDJJ?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by TradingView on 2026-12-14. Corporate development in Institutional & Promoter Activity.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from TradingView publication."
       }
     ],
     "canvas_categories": {
       "direct_company_news": "(2026-12-12) SAM Advises Poonawalla Fincorp On ₹30,000 mn QIP and ₹5,000 mn Preferential Issue - LawBeat [LawBeat]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-14) Cyril Amarchand Mangaldas advises the placement agents on the QIP of Poonawalla Fincorp Limited - SCC Online [SCC Online]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "(2026-12-17) Poonawalla Fincorp jumps 3% to 52-week high after Jefferies raises target - Business Standard [Business Standard]",
-      "institutional_activity": "FII/DII holding changes and block trading trends.",
-      "promoter_activity": "Promoter shareholding stability and pledge tracking."
+      "institutional_activity": "(2026-12-14) Buzzing Stocks: Sun Pharma gains 2% as Nomura maintains Buy; Poonawalla Fincorp rises after block deal - TradingView [TradingView]",
+      "promoter_activity": "(2026-12-14) Buzzing Stocks: Sun Pharma gains 2% as Nomura maintains Buy; Poonawalla Fincorp rises after block deal - TradingView [TradingView]"
     }
   },
   {
@@ -1957,10 +1941,25 @@ const stockData = [
     "fifty_two_week_high": 1611.8,
     "fifty_two_week_low": 1152.2,
     "news_found": true,
-    "sentiment": "Bearish",
-    "risk_level": "Medium",
+    "sentiment": "Neutral",
+    "risk_level": "Low",
     "action_required": "Hold/Monitor",
     "developments": [
+      {
+        "date": "2026-12-18",
+        "headline": "Reliance Industries Ltd - 500325 - Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+        "source_name": "BSE Official Filing (PDF)",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e009973-3373-472d-9c1f-3fda62fea5eb.pdf",
+        "sentiment": "Neutral",
+        "importance_score": 9,
+        "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 500325.",
+        "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Verified exchange-level corporate action/announcement.",
+        "risks": "Subject to operational execution.",
+        "red_flags": "None",
+        "hidden_implications": "Original signed filing document available at official BSE repository."
+      },
       {
         "date": "2026-12-17",
         "headline": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy? - Livemint",
@@ -2071,27 +2070,27 @@ const stockData = [
         "hidden_implications": "Information verified directly from The Economic Times publication."
       },
       {
-        "date": "2026-12-13",
-        "headline": "SBI Research Expects No More RBI Rate Hikes in FY27 as Repo Rate Remains at 6% Until March 2027 Rate Outlook - Kotak Neo",
-        "category": "Government Policy & Regulatory",
-        "source_name": "Kotak Neo",
-        "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdi1OMldiN21SSTZUYmlFenN6Uzg1a3ZhNURxeFFpaVZtTlNwQk5qUFlrSnlnWmk1azNjMS1pVTFtVmJNN3J6LVljeWQybnhQM0RWX3pabmg5dmppTnZSUTZ6T3BoQ1lnYUg2azFvaWRfbXQ3U0VwbTVYTV8zU09UMlFtYTJWMjQ0VzRPYno3Q3VUbXkzU3N5Q2M5ZjM2TEU0WkdXNlBZcF9xWUNTckxnaF9Bbjh4TDlqNE1ILURiaURlY1BtODdpMWZQc3VwRjF3LTg5WWRWc3FSTlJBdEJZRUdSaWk?oc=5",
+        "date": "2026-12-17",
+        "headline": "Govt Plans Big Governance Shake-Up For SBI, PSU Banks: What The New Banking Bill Proposes - NDTV Profit",
+        "category": "Financial Performance & Results",
+        "source_name": "NDTV Profit",
+        "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFlmbk8xeWhWNzZneFRtSElsR2xzNlJkaTI4aWt5WDE1SEdUQU5wR3hBME9ITHk0Q3p4c251TEN5Z0pfT2pyMXI0OTJtTXVsSXctVWd6UTBaSnZBb2VYSGFzS0EybDJqaVdUSFo5ZVFza0RzcFRoQi00WGFWRTNBNEwtOWhDN0MtRFZyZXhsZXJhUlZidk5kS3pTWEVmcFg2WGpicGcyNWY3QWFYdUN5VUF2R0FLUEJZRWFlYnFxUm1KVmFhY0M0NmVaU3DSAdQBQVVfeXFMTzQzd1RmWnhzenFwTnVqX1JDQ1AzcjJZcVlBN0dWeHEwQUdMdWRrU1FtSUdIazJqZzBVVGV0SFFfVnBHT01HYlZnWWNzMWhNV1A5UldHbnIxNHgxcEpZeFM3cUxHRW1LazRGTXJFVWltZjV6eUVPQ1hEbmY1Zk1VVDdOT0tUQ3hDQzd0V0lhXzdiX0FBN1lOOVp6RVlqd18yVXdDdlVNN1F1eTh1Uy1XQzJQUFpwWElIVFFHcmItS19XQ29GNzgtRENpdnZzZWZhUWxXaDc?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Kotak Neo on 2026-12-13. Corporate development in Government Policy & Regulatory.",
+        "short_term_impact": "Reported by NDTV Profit on 2026-12-17. Corporate development in Financial Performance & Results.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Kotak Neo publication."
+        "hidden_implications": "Information verified directly from NDTV Profit publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-12-17) Govt Plans Big Governance Shake-Up For SBI, PSU Banks: What The New Banking Bill Proposes - NDTV Profit [NDTV Profit]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-13) SBI Research Expects No More RBI Rate Hikes in FY27 as Repo Rate Remains at 6% Until March 2027 Rate Outlook - Kotak Neo [Kotak Neo]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "(2026-12-14) State Bank of India sanctions Vodafone Idea loan, other PSBs may follow - Business Standard [Business Standard]",
       "demand_cycle_changes": "(2026-12-16) SBI Sapta Nidhi 777-day FD calculator: How much interest you can get on Rs 5 lakh investment? Check calcul - The Economic Times [The Economic Times]",
@@ -2363,22 +2362,6 @@ const stockData = [
         "hidden_implications": "Information verified directly from Livemint publication."
       },
       {
-        "date": "2026-12-16",
-        "headline": "Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule - CNBC TV18",
-        "category": "Capex & Expansion",
-        "source_name": "CNBC TV18",
-        "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdHlHSW5UeHZZcEZaV0w4S3B4OVRXVUk5elBKY3RBYXktWXRfWGFZaHZSSWM0UUtaOUVCQVBhVl9uUmVJZ3VzTVZkYjc0Mmk5YU5ndUl3QkNZTFdlMEwxUHo2QmR4VDlXUENsTUp0M0pobVVhUTF3STRjV2R5UDJhLVJ3MHhjdTRzZ21jQ0FmU2dDLWE2RUlCa1RndXZIVU5IcE5yUUg4SFBkRGJEa2VQcEZsbHJVdzN5VDFzenRCbTBaTmpPb3JhdE5wYkJhcW5GQWpibTZ0Skd3blhpcnNLcmI4MHgyZ0dr0gHuAUFVX3lxTE51MFp4M1FUOWVURjVMM3RKOHZ3ODV0UTNiSFdvQ2lCSWx5ZjByWTVTNERndVgxal9mZ1dQSW9iVW9mVTlrNWFna2JQYWhMREl1cjFRcHNjNS0xdnNsMV94V0l4X2toMUtDdGZLdGRoVmQzSUhTR250QS1jcDMzSGNJTzR6Q2JtWk5jWTF6Y0N5WnNYcUUzYnV6SDctQWdzRUpwTi1Rd3BzWFNQMll5LUdiSWVJR0Q1VU4wcXVYSlU3amN0X2s2N3NGcFdxZEd3Ui12YzNEby1KT182cllMc0ZUdW9sQTJNWF9lbFp6RXc?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by CNBC TV18 on 2026-12-16. Corporate development in Capex & Expansion.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from CNBC TV18 publication."
-      },
-      {
         "date": "2026-12-14",
         "headline": "Tata Power Partners With Tata Motors To Make Maharashtra Electric Vehicle Ready - NDTV Profit",
         "category": "Financial Performance & Results",
@@ -2393,6 +2376,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from NDTV Profit publication."
+      },
+      {
+        "date": "2026-12-16",
+        "headline": "Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule - CNBC TV18 - LinkedIn",
+        "category": "Capex & Expansion",
+        "source_name": "LinkedIn",
+        "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSDM3ek1ueEYxSXZFeW94eDF0dkZKcVl1OHFhcFIyUm9hblpTYVdVekZEQkVaQTg5MzNhdFVYc1VSZlVjNGRZcG82X2hFSFI2d3hwY3g3c1BkZ1JXcFBHck1KYUZldU14b3plWDhiV0RhRkZYSGRnZ3p2ajZwNUdnOUdrVHphTllUVVdUVWFCdzBfbzJOVVh3alJzRVZTRmNhR2sxODN6VmxtN05QblVxZHAyUVNFNEN6?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by LinkedIn on 2026-12-16. Corporate development in Capex & Expansion.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from LinkedIn publication."
       }
     ],
     "canvas_categories": {
@@ -2402,7 +2401,7 @@ const stockData = [
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-16) Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule - CNBC TV18 [CNBC TV18]",
+      "demand_cycle_changes": "(2026-12-16) Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule - CNBC TV18 - LinkedIn [LinkedIn]",
       "management_commentary": "(2026-12-17) Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets - Livemint [Livemint]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -2518,7 +2517,7 @@ const stockData = [
       },
       {
         "date": "2026-12-18",
-        "headline": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest? - Livemint",
+        "headline": "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest? - Livemint",
         "category": "Corporate Action & M&A",
         "source_name": "Livemint",
         "source_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOeXBMRXk2bTV2N19GU0k0RTk1Y3JCM2xIdXhQVU52dVJUbS01VHlWYnN1N0FfaVFEOXQ5cUcwanJ1V2VzYWJRampRZlZvQ0xiYmppOHdkaUlyeGhQSEZjMnJPak45UkFYMGx1c3k5ZHRxZDJXZmtXNm1oYTNnV0lNNW9qZE9Jd0NxTjJhRVpLY0tocExud3JmZTd5eDJOQnNKRUVJUkJSTGNycUZ3dzBGSEFrQzg4aUFSZG5WWDY5Z3U2UTBpX19Qek5LcEtzSDhxQVZjSl9ROEJ0MVUxOVlqMnBIOGNKdXJQU3dLVlRlREN1LXBzVXV0TEhLR0U0WHV1ZFYwdk1XRDNjRm5PVllsYtIBlgJBVV95cUxQSWVoOWNDcnlfRFhSZm04blhBYkI2ZnNoX2V4TUlCU1NUd1FGSGtPSkVWcW11bE53MkRPQXhnYUJmSDV5TE5aSXJqYXVKSmNndlpaSDd5M2tDX0NTc19ZZUpvalZQYVBRRnZ5N1dfeUw5dDl3SDVIOHQ1Q2wwNERIczIyN21vVDl5MDZiS1NBZlRjNzhhVDI0bzIwNW1zYlhJYm9aclo0WXYzVWxIOE1IWFNLdkZ2TDh1Z3dYcDZ0aGxsMTVzLWFNcU01MTRpdVVHM0dEX3hHSGNlNW5VSVRmcUpwUHc1dFB1a2VuSXVYbVJWN2R4V0p3bVNTZzdwXzNsUFdsSW5WdDZVa2NUeHB5REItbTk1Zw?oc=5",
@@ -2913,6 +2912,22 @@ const stockData = [
     "action_required": "Hold/Monitor",
     "developments": [
       {
+        "date": "2026-12-18",
+        "headline": "Waaree Renewable Technologies Reports Q4FY26 Results and Earnings Call Highlights - scanx.trade",
+        "category": "Financial Performance & Results",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWdxOUZXV3dVTWhvdVdJRnVkNnhiYjlTSENfa20xWG9pZkdJSG90VlhGNl9IWGJ1QW5PbVoxdlhWSFA0YUVtTEFTZzBjclJQSWlGaV8xdmRaMk54ZzBlN2kxM0Y2ZDN4SzR4LW83R3Y3blFRQXBaNWhCR09CdUp2N2laZ3ZORzdITnpKSHhtMThOVS1KR1BkTnAtMXFmbkJUd3B5OFZqbUJrWHZiRlo4WEpwakhWSWZvWmpR?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by scanx.trade on 2026-12-18. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
         "date": "2026-12-14",
         "headline": "Waaree Renewable Technologies Appoints Madhavan Venkataveera Raghavan as CEO - Saur Energy",
         "category": "Management & Strategy",
@@ -2943,29 +2958,13 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from CNBC TV18 publication."
-      },
-      {
-        "date": "2026-12-12",
-        "headline": "Waaree Renewable appoints Madhavan Venkataveera Raghavan as CEO - scanx.trade",
-        "category": "Government Policy & Regulatory",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFY3QWRqNWFFNnRoejFMd1MwOGhqUy0zSXNHSVFod2dVS3NqWW5wR1U0S1paSXJNdEluTFhmZ3dnOS1Mb2Q2dGZBdE9HNmdoSjhvR3ItN2VLZTFmUHlPcFA4OUV1MEVmWDhYT1NpNndWbmw4Sm1Kc0MtM1VCb2FDei0xM09oNUtuT1p2eGdfZHdBM1ExbDF2d2s4dTVGZWw3TXRER1VUT2dKQ0d4clRsSnlramRha0Zu?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-12. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-12-18) Waaree Renewable Technologies Reports Q4FY26 Results and Earnings Call Highlights - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-12) Waaree Renewable appoints Madhavan Venkataveera Raghavan as CEO - scanx.trade [scanx.trade]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
