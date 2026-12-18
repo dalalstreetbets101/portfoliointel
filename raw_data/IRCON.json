@@ -3,26 +3,42 @@
   "company_name": "Ircon International Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 108.64,
-  "change": 4.22,
-  "change_percent": 4.04,
-  "prev_close": 104.42,
+  "ltp": 107.79,
+  "change": -0.85,
+  "change_percent": -0.78,
+  "prev_close": 108.64,
   "fifty_two_week_high": 186.44,
   "fifty_two_week_low": 95.76,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-18) Ircon International NSE:IRCON Volume Surge Query Clarified - Kalkine India [Kalkine India]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-16) MD SIDCO conducts extensive field visit to industrial estates - Daily Excelsior [Daily Excelsior]",
+    "management_commentary": "(2026-12-18) State's wait for its 1st train will stretch to 20 years: Railway line promised in 2008-09, now targeted fo - The Economic Times [The Economic Times]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-18",
+      "headline": "Ircon International NSE:IRCON Volume Surge Query Clarified - Kalkine India",
+      "category": "Strategic Corporate News",
+      "source_name": "Kalkine India",
+      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkhoMHpvVjBCOXBmeW1DN2pqbG8wUGs3UWllaTB5QnhyT0lWcWliek9tT3ljOTYtYndvUXktaGZIZ3pCb0pZUDVZWVFydXBJWkZ5bjhZUWl4bjc0UFIyaGlzeVQwWmF0TXhhT3JFTFhpbENyUEpGNVRPczVJNXN1Y2NCN1ZiZ2FraVNyeXZKcHk1dG1wNEJsS1dlWnpWSFZUMTBWVnNVV3pQQzRJbkE5S1FXcVR4V1JyX1E?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kalkine India on 2026-12-18. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kalkine India publication."
+    },
     {
       "date": "2026-12-16",
       "headline": "MD SIDCO conducts extensive field visit to industrial estates - Daily Excelsior",
@@ -38,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Daily Excelsior publication."
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "State's wait for its 1st train will stretch to 20 years: Railway line promised in 2008-09, now targeted fo - The Economic Times",
+      "category": "Management & Strategy",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQS0xSZkxNTndZekhRNkdmTGU1TkV4MnNGU2toMzkwYUF2US1HMnlBYkdhYjM1MVpXLWlsR0hNcHZvYXUycmgxTVhRZUdGYTR4ZS1hczl3X0Vfa3FkWUVjZEdGNlhnWVgtTVFKeFU0amdtRTBPWTFKVld2ajZyaDRlNTZ3S19mbGdpSFZfdW5qX2lGNU9ibXhtMVpHdnRmLW9RNk83TVZOdE1BQ25YYWpnODFBT1ZQMFpnU1FZT3N1S3hQeXFOTTYtSDJJZk45V2hmNXBXQUZ4MVJIX3hkMFZfMlk3NFZJYkRIWmRLZzRmd3VjQkRGUGpDTEtVNDU1TUNmYm5rSWJ3Q3d2Ymg5aUhVWm4xWldlUVpzSF9DaGNoQWl5Mmp5NExaMkN2aDcyZnVIeHNsLTZSTk9sTjEtWTg5OU1vZHVXMUlVblU3X1pZZW9SRm1GR2JmdTRodXpZTTRIX085bU85bkdCNGVsWDBoRkpJTDN6UzjSAfwCQVVfeXFMUHZyanpnRnI1cG9xTjB2dWh0Z095S1NkTWZwWnhGaUJyakkwbzNFR0JSVEVMNklRcnRnSWhwd29ON3BMZ0oyYWxhQmU1a0F0TWFIQmVOUHYtNHNVdHphNEhMdTZfRHNkTFZUdlV0ZVBudjlXU1RXeWhpY0lzcDBzSThIakFSbWV0bzBWbFlaTXVscXB3bGJxNkNLdEVKa3plYi1VZFhGdjc4bS1yU2ZZX1JRbkx1QWpnOXlzLThlQ1RHeW9fZzBRblllSDVvbFdHV3FaSW9wWmtQb1Z1dHQ4Y0p3cURKMDJPMkhZd2x3UWpHRHBWSkpHUVhTUGRwRjVTeFBoUHBXeHZyajhvSjBMdThtdERYb21aMnhiNE41Wl9Sb1dnZGthYnpCTk94Z2YwQnBnNkQ0Nk16SkE1Z1h1WWJ1UjFFeWU0TkoyeFBST25YU0tSc2NSYlVUMmR1MmYwdGdGa0pkZGdRUjhJY2k3M0p3Y2hvaXNLNk5ubmE?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The Economic Times on 2026-12-18. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }

@@ -3,21 +3,21 @@
   "company_name": "State Bank of India",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 1082.8,
-  "change": 8.8,
-  "change_percent": 0.82,
-  "prev_close": 1074,
+  "ltp": 1112,
+  "change": 29.2,
+  "change_percent": 2.7,
+  "prev_close": 1082.8,
   "fifty_two_week_high": 1234.7,
   "fifty_two_week_low": 933.9,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-17) Govt Plans Big Governance Shake-Up For SBI, PSU Banks: What The New Banking Bill Proposes - NDTV Profit [NDTV Profit]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-14) State Bank of India sanctions Vodafone Idea loan, other PSBs may follow - Business Standard [Business Standard]",
-    "demand_cycle_changes": "(2026-12-16) Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book - Reuters [Reuters]",
+    "demand_cycle_changes": "(2026-12-16) SBI Sapta Nidhi 777-day FD calculator: How much interest you can get on Rs 5 lakh investment? Check calcul - The Economic Times [The Economic Times]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from The Economic Times publication."
     },
     {
-      "date": "2026-12-16",
-      "headline": "Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book - Reuters",
-      "category": "Capex & Expansion",
-      "source_name": "Reuters",
-      "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHRmWjZ2NmVySm9HazNTWWdqdXJoWlVzb3RHR0hTYWlJOFRMSzE2UmxwSXhVOUdndW9kOE5jLTV6MDhTSjBNUGJDVjZrUVRQR2ltTHRPQklBVk5QUHZ6SG84OXdWQXNVSXFqUjVQaEZfWnVxSmxvU2VEOWtWOURzRE96S0d2d1doeTNKdGlDdU1uS0dQV2JjT3QycFdmenZOT3EyeGNGR2tkMktXNzhZRnBUOHJqUUJCQm9GdDVqUVRsZEZHdUpV?oc=5",
+      "date": "2026-12-17",
+      "headline": "Govt Plans Big Governance Shake-Up For SBI, PSU Banks: What The New Banking Bill Proposes - NDTV Profit",
+      "category": "Financial Performance & Results",
+      "source_name": "NDTV Profit",
+      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFlmbk8xeWhWNzZneFRtSElsR2xzNlJkaTI4aWt5WDE1SEdUQU5wR3hBME9ITHk0Q3p4c251TEN5Z0pfT2pyMXI0OTJtTXVsSXctVWd6UTBaSnZBb2VYSGFzS0EybDJqaVdUSFo5ZVFza0RzcFRoQi00WGFWRTNBNEwtOWhDN0MtRFZyZXhsZXJhUlZidk5kS3pTWEVmcFg2WGpicGcyNWY3QWFYdUN5VUF2R0FLUEJZRWFlYnFxUm1KVmFhY0M0NmVaU3DSAdQBQVVfeXFMTzQzd1RmWnhzenFwTnVqX1JDQ1AzcjJZcVlBN0dWeHEwQUdMdWRrU1FtSUdIazJqZzBVVGV0SFFfVnBHT01HYlZnWWNzMWhNV1A5UldHbnIxNHgxcEpZeFM3cUxHRW1LazRGTXJFVWltZjV6eUVPQ1hEbmY1Zk1VVDdOT0tUQ3hDQzd0V0lhXzdiX0FBN1lOOVp6RVlqd18yVXdDdlVNN1F1eTh1Uy1XQzJQUFpwWElIVFFHcmItS19XQ29GNzgtRENpdnZzZWZhUWxXaDc?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Reuters on 2026-12-16. Corporate development in Capex & Expansion.",
+      "short_term_impact": "Reported by NDTV Profit on 2026-12-17. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Reuters publication."
+      "hidden_implications": "Information verified directly from NDTV Profit publication."
     }
   ]
 }

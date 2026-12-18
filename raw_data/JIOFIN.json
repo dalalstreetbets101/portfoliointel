@@ -3,10 +3,10 @@
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 211.2,
-  "change": 0.65,
-  "change_percent": 0.31,
-  "prev_close": 210.55,
+  "ltp": 210.12,
+  "change": -1.08,
+  "change_percent": -0.51,
+  "prev_close": 211.2,
   "fifty_two_week_high": 306,
   "fifty_two_week_low": 202.51,
   "currency": "INR",
@@ -19,10 +19,26 @@
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-16) CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo [Kotak Neo]",
-    "promoter_activity": "(2026-12-16) CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo [Kotak Neo]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-17",
+      "headline": "Stocks To Watch Today: Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services And Vedanta Aluminium - NDTV Profit",
+      "category": "Financial Performance & Results",
+      "source_name": "NDTV Profit",
+      "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEVqS0ZyaktOZGhuY21xYVNrYUZNVHphTm5zOG5qTXpjV25sVEp6cTlHZE12ejZGQlVRQ0Q5SG5UdlA4Mkp3WVg5TnVITDRUNF9idEc4ampPUFNNeGVOZ3dhZTlrRkhub3NCYUMxeWNWYTZxOHVqVkFHby1wakt6T3VJU1FMVV9iMzMxbXVkNk56RlpHT2xGV29hYU5DaFpQNTViVi1WSW9ON0RScXpSU0o1MVlvZ0huRDBpVlN4eDk4NWRJYmc1RDNhOFJsSXNLNEhGQXR2Uks2ck9mdVhab3BaVEpBUjI0Vm1R0gHzAUFVX3lxTE9Gd1BfRk9rZE42VWV3UXllLU5mazd0SG85WXRZSGgzdGhjMGdTN204MUlQQy1WcjZuV3UydnpsT0daQVJTcFV3LU4yWGF3UDNXMkhLMGlNUFdaZWxFcEVUTkQwNDE0LXRUMHJaMGJ1NXhYeUVQRDBxeDNfaXRNZU1venhJYmdrLWhCVjRfTXdnWGxjeVJrREVNSjNoSldtcFlWNnkyNDU5ZmZCajJTWG0yMDVjTjF3Zkh3d0RNblhBdXUwUnI1MEliSTBlNlZoM0lzejMzYjVXMXZoVGRjU2V0Tm1VOGYzS1g1bDRGS3BscVdBRQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by NDTV Profit on 2026-12-17. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from NDTV Profit publication."
+    },
     {
       "date": "2026-12-17",
       "headline": "Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma - The Economic Times",
@@ -38,22 +54,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "CCI Approves Bank of America's Proposal to Acquire 49.9% Stake in Jio Credit for ₹18,268 Crore Via NB Holdings - Kotak Neo",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "Kotak Neo",
-      "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVDVMeENJU0pXTlNrQ0c3WU5IVEI4TFpieE9MeUN1czRrV1FZQUtLc2lJbTJxeVZmc2thVThXSmh3VjFRVTlxVU5rYmFtbWFQYUxHdXZKeFpYWE5zUi1Bc2JJSGxySDRFcG5nY2dLeFdGd2dIeTZNQ0hVLVQ0anhlblJSWWVja3h2X2ROOWZvaGszQVdwOFRsUGs4UDFTWWlTT0FjM2JXakVKWWJwQjJpSWQ3Yl9wLVVBU1JVWGJweUM3Ulc3UXdGUmRLdGRadzA5S0l5RzM1eFYwZ2pwZkJyRUltZktrcXlCV1VoVkpR?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kotak Neo on 2026-12-16. Corporate development in Institutional & Promoter Activity.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
       "date": "2026-12-16",
