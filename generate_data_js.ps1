@@ -2,10 +2,10 @@
 $workDir = "d:\ANTIGRAVITY Stock REPORT\Daily Stock Update"
 $rawDir = "$workDir\raw_data"
 
-# Step 1: Automatically purge any developments older than 7 days from raw_data files
+# Step 1: Automatically purge any developments older than today (0 days) from raw_data files
 $purgeScript = "$workDir\purge_old_data.ps1"
 if (Test-Path -Path $purgeScript) {
-    & powershell -ExecutionPolicy Bypass -File $purgeScript -DaysToKeep 7 | Out-Null
+    & powershell -ExecutionPolicy Bypass -File $purgeScript -DaysToKeep 0 | Out-Null
 }
 
 $files = Get-ChildItem -Path $rawDir -Filter "*.json"
@@ -15,7 +15,7 @@ $excludeFiles = @("EMS.json", "ORIENTALRAIL.json", "EMBASSY.json")
 $files = $files | Where-Object { $excludeFiles -notcontains $_.Name }
 
 $jsonDataList = @()
-$cutoffDate = (Get-Date).AddDays(-7).Date
+$cutoffDate = (Get-Date).Date
 
 foreach ($file in $files) {
     try {
@@ -32,7 +32,8 @@ foreach ($file in $files) {
                 if ($d.date) {
                     try {
                         $dDate = [DateTime]$d.date
-                        if ($dDate.Date -ge $cutoffDate) {
+                        $srcLower = if ($d.source_name) { $d.source_name.ToLower() } else { "" }
+                        if ($dDate.Date -eq $cutoffDate -and $srcLower -notmatch "scanx") {
                             $validDevs += $d
                         }
                     } catch {}

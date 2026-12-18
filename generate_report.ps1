@@ -11,7 +11,7 @@ $portfolio = @()
 $allDevs = @()
 $sentimentCounts = @{ "Bullish" = 0; "Bearish" = 0; "Neutral" = 0 }
 $totalNews = 0
-$cutoffDate = (Get-Date).AddDays(-7).Date
+$cutoffDate = (Get-Date).Date
 
 foreach ($file in $files) {
     try {
@@ -28,7 +28,8 @@ foreach ($file in $files) {
                 if ($d.date) {
                     try {
                         $dDate = [DateTime]$d.date
-                        if ($dDate.Date -ge $cutoffDate) {
+                        $srcLower = if ($d.source_name) { $d.source_name.ToLower() } else { "" }
+                        if ($dDate.Date -eq $cutoffDate -and $srcLower -notmatch "scanx") {
                             $validDevs += $d
                         }
                     } catch {}
@@ -44,7 +45,7 @@ foreach ($file in $files) {
         # Determine overall sentiment and risk level
         $sentiment = "Neutral"
         $riskLevel = "Low"
-        $keyDev = "No major developments in the last 7 days."
+        $keyDev = "No major developments reported today."
         $actionRequired = "Hold/Monitor"
         
         # Base status for known structural monitoring tickers

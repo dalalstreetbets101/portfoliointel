@@ -2,7 +2,7 @@
   "ticker": "NSE:JIOFIN",
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
-  "news_found": true,
+  "news_found": false,
   "ltp": 210.12,
   "change": -1.08,
   "change_percent": -0.51,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 202.51,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-18) Jio Financial Services Q1FY27 net profit rises 156% YoY - scanx.trade [scanx.trade]",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,54 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-17",
-      "headline": "Stocks To Watch Today: Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services And Vedanta Aluminium - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEVqS0ZyaktOZGhuY21xYVNrYUZNVHphTm5zOG5qTXpjV25sVEp6cTlHZE12ejZGQlVRQ0Q5SG5UdlA4Mkp3WVg5TnVITDRUNF9idEc4ampPUFNNeGVOZ3dhZTlrRkhub3NCYUMxeWNWYTZxOHVqVkFHby1wakt6T3VJU1FMVV9iMzMxbXVkNk56RlpHT2xGV29hYU5DaFpQNTViVi1WSW9ON0RScXpSU0o1MVlvZ0huRDBpVlN4eDk4NWRJYmc1RDNhOFJsSXNLNEhGQXR2Uks2ck9mdVhab3BaVEpBUjI0Vm1R0gHzAUFVX3lxTE9Gd1BfRk9rZE42VWV3UXllLU5mazd0SG85WXRZSGgzdGhjMGdTN204MUlQQy1WcjZuV3UydnpsT0daQVJTcFV3LU4yWGF3UDNXMkhLMGlNUFdaZWxFcEVUTkQwNDE0LXRUMHJaMGJ1NXhYeUVQRDBxeDNfaXRNZU1venhJYmdrLWhCVjRfTXdnWGxjeVJrREVNSjNoSldtcFlWNnkyNDU5ZmZCajJTWG0yMDVjTjF3Zkh3d0RNblhBdXUwUnI1MEliSTBlNlZoM0lzejMzYjVXMXZoVGRjU2V0Tm1VOGYzS1g1bDRGS3BscVdBRQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-17. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma - The Economic Times",
-      "category": "Financial Performance & Results",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUlhhcjJqNVp2OFdrbEV5OUpuaG5jX0h5bTdaczZuelVNSnVlZVB4Q01acGxJYmcwZXFILUtxVm9HMlZUNGk1a3RqUnJDQmNOcUp0T1JFMk9vSWRkOHVMU05qcF9fVTM1WjZINWVPSXhyS2hYLWhVQ1ZUZXlnQ3RPWWNndmYwWW5fVUc4YU5rVjN6Yks5akRqSV9nTDBud1NiVkt2YnFNR2hlVUUtdmpRZ1g4ZmNlOGNnZmlGcms0aHdpVDFBazg4X3BnbWw1QzMwNEZTYXFGNC1IY0c0bzhtTjdIeHcyYVQ0cHE5LTgtdUx6Yk5Yb3h5dmFoNVDSAYICQVVfeXFMTS1QdFZoNjVfOEhibmJjd2FLTUlKb184UVFMUWNZdnV5X1FhVFR1Nm02NkFnbUV2elpoczVPb242eW1hOHA4dTM1Y3NleDUxSUo5emV6QUZEUTgzbnRwYjhJMWdBYmxvWFAzMjRWMk9zMThudzhOY2tTTkUwZktodEM0RjQ2azg4bzhkbC14MUEzeUlnSWdQaEY1UzlIYnROMm5uendPR3NnUDc0MzZMcGF1bzllQ2xna21IVndWVkh3UThxYWJGZ19KQV9DTDlNck5CTngwT0tUQUZNdDAyOXFQdHJXSGNOSjg5cEVqdGlDb3F3ZDFzcVpwZUU0VDh4bVF3?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-17. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Jio Financial Services Q1FY27 net profit rises 156% YoY - scanx.trade",
-      "category": "Financial Performance & Results",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFFSR0RNbzJWR1MtZEI0U25CVHhNVm9uR1BsWXZBNWd2NnRobS03M1UwTDNqU2tWc2Ita1hhU2xYZEVrbm01ZzJBXzZQYkgxQWxfS1dZWUF1SU40RWhtNGZaQ0g4TkN5ZmFFRWRhMnBzRWw4d1hJWFVKTHZ4bl9wMldzMEdJVGRKaWgycm94YXVIWWJDNEdsS25yMG1vdGUxdjFYVklQNzdJZ2hHRFV1LW9FRDctNS1XU1pr?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-18. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    }
-  ]
+  "developments": []
 }

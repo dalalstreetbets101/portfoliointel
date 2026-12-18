@@ -2,7 +2,7 @@
   "ticker": "NSE:TATAPOWER",
   "company_name": "Tata Power Company Ltd",
   "sector": "Power & Renewables",
-  "news_found": true,
+  "news_found": false,
   "ltp": 322.95,
   "change": -4.05,
   "change_percent": -1.24,
@@ -11,65 +11,16 @@
   "fifty_two_week_low": 319.1,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-14) Tata Power Partners With Tata Motors To Make Maharashtra Electric Vehicle Ready - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-16) Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule - CNBC TV18 - LinkedIn [LinkedIn]",
-    "management_commentary": "(2026-12-17) Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets - Livemint [Livemint]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-17",
-      "headline": "Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets - Livemint",
-      "category": "Management & Strategy",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVkQwS25IR1NrTHZRRlp1Xzk2d0xzem9yandxRWFLUk1Ta1pRMVlwWlRSeEZhSXNVTlMySmpFTEowYTl1eTFWemF0NXRYSnU2QVVtT2NQNnQ3TzNwV18zSHc0U2lvWDlHUFBNaVRJLU5sRlRFbUNtM1dNZldIX3VxX1A2a2Zja1JtaGdPUXdrVVNtQnZzSjcxTEctaUw5cmgtY0lsMnFTSEhIUlNIT2RPcXFCaW1pNmFWR3VkNnhTd1A5M0VBRnk1bHVlZnhLSVdkcTNOZEZ4ZkJackZxZ25yNy1pSWhZeUJBdDlYV0ZnQ25Jd9IB9wFBVV95cUxNWU5BaG9IMmZtVGpQYzNBR3ZwbUFGeFNMb3NLM0JiX2lNX1pzd1VXNTdOVGwwSFV1ck8wVmdqZndVOEUzM1ZZdU5HZE5uQU9BcjNGNFJFajZBVGJvWWo0N291Z0VRYWtLNHAtclRLb0VGeHQ1bEczampQd1VIY3hhZW5fN1ZMajhpMjE5dFdkTnhjTkJuLUVtY1VGMXpXTXdGSDdUekNac29uRmJUd2hBSW9JM0otTHQ5V3N5ZXRzcnd5Y01pdHBRdXA5UG5wT0J4MXRSRkNNX1RSUWlfSmZSRnNwM1djc25KY0U2UlBQbTgydjlUbmNN?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Livemint on 2026-12-17. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Tata Power Partners With Tata Motors To Make Maharashtra Electric Vehicle Ready - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWTNWeElBeVRhdFhnRzlPNEZ6dDlYbEZjWkZYckc1aHZEOVpKUXZRbExIbEt6cGZCR2x4dTZWRHdXd0dsREwyZThzeGc1VkpPV3lpTnAwbmllSTR5RXcySm5XQTlPOU5wSTBhTUctYWo4cVpNZnhZZ2hhaXV3QWdDc0xNdkZmUXo0TGdZejc3U2Z6dGc4Y2QzV0dObGRCSEkwZWxHSElTejBfLWM1TVM3aHN6UEdlek0zR2Q5ekdROUQ2QQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-14. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule - CNBC TV18 - LinkedIn",
-      "category": "Capex & Expansion",
-      "source_name": "LinkedIn",
-      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSDM3ek1ueEYxSXZFeW94eDF0dkZKcVl1OHFhcFIyUm9hblpTYVdVekZEQkVaQTg5MzNhdFVYc1VSZlVjNGRZcG82X2hFSFI2d3hwY3g3c1BkZ1JXcFBHck1KYUZldU14b3plWDhiV0RhRkZYSGRnZ3p2ajZwNUdnOUdrVHphTllUVVdUVWFCdzBfbzJOVVh3alJzRVZTRmNhR2sxODN6VmxtN05QblVxZHAyUVNFNEN6?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by LinkedIn on 2026-12-16. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from LinkedIn publication."
-    }
-  ]
+  "developments": []
 }

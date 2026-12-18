@@ -2,7 +2,7 @@
   "ticker": "NSE:WELSPUNLIV",
   "company_name": "Welspun Living Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
+  "news_found": false,
   "ltp": 290.9,
   "change": -1.4,
   "change_percent": -0.48,
@@ -11,65 +11,16 @@
   "fifty_two_week_low": 107.1,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-14) India-US Trade Deal: The Sectors That Benefit And The Stocks To Watch - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-15) India-US Trade Agreement: Textile, Seafood, Auto Component Stocks To Remain On Investors' Radar - ETV Bharat [ETV Bharat]",
-    "management_commentary": "(2026-12-16) Welspun Living Share Price Target 2027 to 2030 - Univest [Univest]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-14",
-      "headline": "India-US Trade Deal: The Sectors That Benefit And The Stocks To Watch - NDTV Profit",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdGEwTWtmX1BXa0hUNjJLSlJwYmlxY0hOdWhhU3dWZ0hlNFJkTnhhRDhaMGZKWjZhU0YyYk9lVzV6VUJ1SkFiUE52UVhKWmZjX3F1ZHVCRENZUEhNQVNkWGc3TE5kOGNjR0N6STJqNHVVaHRhX0xrVnNVaHZKYUYtVXhqWFJZZy01SjFKMEZCVTNkRDYzbnVIcDZyc25sdDA4QUV4R0d6am9pSGFaYmFUdUp1TDZXWGl1S1YtaF83OG9TdTNndG5yei1ONkFHRGpYMEhzMFpacVptdXV1V2R6alQySFBlQktMOEVXZ1ZZTTYtajlxaVk00gH_AUFVX3lxTE9OMm05Ulh0V3pkeFRyUGZIbDY0SmVuTWJGOEgxRmxDZ0JzeUZQYWNCbUZVRmFnQkc4eXd6bm8xT0Uyd1JoSnJwbGlrcWloN2luamFuYkRJdG1RSmVRVXhIaWY0WnNpUlJlTElMZVZUQTFaR3hzU3hTaENiQml0WEhjeFJZeUVnc1ZPUC0yaUh1ZHNic05SY3RuN0g2STJLYzV1ZHV5cUZzNTRyTzVfbkhjQ1pfZGZ3Q053YXlLOWNIZGwzWmY4a1RCYzQtUXgwM1lnWXhmajcyaE02Q3hVZTJ0Z1R3aUJVNFRIdngtZEw0d21UTmJGSXBxSGFBWVVIQQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-14. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "India-US Trade Agreement: Textile, Seafood, Auto Component Stocks To Remain On Investors' Radar - ETV Bharat",
-      "category": "Capex & Expansion",
-      "source_name": "ETV Bharat",
-      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaUl0REpZT3lGdk90S0tQczc0S0pBQzd1YW5sd29scjAyR1VzLVNhRnp5UEozNmtIaGFlblRDWjhtZzBJZElMWjJXeDNNRHVVZVdfal9CVTZob3JWb1NRb0ZWNWgxNGx4aHpLS3lYYW9SQjdac0w4NDlIQzlVT0puRjlRUm9BY2F6RGZzQnpNNmt0dFEwM2FvaWtlSDB6aTBsYUgtLTRkOFptM285V3h4ZlhSWG9PWjFjTVRJTHVETWowd1JidjVlVWx4WWhxLWxUZWFwOXZWdzhYQjly0gHiAUFVX3lxTE9OQ2ZLT0FvVXRpck1fWjN2ZWtzLTN4dEdLbDlZYXVLUjYxN0dDcjFPQnhGMHJQWVh0QThlTjM2OWhOVmh5NkktYm9NbzBnNUY1UkxYREpveVBvcjNlck5ORS0wN2M4VDdld3hMVExFTllpeGRVN3hQaWU0TU9QeUpyS2dvd0txVnpwV0Npd0Fmd2d3QjlmN1ZhV2UycUlneWl6WXI1MXpzbnBEWTlETllqeldNM0M5bElfOFd0anpBNlYwREpzb04xWnV4ZXJzd2hQN21QYWtfX2RrMm5aM1lfTWc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by ETV Bharat on 2026-12-15. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from ETV Bharat publication."
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Welspun Living Share Price Target 2027 to 2030 - Univest",
-      "category": "Management & Strategy",
-      "source_name": "Univest",
-      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Gb1JTSW9BbE9UNmhoR3paclY3bURXc3hrUEt5ajNNUmVreVdpNEJacWdfd3MyMk9GYTFSbzVnWjNPWVVlR3RPQ0Z2ajRQeFRZTGlBZkJ5bHd6R2YtREUwdkNhZTJkZzBTaFFnYlhQQWc?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Univest on 2026-12-16. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Univest publication."
-    }
-  ]
+  "developments": []
 }

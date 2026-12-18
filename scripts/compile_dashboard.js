@@ -4,13 +4,46 @@ const path = require('path');
 const ROOT_DIR = path.join(__dirname, '..');
 const RAW_DIR = path.join(ROOT_DIR, 'raw_data');
 
+const BLOCKED_SOURCE_KEYWORDS = ['scanx.trade', 'scanx', 'maxpreps', 'univest', 'freejobalert', 'howl.link', 'moneyworks4me', 'naukri', 'shine.com', 'foundit', 'jooble', 'rojgarpulse'];
+
+function getIstDateStr(date) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(date);
+}
+
+function getIstTimestamp(date) {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false
+  }).formatToParts(date);
+  const pick = t => parts.find(p => p.type === t).value;
+  return `${pick('year')}-${pick('month')}-${pick('day')} ${pick('hour')}:${pick('minute')}:${pick('second')}`;
+}
+
+function isBlockedDev(dev) {
+  const src = (dev.source_name || '').toLowerCase();
+  const hl = (dev.headline || '').toLowerCase();
+  return BLOCKED_SOURCE_KEYWORDS.some(k => src.includes(k) || (k.includes('scanx') && hl.includes(k)));
+}
+
 function compile() {
   const excludeFiles = ['EMS.json', 'ORIENTALRAIL.json', 'EMBASSY.json', 'ORIENTLTD.json', 'TATAMOTORS.json'];
   const files = fs.readdirSync(RAW_DIR).filter(f => f.endsWith('.json') && !excludeFiles.includes(f));
 
   const now = new Date();
-  const sevenDaysAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
-  const cutoffDateStr = sevenDaysAgo.toISOString().split('T')[0];
+  const targetIstDate = process.env.SCAN_DATE || getIstDateStr(now);
+  const [ty, tm, td] = targetIstDate.split('-').map(n => parseInt(n, 10));
+  const targetDateObj = new Date(Date.UTC(ty, tm - 1, td, 12, 0, 0));
 
   const stockList = [];
   let totalActiveNews = 0;
@@ -21,10 +54,11 @@ function compile() {
       const content = fs.readFileSync(path.join(RAW_DIR, file), 'utf8');
       const data = JSON.parse(content);
 
-      // Filter developments to 7 days
+      // Strict TODAY-ONLY filter (matching targetIstDate) + blocked domain safeguard
       const validDevs = (data.developments || []).filter(d => {
-        if (!d.date) return false;
-        return d.date >= cutoffDateStr;
+        if (!d.date || d.date !== targetIstDate) return false;
+        if (isBlockedDev(d)) return false;
+        return true;
       });
 
       const newsFound = validDevs.length > 0;
@@ -32,12 +66,10 @@ function compile() {
 
       let sentiment = "Neutral";
       let riskLevel = "Low";
-      let keyDev = "No major developments in the last 7 days.";
 
       if (newsFound) {
         const sorted = [...validDevs].sort((a, b) => (b.importance_score || 0) - (a.importance_score || 0));
         sentiment = sorted[0].sentiment || "Neutral";
-        keyDev = sorted[0].headline;
 
         const hasRedFlags = validDevs.some(d => d.red_flags && d.red_flags !== "None" && d.red_flags !== "");
         if (hasRedFlags) {
@@ -74,20 +106,19 @@ function compile() {
   }
 
   // 1. Generate data.js
-  const todayStr = now.toLocaleDateString('en-US', { month: 'long', day: '2-digit', year: 'numeric' });
-  const dataJsContent = `const lastRefreshed = "${todayStr}";\nconst stockData = ${JSON.stringify(stockList, null, 2)};\n`;
+  const todayStr = targetDateObj.toLocaleDateString('en-US', { month: 'long', day: '2-digit', year: 'numeric', timeZone: 'Asia/Kolkata' });
+  const dataJsContent = `const lastRefreshed = "${todayStr}";\nconst reportDateIso = "${targetIstDate}";\nconst stockData = ${JSON.stringify(stockList, null, 2)};\n`;
   fs.writeFileSync(path.join(ROOT_DIR, 'data.js'), dataJsContent, 'utf8');
 
   // 2. Generate health_status.js
-  const pad = n => String(n).padStart(2, '0');
-  const nowIso = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+  const nowIso = getIstTimestamp(now);
   const healthContent = `const systemHealth = {\n    "message":  "System is fully operational.",\n    "lastRun":  "${nowIso}",\n    "lastResearchUpdate":  "${nowIso}",\n    "schedulerAppState":  "Ready",\n    "schedulerDirectState":  "Ready",\n    "status":  "Healthy",\n    "rawFilesAgeHours":  0\n};\n`;
   fs.writeFileSync(path.join(ROOT_DIR, 'health_status.js'), healthContent, 'utf8');
 
   // 3. Generate Daily_Stock_Update_Report.md
-  let md = `# UMAR'S PORTFOLIO INTELLIGENCE REPORT: 7-DAY ROLLING UPDATE\n`;
-  md += `**Date:** ${todayStr}  \n`;
-  md += `**Retention Policy:** Rolling 7-day active window with live market data & verified media links.  \n`;
+  let md = `# UMAR'S PORTFOLIO INTELLIGENCE REPORT: TODAY'S UPDATE\n`;
+  md += `**Date:** ${todayStr} (${targetIstDate} IST)  \n`;
+  md += `**Retention Policy:** Strict same-day (today-only) verified news & BSE filings. Stale aggregators (including scanx.trade) are blocked.  \n`;
   md += `**Analyst:** Buy-Side Equity Research Unit (JETRO CANVAS Style Format)\n\n---\n\n`;
   md += `## 1. PORTFOLIO DASHBOARD\n\n`;
   md += `| Stock | News Count | Sentiment | Risk Level | Most Important Development |\n`;
@@ -99,7 +130,7 @@ function compile() {
   });
 
   for (const s of sortedList) {
-    const devText = s.developments.length > 0 ? (s.developments[0].category ? `\`${s.developments[0].category}\` ` : '') + s.developments[0].headline : "No major developments in the last 7 days.";
+    const devText = s.developments.length > 0 ? (s.developments[0].category ? `\`${s.developments[0].category}\` ` : '') + s.developments[0].headline : "No major developments reported today.";
     md += `| **${s.ticker}**<br>${s.name} | ${s.developments.length} | ${s.sentiment} | ${s.risk_level} | ${devText} |\n`;
   }
 
@@ -107,7 +138,7 @@ function compile() {
   for (const s of [...stockList].sort((a, b) => a.ticker.localeCompare(b.ticker))) {
     md += `### Ticker: ${s.ticker} - Name: ${s.name} (LTP: ₹${s.ltp})\n\n`;
     if (!s.news_found || s.developments.length === 0) {
-      md += `> **News Status:** No direct company news reported in the last 7 days. Stale developments older than 1 week are automatically archived/purged.\n\n`;
+      md += `> **News Status:** No direct company news reported today (${targetIstDate}).\n\n`;
     } else {
       for (const d of s.developments) {
         md += `**A. News Summary:**\n`;
@@ -124,7 +155,7 @@ function compile() {
 
   fs.writeFileSync(path.join(ROOT_DIR, 'Daily_Stock_Update_Report.md'), md, 'utf8');
 
-  console.log(`Compilation complete. Processed ${stockList.length} stocks. Total active 7D news: ${totalActiveNews}`);
+  console.log(`Compilation complete. Processed ${stockList.length} stocks. Total verified news for ${targetIstDate}: ${totalActiveNews}`);
 }
 
 compile();

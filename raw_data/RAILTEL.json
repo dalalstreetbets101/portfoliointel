@@ -2,7 +2,7 @@
   "ticker": "NSE:RAILTEL",
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
-  "news_found": true,
+  "news_found": false,
   "ltp": 236.37,
   "change": -5.92,
   "change_percent": -2.44,
@@ -11,65 +11,16 @@
   "fifty_two_week_low": 220.06,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-14) RailTel bags ₹525.31 crore order for Indian Navy’s communication network - Communications Today [Communications Today]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-17",
-      "headline": "Railtel wins Rs 35 crore work order from Kerala State Information Technology Mission - scanx.trade",
-      "category": "Order Inflows & Contracts",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUdNeEM3OXg0TGtHbExyd3FkV2F6MHVrZnBhRTNOV0F6cVNyNGFKMWFBVW5kTG5DdGc4MHJOcmhpQWg5R0pOZURzOHRvcXRWQ1JaNm11aHpHRGlreXktbGlmQW9UektUZXFWZFNoM0hlSXE0ckEzMi02bnBXUjJkRzFVdTg3NnhnWUFtX2M3M1RZYWZJZ0dGczdWNmJwRlF5QVpYX3Jvai16aWdzTFRXNVNRLUpQRDIx?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-17. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "RailTel Secures Rs. 525.31 bn Indian Navy Maintenance Order - Construction World",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Construction World",
-      "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObmdXRmw4ODB6Qnk4V2t4TnFDSlZvVks3S3FDZ3NsMDNrODNGUGMxdkJzc1ctdklVWk5DRlZCZHRFeHlmVzZrZmY3elY1QU5BLThDdTJJX1UwR1VlTkJySjdwbDl1NDZrUi0wYjQ1OTlhLXI4OG9EUUZwcUlLSzBKV2NSVkdRV1Rja3ZlaGJUdjVjWFRSR0wtN0hUWEJadmtIRERhQzRxMTBRNTladDN6Y2loalNMQVBRa2xhVHlzTEMwQWg2clFkT2h0clMzY3NOQnNjRTNuc2ZtUjY4bXJtTXVuYXNsUEJsaU1tYWIzU1FydHg2ekE?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Construction World on 2026-12-14. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Construction World publication."
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "RailTel bags ₹525.31 crore order for Indian Navy’s communication network - Communications Today",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Communications Today",
-      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFVtU2daM2N1WUFsRzFDcXBwbzFrRlN3WHNLRl9qbDM2RFg2b1E5QjhvaFRqd29kU3l3MmlDNVlLcURyM1MzbGd1UEFVNkNKUnJZakg0YUZ6ano2RlJtM1ZJNVpwWkZZOXZGekVLU2NaN21sblZmSUJ1bkhTYXJqNWM4TmR1MlcyRG1VOGhtOEhqWGdwVWJQLU1ad1RfTklLRnlISWdMMEhmVFRZU1V5SnI3c0JQVC1ud3c?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Communications Today on 2026-12-14. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Communications Today publication."
-    }
-  ]
+  "developments": []
 }

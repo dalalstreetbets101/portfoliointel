@@ -59,8 +59,12 @@ def run():
         print("[Notice] 'bse' library (BennyThadikaran/BseIndiaApi) not installed. Run 'pip install -U bse' to fetch direct exchange filings.")
         return
 
+    # Today-only strict IST date filter
+    ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    today_ist = os.environ.get("SCAN_DATE") or datetime.datetime.now(ist_tz).date().isoformat()
+
     print("==================================================")
-    print("FETCHING OFFICIAL BSE REGULATORY ANNOUNCEMENTS")
+    print(f"FETCHING OFFICIAL BSE REGULATORY ANNOUNCEMENTS ({today_ist} IST ONLY)")
     print("==================================================")
 
     matches_by_code = {}
@@ -87,14 +91,18 @@ def run():
                             headline = item.get("NEWSSUB", "") or item.get("MORE", "") or "BSE Corporate Announcement"
                             dt_str = item.get("DT_TM", "")
                             
-                            # Parse date
-                            iso_date = datetime.date.today().isoformat()
-                            if dt_str:
-                                try:
-                                    dt_part = dt_str.split("T")[0] if "T" in dt_str else dt_str.split(" ")[0]
-                                    iso_date = dt_part
-                                except:
-                                    pass
+                            # Parse date strictly — skip filings without a valid today IST date
+                            if not dt_str:
+                                continue
+                            try:
+                                dt_part = dt_str.split("T")[0] if "T" in dt_str else dt_str.split(" ")[0]
+                                parsed_dt = datetime.date.fromisoformat(dt_part.strip())
+                                iso_date = parsed_dt.isoformat()
+                            except Exception:
+                                continue
+
+                            if iso_date != today_ist:
+                                continue
 
                             dev = {
                                 "date": iso_date,
@@ -130,7 +138,11 @@ def run():
                     with open(json_file, "r", encoding="utf-8") as f:
                         data = json.load(f)
                     
-                    existing_devs = data.get("developments", [])
+                    # Keep only today's developments and exclude stale aggregators like scanx.trade
+                    existing_devs = [
+                        d for d in data.get("developments", [])
+                        if d.get("date") == today_ist and "scanx" not in str(d.get("source_name", "")).lower()
+                    ]
                     # Prepend new official filings if not already present
                     existing_links = {d.get("source_link") for d in existing_devs}
                     added = 0

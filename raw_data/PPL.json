@@ -2,7 +2,7 @@
   "ticker": "NSE:PPL",
   "company_name": "Prakash Pipes Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
+  "news_found": false,
   "ltp": 200.66,
   "change": -1.61,
   "change_percent": -0.8,
@@ -11,10 +11,10 @@
   "fifty_two_week_low": 163.21,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-17) He claimed a ₹2 crore capital loss after selling 4.3 lakh shares; Taxman rejected it but ITAT allowed. Here's why - Dailyhunt [Dailyhunt]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -22,54 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-17",
-      "headline": "He claimed a ₹2 crore capital loss after selling 4.3 lakh shares; Taxman rejected it but ITAT allowed. Here's why - Upstox",
-      "category": "Government Policy & Regulatory",
-      "source_name": "Upstox",
-      "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOExGelJJMDdiMjlzbjVhN1dEYlpnV0hMSWRzVnNaWlk4UlB3ZVdUUVZyc1B0YXY4SV8tcUNVYmRibm1qcktadHV4bXFOSm92UEp3SlF4Z2J0MFMyWUFWcEN6M3R4UXBYRE1qYXlqSUk2c1dmVmVDNERQZFFrMkk5UWhLb1JhenNINURsZS00VmtDV1ZSb0NfOFlHbzFzNzUydnhaRms2T3RpVURPd2hKTTN2MEFOY200dmpKZDkxOGJ1VllsY1UzWFpMd2RGcVhrWEdzeVpxSGd4V0pqZEFtVm81NV9xbW9KMU5ObXo2Wk00NkFjcGhqa3N6cXlXYWsx?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Upstox on 2026-12-17. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Upstox publication."
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Genuine Market-Driven Capital Loss Cannot Be Disallowed Without Evidence of Manipulation: ITAT Delhi - TaxGuru",
-      "category": "Government Policy & Regulatory",
-      "source_name": "TaxGuru",
-      "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWlBam52dWtPU0Z2NkRtbHkzQ3gtMWV2NTRPcVRaVUtleXFlWk1iMVNPYkYtLVV3UTlDdlNaQ0RLbFh3TTduNzlxYlpvZXkzRVpyTzFVcmVhRjJab2VsbTFKdUF6OGc1TVpYMElxM2c5NUllUnkxa2NjdGwtUHF2SmF0TFJoUmV0cEZqRVJYaV91U2QxRGlPSUpHSlVMUmtNcnBJU3oxTEdFRGlGTWM1QUxXQ21YRFlwMW9fY01oYmw5V0xWUWtV?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by TaxGuru on 2026-12-18. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from TaxGuru publication."
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "He claimed a ₹2 crore capital loss after selling 4.3 lakh shares; Taxman rejected it but ITAT allowed. Here's why - Dailyhunt",
-      "category": "Government Policy & Regulatory",
-      "source_name": "Dailyhunt",
-      "source_link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaHYyd3dkU2RTd0s3T29qZ0RCQnpHdmRudjdnN3M0Y25UQ2drYkd2VEt2WHlvU2FiUXRhdDhzSHRuU29sZEF1bENhVXN1N3BObEJYd0JmX0ZuV1J2eXRFZnBDODdBZU1JVjdRbGNUVVE5VWdnZnpDM094ZWs2VnQ1c0EtY1BGM2ZzajN1N1RxMnQ3d3ZaeDQzb1FqZ1J0M2lQeUIyMWVkaThlNkJXY3U1X0sxRDZwU3lkYjhQREhvdGUyOVRaOW9BNm14TU13YlVoQ3hoYWlRN2M1bDhha2EwSWFBd29ETzBzYm5McG9TY1pteUlZaXp0bm4tYzVWQVBUay1FdmZGdmptQ0NFTkxraWlKbURISDBV?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Dailyhunt on 2026-12-17. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Dailyhunt publication."
-    }
-  ]
+  "developments": []
 }
