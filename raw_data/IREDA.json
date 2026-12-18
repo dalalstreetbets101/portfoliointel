@@ -11,7 +11,7 @@
   "fifty_two_week_low": 98.78,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-16) IREDA Rights Issue: Check Rights History, Ratio, Face Value & Rights Date - Kotak Neo [Kotak Neo]",
+    "direct_company_news": "(2026-12-18) IREDA Share Price Slips as Shareholder Voting Begins on ₹2,994 Crore QIP Proposal; Check Details - Kotak Neo [Kotak Neo]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-17) IREDA seeks shareholder approval for QIP issuance and CMD appointment - scanx.trade [scanx.trade]",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-18",
+      "headline": "IREDA Share Price Slips as Shareholder Voting Begins on ₹2,994 Crore QIP Proposal; Check Details - Kotak Neo",
+      "category": "Strategic Corporate News",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjJJUGpzRU9RYUcwN0RPUmVMejNTT2djaFIxclJxemhDd3BteTUyN09zbTlQdnRHaDlqN0VKcTVYcWIxaHFNVzFMWWNDbXQ1TG5UTEt4cnU5Z0dSYll4RW8zXzliR0dVRUs5N3BpR0xuSC1uRFpVS0tJY2QtcUpFaU4tRnc1bTFKaDBuRl8zd3FNM3JMOHo4eDdUMzV4MFphMUdMZ2tGZjF3YU5UeTNUVGd5cjMzaVNkYkJvbXJDQXR6X3hpaUZDWl9Naw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Kotak Neo on 2026-12-18. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
+    },
     {
       "date": "2026-12-17",
       "headline": "IREDA seeks shareholder approval for QIP issuance and CMD appointment - scanx.trade",
@@ -38,22 +54,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "IREDA Rights Issue: Check Rights History, Ratio, Face Value & Rights Date - Kotak Neo",
-      "category": "Strategic Corporate News",
-      "source_name": "Kotak Neo",
-      "source_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblhnSlFhcEc1S0xmUWxVRzFfajdBNElabFczZVhCSkdaX2RWcTBxRGl0Y0dRMFBFQjVqQ3JZM2RBb083WjFIY1FYaGtmci1tWWJNV3JySnZsT1dvSlNYeHR5VFQyMXVzbHZScHlzME4xa3dfOXNMVmxfM09xTkhSby1ja3FhNWtlanpLaXhseFY1NlFSWTZiN1p5TXJtaWd1a0E?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Kotak Neo on 2026-12-16. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
       "date": "2026-12-17",

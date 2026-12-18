@@ -17,7 +17,7 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-15) ACME Solar commissions 25.59 MW battery storage capacity at NHPC project in Rajasthan - BioEnergy Times [BioEnergy Times]",
+    "demand_cycle_changes": "(2026-12-15) NHPC CMD Bhupender Gupta Visits Sewa-II Power Station as Plant Availability Factor Crosses 104% - Indian Masterminds [Indian Masterminds]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -41,22 +41,6 @@
     },
     {
       "date": "2026-12-15",
-      "headline": "NHPC CMD lauds Sewa-II Power Station for achieving 104% Plant Availability Factor - Whispers in the Corridors",
-      "category": "Capex & Expansion",
-      "source_name": "Whispers in the Corridors",
-      "source_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLTNWUkdxSFdhWGVvRkdMWkdVYzBicERSeTEwcHNQZ3pfUDZnQzh3MkhTRmY5WU1EbDJBcXBFODZWUjhxbzVaSWU1WnJXdXQtOW9sY1JWZUlHcFFaODNfTUJKREhWdGYwdG1pd1pzS2doSWxiWUctVUtyLUl0NV8xdDF4UkRObTVkUGRTN2lBckdxdmxtSlV0RUpXd1RMOHY0S18xcXR6ZVdZd2VIWFhWR2tmNUJuNGF4N3B3Xw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Whispers in the Corridors on 2026-12-15. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Whispers in the Corridors publication."
-    },
-    {
-      "date": "2026-12-15",
       "headline": "ACME Solar commissions 25.59 MW battery storage capacity at NHPC project in Rajasthan - BioEnergy Times",
       "category": "Capex & Expansion",
       "source_name": "BioEnergy Times",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from BioEnergy Times publication."
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "NHPC CMD Bhupender Gupta Visits Sewa-II Power Station as Plant Availability Factor Crosses 104% - Indian Masterminds",
+      "category": "Capex & Expansion",
+      "source_name": "Indian Masterminds",
+      "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUZMeG82VGtpek1GMEhWWUtBblFjelBVMm9WazJuUnMyQUg4T3h0dHFoMFBNQVlJWlRhdldlSmF1dm5KUGJUZmZ2WlB0UDRQdldKWmdSQTFFRmpoMTdtWUpNQ1Z2N0FwRTkzaDdEZHlhaTNCMllHT3ZTNWxTSnNoX1VyMTBpaXRXc1Nrck1vQkhnLVVGaXk4VUFlYVpTM1JtNUF0TkhPdEM3VVk4bDVuckFB?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Indian Masterminds on 2026-12-15. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Indian Masterminds publication."
     }
   ]
 }
