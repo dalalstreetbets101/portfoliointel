@@ -11,65 +11,33 @@
   "fifty_two_week_low": 980.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-18) Infosys, TCS, HCLTech, other IT stocks see volatile moves after Accenture results; CLSA sees downside risks [CNBC TV18]",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-18) Software development deserves to be replaced by AI; fewer coders needed: ex-Infosys CEO Vishal Sikka [The Economic Times]",
+    "management_commentary": "(2026-12-19) Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka [Inc42]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
-      "date": "2026-12-18",
-      "headline": "Explained: What Accenture’s Q1 earnings mean for TCS, Infosys, Wipro ahead of Q3. Jefferies, Nomura, other",
-      "category": "Financial Performance & Results",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUnhjb01DMkZiaENYdlFwZVFKSzNoQnljUGJNVEpsXzRPS0R4SGxzeERKTy1jc2Fqc3JoWFZ6TjR6bHN6S3JScWNBek1Pd05feElDZDB1S0xHX1RxV182NDl1cXd2QzVyTXpfRWE5RnNYVklHVEhXSTJuSlRoR3VDaWRrYll4QXUzNkd6WGhkdEdIXzNOYnlIOUF6NEs1TGZILXc5RjNOc0NsV0JaZmhzRmhEd3FrSnF3UHRBMmI5dGxfQmZ4WXV1SjVyNHIxeFR4Q3JKNG5MdllFTGtva2pjZ2JiTzFwRGJtNWFwWGR2WDJVVWxiQ2lTSlgyYWJmdVNHaHpFZkM1eHJmYXB4Xy1XONIBlgJBVV95cUxPYmNmSDdaSmxnb1RPQ2g1OE1yUkExMXoySF8zR3lhN00zVnpLSFRjcWVKMXNfWVF6THg4dmdiWHNXWmgta3lwQ3JLMW5MWXFucG1memM3SVRRaG9ITzM3dTRsekxCV1htTjNmR3ZUVVZTS1l1bXpVV21NRVdoWG1UcmoxekNHMklydGZJYk91MFFyUXVPSFBOd2I2M0EyUU11NERudUVrUWRibDI3Z1liUzIxUmljRGw4cWpSa3liQU12TWJ2YXhOWldpUC00Mk9BcDZ3NzJ5aUV6NE95MHRtRjhSM2V5MGJud0RLMTBvOVRHV3VDd2tESnQ4MVF5V0hoaTFZbHpTNE1HMVJqa3NxeUVXdDVmQQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-18. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Software development deserves to be replaced by AI; fewer coders needed: ex-Infosys CEO Vishal Sikka",
+      "date": "2026-12-19",
+      "headline": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
       "category": "Management & Strategy",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLUJ4Tm81TDIwMkZmMG1zUWk5RllfdFJGaGxIMy0wM04wQk9mOEFlN2FrTUJTMlM2Um5iNzV1bW1UWllHYUJCZE9lbzc1QTNHc2VqeE04bDZBa29OM2ZCYjJHOTNUdzVaUjk4MmxXSkktMDNvWmZiV1AwNUxMUDRaZmRad0NhUHM2aWRaTzNWZEM0TS0yNlVPdVA5dklzSXRob0hKSV9BN21YVEtnMXlrS0VFZUFRT1NUN2NteVVZRXZVSUZkdFVLNDg0cm5xX21zc3BYcHZzc0ViNUpfd0M0cWRIRGdSWkFZMjF2NExlQjkycXNWNW5NM1VGdDVrclh4c05DWHhwb3l1ZFFZVEHSAZMCQVVfeXFMUDljVTA3MldPaURadUNjcDJYbjFCSnBCZ25ZOWh5X3BRZUZYZ21mclViY2J3aHF1TEx4WndIM1VwcXdkUktmcU1HWXMxbmxkN0lSLUVsUmxLeWhSYW1acUx5Y1hxbG9kaWo4azVPNERaZzNSTElwOUJuQjAzWWdpSnV2VnptUVh5YlNqbWtGWW9hb0JEa2t2LS1abXZuSzF3RHlWSGc1OW9xNlRmWV81STF2T0NqOVZ3R0ZTNnNDV3ZhdmxEb1FOeUlDVi1xZExiTVFNNkJDdXNQbVdMVE1rLV9FZHdXOUF0Q1A0NGE3czk5N1JoanN2cHZGbDlRTmxQMTlMVngtSDVrRHNac2V3NkZZVlk?oc=5",
+      "source_name": "Inc42",
+      "source_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXdoZWdKeU1LRUVmTU1BS3RVU3ZYY28zV3pPaEVFQmRhbUZzRVY2MTZqMjBmTjJVZHV3X3h2bWdTdERpNWcyR3ctUmFwMWVoRDRnSElURXBXX0hQQ2pldm55S055WWR2UzBGSGlROTgyakJEUFk4eDhnZWJ5ZURsSkZER3FYTXczbHk0WjV2RkpCT3VlX1RTZC1RWQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-18. Corporate development in Management & Strategy.",
+      "short_term_impact": "Reported by Inc42 on 2026-12-19. Corporate development in Management & Strategy.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Infosys, TCS, HCLTech, other IT stocks see volatile moves after Accenture results; CLSA sees downside risks",
-      "category": "Financial Performance & Results",
-      "source_name": "CNBC TV18",
-      "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWZCZWVwR1BkY0VmY0FzNEd5REo2SE1haXdmSDh4SVFWNEZqWmZfZTViR1RsZ2tyNDhXdHN0U2l6QklpYlJQRW1VXzdxSW5pRGkwRkh6b3FxZjBPYkJrdmZIZE5zMHRickxmWlVwQ2pjR2dZaUxiQ09tWjhubm9GRFZHWXBvR2R2MmVTQ2RBSDdPTGI5b2RwNWRuMEgzYVI3VDlKSm1rdG1DbU90S183Z3h4YldScnFTcTZzMVgyRmNfNFFDNHc5QlU2Z1BRMEljVEo2MFNEbTNCX2dBUGxuQW9mckU4SEtBbWp2bU1B0gHzAUFVX3lxTE4yeXJsTWNxWUtxQlFUZUVlcWdmdkxYUmRLekpBVTN0N3RpUGZGMkZJSWp3ZlY2NXdVckhFeTdmeHVtQjJiWTZyaVVpQXpwSHlmMVF6MDJBT184VW1kSF96a3lnU1JWRlRwaTBvSXd2MVlLdlprTG9BcUNmcWd1eUpkLVRISzJYNWFIM01paWN6NVdwYUJtWkZEUW9mSjNiQXNDOGcxM0NwRTM0RDNvWkFiZmVuX3ZJc01WazJWY1QwTTdxUXlKZnpvSDNzMEg0MVMwUEY4aVMzcGEwTXd5UFZ6czZIN2E1QXA5Z2hLempfdXptWQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by CNBC TV18 on 2026-12-18. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+      "hidden_implications": "Information verified directly from Inc42 publication."
     }
   ]
 }
