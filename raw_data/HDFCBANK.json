@@ -2,7 +2,7 @@
   "ticker": "NSE:HDFCBANK",
   "company_name": "HDFC Bank Limited",
   "sector": "Financials",
-  "news_found": true,
+  "news_found": false,
   "ltp": 876.45,
   "change": -1.05,
   "change_percent": -0.12,
@@ -16,28 +16,11 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-19) Dua Associates advises RateGain Travel Technologies on availing ₹340 crore financing from HDFC Bank [Bar and Bench]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-19",
-      "headline": "Dua Associates advises RateGain Travel Technologies on availing ₹340 crore financing from HDFC Bank",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Bar and Bench",
-      "source_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQmpZRzM5bkpGYkFXemVac21Hc0ZFZnZRSFRKM2lLV2Vnb3dfOUFacjJEZkpIWFVidVlmVWRqZ2dZMGxEdkMyMXZwU2tRaVh5cjVDTGtuc292Skh4NTg0TGhhUFV3bHVSSkMteF9DTmhnX2NheUxjY29XS3Y1X1ZmUW1CelJiNmFlTkpKS1lMLXFXLUlXVVZWVzJlRVdRRVB5bDIxTFAxVVN2ZjI3bmhFeldqekdsbHRDN1Z0QXpUMU1sVXRNZi1PSjZlYU0ybVhsNnNoNFdqTnFNbmJXalJ0StIB7gFBVV95cUxOa0RsRTh5LWFGVWdHLUxuNk16TlNIT1JTWURFSzJIVGV2OTAweHM1VHN4U1daWjhPX3hGUGRIMXBMdnQtelFiZ0NaWWJEUDcxZzdKQVpaV3Ayc2c3VHNmU0hscm5GbmwyVzl3ZzBUQ3FNRTYwdHJEXzVtMFc1alFvNU1qQU9FbHRRN0NZbWRoZG14VkNha3hHVEZtREN0enBZRGxsOWM1cUpQOXg2THA0d3lNbVRSS1BvX3E5V2dkdFpnTmE2SDF6WTVKSWhrWDktR3lxZDN1NU5qcURLOGMtQ1BLNlRQbC11S2lzOVBR?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Bar and Bench on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Bar and Bench publication."
-    }
-  ]
+  "developments": []
 }

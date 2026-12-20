@@ -2,7 +2,7 @@
   "ticker": "NSE:RELIANCE",
   "company_name": "Reliance Industries Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
+  "news_found": false,
   "ltp": 1246,
   "change": 2,
   "change_percent": 0.16,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 1152.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-19) Reliance Industries dissolves China-based step-down subsidiary [The Economic Times]",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,54 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-19",
-      "headline": "Reliance Industries dissolves China-based subsidiary Radisys Shanghai",
-      "category": "Corporate Action & M&A",
-      "source_name": "Daily Excelsior",
-      "source_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREZLYW5BZmxXTjFza1NmVnJCOFlabFljaHlxanVGaUdYMWdyMEUzTi1pTkRPdEhScWlMN3huRnBDalUyaDJyY28yRHVpQ1B5RXZDVlFzOWwtQlJ4X0dmd3l4UVhiNXJhQnFsaGJIY1FkOHp1aW81a0NuN0hEOFVpQjBMbGs3ck5YcEZDNUlDcENVMGdxbTZXWi1wb1NIdHBoVDdr0gGnAUFVX3lxTE1ZX2J2REhEOEdyN3pKdXVZOWdEX3lDMFZkSmRjYkcyWWZkM1FRdmRYMW4wa2h0dnRKSXg4MzVHZWk5aXE0TjBWVHpObWp5T3VqX3FfMTllbHVob2VORjRqbVo4TGxOZ1JfNjJobGl1UUlnc01STUxySy02bUw1QV8tTGJhb2lpNkh5OW9EOU9CYjRMaDRReUxQN3ExZUQzdGw1N0tqaDQ4?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Daily Excelsior on 2026-12-19. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Daily Excelsior publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Reliance Industries Dissolves China Subsidiary Radisys Shanghai",
-      "category": "Corporate Action & M&A",
-      "source_name": "Rediff Money",
-      "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNckxLMEd6Q0NxYnZZcndyc2ZCbEpPYTdoVGtMR2RQeEtwT2ZuTkxONlM5WmlTbmFPSEhuZHNyUFlzaXFteTQ2WWxhc2N1a3JLMGR1RHlETmJucjQ2RXRzb1RZRlQ2SnFOWGN0S3IxWHlhX2JrQlNSZ1FVM2NxZ09NUUJiV19oY0VzRU90OUY1R25mdDloSlVqZHJibmFLellGcDlRV0JnTDUzZ0lNR3J3dDRUUUxIQdIBuwFBVV95cUxNWmk4U2pJbmVvcEdBVWwxNUN2dllQQnFBY0xZcjl3cnIxZzlqLVJFMWRJRklZbUljUzJtLU5BRWlabU9mNjRFblJReGRPaTloTi1yUFlTQVRkZ0RVZ2Z2N0hjVW41T0EtUVJvdmdXOGJqaktsTU8wMDlvbWZLNGFoVGV1Zi1RNWZzUVhGeXEyeHcwS1oyVmRXWU5fZ3ZyUmlxLXhwTVlTa1pieC1qbHFrWk1WU2h0SUhZczAw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Rediff Money on 2026-12-19. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Rediff Money publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Reliance Industries dissolves China-based step-down subsidiary",
-      "category": "Corporate Action & M&A",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSS00RUl3elJpYmpySVlINVJCSEhONGNNYXZNTWdFTS1xY2xSOG1MLXZYRXNYN0tMbHd6QUw1X2VpWWFNQ2pKUl9ab1ZoYWF0dEFLQ0pTRmlNNlltQmIwdUZqZHlHSzRDWklqdnFjemh2UGpKM2c2bFVrT3JpU2o2dGFKYmxwenBSaDh0MnRlTFlkRFdxc3AxU2hOLTdyQXpFaFJwWkh0VC13dG1QRmVLTXloMGFIaXZiNGVhMEpQelk2VHdidHFEXzVEWHFEZlVrWkItSWpubnpDaHFfekw00gHkAUFVX3lxTE5WR2dUX1VPeUMwcmM2dEZtRFJEU3pDWkRQTVdVWG1EbnFjcTBxTENxYVU3WEg0OGdHZHh5dlRwTW5sSVZWdlFERFgxMzVhNDA1dk5SUDU4d2FYeWVXYy1DU2JoU19mUzRWbUFOZFUyNm1LYnpSbTduLVdlUnROT3pwOWE0N3FKWXl1VFpReEpFTUZ6aWs5bWJjRXZFUXZZdGo0NEJJX0w5SVI0SHp3R1JJT2gzbzRSRHE0cE5LOGRrcnV4dFZzbnJ1MU9VS04tUU1oeG8tQm1lNy1va3k4dlpXNllsMQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-19. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    }
-  ]
+  "developments": []
 }

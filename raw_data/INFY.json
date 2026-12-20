@@ -18,26 +18,42 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-19) Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka [Inc42]",
+    "management_commentary": "(2026-12-20) Former Infosys CEO Vishal Sikka has warned that AI could transform India's IT and BPO sectors, reducing the need for software developers. He also flagged the growing mismatch between university curricula and AI-driven technological advancements, calling [X]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
-      "date": "2026-12-19",
-      "headline": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
+      "date": "2026-12-20",
+      "headline": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
       "category": "Management & Strategy",
-      "source_name": "Inc42",
-      "source_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXdoZWdKeU1LRUVmTU1BS3RVU3ZYY28zV3pPaEVFQmRhbUZzRVY2MTZqMjBmTjJVZHV3X3h2bWdTdERpNWcyR3ctUmFwMWVoRDRnSElURXBXX0hQQ2pldm55S055WWR2UzBGSGlROTgyakJEUFk4eDhnZWJ5ZURsSkZER3FYTXczbHk0WjV2RkpCT3VlX1RTZC1RWQ?oc=5",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTURhSXJfMEdUdnIwZnFCU1BETHl3YmN2TW5heUx2bnRCQ3UxbkVsUk5zZnExa0s2SHRHMjVjSmEwWmQzVzFDOU1iVXNOakMxekpBTHJXS3d4anRFNm1wT05mUGlmUFVwa21PR3NadHJqak0xVE5jZzRpNkhBVnlJYW9YWndDSFN2bEFzSVRnV2sxaHBnS3d1MlpZcjMxajBPR3dLRGN6SHpMRU4zRE9nSzgtRzFUZzJTQnlCREd3QTNSX1pvYjc1ekRWSzhIMng4MWhMcUJUMHJ5TG1qTktIZEdyNHhHRWt4YkVLRnJqenpFWW5nRkhxM0FyMzl0WW9OTlVzWdIBigJBVV95cUxOMDBLN09jTnN5d2ozUmVrX29TamduTTNZVUVDSE83MUpsLWZJS2owYjNzcjdWWnJJUW11OUxuY3NUblJ3VGlmVzRBTVpxYjkyYnJQa0tMNF8taWFyT1RUMXkxcmF6WklOMnB2NzY4MW94TXFiVFhVVGdzaG80Y20zcW9WVFhJend6NTBwVHNwcjgySVNlVUNJaTc3S1oyWlhhVDVRTlFxWm1MYmotd0JyaXJ3R2IyQnVvNk52dnUtWlZrOEhHYkd0dDRSUHV5dnEtYXdvUzZQbjMtbjE1bTJWSGpqalR1dFFHX29VZkV1RC15NklzMHhwaVBpSnBHRzBINEZ1S0tsVUJqUQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Inc42 on 2026-12-19. Corporate development in Management & Strategy.",
+      "short_term_impact": "Reported by Livemint on 2026-12-20. Corporate development in Management & Strategy.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Inc42 publication."
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Former Infosys CEO Vishal Sikka has warned that AI could transform India's IT and BPO sectors, reducing the need for software developers. He also flagged the growing mismatch between university curricula and AI-driven technological advancements, calling",
+      "category": "Management & Strategy",
+      "source_name": "X",
+      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OUV82TGswMS1iZ1RMR2syeTdCSDFuN3pHZHFQWGZTbW5ZYTZMLVJlTjVmSEdSUWptYnY3YWNnVVc2S1hyeDk4ZGhHM2ZIMlVxX1Z3dWk4S0hSa2NkYkE?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by X on 2026-12-20. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from X publication."
     }
   ]
 }
