@@ -3,15 +3,15 @@
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 210.12,
-  "change": -1.08,
-  "change_percent": -0.51,
-  "prev_close": 211.2,
+  "ltp": 204.5,
+  "change": -5.62,
+  "change_percent": -2.67,
+  "prev_close": 210.12,
   "fifty_two_week_high": 306,
   "fifty_two_week_low": 202.51,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-18) Jio Financial Services Q1FY27 net profit rises 156% YoY - scanx.trade [scanx.trade]",
+    "direct_company_news": "(2026-12-17) Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma - The Economic Times [The Economic Times]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -19,8 +19,8 @@
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "FII/DII holding changes and block trading trends.",
-    "promoter_activity": "Promoter shareholding stability and pledge tracking."
+    "institutional_activity": "(2026-12-19) Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade [scanx.trade]",
+    "promoter_activity": "(2026-12-19) Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade [scanx.trade]"
   },
   "developments": [
     {
@@ -56,14 +56,14 @@
       "hidden_implications": "Information verified directly from The Economic Times publication."
     },
     {
-      "date": "2026-12-18",
-      "headline": "Jio Financial Services Q1FY27 net profit rises 156% YoY - scanx.trade",
-      "category": "Financial Performance & Results",
+      "date": "2026-12-19",
+      "headline": "Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade",
+      "category": "Institutional & Promoter Activity",
       "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFFSR0RNbzJWR1MtZEI0U25CVHhNVm9uR1BsWXZBNWd2NnRobS03M1UwTDNqU2tWc2Ita1hhU2xYZEVrbm01ZzJBXzZQYkgxQWxfS1dZWUF1SU40RWhtNGZaQ0g4TkN5ZmFFRWRhMnBzRWw4d1hJWFVKTHZ4bl9wMldzMEdJVGRKaWgycm94YXVIWWJDNEdsS25yMG1vdGUxdjFYVklQNzdJZ2hHRFV1LW9FRDctNS1XU1pr?oc=5",
+      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUlEZ0xLMXB2dVY2THNrRHlhX21nUGZFRFpfNUFNWEQ5YWU2em9hOFNQSS1yck00SDgwbEdpbXFJTjF5a25OR1ZYNFFwblZodXRpNWdlb2NLdDBOY3RTSUQ1cDFoT18yeGtFSVNDRTAtUFF5RjdDQlk5YTF4RDB3R050Y3J3cEZDdHFidDUxTzlfT2dkeElDbVoxeTh1NTRXNU9zMFU2VW9Rajh0eXBpTXRLLWFBYngwaTZfb1Z3bUJ5emkzZFJBRFNKcDlnRnVWbV81eFhIamQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-18. Corporate development in Financial Performance & Results.",
+      "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Institutional & Promoter Activity.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",

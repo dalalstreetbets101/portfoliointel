@@ -3,15 +3,15 @@
   "company_name": "Ceigall India Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 387,
-  "change": 2.5,
-  "change_percent": 0.65,
-  "prev_close": 384.5,
+  "ltp": 389.1,
+  "change": 2.1,
+  "change_percent": 0.54,
+  "prev_close": 387,
   "fifty_two_week_high": 405.9,
-  "fifty_two_week_low": 229.4,
+  "fifty_two_week_low": 245.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-19) Ceigall India board approves ₹1,000 crore fund raise, Q2 results - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-19",
+      "headline": "Ceigall India board approves ₹1,000 crore fund raise, Q2 results - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDBXME9XTTByVUNtQmI1QnBwR1pESi1tY09OdHozN3NwWTROLUd5Mlk4OWRqRzNtRVpzakl0NzJVVjBFMDk4M0YtanlKQkhfWWdVLXpraVVMel9iWUg1dmdSeEdiR1BmLWd1bG9sZVBscmcwWWJ3MjFOckpyREQyR3dTMElHdUN6eURtM0NDREN2Z2psS21vNWlLQUlpaHM5ckxaNHVHWDdxWEpwQ2xWR3RvVQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
     {
       "date": "2026-12-15",
       "headline": "Ceigall India commissions 23 MW of solar capacity in Maharashtra - ET EnergyWorld",
@@ -38,22 +54,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from ET EnergyWorld publication."
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Ceigall India Commissions 23 MW of Solar Capacity in Maharashtra - Energetica India Magazine",
-      "category": "Capex & Expansion",
-      "source_name": "Energetica India Magazine",
-      "source_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjZ2NWpHbUNJdDFQSVhvQmQ0bUNlWDRKSGxXWFJUX3JIU1JDQ3hadU1MOWhlSC03aE5RLXF3WC0wN2l4QUNCZWJfTW5fYXpDel8xa0psWi1uR2JoTXkyRlQwTldqaDIwU2pWcU9FUEptMGtrTUFNS2hnQUZZOVNsWTd3RDhqRDBqR1hTNXdSY3BUVDFoRU1YMlF4QS1jc29tUUJLNA?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Energetica India Magazine on 2026-12-15. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Energetica India Magazine publication."
     },
     {
       "date": "2026-12-15",

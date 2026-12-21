@@ -3,15 +3,15 @@
   "company_name": "Birlasoft Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 268.3,
-  "change": -2.1,
-  "change_percent": -0.78,
-  "prev_close": 270.4,
+  "ltp": 266.65,
+  "change": -1.65,
+  "change_percent": -0.61,
+  "prev_close": 268.3,
   "fifty_two_week_high": 474,
   "fifty_two_week_low": 266.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-18) Birlasoft Ltd. 52 Week Low Streak: Fundamentals, Peer View - Univest [Univest]",
+    "direct_company_news": "(2026-12-18) Birlasoft Ltd. Key Financial Ratios – Valuation, Profitability & More - Value Research [Value Research]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-15) Birlasoft seeks member approval for Madhavan Hariharan as CEO and MD - scanx.trade [scanx.trade]",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-18",
+      "headline": "Birlasoft Ltd. Key Financial Ratios – Valuation, Profitability & More - Value Research",
+      "category": "Financial Performance & Results",
+      "source_name": "Value Research",
+      "source_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EdHFMTkVZNF9NSGZ3U2VSLVhTSFZBMXBtVF9qU2h0akRRRlYxUnVpR0dSMjhIVXpjRnJCbnlVdi1CU2l4MUpRNWtoeVdabUJORkIyWFNkeFVEZUtseHVrUU94QWxlSkxYNGkzWXlKUEhTbVBFUEoyMDJka2ZrdW8?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Value Research on 2026-12-18. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Value Research publication."
+    },
     {
       "date": "2026-12-15",
       "headline": "Birlasoft seeks member approval for Madhavan Hariharan as CEO and MD - scanx.trade",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Multibagg AI publication."
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Birlasoft Ltd. 52 Week Low Streak: Fundamentals, Peer View - Univest",
-      "category": "Strategic Corporate News",
-      "source_name": "Univest",
-      "source_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0tac0NHeUdpUnlIUjZPOUtqTEZ0TW41VVhaQnlITzdOYjRzRFNGWi01M2hwaTJLVEZPUVE5TVVjeTZ0UEdVVkpzYjBOUmEzZVdJZVpsTWVuMnl0WnZDeTRndGR3aGd3UmN6NHRTTm81aGxYV2M0aGc0di1SbXJtUS1jWQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Univest on 2026-12-18. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Univest publication."
     }
   ]
 }

@@ -3,15 +3,15 @@
   "company_name": "SJVN Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 53.54,
-  "change": 0.07,
-  "change_percent": 0.13,
-  "prev_close": 53.47,
+  "ltp": 53.19,
+  "change": -0.35,
+  "change_percent": -0.65,
+  "prev_close": 53.54,
   "fifty_two_week_high": 88.8,
   "fifty_two_week_low": 46.08,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-18) SJVN Invites Bids For Rooftop Solar Projects On Government Buildings Under PM Surya Ghar Scheme - SolarQuarter [SolarQuarter]",
+    "direct_company_news": "(2026-12-19) SJVN declares ₹0.35 final dividend per share for FY26 at AGM - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -24,20 +24,20 @@
   },
   "developments": [
     {
-      "date": "2026-12-13",
-      "headline": "SJVN promotes Vikas Sharma, Manmeet Gupta to Executive Director roles - scanx.trade",
-      "category": "Corporate Action & M&A",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQW54X2JUV3JhQm9oVlROSklWb3VJUk9uN1FvVGtjOGtyMHRqRG5fdTBxLTRCWjJqVkJ2UGJuT3pGNzh0aEFpTWVIbWZDTGwtaGk5LWZ0a2xkdFJ1a2dreDU3WDdOMnRaNkdJSHVIMGF1TWJ4LVd4OW5pR3k0TXlTdGwwZHdNZmhRVmVtQ3AtQ0dJd3JvRFBBTnRxZDFQOXk3V2oxTGhsTmNzRTJINi1abjFORkZ6MGpWVUpvNFVKMDQzaHM?oc=5",
+      "date": "2026-12-18",
+      "headline": "SJVN Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "Financial Performance & Results",
+      "source_name": "NDTV Profit",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QR0lFMnB0anF6OWRZdWVBNExiRDR5eDcxZ1ItOUR3ZnJnLXdKSnNFRGNTOXZra09QNEVFWG9qOGV5RVh4aFhFdUFKOXBoYTM0RTI4N2lqZ3BjemIwWHBhN0tqLTFyel9NZVFn?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-13. Corporate development in Corporate Action & M&A.",
+      "short_term_impact": "Reported by NDTV Profit on 2026-12-18. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
+      "hidden_implications": "Information verified directly from NDTV Profit publication."
     },
     {
       "date": "2026-12-17",
@@ -56,20 +56,20 @@
       "hidden_implications": "Information verified directly from Livemint publication."
     },
     {
-      "date": "2026-12-18",
-      "headline": "SJVN Invites Bids For Rooftop Solar Projects On Government Buildings Under PM Surya Ghar Scheme - SolarQuarter",
+      "date": "2026-12-19",
+      "headline": "SJVN declares ₹0.35 final dividend per share for FY26 at AGM - scanx.trade",
       "category": "Corporate Action & M&A",
-      "source_name": "SolarQuarter",
-      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2ZnbW9EQ3gtdndNZm51Zkg0T2FhTTd6MExYdF9iWm5tMF9jZXVFMUZlQThrOW9UWHBGUGs4Q292VmlUY1JLMjZkZFFZQmR0NTVaRmk5YzFxRFhRdlN2bnh3V3RqMWlqcmpFU2lNM3VaLXdSMC1wdlJLREtjM3NUZzNrTmZzd3gtbnF2NU5PRmRnaG1JTE5xYm44Q0RwU244cFc3cVA0NC1CQ0U4aVpiNHkxYXN3SmEzMV90dHBRcVhMZUN4TXFEOVV6Rjdhclk?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by SolarQuarter on 2026-12-18. Corporate development in Corporate Action & M&A.",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2pucGxWWFI1cWNDcEMwY09vRmprS2h0N1A0UG9Pbml2bTNHdlVoTjZBOXFWNW1ReFVnR3dzSjFGU3R5R1QyUmRGdEtPa2ppdjIxY3I3WVl6dm9qMndPMm9fdUVBUFhENHlQcUlVcE1MYVBLSmR3ZURUVTkydUFfZ0F2VV9NSG1zeXJYNmk3dG53WTExbXJvb0gwaW9oMmdTcER1X2xidkVWb1Aya3c?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from SolarQuarter publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }
