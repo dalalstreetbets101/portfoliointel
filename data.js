@@ -232,22 +232,6 @@ const stockData = [
       },
       {
         "date": "2026-12-17",
-        "headline": "IIFL Adjusts BSE's Price Target to 4,700 Indian Rupees - www.marketscreener.com",
-        "category": "Government Policy & Regulatory",
-        "source_name": "www.marketscreener.com",
-        "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHduVzlfLXVTcWxpY2RjRnRtb1hlaTdqSGdYYzYzb3RheWJydFM0bnVPNjJHaGRHNFA4a3FWTU5CM0NuVEJSLXZ2VTVzUzZ2eVdObGZEX3RzSDA5cVdFVDZTV3liMkpGYmJWR1dtaEJQVHRmU1dwcm1nelpkMWtGR09LeWdBMTBHSERLT2tDdkYxMUpFN2tHZEZqeDFxUzc4YXpFSGc1T1VVZDg?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by www.marketscreener.com on 2026-12-17. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from www.marketscreener.com publication."
-      },
-      {
-        "date": "2026-12-17",
         "headline": "TANFAC Industries lists shares on NSE to expand investor reach - Indian Chemical News",
         "category": "Capex & Expansion",
         "source_name": "Indian Chemical News",
@@ -261,13 +245,29 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Indian Chemical News publication."
+      },
+      {
+        "date": "2026-12-15",
+        "headline": "Dalal Street's unlikely winner! BSE shares rally 53% in a year as Sensex slips into red - Will rally continue in 2027? - Livemint",
+        "category": "Strategic Corporate News",
+        "source_name": "Livemint",
+        "source_link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbVpzN0tOUGxIcVhMdUFwR2ZWYS1aTjk1b215OGU1bTJlNVEwb0dfcUJyVzk5Y09QTlYxS2s3Q1hsUW5lamJ0THVxTlFsN3lSb0xTVUJQVmZuX2RNbVh3YjJEQ3Y2ZW5yOTlQWUNBb21feXoweVJWaFJBcFVKbFQwSDJNNksyTXNtcGU1SlhGOUxaNjFBTTRfeUl4OTZpTnNpYmk5d2VHdkFuNVU4b2JDd01OcXF1aTFWNFpycXIzMWpIQjkwalgzRHRjZktrU1E0aEJKNmpIckZwblF0bUtudmxVODhiY3FMS2lIdHJyNG5sa1hIYTNINm00dWhpSWw4eTNGcWd0N0hkenBHWkg00gGUAkFVX3lxTE9vSU13Z0R0am5fRGU1OEVCTVo3cWU5SngydDQ0T0tTWmdwOGNqd0Y1MW8zRFJKSnRPdmkwY3RfTGdXVFZXYjFucWx5YUxocTlrdjhENlE2WWVPYWxXQzVBQ2twY3FsVWxxd2ZBYk9XRHQ4blh3TThiajBtcHFLSm5mZ2pNSFhOV3hYREtuWV9YMllOaWV3WUtmR0Q2UzR5U0hvSFFEVC1xOW9waWtoMGZPTUN5Y1hQdE15X2ZVejJRTzByTFZJRlZGWFIyZFk5NURzQVdaVkJhYnk0anZwc3hEaV9Scy1rMnJJZDk4UXhHNm80ZGozdlFnUFNHbUd6WmFPMmZjTGxqcUxNUk4yS2RiOFBmWA?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Livemint on 2026-12-15. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Livemint publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-12-15) Dalal Street's unlikely winner! BSE shares rally 53% in a year as Sensex slips into red - Will rally continue in 2027? - Livemint [Livemint]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-17) IIFL Adjusts BSE's Price Target to 4,700 Indian Rupees - www.marketscreener.com [www.marketscreener.com]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "(2026-12-17) TANFAC Industries lists shares on NSE to expand investor reach - Indian Chemical News [Indian Chemical News]",
@@ -538,14 +538,14 @@ const stockData = [
         "hidden_implications": "Original signed filing document available at official BSE repository."
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-18",
         "headline": "Conart Engg Investor Analysis | StockIQ - The Economic Times",
         "category": "Capex & Expansion",
         "source_name": "The Economic Times",
         "source_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPREVuYXh5T0w2N1hFeklLT3djNDNLYjJoSGRpRVRicnNKazVMbGNPZ0VFYkNYaEVBLUt6d2pOWnBIcDNQSTd3WTZxYzZfd2NZNXF6NURfMWNaRlhwZDdzUV9KOTVFOV9LLXBNWjJ5MkR3aFlhdG1JRzBUclN5YmlJLXJ0OEtqcGtuYURhN3JUa1U?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by The Economic Times on 2026-12-21. Corporate development in Capex & Expansion.",
+        "short_term_impact": "Reported by The Economic Times on 2026-12-18. Corporate development in Capex & Expansion.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
@@ -561,7 +561,7 @@ const stockData = [
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
-      "demand_cycle_changes": "(2026-12-21) Conart Engg Investor Analysis | StockIQ - The Economic Times [The Economic Times]",
+      "demand_cycle_changes": "(2026-12-18) Conart Engg Investor Analysis | StockIQ - The Economic Times [The Economic Times]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -688,22 +688,6 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
-        "date": "2026-12-19",
-        "headline": "EMS Limited Q1FY27 revenue up 50%, guides for ₹900-950 crore annual top line - scanx.trade",
-        "category": "Financial Performance & Results",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2JOcVRwbU9KLTlaTGJqM1lzZmtEbHNURTZWcmRZVlNpZmVOTk5zeTFnSC1Wc3hCbS1PcUc4a1diXy1Mcy1yeDlWRnc2YjFheXN1NWNEM191Q2xObEpYMmloclF0azJ0VmEtQ3kyZG1sNU5pUTkyYnVNVWxldkdza2JMQU9JV21LQ2UzRWIxMmYxWG1FNVRmZVMzRGZIbEFrYU9qbDFUVFZERFRzTGFGSldjNGs?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
-      {
         "date": "2026-12-17",
         "headline": "EMS Limited NHAI Contract Termination: What Investors Should Know - Kalkine India",
         "category": "Order Inflows & Contracts",
@@ -734,16 +718,32 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Howl.Link publication."
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Sunrakshakk Industries India Ltd to establish new manufacturing facility for food products | EquityBulls - Howl.Link",
+        "category": "Capex & Expansion",
+        "source_name": "Howl.Link",
+        "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZVHJ1bVQxbklGWUFXQ0JEdVF5WU9rWFUwSkZ4UF9FMEl1WTZCcUpRbEJZeHp6RkJPV2F3?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Howl.Link on 2026-12-17. Corporate development in Capex & Expansion.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Howl.Link publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-19) EMS Limited Q1FY27 revenue up 50%, guides for ₹900-950 crore annual top line - scanx.trade [scanx.trade]",
+      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "(2026-12-17) Consolidated Construction Consortium Wins New Orders Worth ₹403 Crore | EquityBulls - Howl.Link [Howl.Link]",
-      "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+      "demand_cycle_changes": "(2026-12-17) Sunrakshakk Industries India Ltd to establish new manufacturing facility for food products | EquityBulls - Howl.Link [Howl.Link]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -991,26 +991,10 @@ const stockData = [
     "fifty_two_week_high": 188.96,
     "fifty_two_week_low": 124.92,
     "news_found": true,
-    "sentiment": "Bullish",
-    "risk_level": "Low",
-    "action_required": "Accumulate on dips",
+    "sentiment": "Bearish",
+    "risk_level": "Medium",
+    "action_required": "Hold/Monitor",
     "developments": [
-      {
-        "date": "2026-12-19",
-        "headline": "Kotyark Industries secures Rs 173.45 crore biodiesel order from IOCL, BPCL, HPCL - scanx.trade",
-        "category": "Order Inflows & Contracts",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQTdtV2V6WGFVTnJWMkpiSGJWZjRSM1ZudlFjbjQ0SWJ1ZGFqQ09CLTJiRVRUWDl1UFEybUtxbmpHSnlwQXZ2UG4zNUxFcnA1bkVMa0Rpa01RTzhCaHBGUjFVemdseklHSGZPNGJzSVFLbzd4Uy1sNURLdHZmQl9vY1hRb0hKS29lQ2UySkY3NEU5VzgzME15TkdWNWVQeVlFZ3ZjNEhfeXljZGtWVDRsUlVOZmxnVW5fV0oyQmljZFZHZHhISkVQbE5rZHc?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
       {
         "date": "2026-12-17",
         "headline": "PESB invites applications for IOCL Director (Marketing) post - Legend Officers",
@@ -1042,6 +1026,22 @@ const stockData = [
         "risks": "Near-term market volatility or earnings/regulatory headwind.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from ET Auto publication."
+      },
+      {
+        "date": "2026-12-19",
+        "headline": "Tpindia wins Rs 13.77 crore work order from Indian Oil Corporation Limited - scanx.trade",
+        "category": "Order Inflows & Contracts",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSUVsVGFQSEVDNmRKa2JaVGZtT3hJZFppYkpSdTQzNExCRXZHclBWbERIRThiblR6VkZiX3dUMGZCX291NDlfMnU2Q0p3R0RVOVI2Q1AySmZDNDVDcDJNZmFrYWNNcnlITUx6NkZtbHRTc0drV0tZRWpaWVFKd3VRZU5ES0VkU3lLalhHNmpYLXRqVFBUTW12bERwVGZoQkwzdUdIZkthcWRqMmM3RjJ6blpkUnIzTTlqd01lNEtwdk9hc1A2?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
@@ -1050,7 +1050,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-19) Kotyark Industries secures Rs 173.45 crore biodiesel order from IOCL, BPCL, HPCL - scanx.trade [scanx.trade]",
+      "order_inflow_changes": "(2026-12-19) Tpindia wins Rs 13.77 crore work order from Indian Oil Corporation Limited - scanx.trade [scanx.trade]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2073,24 +2073,24 @@ const stockData = [
         "hidden_implications": "Information verified directly from Livemint publication."
       },
       {
-        "date": "2026-12-17",
-        "headline": "Reliance Industries Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
-        "category": "Strategic Corporate News",
-        "source_name": "Multibagg AI",
-        "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtdkwzejFDTVhsQUtDZDF3U2FkT2VhZi1LZmZRTm40MGJZVmk5ZDU2U2Q1R0JQZFJMQ3AwalNpTFA5VW9kR0N0YkJzSGxwNGxBU0hUaHB0NTFTcVZDckZtMTJyNGxud2pfMzJ3SnV5bHhtUHc?oc=5",
+        "date": "2026-12-16",
+        "headline": "Buy, Sell Or Hold: BHEL, Reliance Industries, Trent, Eternal, GAIL And Vishal Mega Mart — Ask Profit - NDTV Profit",
+        "category": "Financial Performance & Results",
+        "source_name": "NDTV Profit",
+        "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdmNOSWJTNTh2TGJ6YWRRdlNYMlpsUzNueVRfZFhyVmo4ek0xQXFYRzZCQzJxMkdJQ0ppLTNsajV4eThQTUJVdWR3UmdWQnRUNXVQZERKcUw5Zm1tZGtZNGJDZnk0WU5vYlRkSmlaQ3YzRUdrME1YUFBjNXJSQXFJencxV0JYR2tiZzR2Zm9ZZTVHMy11N2xxMHdtQm4zeVVzaFI2OE5zbkpIZkRzS2VaWHh6ZXBKRHdzdEl6MjBPMzFhall4Mkh5SFVxcUlTdFFBOHfSAdoBQVVfeXFMUHlvc09LMDloMEUwLV9leUItU3NET0hzRVI4WlcyU2hFbU9QQjV0S0Z1WDNNdTZnbTNjWmRPMTBuQWFtSG5hTlJQNGVkd251MXRUMzJVb010SmZXX3BGYlVZMWNXYjRSU2RhUjhQTFNqRWFTcnBUSkFQeVUxeGVnSnFMaFZEYkg1YVpaeVNlT1YzcEVpZ21UUjhzMkNwVGhpcXJVRk5qVEo5cXBhM1dtZms2cHpfdEhXYmdIQ1ExYjhUREVYUmg5Z0R6ZU9YM1EweVdMOHNoWDZyTFE?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Multibagg AI on 2026-12-17. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by NDTV Profit on 2026-12-16. Corporate development in Financial Performance & Results.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Multibagg AI publication."
+        "hidden_implications": "Information verified directly from NDTV Profit publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-17) Reliance Industries Ltd – Share Price, Fundamentals & Ratios - Multibagg AI [Multibagg AI]",
+      "direct_company_news": "(2026-12-16) Buy, Sell Or Hold: BHEL, Reliance Industries, Trent, Eternal, GAIL And Vishal Mega Mart — Ask Profit - NDTV Profit [NDTV Profit]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2228,10 +2228,10 @@ const stockData = [
       },
       {
         "date": "2026-12-19",
-        "headline": "SJVN declares ₹0.35 final dividend per share for FY26 at AGM - scanx.trade",
+        "headline": "SJVN sets Aug 24 record date for ₹0.35 final dividend - scanx.trade",
         "category": "Corporate Action & M&A",
         "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2pucGxWWFI1cWNDcEMwY09vRmprS2h0N1A0UG9Pbml2bTNHdlVoTjZBOXFWNW1ReFVnR3dzSjFGU3R5R1QyUmRGdEtPa2ppdjIxY3I3WVl6dm9qMndPMm9fdUVBUFhENHlQcUlVcE1MYVBLSmR3ZURUVTkydUFfZ0F2VV9NSG1zeXJYNmk3dG53WTExbXJvb0gwaW9oMmdTcER1X2xidkVWb1Aya3c?oc=5",
+        "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbnMwZTFUTm5XV2Z2UF9INUY5T0JiV0tPck83NmF0V3ZUeTRqTlJXT1dGSmI1TlREdGNrLThUaDlsY3dNVU5XaU00UE5kT1FnTW5mNlV5LWl0d3hYTmR2QzR2TW9UY3VUWjFWZ0NzcGhuWk1WSDBuaUtLY05yUFFqdFFxcVF3U1NiaDE5Tlk5YUkzcUo2SnJLa2VXWkxzMmk0elRBeTh6aHp4bXE2c1NpaXdIeXVoZjcyZTAw?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
         "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Corporate Action & M&A.",
@@ -2244,7 +2244,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-19) SJVN declares ₹0.35 final dividend per share for FY26 at AGM - scanx.trade [scanx.trade]",
+      "direct_company_news": "(2026-12-19) SJVN sets Aug 24 record date for ₹0.35 final dividend - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2657,6 +2657,22 @@ const stockData = [
     "action_required": "Hold/Monitor",
     "developments": [
       {
+        "date": "2026-12-19",
+        "headline": "Tembo Global Industries shareholders approve share split - scanx.trade",
+        "category": "Corporate Action & M&A",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRURPLXFFdTdHVEVONGJkM3B5d3NQVzFMX0tSaFhxYVJaUHFtMVd0WlBYQUJSUVFWSDBFelhyWEIwWnpfTmJ5SHEyRjFyS3BoNGZYUGxoVUlmbmctQjVCQllReTJ3Mm5heWVPT1pXSnBNXzllUXNuVWNic3RNQmxob2Z4UVR6cnlhT1Z0NTlpdUpidkx4Y01ZR3RmcWVxUFE5OC00d0J1czhEZUZ1?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Corporate Action & M&A.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
         "date": "2026-12-18",
         "headline": "Tembo FY26 net profit rises 80% to ₹98cr on strong revenue - scanx.trade",
         "category": "Financial Performance & Results",
@@ -2779,6 +2795,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-17",
+        "headline": "Tata Motors Commercial Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date - Kotak Neo",
+        "category": "Corporate Action & M&A",
+        "source_name": "Kotak Neo",
+        "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5idTdYQ2dfREdBTXotckN4NENVX3IzMW04M19LVHFYVWlJUkxMRnFjV1hFckoxdllFMEJIXzhBdW81UDd6Nkw1UHlaTHJtOHF4eDFKckEwRy1PclZlRkVDamhucnRHbWt1aXMxaWRTd3VncmtY?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Kotak Neo on 2026-12-17. Corporate development in Corporate Action & M&A.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Kotak Neo publication."
+      },
+      {
         "date": "2026-12-21",
         "headline": "Tata Motors CV shares fall 4%: What is the update on the Iveco acquisition? - Upstox",
         "category": "Corporate Action & M&A",
@@ -2809,26 +2841,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
-      {
-        "date": "2026-12-19",
-        "headline": "Tata Motors Limited (TMCV/INR) Earnings Date, Reports and Estimates - Traders Union",
-        "category": "Financial Performance & Results",
-        "source_name": "Traders Union",
-        "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GYnp3OW1Uam1BRGhQX01yT0QybWc0Mkx3a1VIbE1makV1aDFhOXFHMDdxMFpxTnRNdTZ0QUFMUEJ4TkJwLXl1VlhUemFYM1NFd1hROEFObExxRWhkdEI0?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Traders Union on 2026-12-19. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Traders Union publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-19) Tata Motors Limited (TMCV/INR) Earnings Date, Reports and Estimates - Traders Union [Traders Union]",
+      "direct_company_news": "(2026-12-19) Tata Motors Q4 FY26: Record Sales Performance with Official SIAM Production Data - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -3009,20 +3025,20 @@ const stockData = [
         "hidden_implications": "Information verified directly from scanx.trade publication."
       },
       {
-        "date": "2026-12-19",
-        "headline": "Waaree Renewable Technologies Q1FY27 PAT rises 37.7%, expands into T&D - scanx.trade",
-        "category": "Financial Performance & Results",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1I4YVRGa2RIUlNYeTJHVU90V2FzMDhHYVlXTi04aEptbjVNbXZvREQ4MW84SzFHZlR0QnBIRHlUVUZwM255TFhodWZTSV9ubVJXeFhSMUpFZDlGZ1RGSnhFbTZNZFR5aE5OUTlwVUE3ZHBuaUExZlhjb3dNUFpZbzJTemtfSjZCbjJwbDNXcE9yTWs2Y1liSHRCZVE3MEo5WDNpdjg4R1l6eGZwNkN1LWNpZkhmR1RaV2lEOHpHa1E?oc=5",
+        "date": "2026-12-16",
+        "headline": "Waaree Energies Secures BIS Certification for 680 Wp Front Contactless Solar Modules - SMEStreet",
+        "category": "Strategic Corporate News",
+        "source_name": "SMEStreet",
+        "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWxvZW04OTJlODZxTTNydXppZV9SNmpUVUtNT3FHeEhkWVNrbXRkNGtLaDVlVldMeWdTY2thV0RJcldvcmhZeEhYTFFxZzFlLVRkUGowa1ZLSVBpS1pWNTVMM0JDQWIyRmo0MjNqNkNVbkxxc2pIQzNXc0NndS1vbUtQQlRtVHdzREx5RmJ6VS15LXpsMDN6WHRocTdvS3RxeFJ1QjVDTEdJdHMxYUHSAa4BQVVfeXFMT0lsb2VtODkyZTg2cU0zcnV6aWVfUjZqVFVLTU9xR3hIZFlTa210ZDRrS2g1ZVZXTHlnU2NrYVdESXJXb3JoWXhIWExRcWcxZS1UZFBqMGtWS0lQaUtaVjU1TDNCQ0FiMkZqNDIzajZDVW5McXNqSEMzV3NDZ3Utb21LUEJUbVR3c0RMeUZielUteS16bDAzelh0aHE3b0t0cXhSdUI1Q0xHSXRzMWFB?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Financial Performance & Results.",
+        "short_term_impact": "Reported by SMEStreet on 2026-12-16. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
+        "hidden_implications": "Information verified directly from SMEStreet publication."
       },
       {
         "date": "2026-12-16",
@@ -3042,7 +3058,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-19) Waaree Renewable Technologies Q1FY27 PAT rises 37.7%, expands into T&D - scanx.trade [scanx.trade]",
+      "direct_company_news": "(2026-12-16) Waaree Energies Secures BIS Certification for 680 Wp Front Contactless Solar Modules - SMEStreet [SMEStreet]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
