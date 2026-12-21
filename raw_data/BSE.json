@@ -2,16 +2,16 @@
   "ticker": "NSE:BSE",
   "company_name": "BSE Limited",
   "sector": "Financials",
-  "news_found": false,
-  "ltp": 4317.1,
-  "change": 364.1,
-  "change_percent": 9.21,
-  "prev_close": 3953,
+  "news_found": true,
+  "ltp": 4288,
+  "change": -29.1,
+  "change_percent": -0.67,
+  "prev_close": 4317.1,
   "fifty_two_week_high": 4446.8,
   "fifty_two_week_low": 2377.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported today.",
+    "direct_company_news": "(2026-12-21) BSE shares jump 60% in 2026, but brokerages still see up to 18% upside. What do they expect? [The Economic Times]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-21",
+      "headline": "BSE shares jump 60% in 2026, but brokerages still see up to 18% upside. What do they expect?",
+      "category": "Strategic Corporate News",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOHZORlNMOUJuanI0YmF1dEg0REhLUVlGdEdua3JtNWhLUHZ1RWFVMmhRWXZSWkktaHFidlpaY1AwYWFHVWxTTG1jUmF1cUVKRzFtX1NYT0ttOXJDeHVraEVqUjNZT0NNOHladHhmOG1ZOXd0M05xWVRubWp2Z2dfR2s5Z0p0OGhUeHplTkhlWlViM2hlbUwtZ3d5ZXhwZW9PLVVDSkdpZGtwUlZaNWlJT21ZOXktdEtLWWprSU81QlJUbDZKUHRjMkdlbHU0bTkxTU5mSm5ZejhxNVU3c3lNZlJlaFprRGVMU3J0bzBtVzdnUDjSAfgBQVVfeXFMTUNuQVlSYUZObjRRLXBmdU1OT0VLd1h4V1NRYVNvZVFpeXZUY1dTSmVYQjEwUklVZFA4N1htdGJYMlF1V1BZWTJaZUdpV0RVNDB5SEh5TmxhcEg1Q2tVNlNMMU1OYzRzQjBzVDU0Zzh1N01weml5X0prOVdQR3JiOWIxYmtUcjBueWFleDJ2ZlFrdlpQUUJEOEpIQUd3X0pLcTJvLTFYZXN1VTVONGd1elVqc1VxNEZQRDhoOGxjUlF5RnpQWHRiU0Y3Q19yNTh3SWRWR1h3TWJfOU80OW9ubWNFM1VKTjNxX1B4NXM2NEJCSTQ1S3FCakk?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The Economic Times on 2026-12-21. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Economic Times publication."
+    }
+  ]
 }

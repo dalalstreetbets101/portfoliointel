@@ -2,13 +2,13 @@
   "ticker": "NSE:TMPV",
   "company_name": "Tata Motors Passenger Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
-  "ltp": 257.1,
-  "change": 3.1,
-  "change_percent": 1.22,
-  "prev_close": 254,
+  "news_found": true,
+  "ltp": 251.15,
+  "change": -5.95,
+  "change_percent": -2.31,
+  "prev_close": 257.1,
   "fifty_two_week_high": 408,
-  "fifty_two_week_low": 251.5,
+  "fifty_two_week_low": 250.05,
   "currency": "INR",
   "canvas_categories": {
     "direct_company_news": "No material corporate news reported today.",
@@ -16,11 +16,28 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-21) Voltamp Transformers Secures Power Transformer Supply Order | Tata Motors PV Increases Prices Across Portfolio | Top Buzzing Stocks Today [Equitymaster]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-21",
+      "headline": "Voltamp Transformers Secures Power Transformer Supply Order | Tata Motors PV Increases Prices Across Portfolio | Top Buzzing Stocks Today",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Equitymaster",
+      "source_link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNU09ZQ3pzV2lMUHpTTWZDRDFKcVBmRkNVNGJNNnk0Q3ZsajlEVDlsbk1PQUFCb2o4WDFjdEpxbzNSS09FYzZNbzg5anRjQkNKN3dMZnIxZldFaGxvLVYwNXd1dDVhWl8zWWxhcENXeWpHTXRsWW96ZDZOU1pBeE10NmxiMWdGTjAwb2tPRTBzTjYtY2RYeTBFVEp3Qk5yMTlDeFNQSkxOU0Y2aDdtRHNYN2pYSGFiMWJQT3pFYkpmZXFCTHNlYUFiYmdqdndwODNfS0gwU3N0YzJ2cXNzaUZ2a1VqSXdsUEtWaTIyMzZrQzFyMmlRM3FUeU9reEE0RFpjMmZhS2IzQ3ZzSHI3ZzRPX0tFeFRCaTFjRzdndG9GQWRfdw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Equitymaster on 2026-12-21. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Equitymaster publication."
+    }
+  ]
 }

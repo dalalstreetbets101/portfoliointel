@@ -2,11 +2,11 @@
   "ticker": "NSE:BCPL",
   "company_name": "BCPL Railway Infrastructure Ltd",
   "sector": "Infra & Railways",
-  "news_found": false,
-  "ltp": 62.47,
-  "change": -0.46,
-  "change_percent": -0.73,
-  "prev_close": 62.93,
+  "news_found": true,
+  "ltp": 65.26,
+  "change": 3.09,
+  "change_percent": 4.97,
+  "prev_close": 62.17,
   "fifty_two_week_high": 92,
   "fifty_two_week_low": 59.1,
   "currency": "INR",
@@ -16,11 +16,44 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-21) BCPL Railway Infrastructure Bags 545.7 Million Rupees Contract [TradingView]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-21",
+      "headline": "BCPL Railway Infrastructure bags contract worth Rs 54.57 crore",
+      "category": "Order Inflows & Contracts",
+      "source_name": "findoc.com",
+      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVYXhNVTdJSEFEaGp6QkxBZFVPQlNGTjV6MkNQWi1wcUlsdE1zenJBLS05VDFQY0EwUlM4Vzl6aldqcmkyQi04Sk5JbkhNMVJzUnNIb2RhTHVJOUdiMFhRcXZ3?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by findoc.com on 2026-12-21. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from findoc.com publication."
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "BCPL Railway Infrastructure Bags 545.7 Million Rupees Contract",
+      "category": "Order Inflows & Contracts",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM3VuZmtBYVZYa0JHRS1oQkNlMU9HaW9NeU5vREozUHRJQWJMUThqbHZneklBZTA3dDZMRVQ3Z18ybmRjVHlMX2xwTm42Y2x6UU5rV2o1QWMtWWR2cGpsNTd0QzBTQlYzRVdSa2RfS0ZoVlk1X1ZrV1pwZkxUTWZQREJkVG1YZHFOaXVmVlVuZ1MtREhWcUdRMXF0SWJ3cDJkYnBPaHRXVHpObDMwbDd5aXhZXzNYWFM5QTNQc2ctOWJ6Z2dNdXJCNWVYemY?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by TradingView on 2026-12-21. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
+    }
+  ]
 }

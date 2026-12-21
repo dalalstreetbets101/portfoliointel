@@ -2,16 +2,16 @@
   "ticker": "NSE:TMCV",
   "company_name": "Tata Motors Commercial Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
-  "ltp": 424.5,
-  "change": 4.85,
-  "change_percent": 1.16,
-  "prev_close": 419.65,
+  "news_found": true,
+  "ltp": 412.85,
+  "change": -13.1,
+  "change_percent": -3.08,
+  "prev_close": 425.95,
   "fifty_two_week_high": 509,
   "fifty_two_week_low": 357.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported today.",
+    "direct_company_news": "(2026-12-21) Tata Motors CV shares fall 4%: What is the update on the Iveco acquisition? [Dailyhunt]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-21",
+      "headline": "Tata Motors CV shares fall 4%: What is the update on the Iveco acquisition?",
+      "category": "Corporate Action & M&A",
+      "source_name": "Dailyhunt",
+      "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbmNRcVV3b0J6LTVLZ2IyZ25pV1A1clZfYjB4T2V6NWVUQlg0UFVNQ1RCNEtyZGcyeEZKWkJfUlFmYWtQY1BrS2syaThVOUtvdllFSkQyRUFDaGVIRWlldnZYaTZDWVhaY3J3S2xuS3BQZlVORG9MZTRDQ0JWbmdQZC0tdXA4SUR2ZTctVExNRmh1ZzJjU3FTSm00d201N0h0eVY0UjZQTHdtM28tWDFuVVZyMzRpbFBYVERkczBLZlRoNm4wY2hlNjhpdHFFMEdIU1h4WTk0Ny0xc3dXdDRCcnJ4QWRpREtP?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Dailyhunt on 2026-12-21. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Dailyhunt publication."
+    }
+  ]
 }
