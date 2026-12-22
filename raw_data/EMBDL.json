@@ -2,16 +2,16 @@
   "ticker": "NSE:EMBDL",
   "company_name": "Embassy Developments Ltd",
   "sector": "Infra & Railways",
-  "news_found": true,
-  "ltp": 49.61,
-  "change": -1.05,
-  "change_percent": -2.07,
-  "prev_close": 50.66,
+  "news_found": false,
+  "ltp": 49.11,
+  "change": -0.5,
+  "change_percent": -1.01,
+  "prev_close": 49.61,
   "fifty_two_week_high": 75.97,
   "fifty_two_week_low": 39.46,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-21) Embassy Developments targets Rs 1,400 cr revenue from Bengaluru ultra-luxury housing project [Press Trust of India]",
+    "direct_company_news": "No material corporate news reported today.",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-21",
-      "headline": "Embassy Developments targets Rs 1,400 cr revenue from Bengaluru ultra-luxury housing project",
-      "category": "Financial Performance & Results",
-      "source_name": "Press Trust of India",
-      "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMnhnTlJ6QnNjUDZwTkVGSXlxU3p5Y3M5ZHR4VzJfSnhWbU5SQ25ybWVKWUEwNDhjVTlXS3N6TjNLV00tX09iLUYxRzg5S2xGc2M2UFpqNnlpT1ZSQ1Ewam1FT2pELXpwNDI5T3A3MHEzQTg4SHlJVmFYVWRZamtfbVROVXJ0aFpISEd2eVBvem9KYUZLMk1Zb1E4V0M0bmRfV0MxN1dwcWFVTXk1UmVGbURXbFEtNEJob0RGU0hfbVRLVFRlOFRSS0NNdWFyNHRPeHdJOEl6Zw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Press Trust of India on 2026-12-21. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Press Trust of India publication."
-    }
-  ]
+  "developments": []
 }

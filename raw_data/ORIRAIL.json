@@ -2,11 +2,11 @@
   "ticker": "NSE:ORIRAIL",
   "company_name": "Oriental Rail Infrastructure Ltd",
   "sector": "Infra & Railways",
-  "news_found": true,
-  "ltp": 111.31,
-  "change": -1.47,
-  "change_percent": -1.3,
-  "prev_close": 112.78,
+  "news_found": false,
+  "ltp": 109.62,
+  "change": -1.69,
+  "change_percent": -1.52,
+  "prev_close": 111.31,
   "fifty_two_week_high": 142,
   "fifty_two_week_low": 102.8,
   "currency": "INR",
@@ -16,28 +16,11 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-21) Oriental Rail Infrastructure secures supply contract from ICF, Chennai [Projects Today]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-21",
-      "headline": "Oriental Rail Infrastructure secures supply contract from ICF, Chennai",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Projects Today",
-      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWY3V0pPdWZ6MXlNNU9SMGlTd3hkaHZVOFh1dW4tZnlNdmk5dVZpRXpHaVAycGk3dXktLXEzMXd4SlJlSHhwcjd6eUEzZExfdngzY0daaGtHMllGMWd4ZVRpUTBqOVhhNDZLX0pTeVAzY21nY18wWGlxbzFiY2toQndGQ21nUkl2VlIzOFB2Q1FfM1lUaGVBWnQ5T2ZVWUxNUnpPb3MwM3NWQVU?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Projects Today on 2026-12-21. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Projects Today publication."
-    }
-  ]
+  "developments": []
 }

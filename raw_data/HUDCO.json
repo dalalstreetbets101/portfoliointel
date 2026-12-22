@@ -2,11 +2,11 @@
   "ticker": "NSE:HUDCO",
   "company_name": "Housing and Urban Development Corporation Limited",
   "sector": "Financials",
-  "news_found": false,
-  "ltp": 150.78,
-  "change": -1.39,
-  "change_percent": -0.91,
-  "prev_close": 152.17,
+  "news_found": true,
+  "ltp": 148.78,
+  "change": -2,
+  "change_percent": -1.33,
+  "prev_close": 150.78,
   "fifty_two_week_high": 235.5,
   "fifty_two_week_low": 141.81,
   "currency": "INR",
@@ -16,11 +16,28 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-22) NBCC India bags ₹207 crore orders from HAL, Navodaya Vidyalaya Samiti and HUDCO [CNBC TV18]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-22",
+      "headline": "NBCC India bags ₹207 crore orders from HAL, Navodaya Vidyalaya Samiti and HUDCO",
+      "category": "Order Inflows & Contracts",
+      "source_name": "CNBC TV18",
+      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSExmZWtrSUpsdmRvd3M1LVNxQklHTTl5NGV1VGZTU3FlWVRPMmdYQUJCR0tjSDNnUEdRT3VybEFfTURodG1ucE84NFRCX0djOUZEVF9wcUJJZG1GZmZ2eFNYRTNvU0FreEh3U0FBXzA4M1V1cVVxd0ZqLVlETE4xRHpZdjM3X05GclZLVW04OXphRTNFVEtLR3RteF9fRVZVcEtTMTF1RkNTT0tpVkFZc0RXQWM0ZU40b1hKbFNIeWRxWWtkbE40WmZyVUtXSnowZmNRSHVMSjkyMTdT0gHiAUFVX3lxTE1PZWlmdlR2bGJxTkdsaHh2VG1jLU1sTTk2clZxUkJJc2NndUdjNHYwYXN3cEtSazNEMmpOS0JZM1JTaTVraU5SZVkzRm9CN0dIbHczQW9TV19DVXpFQTR4SjRIWDFsNjZuaHVFbzBWcjFUM0VvVkE0RmQ3N3lRdkREdjhCUGtlX19qdW50N21BekVCMHdmZXlMWGlIenBrVGh2X2tZZEM5amw2ejB0dHFoRHpPdXhDb2s3X1BsOWcwOEVVdENKdU95SVBGWGpaOTBKX016X0ZqVkdvX1BSNElqWXc?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by CNBC TV18 on 2026-12-22. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+    }
+  ]
 }
