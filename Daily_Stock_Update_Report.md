@@ -187,14 +187,6 @@ Track the sectors represented in the portfolio to identify structural tailwinds,
 | **9. Institutional Activity** | FII/DII holding changes and block trading trends. |
 | **10. Promoter Activity** | Promoter shareholding stability and pledge tracking. |
 
-**A. News Summary:**
-- **Headline:** Embassy Developments Limited (NSE:EMBDL) Chairman Buys 7,66,000 More Shares, CFO Buys 21,000 - Kalkine India
-- **Category:** `Management & Strategy`
-- **Date:** 2026-12-18 | **Source:** [Kalkine India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMWNfUWFUazZwR0Nxc3RYTEtCaVRoTjdlVlFqUklzUjdsdFVYd0dkVnFwTVV2UnBGY0J1Q25DOEo2X1NtMGFkTG04NmZwZ3VlV2xNLWVpbWQteXA2UlJ4T2x1RGdLUjFBZlgzZVpXVnI4Ukg5Y3NOTWF1M05RYldwT2lpVkRIUTZJcUlqd1VQbGNXdFRrYVdJbmxfRUZ3d3Z1RW11cFo4dUtzdmd2eTVPcVNYVEFVcUR2X0ZuYnlkNVFjVHQ1SjRpYmlLLVlrQlRwV1FKTXhlZFU1NVJhaldsYlNZNkRkMWtZdjFpbkQ5RQ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Kalkine India on 2026-12-18. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:BBOX - Name: Black Box Limited
@@ -209,10 +201,6 @@ Track the sectors represented in the portfolio to identify structural tailwinds,
 - **What Investors Might Be Missing (Second-Order Effects):** Information verified directly from ET Datacenters publication.
 - **Risks:** Broad market swings and execution risk.
 - **Opportunities:** Positive operational and institutional sentiment momentum.
-
----
-
-### Ticker: NSE:HDFCBANK - Name: HDFC Bank Limited (LTP: ₹864.7)
 
 **A. News Summary:**
 - **Headline:** Sanjeev Verma, Whole-time Director & CEO, Black Box in conversation with Bloomberg Asia
@@ -1291,10 +1279,6 @@ Track the sectors represented in the portfolio to identify structural tailwinds,
 - **What Investors Might Be Missing (Second-Order Effects):** Information verified directly from Livemint publication.
 - **Risks:** Near-term market volatility or earnings/regulatory headwind.
 - **Opportunities:** Monitoring risk factors and entry levels.
-
----
-
-### Ticker: NSE:RAILTEL - Name: RailTel Corporation of India Ltd (LTP: ₹234.17)
 
 **A. News Summary:**
 - **Headline:** TCS, Infosys, HCLTech, Wipro: IT Stocks To Watch Ahead Of Q3 Earnings, CLSA Names Coforge, Hexaware Top Picks
