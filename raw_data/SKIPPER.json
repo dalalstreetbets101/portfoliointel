@@ -11,12 +11,12 @@
   "fifty_two_week_low": 327.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-19) Skipper Limited reschedules Q1FY27 earnings call to Aug 12 - scanx.trade [scanx.trade]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-21) Skipper bags \u20b91,520 crore T&D orders, taking order book past \u20b912,000 crore - ET EnergyWorld [ET EnergyWorld]",
+    "order_inflow_changes": "(2026-12-21) Skipper's Order Book Soars Past Rs 12,000 Crore - Rediff.com [Rediff.com]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -71,20 +71,20 @@
       "hidden_implications": "Information verified directly from Rediff.com publication."
     },
     {
-      "date": "2026-12-21",
-      "headline": "Skipper bags \u20b91,520 crore T&D orders, taking order book past \u20b912,000 crore - ET EnergyWorld",
-      "category": "Order Inflows & Contracts",
-      "source_name": "ET EnergyWorld",
-      "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXpVMzU0YXNkakxmSGxLU2NjZnNoUDR5V3ZvYklvS2Y4dFJKUHJTRXZvaml2ZS1GUThLeG11WXRTMm9oa1l2X2dkWXItMkN1WFUwc3lxT2Z4bWNqTk92UmxQVk8xOUxhVHZPUVlyM29UampVdmg5MDFEdjV3cFZHYWVVUFBEanZFc3QwZC11ZXM2UUtnM3JqZ1NteGN3enF2dVhWTXd0Qnl3T2xkMUN4R1hGSE9HdFU5Yi1IcUh0ZDVodFdlTVBlMWgwZU1SZ9IB0wFBVV95cUxQU2xkMC11MTk4ZFlpQVp3WlVDakpvRTJ2MVU0dHRWNzU5VUYtWDVZX3BmTERlWWNQc2VfRGQ3MmowYUVXRGJsbUpBQkdCNHpNYjFvNEp6LXZ1aGs5aHQ4cUk2NUVVbUFLN1BMSjVoLXRubFpxTFUzaGVTVGpUM3NUelBqc3doN3F2eUpidVN3UDdvQjc2R2d0RzBaMm42RGlpR2JPeWFMaWxHcTlzQTVkZ1BWbmRvVk9za0lGOWlPcTlfOG5LanFvaGpnR3N5N1lkZHdF?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by ET EnergyWorld on 2026-12-21. Corporate development in Order Inflows & Contracts.",
+      "date": "2026-12-19",
+      "headline": "Skipper Limited reschedules Q1FY27 earnings call to Aug 12 - scanx.trade",
+      "category": "Financial Performance & Results",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjlpd2FCa2JDaDVwSEdQU3psUlpSVWdoeWc2MzJfaXFwTE9yTzA4RXNqemRNdmFRaUNfdVM5TnZkNGJ1aF93VW9oSnhBLXA4cmF0NXVNck1ZVUJDX2gzVGltX1FER3B2OENWektWWXZzVGFuTzlGSjFXdzNMVDkyV2tLQU84bjFSUEl2NGNuTWxyTk85WGV3dDlOYk90NF9mZzNVUFc5R29sa09fTFpGbGdFRks?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from ET EnergyWorld publication."
+      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

@@ -20,14 +20,14 @@
 | **NSE:CEIGALL**<br>Ceigall India Ltd | 3 | Neutral | Low | `Financial Performance & Results` Ceigall India board approves ₹1,000 crore fund raise, Q2 results - scanx.trade |
 | **NSE:EMBDL**<br>Embassy Developments Ltd | 3 | Bearish | Medium | `Financial Performance & Results` Embassy Developments Q1FY27 loss widens to ₹2,344cr as revenue plunges - scanx.trade |
 | **NSE:EMSLIMITED**<br>EMS Ltd | 3 | Bullish | Low | `Financial Performance & Results` EMS Limited Q1FY27 revenue up 50%, guides for ₹900-950 crore annual top line - scanx.trade |
-| **NSE:HDFCBANK**<br>HDFC Bank Limited | 3 | Bullish | Low | `Financial Performance & Results` HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo |
+| **NSE:HDFCBANK**<br>HDFC Bank Limited | 3 | Bullish | Low | `Financial Performance & Results` HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit |
 | **NSE:HUDCO**<br>Housing and Urban Development Corporation Limited | 3 | Neutral | Low | `Order Inflows & Contracts` Telangana secures ₹9,161 crore HUDCO loan for HAM road projects: Komatireddy Venkat Reddy - The Hindu |
 | **NSE:INFY**<br>Infosys Limited | 3 | Bullish | Low | `Management & Strategy` Infosys employees will have to spend at least 6 hours a day working from office from January 1, 2027, up from the earlier 3.5-hour minimum, as India’s second-largest IT services firm tightens its hybrid work rules while retaining the 10-day monthly office target, - The Times of India |
 | **NSE:IOC**<br>Indian Oil Corporation Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Kotyark Industries secures Rs 173.45 crore biodiesel order from IOCL, BPCL, HPCL - scanx.trade |
 | **NSE:IREDA**<br>Indian Renewable Energy Development Agency Ltd | 3 | Neutral | Low | `Strategic Corporate News` IREDA Share Price Slips as Shareholder Voting Begins on ₹2,994 Crore QIP Proposal; Check Details - Kotak Neo |
 | **NSE:ITC**<br>ITC Ltd | 3 | Bullish | Low | `Corporate Action & M&A` Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact - Livemint |
 | **NSE:JIOFIN**<br>Jio Financial Services Limited | 3 | Neutral | Low | `Financial Performance & Results` Stocks To Watch Today: Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services And Vedanta Aluminium - NDTV Profit |
-| **NSE:LIKHITHA**<br>Likhitha Infrastructure Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Likhitha Infrastructure Wins ₹510 Crore Pipeline Project From CPECC Abu Dhabi - scanx.trade |
+| **NSE:LIKHITHA**<br>Likhitha Infrastructure Ltd | 3 | Neutral | Low | `Order Inflows & Contracts` Likhitha Infrastructure Invokes Arbitration Against GAIL Gas For Bengaluru Pipeline Contracts - TradingView |
 | **NSE:NHPC**<br>NHPC Ltd | 3 | Bullish | Low | `Financial Performance & Results` NHPC Q1FY27 net profit rises 4% as EBITDA margin expands to 61.78% - scanx.trade |
 | **NSE:OLECTRA**<br>Olectra Greentech Ltd | 3 | Bearish | Medium | `Financial Performance & Results` Stocks To Watch Today: HCLTech, Atomberg, Lupin, Olectra Greentech, Poonawalla Fincorp & More - NDTV Profit |
 | **NSE:ORIENTTECH**<br>Orient Technologies Limited | 3 | Bullish | Low | `Order Inflows & Contracts` Orient Technologies wins ₹76.20 crore NPCI server supply order - scanx.trade |
@@ -298,19 +298,19 @@
 ### Ticker: NSE:HDFCBANK - Name: HDFC Bank Limited (LTP: ₹864.7)
 
 **A. News Summary:**
-- **Headline:** HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-22 | **Source:** [Kotak Neo](https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnd2SUhMUjlfVDlxSVlQRVM3TVVIQXhzY25CNlp4TmdxWmdEd3BNOVVJbzBUVGpPdU1MM05YSmI3UFZlZXBCOUJTSzllS2d4OGk4NUp6VnBib2NMQ1lwUTQwcDR6S3VXb2pJZjZ2SEpSV3lORmRRRDlSellhVlplTkloRm9seGFtdldyczRVbGxtTzRxMFFxN1FJT0F3LWRGMnJfaDByVHpEV0RqekVXVG5vUEt3M09Yb0lWaHUycnJlUDBuUGlmNDhKY3BhUQ?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Kotak Neo on 2026-12-22. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit
 - **Category:** `Financial Performance & Results`
 - **Date:** 2026-12-21 | **Source:** [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXl2YWw0VGEyMUhUcDc2ZmZYbXpPb1pHLVQtcnc5UlBZU0o4bVE1aXVuajI0N2xIMXJMbWhrSzIyS1ZzdWxES0RJOFVDT00zX1pVQmVuQTBpY0J3MlpYcEhnaEJTTHhaX3BXaUVzSXJYVUE2SUhrcm44Q2NueXFuUXhnMUJoaWZBTkktMGdiYWl5c1dCd2tYVVlyNjM3eXowQnRxYUhGeEpBMlVCamxLUjVhMHdLNnVCSktONFRKTFg0VUs10gHMAUFVX3lxTFBtMTA5Ty1JZGpTMDRfdVNoS194Y25DUlR5YlRySjA2LVFrbHUxQTh5LWFJZmY1bExOXzMyWlNHYk81LUo3T1BGRzNmQlNpVDFyUk53S0xCbjRLZ1dBV0EzNUgtZFVEdXYwd2tNbUpaZG9BREZwYTN0eUN2MkQ4TXFzM2llSDFSMzFkcWRjdTBqMEVVeVRBVGFHTUUtNW82cHVFMDZSODduM3J5Rk4wOERjNDNZbDM2dzIweUVmT3lOLXI5dVlBald5WjFWRg?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by NDTV Profit on 2026-12-21. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo
+- **Category:** `Financial Performance & Results`
+- **Date:** 2026-12-22 | **Source:** [Kotak Neo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ1pydGdMelF0bXFEWEpXUmRYWEs4X0FTRHNudm1UNGNvYjVXZWdCanc4YVUyU2ROQlRBc2ZyTkJKdEdrdFFtd1l5TXk2SDVsckZnX0xxWXFjdFRxYmxRcUVFWElRWndsUGZFUzVaYV81VmRNQUFHd3FQaXNsODFPXzRUVVl6UC1wcngtcDdoVjFmU2h3Ujh1N1d0Tk14cXdkV29ZOTk0M0F1MS12WWx5YnoxdUJRNmhMTFA3UXdMUDUwV0otc0pVWm5mWmI?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Kotak Neo on 2026-12-22. Corporate development in Financial Performance & Results.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
@@ -334,11 +334,11 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** HUDCO secures $100 mn climate funding to transform urban infra - MillenniumPost
+- **Headline:** HUDCO Secures USD 100.2 Million from GAIA and MUFG to Boost Climate-Resilient Urban Development - Indian Masterminds
 - **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-22 | **Source:** [MillenniumPost](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUx1RUU5RWJHUmpLblFXRWw5Vm9qVG4xZ2xLekxXVllIaFdwbFdpdnR5NEtPMGEtcVM5c0RuNjU0Z3RLMko1ajktYUNDYW1QWm5HeW1Yb0lnVzBUUXlyWkVYVndXaUpxdS1Bc2R2ZnpESGlZY295RGJwdmVHMElvX0podlEtOWVMYTVZUlNTbTR3b25WTzZVZEZuZ1NyUG5iX0ZhWFdKYWVVNzDSAbABQVVfeXFMTUhMUncwNGhWMFJ1NHNyZ1FMMzVtQWE1VmRNWlVNVmV3aHpnNGUyajhSNjJvb2NMamZfSkdndzNwOXNycHlTV24zUTJ1OGpfWHkxeU11Z1I5Y1JSMHlQWk9xU3g3SnRXX1kyLUJUUzF0NlotSldheWZza01ybUNDSFRLRXVLeDhfZjZybzN2NWZIalR6SUFVQWk5dmh1SVhQN0pLSVJTeFJ3Rm96dUtwLU4?oc=5)
+- **Date:** 2026-12-22 | **Source:** [Indian Masterminds](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT25WMTV2cDR1X3k1U0htUHRVZGo1SkJncWpienEzNjltbjBoWVVVMExwWWd2bmVWV2xEbkdGQXRoNUF4T2tKTHN5Z1NPQnAtUlpFYUktdGUteTdWc09GZlVSckZqcWZJeXNIZ2hXSWFJTjVGcG5NTzluR3pmWC10ODM2eTZnU1NmYThKVXB3TUxvLWNEeE1Yc0RuR085TzE0dnI1WjRpYlB5NnIzYUMtb0RPaU9IaVdoLV9SWjFwUUxtdw?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by MillenniumPost on 2026-12-22. Corporate development in Strategic Corporate News.
+- **Short-Term Impact:** Reported by Indian Masterminds on 2026-12-22. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
@@ -530,14 +530,6 @@
 ### Ticker: NSE:LIKHITHA - Name: Likhitha Infrastructure Ltd (LTP: ₹182.74)
 
 **A. News Summary:**
-- **Headline:** Likhitha Infrastructure Wins ₹510 Crore Pipeline Project From CPECC Abu Dhabi - scanx.trade
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-21 | **Source:** [scanx.trade](https://news.google.com/rss/articles/CBMiywFBVV95cUxORVo0Umw0S3NLWXZhUmM4b2NFV0R1ODg1NXdJNWZ2U1ZWeThEbHhFYWF1clUtVVQ0bjB1UFh6X2N6OWtFQ2FQYkFiQm9ZbWU3QXljRUxVZHExY1pMUWtfbmpNM1JSbWZSM0todGJ6TkFBSHlhMUwzX0duaVNqS3hiLWY1aWctYnBOOTYwei1xVTZIT3V0eVMweWFUMUhHYnJrTXowWWROa3NCUWlQb25Yak5JSVU3V2xoMVR4RmlsQTVTVlJpdEN3ekJ4Yw?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by scanx.trade on 2026-12-21. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** Likhitha Infrastructure Invokes Arbitration Against GAIL Gas For Bengaluru Pipeline Contracts - TradingView
 - **Category:** `Order Inflows & Contracts`
 - **Date:** 2026-12-21 | **Source:** [TradingView](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSTluQWU5ajRuM2pIU0Q3ZVpWbFBORWlTaG5hVkVuMzhpLVNRRDJJclNrX05Ed1l3Ny1xdkc4N1FKTEJkbzZwZFVmMjhoN1VxbHpVZl9FeTZUTkM2dFNsS3NqM0ZudExBTzJzZ3p0Z1RKY3F6Wi14THJKOGpNV0Y2bmhrd3NtaXNlSzRMX092cWhPZTdHLVplMVdCa3BOclZraWhVMTFycTBFdUVSWVFibHBvNVBrY0ZtT1ZRNzZBVTRyOTktN3VmWE9jdEtQRlB5UFJwSkkwNTZxU2I4V0NZdWRFZ1NYSUZjWllFVmoyYXBWOWpOX3c?oc=5)
@@ -551,6 +543,14 @@
 - **Date:** 2026-12-19 | **Source:** [scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2Z1cktYTWNINUNmem5vUUdRRlU4Q3lEUFMwQ0lRajZSeXA5dDVKeXhrWDVnMWRmdENxRUxrWlpoV3VXazRNdHppMmYzNnF0a0F6dGhrWjRMSGNxMzFzemdiNXpNN29CdmtoSnJGRmVpS0VRZmQ4dUtIc2FXOEk1S1dNcmRsczRlUFVIajU3bVdHNm9CNW9RSWRTUHUzSE1hTFQ3WFU1OXljQWJoQjI1aXZTWWJSV0U?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by scanx.trade on 2026-12-19. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Likhitha Infrastructure (NSE:LIKHITHA): Has It Invoked Arbitration Against GAIL Gas Over Pipeline Payment Disputes? - Kalkine India
+- **Category:** `Government Policy & Regulatory`
+- **Date:** 2026-12-21 | **Source:** [Kalkine India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPX2tMRmxxWHBWeHhfVEJLazEwbVNHVVppN0RKVi1NT214T19rMFBmM2ExWDVHYjVUVWdQRHlVUzVIUjlFcTV6QV9pWV8xcTJLUXFfZmZwQWllckJpRVpCclpFbjFLM1RHV3VZTEpoTFFoUzFFZ2oxSU5tRTdBMmRCQVUwYkRtN2pjWlRDQndMNFpxZXZ2Tk83Y1pXeU1Yem5rdnFaejEtNWprR2dkdFdPUVQ2bWxvSjdQRHB0cTBrMFR5U3gzNDFCQm5kZm93RUZOVHNndFVxOVFmUGU1dWFrZUJDS29TZjdwaGk2SnhWcw?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by Kalkine India on 2026-12-21. Corporate development in Government Policy & Regulatory.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -740,11 +740,11 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** RailTel secures data centre order worth Rs 3.16 billion from Department of Posts - Indian Infrastructure Magazine
+- **Headline:** RailTel Wins Rs. 5.25 bn Navy Network Maintenance Order - Construction World
 - **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-22 | **Source:** [Indian Infrastructure Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHRsbnh3cS1ROTQ5bXRYVjVOdlhzVm9kaklraFdmWWlKRjNEYjJiME4yN09ja1FnSU1PajcxSndWcWpwOFJuQnBndGhIdlp4aTV3UnBqb3psWUlhanBhQUs0bzh4VE14ZkJxMnZNZGd6V0JMY3l0cUlFQ1dDVC1hVXVRZC1IRUJ3LTFkTjNwN1N5Z2c5ZXlHZjlVcFA3TjFZNm1VdXNfRmd1ZVozeWJxbGpveGJDMTl0OEx6RVMxLWlkNlox?oc=5)
+- **Date:** 2026-12-16 | **Source:** [Construction World](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNanBMNy1tamdRbXJVYjJQZDNXREd4eWtSaUdEM2dITXFQRUVpdmJSbkI3VjIzM3l2aGo3bHBKeXYyangxMVlDaENXX1ZKNmd4SUEwaXNCeWxndzlpTDlWZE9vNU9fM2FHaDloa2p0YWJldlp5di1QUWp0R2RIRjlLMmJNUG1YT1p2WkpWNjFfLXh6Y0VkOENEMkhyX3Yya0cxLUFENXluMjZ1NnpEQTVGS0NnMC13Y0lBWnd4TzN4TGVRRjBEYXNCV21QcmczclV6UGtVTGswMlNQSEszcGoycGZJYVdIdFcxLUkxR2JWVW4?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Indian Infrastructure Magazine on 2026-12-22. Corporate development in Order Inflows & Contracts.
+- **Short-Term Impact:** Reported by Construction World on 2026-12-16. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -868,11 +868,11 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Skipper bags ₹1,520 crore T&D orders, taking order book past ₹12,000 crore - ET EnergyWorld
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-21 | **Source:** [ET EnergyWorld](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXpVMzU0YXNkakxmSGxLU2NjZnNoUDR5V3ZvYklvS2Y4dFJKUHJTRXZvaml2ZS1GUThLeG11WXRTMm9oa1l2X2dkWXItMkN1WFUwc3lxT2Z4bWNqTk92UmxQVk8xOUxhVHZPUVlyM29UampVdmg5MDFEdjV3cFZHYWVVUFBEanZFc3QwZC11ZXM2UUtnM3JqZ1NteGN3enF2dVhWTXd0Qnl3T2xkMUN4R1hGSE9HdFU5Yi1IcUh0ZDVodFdlTVBlMWgwZU1SZ9IB0wFBVV95cUxQU2xkMC11MTk4ZFlpQVp3WlVDakpvRTJ2MVU0dHRWNzU5VUYtWDVZX3BmTERlWWNQc2VfRGQ3MmowYUVXRGJsbUpBQkdCNHpNYjFvNEp6LXZ1aGs5aHQ4cUk2NUVVbUFLN1BMSjVoLXRubFpxTFUzaGVTVGpUM3NUelBqc3doN3F2eUpidVN3UDdvQjc2R2d0RzBaMm42RGlpR2JPeWFMaWxHcTlzQTVkZ1BWbmRvVk9za0lGOWlPcTlfOG5LanFvaGpnR3N5N1lkZHdF?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by ET EnergyWorld on 2026-12-21. Corporate development in Order Inflows & Contracts.
+- **Headline:** Skipper Limited reschedules Q1FY27 earnings call to Aug 12 - scanx.trade
+- **Category:** `Financial Performance & Results`
+- **Date:** 2026-12-19 | **Source:** [scanx.trade](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjlpd2FCa2JDaDVwSEdQU3psUlpSVWdoeWc2MzJfaXFwTE9yTzA4RXNqemRNdmFRaUNfdVM5TnZkNGJ1aF93VW9oSnhBLXA4cmF0NXVNck1ZVUJDX2gzVGltX1FER3B2OENWektWWXZzVGFuTzlGSjFXdzNMVDkyV2tLQU84bjFSUEl2NGNuTWxyTk85WGV3dDlOYk90NF9mZzNVUFc5R29sa09fTFpGbGdFRks?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by scanx.trade on 2026-12-19. Corporate development in Financial Performance & Results.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---

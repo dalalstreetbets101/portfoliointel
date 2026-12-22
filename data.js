@@ -718,22 +718,6 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
-        "date": "2026-12-22",
-        "headline": "HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo",
-        "category": "Financial Performance & Results",
-        "source_name": "Kotak Neo",
-        "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnd2SUhMUjlfVDlxSVlQRVM3TVVIQXhzY25CNlp4TmdxWmdEd3BNOVVJbzBUVGpPdU1MM05YSmI3UFZlZXBCOUJTSzllS2d4OGk4NUp6VnBib2NMQ1lwUTQwcDR6S3VXb2pJZjZ2SEpSV3lORmRRRDlSellhVlplTkloRm9seGFtdldyczRVbGxtTzRxMFFxN1FJT0F3LWRGMnJfaDByVHpEV0RqekVXVG5vUEt3M09Yb0lWaHUycnJlUDBuUGlmNDhKY3BhUQ?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Kotak Neo on 2026-12-22. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Kotak Neo publication."
-      },
-      {
         "date": "2026-12-21",
         "headline": "HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit",
         "category": "Financial Performance & Results",
@@ -748,6 +732,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from NDTV Profit publication."
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo",
+        "category": "Financial Performance & Results",
+        "source_name": "Kotak Neo",
+        "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ1pydGdMelF0bXFEWEpXUmRYWEs4X0FTRHNudm1UNGNvYjVXZWdCanc4YVUyU2ROQlRBc2ZyTkJKdEdrdFFtd1l5TXk2SDVsckZnX0xxWXFjdFRxYmxRcUVFWElRWndsUGZFUzVaYV81VmRNQUFHd3FQaXNsODFPXzRUVVl6UC1wcngtcDdoVjFmU2h3Ujh1N1d0Tk14cXdkV29ZOTk0M0F1MS12WWx5YnoxdUJRNmhMTFA3UXdMUDUwV0otc0pVWm5mWmI?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Kotak Neo on 2026-12-22. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Kotak Neo publication."
       },
       {
         "date": "2026-12-16",
@@ -767,7 +767,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-21) HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit [NDTV Profit]",
+      "direct_company_news": "(2026-12-22) HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo [Kotak Neo]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -812,19 +812,19 @@ const stockData = [
       },
       {
         "date": "2026-12-22",
-        "headline": "HUDCO secures $100 mn climate funding to transform urban infra - MillenniumPost",
+        "headline": "HUDCO Secures USD 100.2 Million from GAIA and MUFG to Boost Climate-Resilient Urban Development - Indian Masterminds",
         "category": "Strategic Corporate News",
-        "source_name": "MillenniumPost",
-        "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUx1RUU5RWJHUmpLblFXRWw5Vm9qVG4xZ2xLekxXVllIaFdwbFdpdnR5NEtPMGEtcVM5c0RuNjU0Z3RLMko1ajktYUNDYW1QWm5HeW1Yb0lnVzBUUXlyWkVYVndXaUpxdS1Bc2R2ZnpESGlZY295RGJwdmVHMElvX0podlEtOWVMYTVZUlNTbTR3b25WTzZVZEZuZ1NyUG5iX0ZhWFdKYWVVNzDSAbABQVVfeXFMTUhMUncwNGhWMFJ1NHNyZ1FMMzVtQWE1VmRNWlVNVmV3aHpnNGUyajhSNjJvb2NMamZfSkdndzNwOXNycHlTV24zUTJ1OGpfWHkxeU11Z1I5Y1JSMHlQWk9xU3g3SnRXX1kyLUJUUzF0NlotSldheWZza01ybUNDSFRLRXVLeDhfZjZybzN2NWZIalR6SUFVQWk5dmh1SVhQN0pLSVJTeFJ3Rm96dUtwLU4?oc=5",
+        "source_name": "Indian Masterminds",
+        "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT25WMTV2cDR1X3k1U0htUHRVZGo1SkJncWpienEzNjltbjBoWVVVMExwWWd2bmVWV2xEbkdGQXRoNUF4T2tKTHN5Z1NPQnAtUlpFYUktdGUteTdWc09GZlVSckZqcWZJeXNIZ2hXSWFJTjVGcG5NTzluR3pmWC10ODM2eTZnU1NmYThKVXB3TUxvLWNEeE1Yc0RuR085TzE0dnI1WjRpYlB5NnIzYUMtb0RPaU9IaVdoLV9SWjFwUUxtdw?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by MillenniumPost on 2026-12-22. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by Indian Masterminds on 2026-12-22. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from MillenniumPost publication."
+        "hidden_implications": "Information verified directly from Indian Masterminds publication."
       },
       {
         "date": "2026-12-18",
@@ -844,7 +844,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-22) HUDCO secures $100 mn climate funding to transform urban infra - MillenniumPost [MillenniumPost]",
+      "direct_company_news": "(2026-12-22) HUDCO Secures USD 100.2 Million from GAIA and MUFG to Boost Climate-Resilient Urban Development - Indian Masterminds [Indian Masterminds]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -1344,26 +1344,10 @@ const stockData = [
     "fifty_two_week_high": 272,
     "fifty_two_week_low": 131.45,
     "news_found": true,
-    "sentiment": "Bullish",
+    "sentiment": "Neutral",
     "risk_level": "Low",
-    "action_required": "Accumulate on dips",
+    "action_required": "Hold/Monitor",
     "developments": [
-      {
-        "date": "2026-12-21",
-        "headline": "Likhitha Infrastructure Wins ₹510 Crore Pipeline Project From CPECC Abu Dhabi - scanx.trade",
-        "category": "Order Inflows & Contracts",
-        "source_name": "scanx.trade",
-        "source_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVo0Umw0S3NLWXZhUmM4b2NFV0R1ODg1NXdJNWZ2U1ZWeThEbHhFYWF1clUtVVQ0bjB1UFh6X2N6OWtFQ2FQYkFiQm9ZbWU3QXljRUxVZHExY1pMUWtfbmpNM1JSbWZSM0todGJ6TkFBSHlhMUwzX0duaVNqS3hiLWY1aWctYnBOOTYwei1xVTZIT3V0eVMweWFUMUhHYnJrTXowWWROa3NCUWlQb25Yak5JSVU3V2xoMVR4RmlsQTVTVlJpdEN3ekJ4Yw?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by scanx.trade on 2026-12-21. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from scanx.trade publication."
-      },
       {
         "date": "2026-12-21",
         "headline": "Likhitha Infrastructure Invokes Arbitration Against GAIL Gas For Bengaluru Pipeline Contracts - TradingView",
@@ -1395,13 +1379,29 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from scanx.trade publication."
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Likhitha Infrastructure (NSE:LIKHITHA): Has It Invoked Arbitration Against GAIL Gas Over Pipeline Payment Disputes? - Kalkine India",
+        "category": "Government Policy & Regulatory",
+        "source_name": "Kalkine India",
+        "source_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPX2tMRmxxWHBWeHhfVEJLazEwbVNHVVppN0RKVi1NT214T19rMFBmM2ExWDVHYjVUVWdQRHlVUzVIUjlFcTV6QV9pWV8xcTJLUXFfZmZwQWllckJpRVpCclpFbjFLM1RHV3VZTEpoTFFoUzFFZ2oxSU5tRTdBMmRCQVUwYkRtN2pjWlRDQndMNFpxZXZ2Tk83Y1pXeU1Yem5rdnFaejEtNWprR2dkdFdPUVQ2bWxvSjdQRHB0cTBrMFR5U3gzNDFCQm5kZm93RUZOVHNndFVxOVFmUGU1dWFrZUJDS29TZjdwaGk2SnhWcw?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Kalkine India on 2026-12-21. Corporate development in Government Policy & Regulatory.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Kalkine India publication."
       }
     ],
     "canvas_categories": {
       "direct_company_news": "(2026-12-19) Likhitha Infra Q2FY27 Results: Net profit down 48% YoY to ₹5.98 crore - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+      "government_policy_changes": "(2026-12-21) Likhitha Infrastructure (NSE:LIKHITHA): Has It Invoked Arbitration Against GAIL Gas Over Pipeline Payment Disputes? - Kalkine India [Kalkine India]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "(2026-12-21) Likhitha Infrastructure Invokes Arbitration Against GAIL Gas For Bengaluru Pipeline Contracts - TradingView [TradingView]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -1932,20 +1932,20 @@ const stockData = [
         "hidden_implications": "Information verified directly from TradingView publication."
       },
       {
-        "date": "2026-12-22",
-        "headline": "RailTel secures data centre order worth Rs 3.16 billion from Department of Posts - Indian Infrastructure Magazine",
+        "date": "2026-12-16",
+        "headline": "RailTel Wins Rs. 5.25 bn Navy Network Maintenance Order - Construction World",
         "category": "Order Inflows & Contracts",
-        "source_name": "Indian Infrastructure Magazine",
-        "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHRsbnh3cS1ROTQ5bXRYVjVOdlhzVm9kaklraFdmWWlKRjNEYjJiME4yN09ja1FnSU1PajcxSndWcWpwOFJuQnBndGhIdlp4aTV3UnBqb3psWUlhanBhQUs0bzh4VE14ZkJxMnZNZGd6V0JMY3l0cUlFQ1dDVC1hVXVRZC1IRUJ3LTFkTjNwN1N5Z2c5ZXlHZjlVcFA3TjFZNm1VdXNfRmd1ZVozeWJxbGpveGJDMTl0OEx6RVMxLWlkNlox?oc=5",
+        "source_name": "Construction World",
+        "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNanBMNy1tamdRbXJVYjJQZDNXREd4eWtSaUdEM2dITXFQRUVpdmJSbkI3VjIzM3l2aGo3bHBKeXYyangxMVlDaENXX1ZKNmd4SUEwaXNCeWxndzlpTDlWZE9vNU9fM2FHaDloa2p0YWJldlp5di1QUWp0R2RIRjlLMmJNUG1YT1p2WkpWNjFfLXh6Y0VkOENEMkhyX3Yya0cxLUFENXluMjZ1NnpEQTVGS0NnMC13Y0lBWnd4TzN4TGVRRjBEYXNCV21QcmczclV6UGtVTGswMlNQSEszcGoycGZJYVdIdFcxLUkxR2JWVW4?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by Indian Infrastructure Magazine on 2026-12-22. Corporate development in Order Inflows & Contracts.",
+        "short_term_impact": "Reported by Construction World on 2026-12-16. Corporate development in Order Inflows & Contracts.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Bullish",
         "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Indian Infrastructure Magazine publication."
+        "hidden_implications": "Information verified directly from Construction World publication."
       }
     ],
     "canvas_categories": {
@@ -1954,7 +1954,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-22) RailTel secures data centre order worth Rs 3.16 billion from Department of Posts - Indian Infrastructure Magazine [Indian Infrastructure Magazine]",
+      "order_inflow_changes": "(2026-12-16) RailTel Wins Rs. 5.25 bn Navy Network Maintenance Order - Construction World [Construction World]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2270,29 +2270,29 @@ const stockData = [
         "hidden_implications": "Information verified directly from Rediff.com publication."
       },
       {
-        "date": "2026-12-21",
-        "headline": "Skipper bags ₹1,520 crore T&D orders, taking order book past ₹12,000 crore - ET EnergyWorld",
-        "category": "Order Inflows & Contracts",
-        "source_name": "ET EnergyWorld",
-        "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXpVMzU0YXNkakxmSGxLU2NjZnNoUDR5V3ZvYklvS2Y4dFJKUHJTRXZvaml2ZS1GUThLeG11WXRTMm9oa1l2X2dkWXItMkN1WFUwc3lxT2Z4bWNqTk92UmxQVk8xOUxhVHZPUVlyM29UampVdmg5MDFEdjV3cFZHYWVVUFBEanZFc3QwZC11ZXM2UUtnM3JqZ1NteGN3enF2dVhWTXd0Qnl3T2xkMUN4R1hGSE9HdFU5Yi1IcUh0ZDVodFdlTVBlMWgwZU1SZ9IB0wFBVV95cUxQU2xkMC11MTk4ZFlpQVp3WlVDakpvRTJ2MVU0dHRWNzU5VUYtWDVZX3BmTERlWWNQc2VfRGQ3MmowYUVXRGJsbUpBQkdCNHpNYjFvNEp6LXZ1aGs5aHQ4cUk2NUVVbUFLN1BMSjVoLXRubFpxTFUzaGVTVGpUM3NUelBqc3doN3F2eUpidVN3UDdvQjc2R2d0RzBaMm42RGlpR2JPeWFMaWxHcTlzQTVkZ1BWbmRvVk9za0lGOWlPcTlfOG5LanFvaGpnR3N5N1lkZHdF?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by ET EnergyWorld on 2026-12-21. Corporate development in Order Inflows & Contracts.",
+        "date": "2026-12-19",
+        "headline": "Skipper Limited reschedules Q1FY27 earnings call to Aug 12 - scanx.trade",
+        "category": "Financial Performance & Results",
+        "source_name": "scanx.trade",
+        "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjlpd2FCa2JDaDVwSEdQU3psUlpSVWdoeWc2MzJfaXFwTE9yTzA4RXNqemRNdmFRaUNfdVM5TnZkNGJ1aF93VW9oSnhBLXA4cmF0NXVNck1ZVUJDX2gzVGltX1FER3B2OENWektWWXZzVGFuTzlGSjFXdzNMVDkyV2tLQU84bjFSUEl2NGNuTWxyTk85WGV3dDlOYk90NF9mZzNVUFc5R29sa09fTFpGbGdFRks?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Financial Performance & Results.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from ET EnergyWorld publication."
+        "hidden_implications": "Information verified directly from scanx.trade publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+      "direct_company_news": "(2026-12-19) Skipper Limited reschedules Q1FY27 earnings call to Aug 12 - scanx.trade [scanx.trade]",
       "sector_news": "Sector developments monitored across Power & Renewables.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-21) Skipper bags ₹1,520 crore T&D orders, taking order book past ₹12,000 crore - ET EnergyWorld [ET EnergyWorld]",
+      "order_inflow_changes": "(2026-12-21) Skipper's Order Book Soars Past Rs 12,000 Crore - Rediff.com [Rediff.com]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",

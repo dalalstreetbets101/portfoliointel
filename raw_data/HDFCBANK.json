@@ -11,7 +11,7 @@
   "fifty_two_week_low": 669.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-21) HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit [NDTV Profit]",
+    "direct_company_news": "(2026-12-22) HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo [Kotak Neo]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,22 +23,6 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-22",
-      "headline": "HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo",
-      "category": "Financial Performance & Results",
-      "source_name": "Kotak Neo",
-      "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnd2SUhMUjlfVDlxSVlQRVM3TVVIQXhzY25CNlp4TmdxWmdEd3BNOVVJbzBUVGpPdU1MM05YSmI3UFZlZXBCOUJTSzllS2d4OGk4NUp6VnBib2NMQ1lwUTQwcDR6S3VXb2pJZjZ2SEpSV3lORmRRRDlSellhVlplTkloRm9seGFtdldyczRVbGxtTzRxMFFxN1FJT0F3LWRGMnJfaDByVHpEV0RqekVXVG5vUEt3M09Yb0lWaHUycnJlUDBuUGlmNDhKY3BhUQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Kotak Neo on 2026-12-22. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Kotak Neo publication."
-    },
     {
       "date": "2026-12-21",
       "headline": "HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit",
@@ -54,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from NDTV Profit publication."
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "HDFC Bank Q3 Results: Earnings Date, Dividend Updates, Conference Call and Historical Share Prices - Kotak Neo",
+      "category": "Financial Performance & Results",
+      "source_name": "Kotak Neo",
+      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ1pydGdMelF0bXFEWEpXUmRYWEs4X0FTRHNudm1UNGNvYjVXZWdCanc4YVUyU2ROQlRBc2ZyTkJKdEdrdFFtd1l5TXk2SDVsckZnX0xxWXFjdFRxYmxRcUVFWElRWndsUGZFUzVaYV81VmRNQUFHd3FQaXNsODFPXzRUVVl6UC1wcngtcDdoVjFmU2h3Ujh1N1d0Tk14cXdkV29ZOTk0M0F1MS12WWx5YnoxdUJRNmhMTFA3UXdMUDUwV0otc0pVWm5mWmI?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Kotak Neo on 2026-12-22. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Kotak Neo publication."
     },
     {
       "date": "2026-12-16",
