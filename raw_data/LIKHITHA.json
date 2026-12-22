@@ -2,7 +2,7 @@
   "ticker": "NSE:LIKHITHA",
   "company_name": "Likhitha Infrastructure Ltd",
   "sector": "Infra & Railways",
-  "news_found": false,
+  "news_found": true,
   "ltp": 182.74,
   "change": 2.49,
   "change_percent": 1.38,
@@ -11,16 +11,49 @@
   "fifty_two_week_low": 131.45,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported today.",
+    "direct_company_news": "No material corporate news reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-21) Likhitha Infrastructure Invokes Arbitration Against GAIL Gas For Bengaluru Pipeline Contracts [TradingView]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-21",
+      "headline": "Likhitha Infrastructure secures Rs 72.15-cr HPCL order for cross-country pipeline project",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Projects Today",
+      "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZkdfR3JLOFg1M1FiaGp1NWIza2N6dEtZeHJPZGRIY2l0MkpJbmlVVl9pM0c5Y0pGdGpLcVVvdVd1SkVfbmNkUW8yQ0VsdGk0aWJxY1VuSkVOdy1UemMyd1BGOVZfMmw5eTR5WmZ3UmxNOGRqcW1tTklyZmJVcnNqNXppMWlCYTBoU0F0SlZRNnltM3JwRGVPRmNOeXJxa3E3WmFLaHlTRGI4THJXUjJVSUNKdUhaSXZSVzZkT3RTTTRKei1H?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Projects Today on 2026-12-21. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Projects Today publication."
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Likhitha Infrastructure Invokes Arbitration Against GAIL Gas For Bengaluru Pipeline Contracts",
+      "category": "Order Inflows & Contracts",
+      "source_name": "TradingView",
+      "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSTluQWU5ajRuM2pIU0Q3ZVpWbFBORWlTaG5hVkVuMzhpLVNRRDJJclNrX05Ed1l3Ny1xdkc4N1FKTEJkbzZwZFVmMjhoN1VxbHpVZl9FeTZUTkM2dFNsS3NqM0ZudExBTzJzZ3p0Z1RKY3F6Wi14THJKOGpNV0Y2bmhrd3NtaXNlSzRMX092cWhPZTdHLVplMVdCa3BOclZraWhVMTFycTBFdUVSWVFibHBvNVBrY0ZtT1ZRNzZBVTRyOTktN3VmWE9jdEtQRlB5UFJwSkkwNTZxU2I4V0NZdWRFZ1NYSUZjWllFVmoyYXBWOWpOX3c?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by TradingView on 2026-12-21. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from TradingView publication."
+    }
+  ]
 }

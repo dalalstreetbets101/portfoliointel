@@ -27,10 +27,11 @@ const BLOCKED_DOMAINS = [
   'jooble.org',
   'rojgarpulse.in',
   'indeed.com',
-  'linkedin.com'
+  'linkedin.com',
+  'miraeassetmaps.in'
 ];
 
-const BLOCKED_QUERY_EXCLUSIONS = '-site:scanx.trade -site:maxpreps.com -site:univest.in -site:freejobalert.com -site:facebook.com -site:howl.link -site:moneyworks4me.com -site:naukri.com -site:shine.com -site:foundit.in -site:jooble.org -site:rojgarpulse.in';
+const BLOCKED_QUERY_EXCLUSIONS = '-site:scanx.trade -site:maxpreps.com -site:univest.in -site:freejobalert.com -site:facebook.com -site:howl.link -site:moneyworks4me.com -site:naukri.com -site:shine.com -site:foundit.in -site:jooble.org -site:rojgarpulse.in -site:miraeassetmaps.in';
 
 const STOCKS = [
   // 1. IT & Telecom
@@ -124,6 +125,12 @@ function getIndianFiscalInfo(date) {
   const fy = month >= 4 ? year + 1 : year;
   const q = month >= 4 ? Math.floor((month - 4) / 3) + 1 : 4;
   return { year, month, day, fy, q, quarterIndex: fy * 4 + q };
+}
+
+function addDaysIso(isoDateStr, deltaDays) {
+  const [y, m, d] = isoDateStr.split('-').map(n => parseInt(n, 10));
+  const dt = new Date(Date.UTC(y, m - 1, d + deltaDays));
+  return dt.toISOString().split('T')[0];
 }
 
 function parseRefDate(dateStr) {
@@ -326,7 +333,9 @@ function isCorporateDevelopment(rawTitle, publisher) {
     /investor analysis\s*\|\s*stockiq/i,
     /trader analysis\s*\|\s*stockiq/i,
     /seasonal returns chart/i,
-    /recruitment|apply now|apply online|walk-in|years of experience|\bjob in\b/i,
+    /recruitment|apply now|apply online|walk-in|years of experience|\bjob in\b|\bhiring of\b/i,
+    /bank holiday today/i,
+    /ipo date,?\s*price band/i,
     /fd calculator/i,
     /painting competition/i,
     /biography.*family/i,
@@ -416,9 +425,9 @@ function normalizeForDedup(headline) {
   return headline.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim().slice(0, 55);
 }
 
-async function fetchNews(stock, targetIstDate, now) {
+async function fetchNews(stock, targetIstDate, cutoffIstDate, now) {
   const query = `${stock.query} ${BLOCKED_QUERY_EXCLUSIONS}`;
-  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query)}+when:1d&hl=en-IN&gl=IN&ceid=IN:en`;
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query)}+when:7d&hl=en-IN&gl=IN&ceid=IN:en`;
   const refDate = parseRefDate(targetIstDate);
 
   try {
@@ -452,13 +461,13 @@ async function fetchNews(stock, targetIstDate, now) {
         continue;
       }
 
-      // 2. Strict TODAY-ONLY IST date filter (no yesterday, no 7-day-old, no future timestamps)
+      // 2. Strict 7-day rolling IST date window (no older than 7 days, no future timestamps)
       const pubDate = new Date(pubDateStr);
       if (isNaN(pubDate.getTime())) continue;
       if (pubDate.getTime() > now.getTime() + 10 * 60 * 1000) continue;
 
       const itemIstDate = getIstDateStr(pubDate);
-      if (itemIstDate !== targetIstDate) {
+      if (itemIstDate < cutoffIstDate || itemIstDate > targetIstDate) {
         continue;
       }
 
@@ -516,7 +525,7 @@ async function fetchNews(stock, targetIstDate, now) {
         hidden_implications: `Information verified directly from ${publisher} publication.`
       });
 
-      if (items.length >= 3) break;
+      if (items.length >= 5) break;
     }
     return items;
   } catch (e) {
@@ -528,9 +537,10 @@ async function fetchNews(stock, targetIstDate, now) {
 async function main() {
   const now = new Date();
   const targetIstDate = process.env.SCAN_DATE || getIstDateStr(now);
+  const cutoffIstDate = addDaysIso(targetIstDate, -7);
 
   console.log("==================================================");
-  console.log(`FETCHING LIVE MARKET DATA & TODAY-ONLY NEWS (${targetIstDate} IST)`);
+  console.log(`FETCHING LIVE MARKET DATA & 7-DAY ROLLING NEWS (${cutoffIstDate} to ${targetIstDate} IST)`);
   console.log("Blocked stale/spam domains:", BLOCKED_DOMAINS.join(', '));
   console.log("==================================================");
 
@@ -539,18 +549,50 @@ async function main() {
 
   for (const stock of STOCKS) {
     process.stdout.write(`Fetching ${stock.code.padEnd(14)} (${stock.sym})... `);
+    const rawFilePath = path.join(RAW_DATA_DIR, `${stock.code}.json`);
 
     // 1. Fetch live market quote
     const quote = await fetchQuote(stock.sym);
 
-    // 2. Fetch live verified TODAY-ONLY news (corporate catalysts only)
-    const developments = await fetchNews(stock, targetIstDate, now);
+    // 2. Fetch live verified 7-day news (corporate catalysts only, zero scanx.trade/stale/spam)
+    const freshDevs = await fetchNews(stock, targetIstDate, cutoffIstDate, now);
+
+    // 3. Merge with existing clean developments within the 7-day window (purging >7D & blocked/stale)
+    const refDate = parseRefDate(targetIstDate);
+    let existingClean = [];
+    if (fs.existsSync(rawFilePath)) {
+      try {
+        const prev = JSON.parse(fs.readFileSync(rawFilePath, 'utf8'));
+        existingClean = (prev.developments || []).filter(d => {
+          if (!d || !d.date || d.date < cutoffIstDate || d.date > targetIstDate) return false;
+          if (isBlockedSource(d.source_name || '', d.source_link || '', d.headline || '')) return false;
+          if (isStaleHeadline(d.headline || '', refDate)) return false;
+          if (!matchesStock(d.headline || '', stock)) return false;
+          return true;
+        });
+      } catch {}
+    }
+
+    const seenKeys = new Set();
+    const mergedDevs = [];
+    for (const d of [...freshDevs, ...existingClean]) {
+      const k = normalizeForDedup(d.headline || '');
+      if (!k || seenKeys.has(k)) continue;
+      seenKeys.add(k);
+      mergedDevs.push(d);
+    }
+    mergedDevs.sort((a, b) => {
+      if (b.date !== a.date) return b.date.localeCompare(a.date);
+      return (b.importance_score || 0) - (a.importance_score || 0);
+    });
+    const developments = mergedDevs.slice(0, 6);
+
     const newsFound = developments.length > 0;
     if (newsFound) totalNewsFound += developments.length;
 
-    // 3. Dynamic JETRO Canvas dimension assignment
+    // 4. Dynamic JETRO Canvas dimension assignment
     const canvasCategories = {
-      direct_company_news: "No material corporate news reported today.",
+      direct_company_news: "No material corporate news reported in the last 7 days.",
       sector_news: `Sector developments monitored across ${stock.sector}.`,
       competitor_news: "Peer performance and market share movements.",
       government_policy_changes: "Policy environment remains supportive for domestic industry.",
@@ -601,7 +643,6 @@ async function main() {
       developments: developments
     };
 
-    const rawFilePath = path.join(RAW_DATA_DIR, `${stock.code}.json`);
     const payload = JSON.stringify(jsonContent, null, 2);
     for (let attempt = 1; attempt <= 5; attempt++) {
       try {
@@ -612,7 +653,7 @@ async function main() {
         await new Promise(r => setTimeout(r, 200 * attempt));
       }
     }
-    console.log(`LTP: ₹${quote.ltp.toFixed(2)} (${quote.changePercent >= 0 ? '+' : ''}${quote.changePercent}%) | Today News: ${developments.length}`);
+    console.log(`LTP: ₹${quote.ltp.toFixed(2)} (${quote.changePercent >= 0 ? '+' : ''}${quote.changePercent}%) | 7D News: ${developments.length}`);
     updatedCount++;
 
     // Small polite delay
@@ -620,7 +661,7 @@ async function main() {
   }
 
   console.log("==================================================");
-  console.log(`Updated ${updatedCount} stocks in raw_data/. Total verified news for ${targetIstDate}: ${totalNewsFound}`);
+  console.log(`Updated ${updatedCount} stocks in raw_data/. Total verified 7D news (${cutoffIstDate} to ${targetIstDate}): ${totalNewsFound}`);
   console.log("==================================================");
 }
 
@@ -632,6 +673,7 @@ module.exports = {
   STOCKS,
   BLOCKED_DOMAINS,
   getIstDateStr,
+  addDaysIso,
   isBlockedSource,
   isStaleHeadline,
   matchesStock,

@@ -2,10 +2,10 @@
 $workDir = "d:\ANTIGRAVITY Stock REPORT\Daily Stock Update"
 $rawDir = "$workDir\raw_data"
 
-# Step 1: Automatically purge any developments older than today (0 days) from raw_data files
+# Step 1: Automatically purge any developments older than 7 days from raw_data files
 $purgeScript = "$workDir\purge_old_data.ps1"
 if (Test-Path -Path $purgeScript) {
-    & powershell -ExecutionPolicy Bypass -File $purgeScript -DaysToKeep 0 | Out-Null
+    & powershell -ExecutionPolicy Bypass -File $purgeScript -DaysToKeep 7 | Out-Null
 }
 
 $files = Get-ChildItem -Path $rawDir -Filter "*.json"
@@ -15,7 +15,8 @@ $excludeFiles = @("EMS.json", "ORIENTALRAIL.json", "EMBASSY.json")
 $files = $files | Where-Object { $excludeFiles -notcontains $_.Name }
 
 $jsonDataList = @()
-$cutoffDate = (Get-Date).Date
+$cutoffDate = (Get-Date).AddDays(-7).Date
+$maxDate = (Get-Date).Date
 
 foreach ($file in $files) {
     try {
@@ -33,7 +34,7 @@ foreach ($file in $files) {
                     try {
                         $dDate = [DateTime]$d.date
                         $srcLower = if ($d.source_name) { $d.source_name.ToLower() } else { "" }
-                        if ($dDate.Date -eq $cutoffDate -and $srcLower -notmatch "scanx") {
+                        if ($dDate.Date -ge $cutoffDate -and $dDate.Date -le $maxDate -and $srcLower -notmatch "scanx|maxpreps|univest|freejobalert|moneyworks4me|naukri|shine\.com|foundit|jooble|rojgarpulse|miraeassetmaps") {
                             $validDevs += $d
                         }
                     } catch {}
@@ -137,4 +138,4 @@ foreach ($id in $convoIds) {
     }
 }
 
-Write-Host "Generated data.js with $($jsonDataList.Count) stocks at: $targetPath (Strict Today-Only: $todayIso)"
+Write-Host "Generated data.js with $($jsonDataList.Count) stocks at: $targetPath (Rolling 7-Day Retention: $($cutoffDate.ToString('yyyy-MM-dd')) to $todayIso)"

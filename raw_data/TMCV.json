@@ -2,7 +2,7 @@
   "ticker": "NSE:TMCV",
   "company_name": "Tata Motors Commercial Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
+  "news_found": true,
   "ltp": 402.7,
   "change": -10.15,
   "change_percent": -2.46,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 357.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported today.",
+    "direct_company_news": "(2026-12-21) Tata Motors CV shares fall 4%: What is the update on the Iveco acquisition? [Upstox]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-21",
+      "headline": "Tata Motors CV shares fall 4%: What is the update on the Iveco acquisition?",
+      "category": "Corporate Action & M&A",
+      "source_name": "Upstox",
+      "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDhyTjRTRnVvWnhYZlNyNWUxOEZ0cGx5bC11aEl5N2Rkb3NHeDVqU1RKSmItaWV3RWtKdTY3Q1VhNEQtUU1UX3J6S3B4Mm9CdFpUTGlnUjF6Qk1ZTlIwX3hsby1uc19IdV9uRjJ3akZ3WWdKTkNtZm9KZlUwX25rS1BLWEJNanM3T0JwVlBHNXI0cGJJLW1YcGRhNU5OQWdtZDdCSHVXSG9oSjNVZ3JYY3Zsd0hTYTQ2Y0ctbWx1V2FuLUZucTdrNUNQMTV5aDlFZlBpXw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Upstox on 2026-12-21. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Upstox publication."
+    }
+  ]
 }

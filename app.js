@@ -92,9 +92,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const activeReportDate = resolveActiveReportDate();
 
-    function isForReportDate(dateStr) {
+    function isWithinLast7Days(dateStr) {
         if (!dateStr) return false;
-        return dateStr === activeReportDate;
+        const parts = dateStr.split('-');
+        if (parts.length !== 3) return false;
+        const refParts = activeReportDate.split('-');
+        const devDate = Date.UTC(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+        const refDate = Date.UTC(parseInt(refParts[0], 10), parseInt(refParts[1], 10) - 1, parseInt(refParts[2], 10));
+        const diffDays = Math.round((refDate - devDate) / (1000 * 60 * 60 * 24));
+        return diffDays >= 0 && diffDays <= 7;
     }
 
     // Initialize State
@@ -180,7 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
         stockData.forEach(stock => {
             if (stock.news_found && stock.developments) {
                 stock.developments.forEach(dev => {
-                    if (!isForReportDate(dev.date)) return;
+                    if (!isWithinLast7Days(dev.date)) return;
                     allDevelopments.push({
                         ticker: stock.ticker,
                         name: stock.name,
@@ -297,8 +303,8 @@ document.addEventListener("DOMContentLoaded", () => {
             if (stock.risk_level === "High") riskClass = "high";
             else if (stock.risk_level === "Medium") riskClass = "medium";
 
-            let firstDev = (stock.developments && stock.developments.length > 0 && isForReportDate(stock.developments[0].date)) ? stock.developments[0] : null;
-            let devHtml = "No major developments reported today.";
+            let firstDev = (stock.developments && stock.developments.length > 0 && isWithinLast7Days(stock.developments[0].date)) ? stock.developments[0] : null;
+            let devHtml = "No major developments in the last 7 days.";
             if (firstDev) {
                 const srcName = firstDev.source_name || "Verified Source";
                 const catHtml = firstDev.category ? `<span class="category-badge">${firstDev.category}</span>` : '';
@@ -380,7 +386,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Red Flags Alert
         const redFlagsContainer = document.querySelector("#profile-red-flags");
-        let redFlagsText = "None identified today. Capital allocation and liquidity are stable.";
+        let redFlagsText = "None identified in the last 7 days. Capital allocation and liquidity are stable.";
         if (stock.developments && stock.developments.length > 0 && stock.developments[0].red_flags && stock.developments[0].red_flags !== "None") {
             redFlagsText = stock.developments[0].red_flags;
         } else if (stock.ticker === "BSE:522231" || stock.ticker === "NSE:CONART") {

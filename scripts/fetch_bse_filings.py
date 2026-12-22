@@ -59,12 +59,13 @@ def run():
         print("[Notice] 'bse' library (BennyThadikaran/BseIndiaApi) not installed. Run 'pip install -U bse' to fetch direct exchange filings.")
         return
 
-    # Today-only strict IST date filter
+    # Rolling 7-day strict IST date filter (purge anything > 7 days & scanx.trade)
     ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
     today_ist = os.environ.get("SCAN_DATE") or datetime.datetime.now(ist_tz).date().isoformat()
+    cutoff_ist = (datetime.date.fromisoformat(today_ist) - datetime.timedelta(days=7)).isoformat()
 
     print("==================================================")
-    print(f"FETCHING OFFICIAL BSE REGULATORY ANNOUNCEMENTS ({today_ist} IST ONLY)")
+    print(f"FETCHING OFFICIAL BSE REGULATORY ANNOUNCEMENTS ({cutoff_ist} to {today_ist} IST)")
     print("==================================================")
 
     matches_by_code = {}
@@ -101,7 +102,7 @@ def run():
                             except Exception:
                                 continue
 
-                            if iso_date != today_ist:
+                            if iso_date < cutoff_ist or iso_date > today_ist:
                                 continue
 
                             dev = {
@@ -138,10 +139,10 @@ def run():
                     with open(json_file, "r", encoding="utf-8") as f:
                         data = json.load(f)
                     
-                    # Keep only today's developments and exclude stale aggregators like scanx.trade
+                    # Keep only developments within the 7-day IST window and exclude stale aggregators like scanx.trade
                     existing_devs = [
                         d for d in data.get("developments", [])
-                        if d.get("date") == today_ist and "scanx" not in str(d.get("source_name", "")).lower()
+                        if d.get("date") and cutoff_ist <= d.get("date") <= today_ist and "scanx" not in str(d.get("source_name", "")).lower()
                     ]
                     # Prepend new official filings if not already present
                     existing_links = {d.get("source_link") for d in existing_devs}

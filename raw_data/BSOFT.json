@@ -2,7 +2,7 @@
   "ticker": "NSE:BSOFT",
   "company_name": "Birlasoft Limited",
   "sector": "IT & Telecom",
-  "news_found": false,
+  "news_found": true,
   "ltp": 267,
   "change": 0.35,
   "change_percent": 0.13,
@@ -11,16 +11,49 @@
   "fifty_two_week_low": 263.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported today.",
+    "direct_company_news": "No material corporate news reported in the last 7 days.",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "FII/DII holding changes and block trading trends.",
-    "promoter_activity": "Promoter shareholding stability and pledge tracking."
+    "management_commentary": "(2026-12-22) Birlasoft Ltd Corporate Governance , Bsoft Corporate Governance, Bsoft Composition of Board of Directors, Bsoft Composition of Committee, Bsoft Meeting of Board of Directors, Bsoft Meeting of Committees, Bsoft Related Party Transactions, Bsoft Affirmations, [BSE]",
+    "institutional_activity": "(2026-12-16) Kotak Mahindra Mutual Fund Trims Birlasoft Stake to 5.06% [Choiceindia.com]",
+    "promoter_activity": "(2026-12-16) Kotak Mahindra Mutual Fund Trims Birlasoft Stake to 5.06% [Choiceindia.com]"
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-22",
+      "headline": "Birlasoft Ltd Corporate Governance , Bsoft Corporate Governance, Bsoft Composition of Board of Directors, Bsoft Composition of Committee, Bsoft Meeting of Board of Directors, Bsoft Meeting of Committees, Bsoft Related Party Transactions, Bsoft Affirmations,",
+      "category": "Management & Strategy",
+      "source_name": "BSE",
+      "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQODFiakZCRDk2aGRQX3VjcFNOczZPSVVuTkNYc1pJOTE3QzBaWVRZMlpNeVFNa1pQbFJkYlFDcElSbktJa2pFQ2NMQ24wLVl0OW9ZeTFVNi14TkR5VEotWFF1OTJIT2hkM1NQYTFOVnN1NnJoY3NROC14QjY0MUp5WVZaWVpRMVlvYlBMOFhfRU0xNkxwamdhdzBn?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by BSE on 2026-12-22. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from BSE publication."
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Kotak Mahindra Mutual Fund Trims Birlasoft Stake to 5.06%",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "Choiceindia.com",
+      "source_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR21aVS1QMTFGQjdrVTFPakJFTDZfRnFmXzRwTWRRSDd6V2MxN0w4WnoycXVkT3FHMnZaVzRRWHlodi1xbEFUdFRWRmdyRWh0VG03LVdFb080STYxUUdEenV1V3R1dHdTeVNXcW1oX2xzUjhvRDZHVGh3c1lHbnhDeTF3?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Choiceindia.com on 2026-12-16. Corporate development in Institutional & Promoter Activity.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Choiceindia.com publication."
+    }
+  ]
 }

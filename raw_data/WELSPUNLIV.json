@@ -11,10 +11,10 @@
   "fifty_two_week_low": 107.1,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-22) Welspun Living shares fall 5% after company reports cybersecurity incident [Business Standard]",
+    "direct_company_news": "(2026-12-22) Welspun Living shares fall 5% after company flags cybersecurity incident at group entity [Moneycontrol.com]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-21) Welspun Living: Is there more upside beyond tariff relief? [Moneycontrol.com]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -70,6 +70,38 @@
       "risks": "Near-term market volatility or earnings/regulatory headwind.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Livemint publication."
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Welspun Living shares fall 5% after company flags cybersecurity incident at group entity",
+      "category": "Strategic Corporate News",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUS0wSERGcFU5akEtakhwZDVTNjFHeDVjeTBNUW1MSlVOQWd5elJ3MzdwVUotZjNxWGRGc2RmUzc4ajlVeG8tTnJrb1RZUDl0b0V1UXM3eFE0LXBHQ1dSeE9QTVJ0S3VhZnBsdXF6MWh3Y3l5UkNlV2xmcVQzVmEyNDRzWVlyeFNrUEhWbjhXdVJ5X0JDY0pBcVpTNW91UjRpaDU0c1p5RXF0dWNIa2hmQlRrcjlPZmxNUGUyc05ZbVhsdllkRlNCa0RKaC1waXdOSVA3R3ZGNXBVUC1qQmJKVTl5YU5QRTTSAewBQVVfeXFMUHFnMk9hLVlhMlZmVG5xb1RWRi1UdWRneU02RjlSeFRFOEFLeGZWVElEVnZvT0FvTWYyNXJXREF3LVBjUnI2ejJtYWVQb2xoZUVGaHg4dEpZU1E2ZThXOGRJSDE3SFdsTFNwZUpIbXh5bklQcmZYQTdWNlZ1bndQNWJuNGZiOEhKVFB4UUFIdjkyajdGSkVtbFd3NFJXTWZWUHZ0Q3MxSVJva0I5cVJpSW1FejVrMUVIQTVnMVZkaTA1ZVd2ZklkYmZpVU5lTUJoQW5TdGJ4SmZwV1M0empZX1Z2SEp4NkdUYmN6d0I?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Moneycontrol.com on 2026-12-22. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Welspun Living: Is there more upside beyond tariff relief?",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0hxcWs3WXFkazFqSFdoR29ESWZfWVF2VVVnSnBUTlFEaTB0ZUdkU1MzbXM5dVBucmUwN0huZ3JMaE0zUHh4dVhxQm9oZHNxX18tZzV0MUFKWmU0MHpzNjd2cGpweU1DeElTblpuYmcxcVBqUUxxWHBlUWtGRDB6YmZPMHF5bmk1SU93bXdDeVFPT3YwbTF1WUR3SlBVYjZGVHpucC1TbV9lVmFHRTluR3ZCaEMzcndBalZBUGlNeThUbUNIN3RpVWJ0Q1RHdkV30gHWAUFVX3lxTE9BMHg3Z1NCMDEzTWNLdDlRQWpDamh1cmxaTFRraHFKa2NrS0E4RWNRdlhkMjlyOWcwRWw1VFpaSTF3Q1VXMTRMTGwyUDdPWWtDa3hDOU1zWHVLWmhEalZtaGNHY1dReWlmWGtERlR1X1p1NlV6c0pjdFZmUXlLUzZNN0I2SWxmeFh3VVgxSjYyUnd1NWZQMTNSQ0hlTzg3VUJpMGdTRnd1dk90Q3B1NHZ1RnpBRzRTRUdfMWxqYjVaR1Rja1RjRXVkLTlqQmR2UEszZFUwdUE?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Moneycontrol.com on 2026-12-21. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
     }
   ]
 }
