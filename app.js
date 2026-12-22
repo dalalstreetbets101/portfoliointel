@@ -73,10 +73,24 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // Helper function to check if a development belongs to the current report date (strict today-only policy)
-    const activeReportDate = (typeof reportDateIso !== 'undefined' && reportDateIso)
-        ? reportDateIso
-        : new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    // Helper function to resolve the report date (strict same-day policy, immune to missing reportDateIso after midnight)
+    function resolveActiveReportDate() {
+        if (typeof reportDateIso !== 'undefined' && /^\d{4}-\d{2}-\d{2}$/.test(reportDateIso)) {
+            return reportDateIso;
+        }
+        if (typeof lastRefreshed !== 'undefined' && lastRefreshed) {
+            const parsed = new Date(lastRefreshed);
+            if (!isNaN(parsed.getTime())) {
+                const y = parsed.getFullYear();
+                const m = String(parsed.getMonth() + 1).padStart(2, '0');
+                const d = String(parsed.getDate()).padStart(2, '0');
+                return `${y}-${m}-${d}`;
+            }
+        }
+        return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    }
+
+    const activeReportDate = resolveActiveReportDate();
 
     function isForReportDate(dateStr) {
         if (!dateStr) return false;

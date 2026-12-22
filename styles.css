@@ -499,11 +499,11 @@ header {
     overflow-wrap: break-word;
 }
 
-.portfolio-table th.col-ticker { width: 13%; }
-.portfolio-table th.col-company { width: 22%; }
-.portfolio-table th.col-sentiment { width: 11%; text-align: center; }
-.portfolio-table th.col-risk { width: 10%; text-align: center; }
-.portfolio-table th.col-dev { width: 44%; }
+.portfolio-table th.col-ticker { width: 16%; }
+.portfolio-table th.col-company { width: 20%; }
+.portfolio-table th.col-sentiment { width: 12%; text-align: center; white-space: nowrap; }
+.portfolio-table th.col-risk { width: 9%; text-align: center; }
+.portfolio-table th.col-dev { width: 43%; }
 
 .portfolio-table td {
     padding: 0.95rem 0.85rem;
@@ -520,10 +520,6 @@ header {
     overflow-wrap: anywhere;
     line-height: 1.45;
     font-size: 0.84rem;
-}
-    overflow-wrap: break-word;
-    line-height: 1.45;
-    font-size: 0.85rem;
 }
 
 .portfolio-table tbody tr {
@@ -543,12 +539,13 @@ header {
     font-weight: 700;
     color: var(--text-main);
     display: inline-block;
-    padding: 0.2rem 0.5rem;
+    padding: 0.2rem 0.45rem;
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 6px;
-    font-size: 0.8rem;
-    letter-spacing: 0.5px;
+    font-size: 0.72rem;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
 }
 
 .company-name-cell {

@@ -82,15 +82,15 @@ foreach ($file in $files) {
         
         # Sector grouping
         $sector = "Others"
-        if ($ticker -in @("NSE:BBOX", "NSE:BSOFT", "NSE:DCI", "NSE:ORIENTTECH", "NSE:ADCINDIA", "NSE:RAILTEL", "NSE:TATATECH")) {
+        if ($ticker -in @("NSE:BBOX", "NSE:BSOFT", "NSE:DCI", "NSE:ORIENTTECH", "NSE:ADCINDIA", "NSE:RAILTEL", "NSE:TATATECH", "NSE:INFY", "NSE:TCS")) {
             $sector = "IT & Telecom"
-        } elseif ($ticker -in @("NSE:BCPL", "NSE:CEIGALL", "NSE:EMSLIMITED", "NSE:IRCON", "NSE:LIKHITHA", "NSE:ORIENTLTD", "NSE:TITAGARH", "NSE:VPRPL", "BSE:522231", "NSE:CONART", "NSE:EMBDL")) {
+        } elseif ($ticker -in @("NSE:BCPL", "NSE:CEIGALL", "NSE:EMSLIMITED", "NSE:IRCON", "NSE:LIKHITHA", "NSE:ORIENTLTD", "NSE:ORIRAIL", "NSE:TITAGARH", "NSE:VPRPL", "BSE:522231", "NSE:CONART", "NSE:EMBDL")) {
             $sector = "Infra & Railways"
         } elseif ($ticker -in @("NSE:IREDA", "NSE:SKIPPER", "NSE:TATAPOWER", "NSE:TEMBO", "NSE:WAAREERTL", "NSE:OLECTRA", "NSE:NHPC", "NSE:SWSOLAR", "NSE:SJVN")) {
             $sector = "Power & Renewables"
-        } elseif ($ticker -in @("NSE:JIOFIN", "NSE:POONAWALLA", "NSE:HUDCO", "NSE:CDSL", "NSE:BSE")) {
+        } elseif ($ticker -in @("NSE:JIOFIN", "NSE:POONAWALLA", "NSE:HUDCO", "NSE:CDSL", "NSE:BSE", "NSE:HDFCBANK", "NSE:SBIN")) {
             $sector = "Financials"
-        } elseif ($ticker -in @("NSE:RELIANCE", "NSE:IOC", "NSE:ITC", "NSE:TATAMOTORS", "NSE:WELSPUNLIV", "NSE:PNGJL", "NSE:PPL")) {
+        } elseif ($ticker -in @("NSE:RELIANCE", "NSE:IOC", "NSE:ITC", "NSE:TATAMOTORS", "NSE:TMPV", "NSE:TMCV", "NSE:WELSPUNLIV", "NSE:PNGJL", "NSE:PPL")) {
             $sector = "Auto, FMCG & Energy"
         }
         
@@ -121,7 +121,8 @@ foreach ($file in $files) {
 # Convert to JSON string
 $finalJson = ConvertTo-Json -InputObject $jsonDataList -Depth 100 -Compress
 $todayStr = (Get-Date).ToString("MMMM dd, yyyy")
-$jsContent = "const lastRefreshed = `"$todayStr`";`nconst stockData = $finalJson;"
+$todayIso = (Get-Date).ToString("yyyy-MM-dd")
+$jsContent = "const lastRefreshed = `"$todayStr`";`nconst reportDateIso = `"$todayIso`";`nconst stockData = $finalJson;"
 
 # Write to file
 $targetPath = "$workDir\data.js"
@@ -136,4 +137,4 @@ foreach ($id in $convoIds) {
     }
 }
 
-Write-Host "Generated data.js with $($jsonDataList.Count) stocks at: $targetPath (Filtered to 7-Day Retention)"
+Write-Host "Generated data.js with $($jsonDataList.Count) stocks at: $targetPath (Strict Today-Only: $todayIso)"
