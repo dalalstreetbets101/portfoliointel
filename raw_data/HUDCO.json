@@ -3,20 +3,20 @@
   "company_name": "Housing and Urban Development Corporation Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 150.78,
-  "change": -1.39,
-  "change_percent": -0.91,
-  "prev_close": 152.17,
+  "ltp": 148.78,
+  "change": -2,
+  "change_percent": -1.33,
+  "prev_close": 150.78,
   "fifty_two_week_high": 235.5,
   "fifty_two_week_low": 141.81,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-22) HUDCO secures $100 mn climate funding to transform urban infra - MillenniumPost [MillenniumPost]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-21) Luthra and Luthra Advises HUDCO on Rs.5,000 Crore Loan to Adani Urban Developers for Dharavi Redevelopment - LawChakra [LawChakra]",
+    "order_inflow_changes": "(2026-12-18) GAIA Climate Loan Fund, MUFG Bank announce $100 mn financing to HUDCO - The Hans India [The Hans India]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from The Hindu publication."
     },
     {
+      "date": "2026-12-22",
+      "headline": "HUDCO secures $100 mn climate funding to transform urban infra - MillenniumPost",
+      "category": "Strategic Corporate News",
+      "source_name": "MillenniumPost",
+      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUx1RUU5RWJHUmpLblFXRWw5Vm9qVG4xZ2xLekxXVllIaFdwbFdpdnR5NEtPMGEtcVM5c0RuNjU0Z3RLMko1ajktYUNDYW1QWm5HeW1Yb0lnVzBUUXlyWkVYVndXaUpxdS1Bc2R2ZnpESGlZY295RGJwdmVHMElvX0podlEtOWVMYTVZUlNTbTR3b25WTzZVZEZuZ1NyUG5iX0ZhWFdKYWVVNzDSAbABQVVfeXFMTUhMUncwNGhWMFJ1NHNyZ1FMMzVtQWE1VmRNWlVNVmV3aHpnNGUyajhSNjJvb2NMamZfSkdndzNwOXNycHlTV24zUTJ1OGpfWHkxeU11Z1I5Y1JSMHlQWk9xU3g3SnRXX1kyLUJUUzF0NlotSldheWZza01ybUNDSFRLRXVLeDhfZjZybzN2NWZIalR6SUFVQWk5dmh1SVhQN0pLSVJTeFJ3Rm96dUtwLU4?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by MillenniumPost on 2026-12-22. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from MillenniumPost publication."
+    },
+    {
       "date": "2026-12-18",
       "headline": "GAIA Climate Loan Fund, MUFG Bank announce $100 mn financing to HUDCO - The Hans India",
       "category": "Order Inflows & Contracts",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Hans India publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Luthra and Luthra Advises HUDCO on Rs.5,000 Crore Loan to Adani Urban Developers for Dharavi Redevelopment - LawChakra",
-      "category": "Order Inflows & Contracts",
-      "source_name": "LawChakra",
-      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUhMN2hXblJsdEdzZjZNN1RaamdVU2U0UnNVejVaNzZnOU0yY0JRd0cwZUczSG9rUk1NRVFwcWg1end6Sm5reWRZZ3lTZzVsM3hFQmlVRG51ZWQwQWJuc2Z5RWM0YWczbml6QmNNYkVtYUZJRkttVVY2c09uTEozZHVLWnNOc1drS1ltSC1lRzg1UERnLXFIUzU2dFN1SEpJZXRsODFSSQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by LawChakra on 2026-12-21. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from LawChakra publication."
     }
   ]
 }

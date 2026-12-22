@@ -3,15 +3,15 @@
   "company_name": "Tata Technologies Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 663.75,
-  "change": -12.7,
-  "change_percent": -1.88,
-  "prev_close": 676.45,
+  "ltp": 663.1,
+  "change": -0.65,
+  "change_percent": -0.1,
+  "prev_close": 663.75,
   "fifty_two_week_high": 891,
   "fifty_two_week_low": 507.4,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate earnings/results reported in the last 7 days.",
+    "direct_company_news": "(2026-12-16) HCL Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit [NDTV Profit]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -24,11 +24,26 @@
   },
   "developments": [
     {
+      "date": "2026-12-22",
+      "headline": "Tata Technologies Ltd - 544028 - Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d710dee-bbf1-40d0-bba4-b91521cd4484.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 544028.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
       "date": "2026-12-17",
       "headline": "LatentView Analytics appoints Santosh Singh as chief marketing officer - ET BrandEquity",
       "category": "Management & Strategy",
       "source_name": "ET BrandEquity",
-      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRklqaUZrOERJY0NsajVqRFpWTk1EZVJfakdONjJZNWtHY0Q1ZVJUbmpKYkM0NWhBXzRub2Z3LVF6OVRBNEhOM2tGUzhZVWlhOTc5ZzZYUzF4alZZZmVGR1kxbFd5UXU1ekNlUDhJc0V5X2tNako3WDVWcERfbXhXY2taa2w1R1p2bUZtb1dhclFoTnZfdlZSYTVZZi11RVpaSlJzMmxfRHpJa0s1RXFjSWN1SzAzOTI2VnlJNEkteDJaa3VSWkRicWhEMk5vRDA0eUN0NWt3bG9SRFQ2VTdnYUFGUXJsNkHSAewBQVVfeXFMUFVxeVVmOUJFXzhrb1MzQVJhQlQzQWpDUm1aYkpZQ3RTVGFnaS11VlV0SGVaZnBTMHRLWm8xeWtpbi1FVWNnNTlLWUJZOENaNk9RZ0FTOS1oWkFnRjQwVDJ3XzNqcFBGUEN6Rk9lSGFZVlFWekJUeHJLaFBMX2pKQzdMaTNmTF9oSFpRQkltb1l0ZEU2TEJNWXNpeExPTnJFRXU4V1JvRUpjYS0xNm9ESTZDc3RaMTdWYXNSbWJfR2hOUFJBMmVxVU0wZFVwYjBPY2UtQ1UyNnNPQTViWlBSck1aSnRIdGN3MmJuZ3U?oc=5",
+      "source_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVXF5VWY5QkVfOGtvUzNBUmFCVDNBakNSbVpiSllDdFNUYWdpLXVWVXRIZVpmcFMwdEtabzF5a2luLUVVY2c1OUtZQlk4Q1o2T1FnQVM5LWhaQWdGNDBUMndfM2pwUEZQQ3pGT2VIYVlWUVZ6QlR4cktoUExfakpDN0xpM2ZMX2hIWlFCSW1vWXRkRTZMQk1Zc2l4TE9OckVFdThXUm9FSmNhLTE2b0RJNkNzdFoxN1Zhc1JtYl9HaE5QUkEyZXFVTTBkVXBiME9jZS1DVTI2c09BNWJaUFJyTVpKdEh0Y3cyYm5nddIB7AFBVV95cUxQVXF5VWY5QkVfOGtvUzNBUmFCVDNBakNSbVpiSllDdFNUYWdpLXVWVXRIZVpmcFMwdEtabzF5a2luLUVVY2c1OUtZQlk4Q1o2T1FnQVM5LWhaQWdGNDBUMndfM2pwUEZQQ3pGT2VIYVlWUVZ6QlR4cktoUExfakpDN0xpM2ZMX2hIWlFCSW1vWXRkRTZMQk1Zc2l4TE9OckVFdThXUm9FSmNhLTE2b0RJNkNzdFoxN1Zhc1JtYl9HaE5QUkEyZXFVTTBkVXBiME9jZS1DVTI2c09BNWJaUFJyTVpKdEh0Y3cyYm5ndQ?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
       "short_term_impact": "Reported by ET BrandEquity on 2026-12-17. Corporate development in Management & Strategy.",
@@ -38,22 +53,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from ET BrandEquity publication."
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "LatentView appoints Santosh Singh as chief marketing officer - Indian Television Dot Com",
-      "category": "Management & Strategy",
-      "source_name": "Indian Television Dot Com",
-      "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWRfdUlXaENaUS1YQUEtVTFWSTA3TnQweE1QbmliVmFxcDdrN0JKMWVmb1Z1S1NBV05oTUxDMU4wTWlJZlgyZV9UNEdyeGpoWFp3QzZZNjd2R1JzMzFUUXhGTTZoSHp1OEhwWGVpam9JeDdXeE5SMl90Q1UyUWM4eUxJZ3dFbXpOVkJwT29aTVM5TTNlYkcwcTdR?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Indian Television Dot Com on 2026-12-17. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Indian Television Dot Com publication."
     },
     {
       "date": "2026-12-17",
@@ -70,6 +69,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Adgully publication."
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "HCL Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "Financial Performance & Results",
+      "source_name": "NDTV Profit",
+      "source_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aZXdPNF8tU050ZVk5cnMtNnJrRGdKQl82bGRyQXlNNEkxM1R3eHRucnlTdGJmMVhxc3Q4RGs5ZjNsakFwbHRNUTRxWXo2emgwVFZ4WFlfeEphQ1NKYndlc0hFMGtCdEd1VWZzbFBpT0ZoZmtoMERGQkFGV2VNX1U?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by NDTV Profit on 2026-12-16. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from NDTV Profit publication."
     }
   ]
 }

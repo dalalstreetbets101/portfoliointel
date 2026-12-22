@@ -3,10 +3,10 @@
   "company_name": "P N Gadgil Jewellers Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 558.8,
-  "change": -11.45,
-  "change_percent": -2.01,
-  "prev_close": 570.25,
+  "ltp": 555.15,
+  "change": -3.65,
+  "change_percent": -0.65,
+  "prev_close": 558.8,
   "fifty_two_week_high": 736.4,
   "fifty_two_week_low": 503,
   "currency": "INR",
@@ -16,29 +16,13 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-19) PNG Jewellers launches YOOU, targets 100 stores by 2030 - scanx.trade [scanx.trade]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-19) Technocraft Ventures Ltd emerges L1 for order worth Rs. 210.50 crore - EquityBulls [EquityBulls]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-20",
-      "headline": "P N Gadgil Jewellers completes ₹700 crore QIP allotment at ₹609 per share - scanx.trade",
-      "category": "Government Policy & Regulatory",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC0xVS1MaGJoalFLWkZSWlRPdGIzb25qVmtVQkVfamtHQWRaejR3blNJZTN1TkNYdGVLNHAzN1Q1NXJGbUI2c1B2NDluOFVxbVdidkk2YXh3R01leS1LdHpfNWhwcjFvZE1ZeDJYU2RodXJOZDVjLUxfU0JQZXNPWjhiVG5Ba3BrLVpLUlNzbVRHY2l0SGdjYXY2U2xCaXBnQ2NraEs4dnVvRXFES2xPeHhSOTRzb214eVE?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-20. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
-    },
     {
       "date": "2026-12-18",
       "headline": "P N Gadgil Jewellers Ltd Concalls & Transcripts: Q2 FY27 Earnings Call - Multibagg AI",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Technocraft Ventures Ltd emerges L1 for order worth Rs. 210.50 crore - EquityBulls",
+      "category": "Order Inflows & Contracts",
+      "source_name": "EquityBulls",
+      "source_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGxnN2E2MDNKSHZ5OGJXcVZmU1ljZG5ZMzFfc2oxOEtuMXc5NFVEMlllcTRvaHpoeGozVXdzMU1PTjRnUmRRb1RGNDhDREpWX0FaOXNpYThBOGVMV0hUN3BFS1RWc3RBT2NxTVVpYkxGd05tdUsta0RnRTdFMlMtYXk3d2FsZWlUUkRrTWhyTlVZUEo2?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by EquityBulls on 2026-12-19. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from EquityBulls publication."
     }
   ]
 }

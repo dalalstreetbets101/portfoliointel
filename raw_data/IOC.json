@@ -3,10 +3,10 @@
   "company_name": "Indian Oil Corporation Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 144,
-  "change": -1,
-  "change_percent": -0.69,
-  "prev_close": 145,
+  "ltp": 145.09,
+  "change": 1.09,
+  "change_percent": 0.76,
+  "prev_close": 144,
   "fifty_two_week_high": 188.96,
   "fifty_two_week_low": 124.92,
   "currency": "INR",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-19) Tpindia wins Rs 13.77 crore work order from Indian Oil Corporation Limited - scanx.trade [scanx.trade]",
+    "order_inflow_changes": "(2026-12-19) Kotyark Industries secures Rs 173.45 crore biodiesel order from IOCL, BPCL, HPCL - scanx.trade [scanx.trade]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-19",
+      "headline": "Kotyark Industries secures Rs 173.45 crore biodiesel order from IOCL, BPCL, HPCL - scanx.trade",
+      "category": "Order Inflows & Contracts",
+      "source_name": "scanx.trade",
+      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQTdtV2V6WGFVTnJWMkpiSGJWZjRSM1ZudlFjbjQ0SWJ1ZGFqQ09CLTJiRVRUWDl1UFEybUtxbmpHSnlwQXZ2UG4zNUxFcnA1bkVMa0Rpa01RTzhCaHBGUjFVemdseklHSGZPNGJzSVFLbzd4Uy1sNURLdHZmQl9vY1hRb0hKS29lQ2UySkY3NEU5VzgzME15TkdWNWVQeVlFZ3ZjNEhfeXljZGtWVDRsUlVOZmxnVW5fV0oyQmljZFZHZHhISkVQbE5rZHc?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from scanx.trade publication."
+    },
     {
       "date": "2026-12-17",
       "headline": "PESB invites applications for IOCL Director (Marketing) post - Legend Officers",
@@ -54,22 +70,6 @@
       "risks": "Near-term market volatility or earnings/regulatory headwind.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from ET Auto publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Tpindia wins Rs 13.77 crore work order from Indian Oil Corporation Limited - scanx.trade",
-      "category": "Order Inflows & Contracts",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSUVsVGFQSEVDNmRKa2JaVGZtT3hJZFppYkpSdTQzNExCRXZHclBWbERIRThiblR6VkZiX3dUMGZCX291NDlfMnU2Q0p3R0RVOVI2Q1AySmZDNDVDcDJNZmFrYWNNcnlITUx6NkZtbHRTc0drV0tZRWpaWVFKd3VRZU5ES0VkU3lLalhHNmpYLXRqVFBUTW12bERwVGZoQkwzdUdIZkthcWRqMmM3RjJ6blpkUnIzTTlqd01lNEtwdk9hc1A2?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }

@@ -3,12 +3,12 @@
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 204.5,
-  "change": -5.62,
-  "change_percent": -2.67,
-  "prev_close": 210.12,
+  "ltp": 201.78,
+  "change": -2.72,
+  "change_percent": -1.33,
+  "prev_close": 204.5,
   "fifty_two_week_high": 306,
-  "fifty_two_week_low": 202.51,
+  "fifty_two_week_low": 200.32,
   "currency": "INR",
   "canvas_categories": {
     "direct_company_news": "(2026-12-17) Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma - The Economic Times [The Economic Times]",
@@ -19,8 +19,8 @@
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "(2026-12-19) Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade [scanx.trade]",
-    "promoter_activity": "(2026-12-19) Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade [scanx.trade]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
@@ -40,6 +40,22 @@
       "hidden_implications": "Information verified directly from NDTV Profit publication."
     },
     {
+      "date": "2026-12-22",
+      "headline": "Jio Financial Services, Allianz invest ₹100 crore each in 50:50 reinsurance JV - CNBC TV18",
+      "category": "Corporate Action & M&A",
+      "source_name": "CNBC TV18",
+      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlB5UzhsSVM1bVFsNU1UUzRSeXVDSlZyMXB3TUt2LW5qT2l4VHE4WmhHTy0zODhJMTVhOUd0dFVSa2JMQ0ZQeWlYZWl1ZWpqQVpUWlVYVTVZa0ZCcHRxRWZQMlhEVVhEbnAtVDhLLUhDdTEzVWtkaF9YLWFOY0Z6azZneUZkSzFhZzR3WnktV1plam4ycTVLQUstbnB3eHBSczV4RUZOTXgzbW1tTVHSAbMBQVVfeXFMTlk1bEotcDVwbFg0bHFQdk0xcHFuQUlWMzk5bEdDbzVtaFRnOXJEM3RIUlY5SWJ6ZXVTRTNwS000ZFlMNUJ5Rk0xbEdJZkQ0bVRyYUZDRXlUc2RtRVhfamVmNGdvcHJ4Tnp4MHNzN1FaakxLajVTM1lpR0s2MXhsSmZTbDhlS0hvZ3VxV0V2RGhGazA0X1ppbEhRLThHZWNvb2lyZ2liZ2JObXplR2w2cXhnQ28?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by CNBC TV18 on 2026-12-22. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+    },
+    {
       "date": "2026-12-17",
       "headline": "Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma - The Economic Times",
       "category": "Financial Performance & Results",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Jio Financial Services Allots 250 Million Shares at ₹306.50 Premium to Promoter Group - scanx.trade",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "scanx.trade",
-      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUlEZ0xLMXB2dVY2THNrRHlhX21nUGZFRFpfNUFNWEQ5YWU2em9hOFNQSS1yck00SDgwbEdpbXFJTjF5a25OR1ZYNFFwblZodXRpNWdlb2NLdDBOY3RTSUQ1cDFoT18yeGtFSVNDRTAtUFF5RjdDQlk5YTF4RDB3R050Y3J3cEZDdHFidDUxTzlfT2dkeElDbVoxeTh1NTRXNU9zMFU2VW9Rajh0eXBpTXRLLWFBYngwaTZfb1Z3bUJ5emkzZFJBRFNKcDlnRnVWbV81eFhIamQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by scanx.trade on 2026-12-19. Corporate development in Institutional & Promoter Activity.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from scanx.trade publication."
     }
   ]
 }
