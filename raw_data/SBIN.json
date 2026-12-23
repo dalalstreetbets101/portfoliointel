@@ -3,15 +3,15 @@
   "company_name": "State Bank of India",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 1086.2,
-  "change": 3.2,
-  "change_percent": 0.3,
-  "prev_close": 1083,
+  "ltp": 1091.8,
+  "change": 5.6,
+  "change_percent": 0.52,
+  "prev_close": 1086.2,
   "fifty_two_week_high": 1234.7,
   "fifty_two_week_low": 933.9,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-21) SBI, Bank of Maharashtra, PNB, other PSU bank stocks tumble up to 7% amid multiple headwinds. Should you b [The Economic Times]",
+    "direct_company_news": "(2026-12-22) SBI and Quant Mutual Fund among 6 mutual funds to exit 12 midcap stocks in November [The Economic Times]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-22) Bank Holiday Today Or Not: Are SBI, HDFC, ICICI, Other Banks Closed On Tuesday? Check RBI Holiday Calendar [Goodreturns]",
@@ -19,8 +19,8 @@
     "order_inflow_changes": "(2026-12-21) BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues [Livemint]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
-    "institutional_activity": "FII/DII holding changes and block trading trends.",
-    "promoter_activity": "Promoter shareholding stability and pledge tracking."
+    "institutional_activity": "(2026-12-21) PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers [Moneycontrol.com]",
+    "promoter_activity": "(2026-12-21) PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers [Moneycontrol.com]"
   },
   "developments": [
     {
@@ -60,7 +60,7 @@
       "headline": "SBI and Quant Mutual Fund among 6 mutual funds to exit 12 midcap stocks in November",
       "category": "Strategic Corporate News",
       "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWk1iY3BwclJkVE5wR0Q5N1FBVkNLNVg3SHhYQ2p5QWxyaWtCXzdBOW1UcW1adGE5WXFWVk02VVNkNGpvOXRVcHozXzF3RlU4cTV2eWZlTlg0eDg4UFotMU5uLTFLUW1SWVExOGx6X0ZqbnNON05ER2s5TThsOGF0M1Bib3lzMnNaVVQyZW83N2VxOFd6N2c0Qml1MU5fM0NOU2llN0thbXktLW9GR254LTRFV0l2azVOTU5zbXFOQU04V3A3QzBORTRYVGRlaThyWlFmdjRyOHI0c3pzdDRPQQ?oc=5",
+      "source_link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVDVvblFneDBWTjFBd1ljRklfWFVubzhBZ2QzNHgxTEhzZjY4NnJTU2FvUmhMaGs5WlhoeXhoY0NrSTVubV9ZU3NaU2VvSWVNa0w1aXRseDFuaEtYRnpqamVELVo2ZjdTOFRqZDhRemp3MVkwUDl0NExEcFJsYUE0dXNObzhiZFlocER3bjJ1eEtRZjdGcFU2OGQxU0RFRGNTaHlXUXdGNzhQVkVQRFNuajVkYm1wTHRjdjZ3clY0Z0tITmUxNzh3UUY2a1NHVmxOR1Q3dnJ3ZlhzMV9POVdFNDhrNGcxbVZ6dVZHQW1YQmw1bmJzb1otbmxoa09MUXZOMDI4WE5PR0F1V3pp?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
       "short_term_impact": "Reported by The Economic Times on 2026-12-22. Corporate development in Strategic Corporate News.",
@@ -89,22 +89,6 @@
     },
     {
       "date": "2026-12-21",
-      "headline": "SBI, Bank of Maharashtra, PNB, other PSU bank stocks tumble up to 7% amid multiple headwinds. Should you b",
-      "category": "Strategic Corporate News",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZEV0UHBpOVRFQUoxSjRHTGt4eWVfR0tjcnpKbFNPUW9tVDNyTFN3NGZTU2lEUnpCZlZOVjZJemZISXY0WWcyUWU4dUpiWGRWSWd0aDlzRWk4a3VERmgwemlyb0dkalFjdFVzLS1KN1hQdHUxNUxwSE9rVGQ3aVlwWlgtN19LSmVPSWgxQThOdzJBRGZDcC0xcUFKOFd3UjJxVjhUNERhOS1fLXhyMEFPNVJFMDhrNUllOFVsNHJDOTJIeE03WGdHUjBpb1RManZOWTNPaGE3UktQbldfNjBSMU0xa3c2QU5Ucm5KY3BCZ1ZDZkN1cnFlcTBXRmh5RE9Nc0xPeXIyenBzTEZSU3FmakFxSdIBmAJBVV95cUxPNWg4aml2YkxmT2tXOGFwdmtaT2NnSzVtaUxMRFFHUzIwMjZnbjQ1MHBGMGhjZ09EVURRdG1FQkxUZ1A5cWlkUkVfNm8tLTVEdXVZQlpoYktld19Od25VOXpLVFB5ejNtOU90ak9tOWszTmN1a1pCZWhOYTQyWGVEemV1anVPWWVzT2lRRnJvOGd6a0NrUHpXbEtZTGNtd2xwSDZDQ1dOaVNxVFlpeGR5bVVjZUJCMnh1RndIODJmcmZfZTN2djdlOVAxTXVqZ0lsd0xuY1RETlFpYWFqOGdPS0lHV0hpVkw1U2dJRDl6ZndjWjQyRGhWVWVBelF5ZlpSLWdjS3VNNDkzZHl5UDd1bEFZYjFpM0hm?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-21. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-21",
       "headline": "BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues",
       "category": "Order Inflows & Contracts",
       "source_name": "Livemint",
@@ -118,6 +102,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Livemint publication."
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers",
+      "category": "Institutional & Promoter Activity",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTXA1dmZiZXdyTFBUR0RLRmlMbzU3bWVQbUMwT0JaamZsdFYxUlN3MnZjU3YyVTdBOEx1VklrMF9FMVhnemQ3OXBxc0J3bGxjdGZfUXlFWXoyTVhPeHVnM1ZJejJGa181Mm9NZ0NOUnI2dW5McEFYUFhaMzdmZWlIcmdSZlU5VFhGVFlZT1hIQm1BX1ZadzhiaXFiNGItdzJPNHM0TDI4ZWVMYlJJVGk0Wi04VkNnU3c2LU1GMHdCTkp3V1NZazVMZmFRclU0dFlpX3pRZHFjSVZjZkdtb1Y1N3k3YmxaeWd3UWdyZVY4d3B5em9oelZjM2hR0gH_AUFVX3lxTFBLbmp3d2pXa1ROaGkxUU1HOUlQVmlnTnJYZHpqVVo2Tm80Zzl4NzlRN0RpOWE2ejdWazBNay00cUlqZGhlUUs3U2stN2dGbnZJd3psejZDbXM3aTkzODJzcXhHNTdMbEFCR1p1c3Q2czVvM2VtdTVHVzdMcThpWFY4UTNCVmpGWDhzd1Q1T1dUMXRtVFliSGRTdGJ4TU9wbDJhX3VNNHdCaVY1eGRCRm1uZEU5TG9qWWNlTU5YSHdOUHQzQTVtVk5uMXdFUk9pcjNDS2F4U3pfTlNfcVJiVC1laTVwMXIwd1ljTkJOemxLNkNwNDhXWXM2SWVLdi1xSQ?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Moneycontrol.com on 2026-12-21. Corporate development in Institutional & Promoter Activity.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
     }
   ]
 }
