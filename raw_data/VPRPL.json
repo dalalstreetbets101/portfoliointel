@@ -2,16 +2,16 @@
   "ticker": "NSE:VPRPL",
   "company_name": "Vishnu Prakash R Punglia Ltd",
   "sector": "Infra & Railways",
-  "news_found": false,
-  "ltp": 22.73,
-  "change": -0.69,
-  "change_percent": -2.95,
-  "prev_close": 23.42,
-  "fifty_two_week_high": 63.8,
-  "fifty_two_week_low": 22.5,
+  "news_found": true,
+  "ltp": 22.14,
+  "change": -0.59,
+  "change_percent": -2.6,
+  "prev_close": 22.73,
+  "fifty_two_week_high": 63,
+  "fifty_two_week_low": 21.95,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-17) Vishnu Prakash R Punglia Q2 FY27 Results: Net Loss ₹25.3 Cr [Alphave]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-17",
+      "headline": "Vishnu Prakash R Punglia Q2 FY27 Results: Net Loss ₹25.3 Cr",
+      "category": "Financial Performance & Results",
+      "source_name": "Alphave",
+      "source_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVERwakRWbUQxYm9WTUluZ3E5RlM5T3F5ODVBcmVvWXhFNUhQZWxjZUZjOVIxNmxnSjQ1UGwwZzFkWWhSYm56bEtabGZaaXNBd1JwdW9rT2tTTS1PV3JjeVktdXNhRXZUZGI4Sk1nUVpNWmpEb0YyWWRGUEd3UThNTGNB?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Alphave on 2026-12-17. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Alphave publication."
+    }
+  ]
 }

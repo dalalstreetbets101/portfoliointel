@@ -3,10 +3,10 @@
   "company_name": "ITC Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 301.9,
-  "change": 0.9,
-  "change_percent": 0.3,
-  "prev_close": 301,
+  "ltp": 303.9,
+  "change": 2,
+  "change_percent": 0.66,
+  "prev_close": 301.9,
   "fifty_two_week_high": 409.5,
   "fifty_two_week_low": 252.8,
   "currency": "INR",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-23",
+      "headline": "ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort, expansion plan",
+      "category": "Capex & Expansion",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYkxqQXJ2aHQzbFhndU9DUzZHNFhLTGRmVGZCS2dfUEszOU8tRHNCTEhUNUo2cVcyb1hHQ2JSWXJZXzQ3dE14M2RVSFlMeDRPUXNSMHRnYWJOT2ZxRTE2a2FoaHl5bDFaRzk5eXFSVmZzUFhGRG1ISUNVbTE0Y2xwc291SDliS2ZNdGR2NFI4RW9laUVoY1RmQnFCQlRlYXMyLU1FVVA1Nnh4bzlLM2FxV0QxVVU4V2ppTnRnWlZweGp0S1RiYV91T3o5eEVFUUtnYUVUMVhVWEY5X1lFQ0FhdHBQSWlkUzFJQnFWbHczc083VVZRdWtOM1JpSGpiZF9sdm9GREk1Wk5WZ9IBjwJBVV95cUxOTDF2WVdfOXNpdXZ2VlhUTjVsU0VqM1lKSjluZW9yel9HNUx1SXRVclJRY1NQUDJuY09xNzlyZmJZSkhXNmRyZnF5amM2dVRsRmgzMmFMdklLUzlHZnM0Q3VwSjRmZ2lBN1N6MkZ2LVluRE5XbXNkOVlIUTdQeEhUSGp1UlB5b19YZVhQOGQybGY5UmdyaDVkcEJPaC1FaHMxZnZXdlllQ1hwRDd3SDd6cG9GdElPa09CS2dnelR3d3BSVFpBaWZJSGsxeEo0MzZZUVliOFIwUG5mU3gzMHVfVGQ5R3FrY0RUaVNNaFdGZXhHaFFUYmJLRzNsNnJZYWZQWmJRTHRhcXhrLVhidnRR?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Livemint on 2026-12-23. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
     {
       "date": "2026-12-20",
       "headline": "Cigarette Sold Above MRP: Aligarh Consumer Commission Holds ITC Liable For Retailer's Unfair Trade...",

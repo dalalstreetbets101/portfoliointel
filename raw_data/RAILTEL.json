@@ -3,15 +3,15 @@
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 234.17,
-  "change": -2.64,
-  "change_percent": -1.11,
-  "prev_close": 236.81,
+  "ltp": 237.81,
+  "change": 3.64,
+  "change_percent": 1.55,
+  "prev_close": 234.17,
   "fifty_two_week_high": 391,
   "fifty_two_week_low": 220.06,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-18) Railtel Corporation Of India Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends [BSE]",
+    "direct_company_news": "(2026-12-21) Live Ups Battery Tenders In Railtel Corporation Of India Limited 2026 [Tender247]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-23",
+      "headline": "Nearly 80% of RailTel’s Rs 13,000-crore order book comes from outside Railways: CMD Sanjai Kumar",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNFA0bmZDX1ZtdXFScVp4TUV4MGV6WmRPNDRyT3BSdnpuNWMtWUFrcHFHMEs2QjR5OW5QQ3lLUjhCLWtDc18ya1N4NmtWYy1wSXhYeTJMd3ZUb0NmdTgxdVBmLUp2blpBWjhzYWxSS2ROWTdqOWI0ZzR1UVdaMUJVcjJOeExEV0FnTFRaWnVPU1g2UUVneDNSeHpNUjRuOXZHOG5YVGg4S0Y5OVRMaVFVZG53NEE5eENYRzlQRXFnR1YzaWJvMlFzRGNiT1dYMHBDaktvMFZoZ1UweF9ONXM4RGtrOEszWUVHd3YzdnNrbmLSAfYBQVVfeXFMT0o4UkFfeFRkM0VUXy1QU2FEMXRMNmZfTmJmTEFNZU1COUNYU0N2bVlCNklUNlZZNTFLemplNWdsWHlNRlRsVV84RkFkb0VZNGZsblFFY0I1a25sNktwU01kUHZaVWpiWVgtZ1h1a1FjUWphWDM3aHFYam1TajFvd1NkQmdYSWNpU1JLdG8xeGMyQ1drWnpBUDlETGRNYjlaUXR3NS1jMHpEdlFnMVBuUzJtZF80ZC1udWVOUGNMVXJfVkV0TU1faENxZnRQWEJTYzRidFpIRk5UVS1BMFNSNXRwWGFxa0RvdXgxOW8xUUZ3UXNicTZn?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Moneycontrol.com on 2026-12-23. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
+    },
     {
       "date": "2026-12-22",
       "headline": "RailTel Corporation of India Ltd has secured a work order from Container Corporation of India Ltd for the implementation of a Smart Terminal Operating Solution at the CFS Dronagiri Rail Terminal in Navi Mumbai. This order is valued at ₹47.85 Cr (including ta",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Tender247 publication."
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Railtel Corporation Of India Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends",
-      "category": "Financial Performance & Results",
-      "source_name": "BSE",
-      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVB4MXBHYVlIYjB1X3lNYkppdnVOR3E2dW5DcGx6aTVIRDFyczlWUGYtQmRINXMtV2pLYjlNRnVMSlM3RHlnSTAwb2pvWnBUZzhiWHBhc2RSUnZORHRDRW5tcVBLUFp2TFZfWmlaRFdTQmxHc2NWTzI4UGxoRVRXaElsb3hRWGRuMGNMZUQ0bjl5YUthZVdFaHZPR2FkdjYwN0ZPSmlNNEZ1Wl93NXVpOTg2Yw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by BSE on 2026-12-18. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from BSE publication."
     }
   ]
 }

@@ -2,11 +2,11 @@
   "ticker": "NSE:TATATECH",
   "company_name": "Tata Technologies Ltd",
   "sector": "IT & Telecom",
-  "news_found": false,
-  "ltp": 663.1,
-  "change": -0.65,
-  "change_percent": -0.1,
-  "prev_close": 663.75,
+  "news_found": true,
+  "ltp": 657,
+  "change": -6.1,
+  "change_percent": -0.92,
+  "prev_close": 663.1,
   "fifty_two_week_high": 891,
   "fifty_two_week_low": 507.4,
   "currency": "INR",
@@ -16,11 +16,28 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-23) Tata Technologies gets income tax demand order of ₹184 cr for assessment year 2025–26 [The Economic Times]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-23",
+      "headline": "Tata Technologies gets income tax demand order of ₹184 cr for assessment year 2025–26",
+      "category": "Order Inflows & Contracts",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQR0tKbTFUa085YWpfYWZUTFpiY3hKOVB2ZU5IRC1STzFJT1ZsVWFGYm8yTGxfNFdHTTViWXZtZEwySFJsNjdWemFFMjV2NHJVSi1VbklCYTJGcVBPUzhMOTBmRXpDYUlOODEwLVB1WVd1VWMyX3h3RXdCSTAzZG1MZUhKSDhHMXNVMThvd2JrOFJzekpuTGg5SzlQYUwzS3VQTnpIMXo3NG1DVmtoT2pCSDhVV0VDQW9IYzcteTM1QUw4UFRQWjc4anh3dS04Y1F6eXZJdzg5XzhUbVkxVWdpQXpDSWN6YnVLdWxYSkltMmotWXR1WWI4TzJLZ9IBgAJBVV95cUxQOG84VzRyR0p0eHhPYkZiVmNjajRoYmlIRTVnQUxTcXM2a0hNdkZRSVNKZkFobVZNcnFtWWpXY0dXZEdVTnY1dEZtdmlZLTZSdlg0TVdnMkM2c0U2aFBBTXNGXzhjN2dMekRrTHVkeFVoSURxb3NHS19oTHZDZ1RxbXo0aHEwLVdhS1JETDJtemUxbVg2aEh1T2VZdDRmVWR6YncwWlVkeVdTMjJ4UjRSSnl0b2JxNG9sMkNQMmFYbTloV3ZQZUVBSlRZVHpHRnh5ZmRjeVB0VXJzVHJUVjFBQW5idlJyT1RFR0RPLUN1ZHF0eDA2QlNESktQcDA0eW1n?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The Economic Times on 2026-12-23. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Economic Times publication."
+    }
+  ]
 }
