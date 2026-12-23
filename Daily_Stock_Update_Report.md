@@ -9,8 +9,6 @@
 
 | Stock | News Count | Sentiment | Risk Level | Most Important Development |
 | :--- | :---: | :---: | :---: | :--- |
-| **NSE:NHPC**<br>NHPC Ltd | 7 | Neutral | Low | NHPC Ltd - 533098 - Update Regarding COD Of Part Capacity Of 50 MW (Under 1St Phase) Out Of 600 MW NHPC Solar PV Station At Khavda, Gujarat Under CPSU Scheme, Phase-II, Tranche-III |
-| **NSE:RELIANCE**<br>Reliance Industries Ltd | 7 | Neutral | Low | Reliance Industries Ltd - 500325 - Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 |
 | **NSE:BBOX**<br>Black Box Limited | 6 | Bullish | Low | `Order Inflows & Contracts` Black Box may hire 1,000 workers as data center orders grow |
 | **NSE:BCPL**<br>BCPL Railway Infrastructure Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` BCPL Railway Infra bags Rs. 54.57 crores work under Asansol division of Eastern Railway #BCPLRailwayInfrastructureINE00SW01015CivilConstruction #BCPLRailwayInfrastructure #INE00SW01015 #OrderWin https://t.co/F8WCC3LzEv |
 | **NSE:CEIGALL**<br>Ceigall India Ltd | 6 | Bullish | Low | `Strategic Corporate News` Ceigall India IPO: Listing Price, Listing Gain & Share Price |
@@ -19,9 +17,11 @@
 | **NSE:INFY**<br>Infosys Limited | 6 | Neutral | Low | `Government Policy & Regulatory` Infosys, NHAI among top 10 corporate entities named in GST irregularities |
 | **NSE:IOC**<br>Indian Oil Corporation Ltd | 6 | Bullish | Low | `Corporate Action & M&A` Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares ₹3/share payout | Check record date |
 | **NSE:JIOFIN**<br>Jio Financial Services Limited | 6 | Bearish | Medium | `Corporate Action & M&A` Jio Financial Services, Allianz invest ₹100 crore in 50:50 reinsurance JV; shares fall 32% YTD |
+| **NSE:NHPC**<br>NHPC Ltd | 6 | Neutral | Low | NHPC Ltd - 533098 - Update Regarding COD Of Part Capacity Of 50 MW (Under 1St Phase) Out Of 600 MW NHPC Solar PV Station At Khavda, Gujarat Under CPSU Scheme, Phase-II, Tranche-III |
 | **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Oriental Rail Infrastructure secures supply contract from ICF, Chennai |
 | **NSE:POONAWALLA**<br>Poonawalla Fincorp Limited | 6 | Neutral | Low | Poonawalla Fincorp Ltd - 524000 - Announcement under Regulation 30 (LODR)-Newspaper Publication |
 | **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Nearly 80% of RailTel’s Rs 13,000-crore order book comes from outside Railways: CMD Sanjai Kumar |
+| **NSE:RELIANCE**<br>Reliance Industries Ltd | 6 | Neutral | Low | Reliance Industries Ltd - 500325 - Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 |
 | **NSE:SBIN**<br>State Bank of India | 6 | Bullish | Low | `Corporate Action & M&A` SBI MF acquires 44 lakh shares worth Rs 711 crore in this multibagger stock via block deals |
 | **NSE:SJVN**<br>SJVN Ltd | 6 | Bullish | Low | `Strategic Corporate News` SJVN shares surge 26% in two days after hitting upper circuit amid heavy trading volume |
 | **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Sterling and Wilson Renewable Energy bags ₹2,520-crore solar and BESS orders |
@@ -807,14 +807,6 @@
 - **Short-Term Impact:** Reported by Kashmir Life on 2026-12-21. Corporate development in Capex & Expansion.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** 13,800 Contract Workers Engaged in NHPC Projects Across Jammu Kashmir: Centre
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-21 | **Source:** [Kashmir Life](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2dpTnFWenowR2h5OUx1Zi1Hd1hLRHl1NlVFRy1YaFVUZExUR1BZSU1XMFdkS2JKZG1pRUN0V09aNENfYUo4dkp5WFUzTWY0OFp1bWN6MEZaQXNoOUtuMHFfVWowOEtzem1QSWRpT1JBdGZIZ2FjeWY3bW15X01ILTdTM1NSYjFiQldZUEJhcUJhalFQYkc1bmN0UXJBSktjQzJWaGFBOE8yYlU?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Kashmir Life on 2026-12-21. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:OLECTRA - Name: Olectra Greentech Ltd (LTP: ₹1029.4)
@@ -1143,14 +1135,6 @@
 - **Date:** 2026-12-19 | **Source:** [BusinessLine](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTDMxNmVsdW5La2NPWjUta2tuV0psVEVsb1plZ0NhaURWaEhTaHVjMERmdVdpVjFNMlc1RlMyRVM1eHhQYjNvaWd6elhvMHBPXzI1WVpkTEVEcENpQkJWc094Yjg2U0tnWU0xQjdNTTZDTnpjS3Q4MkExS0xtRHZkRTBGaVRtYkNVM2FnNFpwdFlsMF9oVURldU9JbmpwaWJUM0ZnMWNLNndLS3A1OUdEN0tsZW1weUtTUGg0aFZKd25VRXlaaHV3WXdrTUh1TlZHclHSAdgBQVVfeXFMTmZDeE50S05tTmVTQ3BQSmhNV1RzZERKX0xWcWNwRUZQYkVFUU1lTGJURE54aDJwU2RiVFNXOWpfY0VGdW93aGw3Qi1IZGUyNTRRSVZVWTNfcW5IMXAwNGFSWnJfbjhSTVhRTnM3NVdpOC1UUE1ZTFI1dm4xQm5QYUJOWHV2QXFBNHNSV3hKNTVnUlctenpkS2p1NGNTQk9tUjZTOUxFcG5fUzNDY1ZiUkhCQjZHdnpaWjNTaVBUN0RxV0piNWxNZEgzb2pHZU5lMkpoYUp1Z3Fx?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by BusinessLine on 2026-12-19. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.12% stake each in Reliance Industries?
-- **Category:** `Institutional & Promoter Activity`
-- **Date:** 2026-12-19 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMijwJBVV95cUxPZUFaR00zSkw2cEpsQXd1WUcweGJJdkJ1UXlLTXFEVHdzX2U1QUx1SV9pSFJSaXJ1S0VBMi0xNnRGbWhmM1ZTSlJKWmMtZVlIc2hhclp4VWpzYmZyaDZDWFVDN05welZua1F5ME5oN09zRnFwc2JlVzZCd3hxNXAzZFVrLVZTWFY5ZXBwOG16eXFWY1cxcUtvb3B3Vm04SXdqU0MyQnFLb01HVjNMSlZDREh1MjYzSDhXd2dlanRnQ1FlZEF5eUh4S2dodDd4cFlXMjNFUFBmSlFqTzU0dHRleUg0T2xPZzhzeEtDNVhoSGhoZVhCYjZfZWs4aGY2cS1UTDZJWEFOQ0xCcGRHekZj0gGUAkFVX3lxTE9iUkRRVUZlWW8zT1BuWDh1THN6M0FRM28yY0RqSXJfVVp2ekQtSTAydG1yYlFwTzhMdHlVeGxTRno4SlFhcVZvLTNGaktZVzR6RUlBU0J3ZTJ1RGpGdFJETEY2a01fZHZ1WHpweFEyZmdiYlBXYnFxQ2x5Vm1jTHZ3UExHb0JUMGpMT3FRNHlGS19CSUZ1WGREYUVRSnh2bjBpS05kUFNFWmx2VW9LMXpseE1IaDdkcFVNZzJXOE1KUDY5LUxMblhCcm9uWU5RU2txSUlpYmY1Y0pHRWlSMzljVEZSalZqNEFocVdOdXdzVWd0WTNfYklVc3EwUDFBWGVPRHU1d2h1VEJweWVnN055QlVTRw?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Livemint on 2026-12-19. Corporate development in Institutional & Promoter Activity.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---

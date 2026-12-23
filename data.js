@@ -1920,22 +1920,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Kashmir Life publication."
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "13,800 Contract Workers Engaged in NHPC Projects Across Jammu Kashmir: Centre",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Kashmir Life",
-        "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2dpTnFWenowR2h5OUx1Zi1Hd1hLRHl1NlVFRy1YaFVUZExUR1BZSU1XMFdkS2JKZG1pRUN0V09aNENfYUo4dkp5WFUzTWY0OFp1bWN6MEZaQXNoOUtuMHFfVWowOEtzem1QSWRpT1JBdGZIZ2FjeWY3bW15X01ILTdTM1NSYjFiQldZUEJhcUJhalFQYkc1bmN0UXJBSktjQzJWaGFBOE8yYlU?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Kashmir Life on 2026-12-21. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Kashmir Life publication."
       }
     ],
     "canvas_categories": {
@@ -1944,7 +1928,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-21) 13,800 Contract Workers Engaged in NHPC Projects Across Jammu Kashmir: Centre [Kashmir Life]",
+      "order_inflow_changes": "(2026-12-23) NHPC IN FOCUS Co crossing its 20, 50, 100 and 200 DMA in a single session. Additionally, the tariff petition for the 800 MW Parbati-II project for FY 2025-29 is now at the final stage, with the order reserved by CERC. A favourable tariff determination could be [X]",
       "demand_cycle_changes": "(2026-12-21) NHPC Operates Six Power Projects in Jammu Kashmir With 2,250 MW Capacity: Centre [Kashmir Life]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2757,22 +2741,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from BusinessLine publication."
-      },
-      {
-        "date": "2026-12-19",
-        "headline": "RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.12% stake each in Reliance Industries?",
-        "category": "Institutional & Promoter Activity",
-        "source_name": "Livemint",
-        "source_link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZUFaR00zSkw2cEpsQXd1WUcweGJJdkJ1UXlLTXFEVHdzX2U1QUx1SV9pSFJSaXJ1S0VBMi0xNnRGbWhmM1ZTSlJKWmMtZVlIc2hhclp4VWpzYmZyaDZDWFVDN05welZua1F5ME5oN09zRnFwc2JlVzZCd3hxNXAzZFVrLVZTWFY5ZXBwOG16eXFWY1cxcUtvb3B3Vm04SXdqU0MyQnFLb01HVjNMSlZDREh1MjYzSDhXd2dlanRnQ1FlZEF5eUh4S2dodDd4cFlXMjNFUFBmSlFqTzU0dHRleUg0T2xPZzhzeEtDNVhoSGhoZVhCYjZfZWs4aGY2cS1UTDZJWEFOQ0xCcGRHekZj0gGUAkFVX3lxTE9iUkRRVUZlWW8zT1BuWDh1THN6M0FRM28yY0RqSXJfVVp2ekQtSTAydG1yYlFwTzhMdHlVeGxTRno4SlFhcVZvLTNGaktZVzR6RUlBU0J3ZTJ1RGpGdFJETEY2a01fZHZ1WHpweFEyZmdiYlBXYnFxQ2x5Vm1jTHZ3UExHb0JUMGpMT3FRNHlGS19CSUZ1WGREYUVRSnh2bjBpS05kUFNFWmx2VW9LMXpseE1IaDdkcFVNZzJXOE1KUDY5LUxMblhCcm9uWU5RU2txSUlpYmY1Y0pHRWlSMzljVEZSalZqNEFocVdOdXdzVWd0WTNfYklVc3EwUDFBWGVPRHU1d2h1VEJweWVnN055QlVTRw?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Livemint on 2026-12-19. Corporate development in Institutional & Promoter Activity.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Livemint publication."
       }
     ],
     "canvas_categories": {
@@ -2784,8 +2752,8 @@ const stockData = [
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
-      "institutional_activity": "(2026-12-19) RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.12% stake each in Reliance Industries? [Livemint]",
-      "promoter_activity": "(2026-12-19) RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.12% stake each in Reliance Industries? [Livemint]"
+      "institutional_activity": "(2026-12-23) Promoter entities transfer 50.94% stake in Network18 to Reliance Industries [The Economic Times]",
+      "promoter_activity": "(2026-12-23) Promoter entities transfer 50.94% stake in Network18 to Reliance Industries [The Economic Times]"
     }
   },
   {
