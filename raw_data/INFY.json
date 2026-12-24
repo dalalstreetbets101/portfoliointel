@@ -14,7 +14,7 @@
     "direct_company_news": "(2026-12-24) Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 amid rupee appreciation? [Livemint]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-23) Infosys, NHAI, eight others named for GST irregularities [The Economic Times]",
+    "government_policy_changes": "(2026-12-23) Infosys, NHAI among top 10 corporate entities named in GST irregularities [The New Indian Express]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -23,6 +23,21 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "Infosys Ltd - 500209 - Disclosure Under Regulation 30 Of SEBI LODR Regulations",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/42898a8b-c13f-49b2-a855-e6450b482feb.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 500209.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
     {
       "date": "2026-12-24",
       "headline": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
@@ -89,6 +104,22 @@
     },
     {
       "date": "2026-12-23",
+      "headline": "Infosys, Deltatech Gaming, NHAI among Top-10 Corporates Named in GST Evasion Cases: Govt",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Moneylife",
+      "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjBtVWlWNFVNWEpSZlNBZlJsRHI4RlRHdF95cE92aDk1b25VQnUxYTF1ZDAwT3dhSHZXc0pPS2JyNEdMWVd4dUROZHlucTZaNnJzeTFnRFZJS0JXeC1CYlFmZ0VRTWhCTjg1YS1LMFdkOEMxNVFpYkRZbl9YRUJHaW1ySXdIX091aV9hUVRVeVRuODUycHBOOVpSVURTaHVDcE1oUE1oSmNxWVpnOE9DLUZka1dYcEE0cXNhMVRZZ2JIT1otS0pB?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Moneylife on 2026-12-23. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneylife publication."
+    },
+    {
+      "date": "2026-12-23",
       "headline": "Infosys, NHAI among top 10 corporate entities named in GST irregularities",
       "category": "Government Policy & Regulatory",
       "source_name": "The New Indian Express",
@@ -102,22 +133,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The New Indian Express publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Infosys, NHAI, eight others named for GST irregularities",
-      "category": "Government Policy & Regulatory",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbW05bFJoRTdtVjFNeHF2aXR2RXRSYXRGUnI3eGxSbThpckxOSTZYX083Rk11YUJlSTRRcGJJeFMxMUdRN1FSaVU3bVZBeWRLY0NCYUpmQmdKUDAya0lTRG04Wnl0bGhTYTQzazl1QnNrN0l1T1VRdkp5RWJMM1c2ZVpTUjZ5OEZrM2dXdVJjenRZbXU5YlBRRWFyVzZkb2R0VFQ2UlZOQ0pkSW8yVkgtTnFGU050eDJzOGNz0gHAAUFVX3lxTE5kTjNIMXlWYTRFWlJYVk5LUDY2QmJqbGxfTEJMTWw5dGFwa050bFZud0RHRndLUEd4ZnNkWUpWenAweEVNRFZfM215ZEhoWWtVYmpPWXFnZUQzQXFyeGJodGotZnZiUHB3UzVZSjVhUkZxZzIzSDlUSHMtUXpvREhfSllpTW5QaVFrc1R2MG1SN1pIaHFyZE93U0FGWXNCdmw3Rk9xY3FJeC1lZzVFSDVHSkw2ODlPU28wRnY5NThEOA?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-23. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }

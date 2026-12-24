@@ -11,18 +11,34 @@
   "fifty_two_week_low": 444.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-24) Black Box plans acquisitions to support $2 bn revenue target by 2030 [Business Standard]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-21) Black Box may hire 1,000 people as data centre orders grow beyond US [Business Standard]",
+    "order_inflow_changes": "(2026-12-21) India’s Black Box May Hire 1,000 as Data Center Orders Grow [Bloomberg.com]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-12-22) Sanjeev Verma - Whole-Time Director & CEO, Black Box shares his perspective with CNBCTV18 [Essar]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "Black Box plans acquisitions to support $2 bn revenue target by 2030",
+      "category": "Financial Performance & Results",
+      "source_name": "Business Standard",
+      "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUhONjNTUkdWcmJPNWg2WHNNV3dtbmZuNHRacXpoZ3Z4ZS1BLWZvWHNhb2lKc2xyMXRfMnVYRXFzYjhldmJFWEZsYVZvWUlLbjJRZXF5MWhOeDFvcDd5YWVQNHROOW5ZM1ZmUGJnb01RZmZsR0tHb2VSSm1reDQ3TWRsZXYyOTN5NloxUzNmcWZiRUt5U0NQWlRrRjBGTWFHMTRYUGpKenZQams0SHZwVzVIbllxQVRwcENHOXoxTkhueHZaZklKM1NpRTlNRnpQUXfSAdcBQVVfeXFMTVJNTGFHZ1hBMzJoNmRRNUQxMm4xeVVMRlZxOExIbzhZTUQzeXBBRV9sQUgxOWZvWHEwNmt5elFpQjZkRkxEUVl5N0xyVXJmdGtwYnRLWlVfdjRxOWNVSW9vdjBpampJMmo5UXRRX2JkS0NWeWVpSGpnbTJMeGw5R18xeExzdk1YVEZOZ3dSUllaTkJ0QW9Ma0xpMDAycWQ4djVnVHYyaFBxdHlOLS1WbWctRmtnQUx5VkJ0cEd0a25kcGt1Q1otbUJwMTk5QW0zNlZ4VFI0WFk?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Business Standard on 2026-12-24. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Business Standard publication."
+    },
     {
       "date": "2026-12-22",
       "headline": "Black Box may hire 1,000 workers as data center orders grow",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Bloomberg.com publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Black Box may hire 1,000 people as data centre orders grow beyond US",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZFdfNkZwc1BLNDZEYi05ZDVwanFpb2xKTGEyd1d5NnMybGxPOGZYQ29VQ1ZVd09NbjcxVGMtS0dnS3RLamJMOHhHMTZtZGJUZUJUVXExdXozT1U3MDdaTWR5a2pjbkxkUFhVVTV5SS1JR1luRW9wbWlnQ3NSV1FoMzZ4Tl9rZjEwQ3hKWnk1bG1fRXJYNUQzWjFNVWF4ME1ybTRpS054U2lEQkEyRzBXUlE1N3VnZFdsdlJtMjFQdlhFUW5nQTB3RmNHeGtrcHNaRjVN0gHYAUFVX3lxTE1ZeGpXRGJ3czlaYW5pQjV6dksxa3A4NGEyRkFUekp0YjNWWXJrZk1QODhZQmNFYmQtVmllMGtZcjRhWXhSb24xVkhFY24zczAtUjNzYllvWXRwdERQa093N2wyaDhxeFNOWkpXVElVMFd3S3QzaERWUEZ5VDA5TnAyZkZiZXhnSHNxZDlPS3VSc2JuQ3IzUDJlN3dJcC05RW1PWGRxRWFwaVdBbnNDR2ZlSmE1VUE5WF9ZanFfSkppNnpqMjBMY0lTdFhYeVVfTk51WGpFNlhmVg?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Business Standard on 2026-12-21. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
     }
   ]
 }

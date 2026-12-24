@@ -17,12 +17,28 @@
     "government_policy_changes": "(2026-12-19) Tata Power over Waaree, Premier Energies: Bernstein flags risks to solar stocks as rooftop subsidy nears M [The Economic Times]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-24) Tata Power Launches BESS-Integrated EV Charging in Maharashtra [Rediff MoneyWiz]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "Tata Power Launches BESS-Integrated EV Charging in Maharashtra",
+      "category": "Capex & Expansion",
+      "source_name": "Rediff MoneyWiz",
+      "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFU4RFcyYTA2N2xCTTQxSF9VaDhyZFVsYzRGQWNnSmNFb2lmVDZ0eUUzNkozRnh1X3JhWUoyMFpMNW4xSVpiVk9qV3NNTHJVN1hDMnVDV0RBdTZXQ2gtNG1MOEUyd2NvYjN1RHJBdnA4MkVia0lza2F1bUI0cDFFbVdaSnRLbTZXTzBETmtXcHN0VVlBU0pULUVBXzA2WG52Sl93VzNkcEJIbmFWcV9QU241Tlg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Rediff MoneyWiz on 2026-12-24. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Rediff MoneyWiz publication."
+    },
     {
       "date": "2026-12-19",
       "headline": "Tata Power over Waaree, Premier Energies: Bernstein flags risks to solar stocks as rooftop subsidy nears M",

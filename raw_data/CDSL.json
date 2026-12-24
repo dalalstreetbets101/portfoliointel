@@ -11,10 +11,10 @@
   "fifty_two_week_low": 1116.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-21) CDSL notified the Operational Guidelines for Extension of Client Unpaid Securities Pledge (CUSPA) by Trading Members [TeamLease RegTech]",
+    "direct_company_news": "(2026-12-24) How can you view bank FDs, RDs, shares & MFs in 1 statement? | CDSL launched Extended eCAS on Dec 24 | Inshorts [Inshorts]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-19) SEBI, in association with BSE, NSE IPFT, CDSL, MCX, MSE, NSDL and AMFI, continued its collaborative investor awareness initiative “Samajh Se Investing Simple” on Day 3 of the 2nd edition of Uttarakhand International Trade Expo (UKITEX) 2026. The joint I [X]",
+    "government_policy_changes": "(2026-12-23) CDSL Share Price Edges Lower on Wednesday; SEBI Approves New Governance Rules for Stock Exchanges and Depositories [Kotak Neo]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "(2026-12-23) CDSL Hits 20 Crore Demat Accounts, India’s Investment Revolution Nears 25 Crore Milestone [Free Press Journal]",
@@ -38,6 +38,38 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from X publication."
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Bank FDs, shares and mutual funds in one statement: How to check all your investments online with CDSL’s new facility",
+      "category": "Capex & Expansion",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNExUc0U3NTF4YmJmTGFIWHllTDJBc2tpWjRmekRsT0cxRW0xeE1EQW5mMTNzNGpKSlNXX2V4aF9LWXJidGNpX2pEMmdIQ2ZKYWk0RXZXd183Y0E0UjRRMEY4YlBheGc2MjV6MURQZU9rVjQyaW50aUx1V2xBSDlNaHAxSTJUQlZSQ0plOGszX203RGdFdi1ib2NXMl9TMGJuQ3ZvUm1hY3BYRmdnT0NlSFZ4UTBaQzNoQkozcm5zU0hZTHNsRXVmbzJqNFByNWJucVNCOTh5ckJENnpyWlRXVXE3Z0p2QmFhektUOV9TcFRudGdLWmRqY0syaVIweFE3ZEFVZGxwYzZnMUgzNGw5b9IBlgJBVV95cUxQN0VNMHBreVplT3hyYTlObDhOMXoxa2RqQTRoLWJHVFQ0amdRdTZmZEYyN2paWkV2bkxlYlM4cklfeXJfdXZwTnAza0ZudW1wQ05lNDRkUmprWmdPVmxucE15NGxtMW5tbFpQek5BNVJGSktOcEpGN0kwRjZ5dEVKRTVJUkRRRlBoSjZHajBaeHUzNXVBa1o5dm8zQ0NqS1F6TGlrbDNzQ1pDQnBvMnctM0lEdEd0S3ZyRURQQnlaTTJVQ3BlczBWZEhqUmFKNWJlUmlwQ1puMGpGRV9GRnV5QnVBSEZMX2Vhd05Dbkg3ZzcyOXVfNWRYUVZkZlpDRFFjSzhZRUo1bTMzbUFwQWZGUWhmMTh0QQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Livemint on 2026-12-24. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "How can you view bank FDs, RDs, shares & MFs in 1 statement? | CDSL launched Extended eCAS on Dec 24 | Inshorts",
+      "category": "Strategic Corporate News",
+      "source_name": "Inshorts",
+      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmNWRC14RnEyaldHbTJDR3kzUEJzNnQxUXg3X3cwOXFCakhZNjJiUVRQaEhvUTlhMUdLUkJxZTgteGJDR0tWbDgxWV81dGNjUU5wOGd4NFg2a1llMUpUOVhaR05jamlNb0FLMXdQNkFBd2ZOdy1VMGpyY3ZSWTFwNzZzNnZmdkZweEVEM3c1X3BKMEpEV1gwSE5YZkI0VGswc0NyZmJYTdIBrAFBVV95cUxNU003ZnZCamktRm1HSGdHeEpBd0lHWE1MN2N5bGNLTXZXV0JyOUtTSUJlR0k5NXMxdUpZZWRXMkVrbzBiXzV3QU96UzY0UU5KY0hNa2pXREc4RTBfd1dDWjk2alpXaHRNNDJBZ2JxNFlQaUVWTldLajlpMjI2RXl1OHZmWk85VWlZU2R6OGhVNWR4R2t3c1RhYVVwOGhHMVl1dUZHclVjZGRTWG1J?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Inshorts on 2026-12-24. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Inshorts publication."
     },
     {
       "date": "2026-12-24",
@@ -86,38 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kotak Neo publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "CDSL notified the Operational Guidelines for Extension of Client Unpaid Securities Pledge (CUSPA) by Trading Members",
-      "category": "Strategic Corporate News",
-      "source_name": "TeamLease RegTech",
-      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVm40VHY4SUViN0hTS2pzUG9yM0RkQS0yOWN0d0RVSjZnbms2MmsyLWNuT2JhWmZ2WVVkMmpJVDBlTTBjZHF5dnJxZ2pFNVlocjJDQU1PRTl1RFF4bERKT1pMUDlHa1ViMkF2enpFYl9tcV9FY2lEU3dWYmlLaWtNLXUtaTVjT0hEcmFCcVg5emZCVGVoenBOZDNleF9qTnpvOTZtRVJqVndXOEZaQUJnamo3QThYRWdyNHZQcF9vbw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by TeamLease RegTech on 2026-12-21. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from TeamLease RegTech publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "SEBI, in association with BSE, NSE IPFT, CDSL, MCX, MSE, NSDL and AMFI, continued its collaborative investor awareness initiative “Samajh Se Investing Simple” on Day 3 of the 2nd edition of Uttarakhand International Trade Expo (UKITEX) 2026. The joint I",
-      "category": "Government Policy & Regulatory",
-      "source_name": "X",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sUnhfS1ByM3llY3I1cnFzUHp3NGkzbVJMNW0zWkYwU0tsTUZCdFh6VE1KLU9XUU41a1ljZTBTWmN1d3E5R1JsaWhlYTd5dWUwZFYzbm1XUmQ3MTd3eGc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by X on 2026-12-19. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from X publication."
     }
   ]
 }
