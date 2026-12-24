@@ -2,16 +2,16 @@
   "ticker": "NSE:PPL",
   "company_name": "Prakash Pipes Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": true,
-  "ltp": 191.58,
-  "change": -1.5,
-  "change_percent": -0.78,
-  "prev_close": 193.08,
+  "news_found": false,
+  "ltp": 191.44,
+  "change": -0.14,
+  "change_percent": -0.07,
+  "prev_close": 191.58,
   "fifty_two_week_high": 334.4,
   "fifty_two_week_low": 163.21,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-16) Prakash Pipes Share Price (PPL): Q2 FY27 Results & News [mcapital.in]",
+    "direct_company_news": "No material corporate news reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,22 +22,5 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": [
-    {
-      "date": "2026-12-16",
-      "headline": "Prakash Pipes Share Price (PPL): Q2 FY27 Results & News",
-      "category": "Financial Performance & Results",
-      "source_name": "mcapital.in",
-      "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FRVN1V3dvV1FnLXV3bXdLLUVQSHNTbmxmYUtnWDUzMVptM3RkQnA5RDJiSXlHYmJjbUprR3BiQkNiTU9LUEhWa3oyQlNOSFNad3Aw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by mcapital.in on 2026-12-16. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from mcapital.in publication."
-    }
-  ]
+  "developments": []
 }

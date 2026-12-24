@@ -3,10 +3,10 @@
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 204.5,
-  "change": 2.72,
-  "change_percent": 1.35,
-  "prev_close": 201.78,
+  "ltp": 203.1,
+  "change": -1.4,
+  "change_percent": -0.68,
+  "prev_close": 204.5,
   "fifty_two_week_high": 306,
   "fifty_two_week_low": 200.32,
   "currency": "INR",
@@ -17,7 +17,7 @@
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "(2026-12-22) Jio Financial, Allianz Europe invest ₹100cr each in reinsurance venture [NewsBytes]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -41,6 +41,22 @@
     },
     {
       "date": "2026-12-23",
+      "headline": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
+      "category": "Corporate Action & M&A",
+      "source_name": "Inc42",
+      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUVl0Y2JrZllZQW5Nb2hVcXd3UEt0dmRrUzc2SUZrRmxLZGxqdmttTElGdEd2M0pCMldwZ1d0QThiRDFCY1ZCTG5mUEEyQkNRZHhrbXphdUdDaFZ1NzEzdkZoTGtQeV85Qm1FU3ZyVmJNb1JCNUtFamhESFdaT2NvaURacTNJSzVsbjJDdzRoZWJaOWQ4QjY2Z3AwOVk1QQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Inc42 on 2026-12-23. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Inc42 publication."
+    },
+    {
+      "date": "2026-12-23",
       "headline": "Jio Financial Services shares rise after Allianz JV gets Rs 200 crore capital infusion",
       "category": "Corporate Action & M&A",
       "source_name": "Moneycontrol.com",
@@ -57,19 +73,19 @@
     },
     {
       "date": "2026-12-23",
-      "headline": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
+      "headline": "Jio Financial Services Share Price in Focus; Invests ₹100 Crore in Allianz Jio Reinsurance JV",
       "category": "Corporate Action & M&A",
-      "source_name": "Inc42",
-      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUVl0Y2JrZllZQW5Nb2hVcXd3UEt0dmRrUzc2SUZrRmxLZGxqdmttTElGdEd2M0pCMldwZ1d0QThiRDFCY1ZCTG5mUEEyQkNRZHhrbXphdUdDaFZ1NzEzdkZoTGtQeV85Qm1FU3ZyVmJNb1JCNUtFamhESFdaT2NvaURacTNJSzVsbjJDdzRoZWJaOWQ4QjY2Z3AwOVk1QQ?oc=5",
+      "source_name": "Angel One",
+      "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1Bpa2J5SWkwa2FUdjE2QWZpN1dDWncyZkdJVTJPSi02bEJzY1c0WVVIakNJbkRRcEprM1dGOTVqRlRXQW9pbXpVazBURjY1WWozc2Y1Ym1oOVN0SzJTME5WemZUYWpfSXpjb21WNGhlWnFrZTJFd0xkWnFjMHJkeFVOT2ZwRDRrX0did3VYdzFCVnhvWmtpeXhWVkM4NFJQb3dOTUlRVEZWZ2hxMlNYTm9Ma1pXekhVcVJXR3F2UlM4UFFRZlE?oc=5",
       "sentiment": "Neutral",
       "importance_score": 6,
-      "short_term_impact": "Reported by Inc42 on 2026-12-23. Corporate development in Corporate Action & M&A.",
+      "short_term_impact": "Reported by Angel One on 2026-12-23. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Neutral",
       "opportunities": "Monitoring risk factors and entry levels.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from Inc42 publication."
+      "hidden_implications": "Information verified directly from Angel One publication."
     },
     {
       "date": "2026-12-22",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Rediff Money publication."
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "Jio Financial, Allianz Europe invest ₹100cr each in reinsurance venture",
-      "category": "Capex & Expansion",
-      "source_name": "NewsBytes",
-      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUFEta0pCZG1hT3BwS2NRRHhrbnBUUmdKN3BJeDd4LVoxOXhQMjdza0VzcmFKSXIxRG1BaUVObmhnS2stTE16TUFrSEppY3ByOVBtbEI2TFRwSFdtTERRaWZSZ19aTkI3ZUxUOGtMNHFPOGFibnRMTEw1OVN6QnI5WXJYWmFnWGc1TFdwbjd3cWdaZVd0Q3FKV29WdHFqd2JaaEFWelYyYlh6WTBFTS10bGdXU1pJQ000NjhN?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by NewsBytes on 2026-12-22. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NewsBytes publication."
     }
   ]
 }

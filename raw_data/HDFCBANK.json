@@ -3,18 +3,18 @@
   "company_name": "HDFC Bank Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 865,
-  "change": 0.3,
-  "change_percent": 0.03,
-  "prev_close": 864.7,
+  "ltp": 859.8,
+  "change": -5.2,
+  "change_percent": -0.6,
+  "prev_close": 865,
   "fifty_two_week_high": 1006.4,
   "fifty_two_week_low": 669.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-21) HDFC Bank, RIL among JioBlackRock Mutual Fund's top 10 stock holdings in November [The Economic Times]",
+    "direct_company_news": "(2026-12-21) HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More [NDTV Profit]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
+    "government_policy_changes": "(2026-12-24) Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute [Free Press Journal]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute",
+      "category": "Government Policy & Regulatory",
+      "source_name": "Free Press Journal",
+      "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbk5VdnFFMWdmT3k4UGctTlBfd29GRXdMaUo1c0pXclRjeUI5MVJRUlFQdWMzVWlkZ2FBSjJlNVV5Z3VfdXZQaDdFV1hnWDZCTVN3Y3hDMFN5NGZUS3h5RTlhLXU4eHBod3d4bF9jTTRFZnRpVVJEb3YzT3FnbnFaWHNXYVdVekN1Z1l4MFN3bGNUczc0TVV1cGlUYnJIWk5NWVhWU0U2NFVDdmdWUjZ2dmJrNEl5Y2JPM21WZjJ3Y2VlSXBFUGZNZ1dxdklMZFZ0TThRb0VnYTlxZzVZUlc4RVdaUzNfMzJpampJTi1EbFFNczhkUmfSAfsBQVVfeXFMT0Z4ZkVWaXdxN0UzZ3lNR25YczcwdEYzX3h1X1ZKRzdxdzFINTlBN2I5bFFFRExCS2g3TG83c1BXeGZ2cFMxTTUyQ1dWb1gybng2WUZubWdwOEdFOF9WbUh1Q1g4RXlBbDBXdmRuT3R4b2xwVDJtTlFEQlhUS1B3WmdPNldvTHM4dWVyZ3FnM2Fpd3dHTFFCWC1Cck1Pdm1Eay1ReUJjVElabDREdTdzM1VraEhZSmR0MXFVLWR1SHQzV1hkbGRzUDU1YkFmLW9qdmh6bElPbFp3VUxMMW10WGpEM2Q1T0RDcGpLSDRTSUFBRkFUbXJWc2k4VHc?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Free Press Journal on 2026-12-24. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Free Press Journal publication."
+    },
     {
       "date": "2026-12-23",
       "headline": "HDFC Bank, Kotak to YES Bank: What CEO churn, ownership changes mean for bank stocks",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "HDFC Bank, RIL among JioBlackRock Mutual Fund's top 10 stock holdings in November",
-      "category": "Strategic Corporate News",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZTR1OGRvOUYxZTdEZHVIbklhS3VoNGRGdkpOVDYyYlUzLW10U05XQTJ6ZjJTZHY1ak5RcnQxLXkxWUhPRHFNdWpaRHhIQnRBTlotYUhDd3BBZVFYSEZicXIyY2UyUkFjd2xqYlUwNUk4UllCZVJmTTZ4aVFOSDBnRm8yVDVxMDE3cjlwRnRuelNMemw1SDZkVHlkTnJDZ2tLc3EybUZyLWN0RDNCYlRCd082VUFkaGM0ZER2bHl6bG5LcmxvaWw1cjVlM2tzcEc2V0hfZVAwNzctVDVZODNvcFQzeFppUDEtaWZqamJBd0dpNkZPS2ViRGtsRl8zVDdpdkE?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-21. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }
