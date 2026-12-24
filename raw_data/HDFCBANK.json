@@ -11,7 +11,7 @@
   "fifty_two_week_low": 669.2,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-21) HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More [NDTV Profit]",
+    "direct_company_news": "(2026-12-22) HDFC Bank Q3 Results: January 16 Date Announced, What Shareholders Need To Know [News18]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-24) Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute [Free Press Journal]",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "Wait, what? Has HDFC Bank reversed the Rewards Debit Card devaluation?👀 The notice mentioning the discontinuation of 5% cashback on credit card bill payments from 1 February 2027 is no longer visible on the bank's website. Has HDFC reconsidered its",
+      "category": "Government Policy & Regulatory",
+      "source_name": "X",
+      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtdUJfaExRRWJ1QVNycnh0b05MQ2J3aEdfeVNyVmZnSEh1X3RUamV0LWNSSEpFWkNYWjdObzZ5WTVPYWZtZVBFU3VFUUF2UUhOZk5udFN4cXVXdnhuSlpGbHNzazI3dw?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by X on 2026-12-24. Corporate development in Government Policy & Regulatory.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from X publication."
+    },
     {
       "date": "2026-12-24",
       "headline": "Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from News18 publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-      "category": "Financial Performance & Results",
-      "source_name": "NDTV Profit",
-      "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXl2YWw0VGEyMUhUcDc2ZmZYbXpPb1pHLVQtcnc5UlBZU0o4bVE1aXVuajI0N2xIMXJMbWhrSzIyS1ZzdWxES0RJOFVDT00zX1pVQmVuQTBpY0J3MlpYcEhnaEJTTHhaX3BXaUVzSXJYVUE2SUhrcm44Q2NueXFuUXhnMUJoaWZBTkktMGdiYWl5c1dCd2tYVVlyNjM3eXowQnRxYUhGeEpBMlVCamxLUjVhMHdLNnVCSktONFRKTFg0VUs10gHMAUFVX3lxTFBtMTA5Ty1JZGpTMDRfdVNoS194Y25DUlR5YlRySjA2LVFrbHUxQTh5LWFJZmY1bExOXzMyWlNHYk81LUo3T1BGRzNmQlNpVDFyUk53S0xCbjRLZ1dBV0EzNUgtZFVEdXYwd2tNbUpaZG9BREZwYTN0eUN2MkQ4TXFzM2llSDFSMzFkcWRjdTBqMEVVeVRBVGFHTUUtNW82cHVFMDZSODduM3J5Rk4wOERjNDNZbDM2dzIweUVmT3lOLXI5dVlBald5WjFWRg?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by NDTV Profit on 2026-12-21. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from NDTV Profit publication."
     }
   ]
 }

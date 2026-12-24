@@ -10,28 +10,28 @@
 | Stock | News Count | Sentiment | Risk Level | Most Important Development |
 | :--- | :---: | :---: | :---: | :--- |
 | **NSE:IREDA**<br>Indian Renewable Energy Development Agency Ltd | 9 | Neutral | Low | Indian Renewable Energy Development Agency Ltd - 544026 - Announcement under Regulation 30 (LODR)-Change in Management |
-| **NSE:BCPL**<br>BCPL Railway Infrastructure Ltd | 7 | Bullish | Low | BCPL Railway Infrastructure Ltd - 542057 - Closure of Trading Window |
-| **NSE:INFY**<br>Infosys Limited | 7 | Neutral | Low | Infosys Ltd - 500209 - Disclosure Under Regulation 30 Of SEBI LODR Regulations |
-| **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 7 | Bullish | Low | Oriental Rail Infrastructure Ltd - 531859 - Closure of Trading Window |
-| **NSE:POONAWALLA**<br>Poonawalla Fincorp Limited | 7 | Neutral | Low | Poonawalla Fincorp Ltd - 524000 - Intimation W.R.T Grant Of Stock Options |
-| **NSE:WAAREERTL**<br>Waaree Renewable Technologies Ltd | 7 | Bullish | Low | Waaree Renewable Technologies Ltd - 534618 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) |
 | **NSE:BBOX**<br>Black Box Limited | 6 | Bullish | Low | `Financial Performance & Results` Black Box plans acquisitions to support $2 bn revenue target by 2030 |
+| **NSE:BCPL**<br>BCPL Railway Infrastructure Ltd | 6 | Bullish | Low | BCPL Railway Infrastructure Ltd - 542057 - Closure of Trading Window |
 | **NSE:CDSL**<br>Central Depository Services (India) Limited | 6 | Bullish | Low | `Capex & Expansion` #StockinNews | CDSL : Launches Extended eCAS with Bank Deposit Data to Investors' Consolidated Statement |
 | **NSE:CEIGALL**<br>Ceigall India Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Ceigall India emerges as H1-bidder in tender invited by Punjab govt.'s Water Resources Department |
 | **NSE:EMBDL**<br>Embassy Developments Ltd | 6 | Bullish | Low | `Capex & Expansion` Embassy Developments to launch residential projects valued at Rs 10,300 cr in North Bengaluru |
-| **NSE:HDFCBANK**<br>HDFC Bank Limited | 6 | Bearish | Medium | `Government Policy & Regulatory` Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute |
+| **NSE:HDFCBANK**<br>HDFC Bank Limited | 6 | Bearish | Medium | `Government Policy & Regulatory` Wait, what? Has HDFC Bank reversed the Rewards Debit Card devaluation?👀 The notice mentioning the discontinuation of 5% cashback on credit card bill payments from 1 February 2027 is no longer visible on the bank's website. Has HDFC reconsidered its |
+| **NSE:INFY**<br>Infosys Limited | 6 | Neutral | Low | Infosys Ltd - 500209 - Disclosure Under Regulation 30 Of SEBI LODR Regulations |
 | **NSE:IOC**<br>Indian Oil Corporation Ltd | 6 | Bullish | Low | `Corporate Action & M&A` Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns |
 | **NSE:IRCON**<br>Ircon International Ltd | 6 | Bullish | Low | `Corporate Action & M&A` IRCON Declares ₹2 Dividend and Responds to Exchange Fines |
 | **NSE:JIOFIN**<br>Jio Financial Services Limited | 6 | Bearish | Medium | `Corporate Action & M&A` Jio Financial Services, Allianz invest ₹100 crore in 50:50 reinsurance JV; shares fall 32% YTD |
-| **NSE:NHPC**<br>NHPC Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` NHPC IN FOCUS Co crossing its 20, 50, 100 and 200 DMA in a single session. Additionally, the tariff petition for the 800 MW Parbati-II project for FY 2025-29 is now at the final stage, with the order reserved by CERC. A favourable tariff determination could be |
+| **NSE:NHPC**<br>NHPC Ltd | 6 | Bullish | Low | `Strategic Corporate News` Teesta V Power Station NHPC Limited Tenders 2026: 3 Open Now |
+| **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 6 | Bullish | Low | Oriental Rail Infrastructure Ltd - 531859 - Closure of Trading Window |
+| **NSE:POONAWALLA**<br>Poonawalla Fincorp Limited | 6 | Neutral | Low | Poonawalla Fincorp Ltd - 524000 - Intimation W.R.T Grant Of Stock Options |
 | **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` RailTel Bags ₹14.25 Crore Order From ARCI, Network Infrastructure & Surveillance Upgrade In Focus |
 | **NSE:RELIANCE**<br>Reliance Industries Ltd | 6 | Bullish | Low | `Corporate Action & M&A` Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore |
-| **NSE:SBIN**<br>State Bank of India | 6 | Neutral | Low | `Strategic Corporate News` HDFC Mutual Fund: Eternal, SBI, Bharti Airtel among top 10 stock holdings in November |
+| **NSE:SBIN**<br>State Bank of India | 6 | Neutral | Low | `Strategic Corporate News` Bank of India suspends fund transfers after cyber incident; SBI Life flags security event |
 | **NSE:SJVN**<br>SJVN Ltd | 6 | Bullish | Low | `Strategic Corporate News` SJVN shares tumble 7% as 27% rally in two days hits brakes. Here's why |
 | **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Sterling and Wilson Renewable Energy bags ₹2,520-crore solar and BESS orders |
 | **NSE:TCS**<br>Tata Consultancy Services Limited | 6 | Bullish | Low | `Financial Performance & Results` TCS, Infosys, Wipro Q3: Rupee gains may test margins, cyber attacks offer limited lift |
 | **NSE:TEMBO**<br>Tembo Global Industries Ltd | 6 | Neutral | Low | `Capex & Expansion` Tembo+global+defence+business+expansion |
 | **NSE:TITAGARH**<br>Titagarh Rail Systems Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` What does the new DRDO license for metal canisters mean for Titagarh Rail Systems, and can it translate into immediate order value? "We had delivered some missile canisters to the Ministry of Defence and DRDO in the past, and this license opens up a muc |
+| **NSE:WAAREERTL**<br>Waaree Renewable Technologies Ltd | 6 | Bullish | Low | Waaree Renewable Technologies Ltd - 534618 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) |
 | **NSE:BSE**<br>BSE Limited | 5 | Bullish | Low | `Management & Strategy` BSE Limited Sub: Intimation under Regulation 51(2) read with Part B of Schedule III of the Securities and Exchange Board of Indi |
 | **NSE:OLECTRA**<br>Olectra Greentech Ltd | 5 | Bullish | Low | `Strategic Corporate News` JBM Auto, Olectra Greentech shares rally up to 19% as Delhi govt plans to add over 6,000 electric buses in |
 | **NSE:ORIENTTECH**<br>Orient Technologies Limited | 5 | Bullish | Low | `Management & Strategy` Orient Technologies Ltd Board Meetings, Orienttech Board Meetings |
@@ -161,14 +161,6 @@
 - **Headline:** BCPL Railway Infrastructure bags a new electrification project
 - **Category:** `Order Inflows & Contracts`
 - **Date:** 2026-12-19 | **Source:** [Projects Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRjdiTC1FRXNaUW1kcFhOTUZNLThCVFRUVGkxSDN1OHlqWXBZWV9TblZURElqemR3QUdaVEVGUDRlOHRCVzhfdGs0eUtURFNsTnloX0YyeXFYRG5NcG5hc2RISDE5LTFPZ29pMkNPNmpydkFRR3FRdVhUMmtudnVJQ0h6U001Z0p6SGJRd193bHBkVHUzWHhPUkJGdEFGSmRmb3c?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** BCPL Railway Infra bags an order from Rail Infrastructure Devp Corpn
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-19 | **Source:** [Projects Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXFQdXhRT2NBbmowN3F5dDVnT0E4Nm84d0dPS3Q3NDZ3ZHh5ZG5CdElyVEMwUmpMeE9jX0ZHdmVXV0NCenFuV3NaeVNYSG9HclkyYkRmVjNhenlPS0tqYldwZ1daT3I5dHFQQ1czNzZ4SE4weTcwVDQ4bXJoWldPTkpxaktpR2xOaGljMUkzdmdhT09HSllnOXF4SVBxS0lWeV9wVkpNbVJoZw?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
@@ -436,6 +428,14 @@
 ### Ticker: NSE:HDFCBANK - Name: HDFC Bank Limited (LTP: ₹859.8)
 
 **A. News Summary:**
+- **Headline:** Wait, what? Has HDFC Bank reversed the Rewards Debit Card devaluation?👀 The notice mentioning the discontinuation of 5% cashback on credit card bill payments from 1 February 2027 is no longer visible on the bank's website. Has HDFC reconsidered its
+- **Category:** `Government Policy & Regulatory`
+- **Date:** 2026-12-24 | **Source:** [X](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtdUJfaExRRWJ1QVNycnh0b05MQ2J3aEdfeVNyVmZnSEh1X3RUamV0LWNSSEpFWkNYWjdObzZ5WTVPYWZtZVBFU3VFUUF2UUhOZk5udFN4cXVXdnhuSlpGbHNzazI3dw?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bearish
+- **Short-Term Impact:** Reported by X on 2026-12-24. Corporate development in Government Policy & Regulatory.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute
 - **Category:** `Government Policy & Regulatory`
 - **Date:** 2026-12-24 | **Source:** [Free Press Journal](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbk5VdnFFMWdmT3k4UGctTlBfd29GRXdMaUo1c0pXclRjeUI5MVJRUlFQdWMzVWlkZ2FBSjJlNVV5Z3VfdXZQaDdFV1hnWDZCTVN3Y3hDMFN5NGZUS3h5RTlhLXU4eHBod3d4bF9jTTRFZnRpVVJEb3YzT3FnbnFaWHNXYVdVekN1Z1l4MFN3bGNUczc0TVV1cGlUYnJIWk5NWVhWU0U2NFVDdmdWUjZ2dmJrNEl5Y2JPM21WZjJ3Y2VlSXBFUGZNZ1dxdklMZFZ0TThRb0VnYTlxZzVZUlc4RVdaUzNfMzJpampJTi1EbFFNczhkUmfSAfsBQVVfeXFMT0Z4ZkVWaXdxN0UzZ3lNR25YczcwdEYzX3h1X1ZKRzdxdzFINTlBN2I5bFFFRExCS2g3TG83c1BXeGZ2cFMxTTUyQ1dWb1gybng2WUZubWdwOEdFOF9WbUh1Q1g4RXlBbDBXdmRuT3R4b2xwVDJtTlFEQlhUS1B3WmdPNldvTHM4dWVyZ3FnM2Fpd3dHTFFCWC1Cck1Pdm1Eay1ReUJjVElabDREdTdzM1VraEhZSmR0MXFVLWR1SHQzV1hkbGRzUDU1YkFmLW9qdmh6bElPbFp3VUxMMW10WGpEM2Q1T0RDcGpLSDRTSUFBRkFUbXJWc2k4VHc?oc=5)
@@ -473,14 +473,6 @@
 - **Date:** 2026-12-22 | **Source:** [News18](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZkZTNlpIWkVFdE5ITmRNS0FuVE5FcTdYbldFRlJ4UE8wc2VxZjY4NGFIRHJ4ejVXdTlxN0FSQUQ4TGdXVk1QaFEwbGZtS1dMeEZDRnprSG1zMmQ4cEtUb3RzdUxwZWhWN2tXbVFaUGlCa1VJNHlEeTAtR3I5ekw0dEFfcTFWSVF6Z2oycU5hUW1Jd09xQ2hwOFU3ZHM0dTkxdUNNX3IteS14N3RoR2hWREZiZ1pZVHdZX2FHRkI2NnJjZ0NNSEUxYlVyLUxiWldaX2cxTm9MQnhOM21rZExrMFJKNHZMT09LSEFNREhFU2hRXy1D0gH6AUFVX3lxTE1nX0tkNFRsdnBEUlZSd1hERE1qemFBYmppQWRqQ2hsRGJVRFNocHQzQUdEWmptUmloUXFDdWdCWjg4eVJLN3F4bDB4UVZlSnJ3ZE1hdTU2Z1pSbjc0RS14VG5mSmpVY244LWtrZFlpeHFXU3lkdlJRTVFRQ3FjVWl1WV9FWWFsdjRhLXR4ZHRPMVYtenhScTVTM0QzMlhSTjNHUDFPaTJxb2JxVDZqMVU1ODF4aDR3LXliaWZORzFUNVBWWGJSVjJKeURlUERXZ3NlWndnUjEtemcxRGV3R05oOWRhY0ktQUVNakpvTmlXMTdvdkNKT1J5bkE?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by News18 on 2026-12-22. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-21 | **Source:** [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXl2YWw0VGEyMUhUcDc2ZmZYbXpPb1pHLVQtcnc5UlBZU0o4bVE1aXVuajI0N2xIMXJMbWhrSzIyS1ZzdWxES0RJOFVDT00zX1pVQmVuQTBpY0J3MlpYcEhnaEJTTHhaX3BXaUVzSXJYVUE2SUhrcm44Q2NueXFuUXhnMUJoaWZBTkktMGdiYWl5c1dCd2tYVVlyNjM3eXowQnRxYUhGeEpBMlVCamxLUjVhMHdLNnVCSktONFRKTFg0VUs10gHMAUFVX3lxTFBtMTA5Ty1JZGpTMDRfdVNoS194Y25DUlR5YlRySjA2LVFrbHUxQTh5LWFJZmY1bExOXzMyWlNHYk81LUo3T1BGRzNmQlNpVDFyUk53S0xCbjRLZ1dBV0EzNUgtZFVEdXYwd2tNbUpaZG9BREZwYTN0eUN2MkQ4TXFzM2llSDFSMzFkcWRjdTBqMEVVeVRBVGFHTUUtNW82cHVFMDZSODduM3J5Rk4wOERjNDNZbDM2dzIweUVmT3lOLXI5dVlBald5WjFWRg?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by NDTV Profit on 2026-12-21. Corporate development in Financial Performance & Results.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -553,14 +545,6 @@
 - **Date:** 2026-12-23 | **Source:** [Moneylife](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjBtVWlWNFVNWEpSZlNBZlJsRHI4RlRHdF95cE92aDk1b25VQnUxYTF1ZDAwT3dhSHZXc0pPS2JyNEdMWVd4dUROZHlucTZaNnJzeTFnRFZJS0JXeC1CYlFmZ0VRTWhCTjg1YS1LMFdkOEMxNVFpYkRZbl9YRUJHaW1ySXdIX091aV9hUVRVeVRuODUycHBOOVpSVURTaHVDcE1oUE1oSmNxWVpnOE9DLUZka1dYcEE0cXNhMVRZZ2JIT1otS0pB?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by Moneylife on 2026-12-23. Corporate development in Government Policy & Regulatory.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Infosys, NHAI among top 10 corporate entities named in GST irregularities
-- **Category:** `Government Policy & Regulatory`
-- **Date:** 2026-12-23 | **Source:** [The New Indian Express](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzVuYmx4OVZNOGl5RUdQT01lTEJ0TlVMcWRRbDlyeFJKSmNLQ1l6d3F6N0hNdHJkbnpDVFgzdmxBOC04Q1Y0bXNWTDJZcEpSanpDMUxNdG9GZEx4TnhMN09LTWtfdHphakNqYjBRSEpyUDZzV18xZFVBYVNaVVZRdF8xdldENnUxa2owWDBMNGFhMUdPTmIyMkk0QkRRV21mTHR3M1BmZlVGWUpLOXRMcGtzNDlpWEoxbXlya3JQZC1IaWdf0gHSAUFVX3lxTE1kZGFEeVB3a016TGxra1A4b205R1NSUGhONUNMWVNTRjVIbWJqZWFRNTZaUlRpQ1BoTHRacmJVWExaQzdIclRtaFFXQkFzTnU4UEVhcktQd0NUTTJsemFReExSbFNJSHdMeWF0S080bF9qYnVrRWtWZUJSSVRscWpOdGV6UnlUWm15ZXZuSUVyamNPMWc5WUE2ay0wNVBSOVpLQWhhblFvZFZYR1RiQXhtMy1YNXZlckxCSmpSMG1oVzBHMlB6enhNaVpwUU1KVmE5UQ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The New Indian Express on 2026-12-23. Corporate development in Government Policy & Regulatory.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -848,6 +832,14 @@
 ### Ticker: NSE:NHPC - Name: NHPC Ltd (LTP: ₹76.48)
 
 **A. News Summary:**
+- **Headline:** Teesta V Power Station NHPC Limited Tenders 2026: 3 Open Now
+- **Category:** `Strategic Corporate News`
+- **Date:** 2026-12-25 | **Source:** [tenders.infralens.in](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVp2a2VYUnV0aU54MHRfSEdxM0xvZ1l1S0FLUzNFRGxyMGpWQUdDd0ROZnVVZl94cEtNc1JFTnJvYzA1alFzWjlsRVAwQXh3M2hSN0REdWExV3l4NmRMaGp0dF9QWHFsRFllMmxDM0JNZUVfTDlFTnZTY3AyZ2NjeTM4VWs3UmRURmpXSEl3d0E0bHM?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by tenders.infralens.in on 2026-12-25. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** NHPC IN FOCUS Co crossing its 20, 50, 100 and 200 DMA in a single session. Additionally, the tariff petition for the 800 MW Parbati-II project for FY 2025-29 is now at the final stage, with the order reserved by CERC. A favourable tariff determination could be
 - **Category:** `Order Inflows & Contracts`
 - **Date:** 2026-12-23 | **Source:** [X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE93WWJ6QjdjMUpxNEM3eVdwN3Y0a0FHcG5YV2ZSVmtERkIzQnFuSVlsWDVXREM2emp6eldmaGtDbHdUdEx1bWVWWlBsMW00RGl4aGp0aEY3eDVtVEVYNkpyR1pwUQ?oc=5)
@@ -885,14 +877,6 @@
 - **Date:** 2026-12-21 | **Source:** [Kashmir Life](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2dpTnFWenowR2h5OUx1Zi1Hd1hLRHl1NlVFRy1YaFVUZExUR1BZSU1XMFdkS2JKZG1pRUN0V09aNENfYUo4dkp5WFUzTWY0OFp1bWN6MEZaQXNoOUtuMHFfVWowOEtzem1QSWRpT1JBdGZIZ2FjeWY3bW15X01ILTdTM1NSYjFiQldZUEJhcUJhalFQYkc1bmN0UXJBSktjQzJWaGFBOE8yYlU?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by Kashmir Life on 2026-12-21. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** NHPC Operates Six Power Projects in Jammu Kashmir With 2,250 MW Capacity: Centre
-- **Category:** `Capex & Expansion`
-- **Date:** 2026-12-21 | **Source:** [Kashmir Life](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHBybVA2d09udXhGSFRoejJoLXFseXNQdnFnYXBIUndVOWRvTUJ4REpQU2l1dkxkOEJncXM4X1VqS0lpeXJGbmE2ZFV2NlZjSDVzcGVkUm9uQmxRYkdTSVF5M1hVTEFTb0E4MGk5S05VMDhVVm5sN2pZVktSNTViMGZ4NE5wSUlmSnhfa21XdlNUSXQ1UzZwbWFLaktxeFA2MzJhTEIxbjJmR1BJcktJ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Kashmir Life on 2026-12-21. Corporate development in Capex & Expansion.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -1035,14 +1019,6 @@
 - **Short-Term Impact:** Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Oriental Rail Infrastructure Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-19 | **Source:** [BSE](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDJOeUl6SGJjcVJ1UWV2WS1sYXNpdU1Xbnk1SC1oa09iUjBkZkh5dHNvLXBwV21tMTFnZTM1dF9RMk9xQ3BobUJtaFlTX2ZRbnpTNkRkOHNJTHNVd1hMNVRFdElEcVVON19RbFQxbkZYOGl5WTVoOERQMkpna3hIaG14WW5MUjF6TDhobElBMnVtM0QyMkdDTzJoUlFBLVdQUURJVnFtYUhNbnBPd0pz?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by BSE on 2026-12-19. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:PNGJL - Name: P N Gadgil Jewellers Ltd (LTP: ₹566.85)
@@ -1099,14 +1075,6 @@
 - **Date:** 2026-12-20 | **Source:** [ClickPe](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Z0t3bUFMbmJteF9PN2ZPamR3emxXZ3pUZmRBU2hlUWthazFPT293RmpEeV91a3o0Vlh3ejJoYWN3d2ZqVkpWQllkcVNkQWJUMXdRcUFYWWFYeFE?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by ClickPe on 2026-12-20. Corporate development in Government Policy & Regulatory.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Poonawalla Fincorp Loan App Real or Fake? How to Verify It
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-18 | **Source:** [ClickPe](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZY0h5N2lzbjdzNU5mTTloaW1QRXZpcjgxYnFpU245WV9tOC1wSF9feXNNTmhZX3g2bzJXWFJ2V1FYdFJuSTgzS0llQmZzcENUeHBhbTVNVHJHcDJ2akh6WnVObFY5QQ?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by ClickPe on 2026-12-18. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -1224,6 +1192,14 @@
 ### Ticker: NSE:SBIN - Name: State Bank of India (LTP: ₹1092)
 
 **A. News Summary:**
+- **Headline:** Bank of India suspends fund transfers after cyber incident; SBI Life flags security event
+- **Category:** `Strategic Corporate News`
+- **Date:** 2026-12-24 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1UyVGQtdXNONjdZWW9iS29KSHNBRmRwRVU1NlRCdjJxNEg3VXFuY0UzUHdxUEtTVUQxTlZyT3VEdjNxMU85Zk04T2U3NHBSeUNzblo0YS1fQXdUbUptMXJTX2pyVmhUZkdDSHV2Rk1ONjBrck1ycDhZaExyVEpwTXJtdXR2MjFkRTZrX21COEFHU1hhMldmdy1KQnlTMnB1empvbUdRSGZXclJfZmw4Y3hrRkV1TmJfSVRDS08tUVF3cXdTT3RtUjROVHpsNmgtS3NzRNIB2gFBVV95cUxOd2xadHI4Z181bmRfZDVZQUU4VmJGcUVDWVJ2WndhczJkWHBFZTEzLVpCbS1RM1VXanRlc25nM051TFhKXzJHSldxVjc0NXJIcUJ2NmpRUVVvTjRsclE2eC1pTHNrSmRQOGRGUGExUjJ6VzQ2YjhWbkZ1YmVQM2NZOWlqVHhoSnRSQjRqdU4xdmwwaVEyUzRNbndwb016b0lXY0hkSGRwR1lSaHJ5QkZDbzRuSi1zYTRPNzhzeFVaazVTZDY2Um1QZXhTQkc2eTNfVHAxdWNpR2pjQQ?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by CNBC TV18 on 2026-12-24. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** HDFC Mutual Fund: Eternal, SBI, Bharti Airtel among top 10 stock holdings in November
 - **Category:** `Strategic Corporate News`
 - **Date:** 2026-12-24 | **Source:** [The Economic Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMk55QlVPSGhFYzcxTFZEZ2V0blF5dDZVYk1hZWdJUmljSk5KSVNmdjlBdnUtYUI2R3NHUkNydVBvTDhWT184YWNpSFg5QUt5RW1OclByT3RlM1BUSnpYLXZXc3RBYjk2RnpBMzFjUmtvRGRxS1M5QUQzUHJna3F0N0p3WkFFUEFpenFneTBqYXpGMmRQT05YVVBLUjNmY19jVXRPdmRlX0o3d2lFc29IM1JndE1pbm9Pa0tSTnNmdGN6SktHNHYtbzZVMEJvT2x2LUxLVGJ1aVQxd0lmMDVWQmd2al9ldXpmWVJNOGtNVFd5VGhWeUE?oc=5)
@@ -1261,14 +1237,6 @@
 - **Date:** 2026-12-24 | **Source:** [Dailyhunt](https://news.google.com/rss/articles/CBMihAJBVV95cUxQVWpteU1yd2xfQUlTVDgySDNPZGd3LXpLbzljbDB3RTI4XzhFNmpaNWZHcTlJU1ZYdnZHclVqWXA5Ujdpem9qTXJLVVp5U1JYei1TeVd2UFpNc2RlbVpVUzY1WGRkU09WZUdoS0lqc2x0WmtPOHl3N1JHalgwYjRXcXNzQWRPRm9wMWp2TXlEdmRFaEZKX2ZJVmNZU2RCTmJOWHl3V0RSUHRiaUkzY2gwd05qRXA1eGFLV2NTUW9GMmQydTFQbE54VVBBaFdJdXBkUHkxcUE4NEVNaklzREtDSHZMSU5pRnlGV3dvRkZxUUpJNGxuNEdDQUFlWUx4Mm11Y3I0Nw?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by Dailyhunt on 2026-12-24. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** SBI Mutual Fund Buys 44,03,000 Shares of Multibagger EMS Stock That Reported Record Revenue and Profit in Q2 FY27; Check if You Hold
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-23 | **Source:** [Dalal Street Investment Journal](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNDFtNjlkSXBRd19IdUVJazBrQlJWQkprZGY1SmpFNTRGUG5pSGd1RFY0OEtxa0RpZmF4bjZMM0pBLWhKbjV1M3AzQU4wRmN2YnpIcEkwa2kzd2E1RXJlS2l6bkt4R09CWXo3bVJSSjFlYVZuQ3diZmZiV1N3MERpY3k2RDBIVDV1TWpCTmZHMURoWWZlMVk1R0U5TDlqT1dVZi1lV0o3bXo3ZmhOeHhjVVF0VXdsb3dWOU1ncHMxc1VEUm1LemVTQ3FHd3ZJRDJ5QkpQNHlhZnJXd0EzdzVtZW1jLXNoNHRnNm5ob01tZWFZSVphSU9yUU9WVFZ2S29RU0E?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Dalal Street Investment Journal on 2026-12-23. Corporate development in Financial Performance & Results.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -1688,6 +1656,14 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
+- **Headline:** #StockInNews | Waaree Renewable's arm, Associated Power Structures, wins a transmission line contract from a government PSU. Project execution is slated by FY29. #WaareeRenewable #PowerStocks #RenewableEnergy #StocksToWatch #ETNOW
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2026-12-24 | **Source:** [X](https://news.google.com/rss/articles/CBMiakFVX3lxTE92Nl9xS2R1ZW9kYUVmYWd5SXlNcHRjVUxOM3U3TndvVk1malFUOE95VWpXQ1VLUWNEampzZGhVT01PR0VjaU9JTWdUY1RsZjRDZWpRQ0JUSlY3ei1ZaEp0WVhjUWhsdW54Qnc?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by X on 2026-12-24. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** Waaree Renewable Names Madhavan Raghavan CEO Amid Solar Expansion
 - **Category:** `Capex & Expansion`
 - **Date:** 2026-12-21 | **Source:** [TradingView](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEk3OHRRMXdpRE9pMUV3ckxydUlOUGgwNm9pU29HNU9RcGZoelRTbkdXNElELUliaXc3Rl83ZzM1N1lTRmVBcXoycG04Sk9YY09TNGdXM0pJTkZsak1WSldOVXVuOHY4VE1Kb0tjZTFfYlU5MzJjWFp4Tmp1Q0VRcUFmbEozZG9KZzE2dFBETnU4V1JEaTJ4ME1zeGJCTkJja2JBTzJQQTU4anhfR0I0YlhpY2hfQXhwRmR4MEN1MA?oc=5)
@@ -1701,22 +1677,6 @@
 - **Date:** 2026-12-20 | **Source:** [Projects Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE5jRS1pTW03UGlaUElYcDVpdFZOcU5ENkswUUd2dTVON3JHR0lZZTlESWdoZDBLcmpmQnBnZDU1dUhjY2NKdXdCTWlOeDdCUDZ5VkNWU2tZMzROUDRCRmlsdXpwLWU3X0xoYU5FbG9pVEFXZi1GdmVfUnRrX1JEVUwyekIzVnRRWjB6WnhWQ0xKY1Y3MFZWZFFicGtDdGN4akE?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by Projects Today on 2026-12-20. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Waaree Renewable Technologies wins EPC order for 300 MW solar project
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-19 | **Source:** [Projects Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGxXNVgtcGFvNTQ3ZTVQVTVGTjNMdFJUbmhuUkw0YmNYaWNFTnFNODVJYl83YjJPd1lOQkplR21Ka193ZXM3MGdZVHB5NXA4V2JDd3BTZ1FyRlpkY1M4cHR4MkxsN3kyTDY3UkR6U3l1dXdBSnViWUdkT214d3dCVUppY2lfY1ZZa1V0WjBnSWVHaTFrV3JCNWw4SGV6ZWxMN3Znbm1nd3JhbjA?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Waaree Renewable Tech bags Rs 277-cr order for 105 MW solar project
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-19 | **Source:** [Projects Today](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWFhRYnVqd3JMbHk2cUhuTDlJZXljTzdXQ2ZmMXZMamdmZVc3QU8yMmN4Tk12ZVJkUll5Y3RyUDRaLVQ1UEVDMXJ0NGdPTGdaYUI4cUdWNHpXUmQzTnU5Z25sT3d6aXVpcGJjREExUWY2RGNzV1pjOUNYSjk5RVRfRTZ5bktIZ3g1T1NudV9fOEpDdy1oYkZHS0tTcVdwLWI5YnFPZmY3V0s?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---

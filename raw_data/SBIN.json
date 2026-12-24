@@ -11,7 +11,7 @@
   "fifty_two_week_low": 933.9,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-23) SBI Mutual Fund Buys 44,03,000 Shares of Multibagger EMS Stock That Reported Record Revenue and Profit in Q2 FY27; Check if You Hold [Dalal Street Investment Journal]",
+    "direct_company_news": "(2026-12-24) New fund filing: SBI Mutual Fund files draft documents for business cycle scheme, check details [Dailyhunt]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "Bank of India suspends fund transfers after cyber incident; SBI Life flags security event",
+      "category": "Strategic Corporate News",
+      "source_name": "CNBC TV18",
+      "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1UyVGQtdXNONjdZWW9iS29KSHNBRmRwRVU1NlRCdjJxNEg3VXFuY0UzUHdxUEtTVUQxTlZyT3VEdjNxMU85Zk04T2U3NHBSeUNzblo0YS1fQXdUbUptMXJTX2pyVmhUZkdDSHV2Rk1ONjBrck1ycDhZaExyVEpwTXJtdXR2MjFkRTZrX21COEFHU1hhMldmdy1KQnlTMnB1empvbUdRSGZXclJfZmw4Y3hrRkV1TmJfSVRDS08tUVF3cXdTT3RtUjROVHpsNmgtS3NzRNIB2gFBVV95cUxOd2xadHI4Z181bmRfZDVZQUU4VmJGcUVDWVJ2WndhczJkWHBFZTEzLVpCbS1RM1VXanRlc25nM051TFhKXzJHSldxVjc0NXJIcUJ2NmpRUVVvTjRsclE2eC1pTHNrSmRQOGRGUGExUjJ6VzQ2YjhWbkZ1YmVQM2NZOWlqVHhoSnRSQjRqdU4xdmwwaVEyUzRNbndwb016b0lXY0hkSGRwR1lSaHJ5QkZDbzRuSi1zYTRPNzhzeFVaazVTZDY2Um1QZXhTQkc2eTNfVHAxdWNpR2pjQQ?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by CNBC TV18 on 2026-12-24. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+    },
     {
       "date": "2026-12-24",
       "headline": "HDFC Mutual Fund: Eternal, SBI, Bharti Airtel among top 10 stock holdings in November",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Dailyhunt publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "SBI Mutual Fund Buys 44,03,000 Shares of Multibagger EMS Stock That Reported Record Revenue and Profit in Q2 FY27; Check if You Hold",
-      "category": "Financial Performance & Results",
-      "source_name": "Dalal Street Investment Journal",
-      "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNDFtNjlkSXBRd19IdUVJazBrQlJWQkprZGY1SmpFNTRGUG5pSGd1RFY0OEtxa0RpZmF4bjZMM0pBLWhKbjV1M3AzQU4wRmN2YnpIcEkwa2kzd2E1RXJlS2l6bkt4R09CWXo3bVJSSjFlYVZuQ3diZmZiV1N3MERpY3k2RDBIVDV1TWpCTmZHMURoWWZlMVk1R0U5TDlqT1dVZi1lV0o3bXo3ZmhOeHhjVVF0VXdsb3dWOU1ncHMxc1VEUm1LemVTQ3FHd3ZJRDJ5QkpQNHlhZnJXd0EzdzVtZW1jLXNoNHRnNm5ob01tZWFZSVphSU9yUU9WVFZ2S29RU0E?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Dalal Street Investment Journal on 2026-12-23. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
     }
   ]
 }

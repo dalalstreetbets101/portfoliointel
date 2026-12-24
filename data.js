@@ -263,31 +263,15 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Projects Today publication."
-      },
-      {
-        "date": "2026-12-19",
-        "headline": "BCPL Railway Infra bags an order from Rail Infrastructure Devp Corpn",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Projects Today",
-        "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXFQdXhRT2NBbmowN3F5dDVnT0E4Nm84d0dPS3Q3NDZ3ZHh5ZG5CdElyVEMwUmpMeE9jX0ZHdmVXV0NCenFuV3NaeVNYSG9HclkyYkRmVjNhenlPS0tqYldwZ1daT3I5dHFQQ1czNzZ4SE4weTcwVDQ4bXJoWldPTkpxaktpR2xOaGljMUkzdmdhT09HSllnOXF4SVBxS0lWeV9wVkpNbVJoZw?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Projects Today publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate news reported in the last 7 days.",
+      "direct_company_news": "(2026-12-24) BCPL Railway Infrastructure Ltd - 542057 - Closure of Trading Window [BSE Official Filing (PDF)]",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-19) BCPL Railway Infra bags an order from Rail Infrastructure Devp Corpn [Projects Today]",
+      "order_inflow_changes": "(2026-12-19) BCPL Railway Infrastructure bags a new electrification project [Projects Today]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -990,6 +974,22 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-24",
+        "headline": "Wait, what? Has HDFC Bank reversed the Rewards Debit Card devaluation?👀 The notice mentioning the discontinuation of 5% cashback on credit card bill payments from 1 February 2027 is no longer visible on the bank's website. Has HDFC reconsidered its",
+        "category": "Government Policy & Regulatory",
+        "source_name": "X",
+        "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtdUJfaExRRWJ1QVNycnh0b05MQ2J3aEdfeVNyVmZnSEh1X3RUamV0LWNSSEpFWkNYWjdObzZ5WTVPYWZtZVBFU3VFUUF2UUhOZk5udFN4cXVXdnhuSlpGbHNzazI3dw?oc=5",
+        "sentiment": "Bearish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by X on 2026-12-24. Corporate development in Government Policy & Regulatory.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bearish",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Near-term market volatility or earnings/regulatory headwind.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from X publication."
+      },
+      {
+        "date": "2026-12-24",
         "headline": "Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute",
         "category": "Government Policy & Regulatory",
         "source_name": "Free Press Journal",
@@ -1067,26 +1067,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from News18 publication."
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-        "category": "Financial Performance & Results",
-        "source_name": "NDTV Profit",
-        "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXl2YWw0VGEyMUhUcDc2ZmZYbXpPb1pHLVQtcnc5UlBZU0o4bVE1aXVuajI0N2xIMXJMbWhrSzIyS1ZzdWxES0RJOFVDT00zX1pVQmVuQTBpY0J3MlpYcEhnaEJTTHhaX3BXaUVzSXJYVUE2SUhrcm44Q2NueXFuUXhnMUJoaWZBTkktMGdiYWl5c1dCd2tYVVlyNjM3eXowQnRxYUhGeEpBMlVCamxLUjVhMHdLNnVCSktONFRKTFg0VUs10gHMAUFVX3lxTFBtMTA5Ty1JZGpTMDRfdVNoS194Y25DUlR5YlRySjA2LVFrbHUxQTh5LWFJZmY1bExOXzMyWlNHYk81LUo3T1BGRzNmQlNpVDFyUk53S0xCbjRLZ1dBV0EzNUgtZFVEdXYwd2tNbUpaZG9BREZwYTN0eUN2MkQ4TXFzM2llSDFSMzFkcWRjdTBqMEVVeVRBVGFHTUUtNW82cHVFMDZSODduM3J5Rk4wOERjNDNZbDM2dzIweUVmT3lOLXI5dVlBald5WjFWRg?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by NDTV Profit on 2026-12-21. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from NDTV Profit publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-21) HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More [NDTV Profit]",
+      "direct_company_news": "(2026-12-22) HDFC Bank Q3 Results: January 16 Date Announced, What Shareholders Need To Know [News18]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "(2026-12-24) Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute [Free Press Journal]",
@@ -1268,29 +1252,13 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Moneylife publication."
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "Infosys, NHAI among top 10 corporate entities named in GST irregularities",
-        "category": "Government Policy & Regulatory",
-        "source_name": "The New Indian Express",
-        "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzVuYmx4OVZNOGl5RUdQT01lTEJ0TlVMcWRRbDlyeFJKSmNLQ1l6d3F6N0hNdHJkbnpDVFgzdmxBOC04Q1Y0bXNWTDJZcEpSanpDMUxNdG9GZEx4TnhMN09LTWtfdHphakNqYjBRSEpyUDZzV18xZFVBYVNaVVZRdF8xdldENnUxa2owWDBMNGFhMUdPTmIyMkk0QkRRV21mTHR3M1BmZlVGWUpLOXRMcGtzNDlpWEoxbXlya3JQZC1IaWdf0gHSAUFVX3lxTE1kZGFEeVB3a016TGxra1A4b205R1NSUGhONUNMWVNTRjVIbWJqZWFRNTZaUlRpQ1BoTHRacmJVWExaQzdIclRtaFFXQkFzTnU4UEVhcktQd0NUTTJsemFReExSbFNJSHdMeWF0S080bF9qYnVrRWtWZUJSSVRscWpOdGV6UnlUWm15ZXZuSUVyamNPMWc5WUE2ay0wNVBSOVpLQWhhblFvZFZYR1RiQXhtMy1YNXZlckxCSmpSMG1oVzBHMlB6enhNaVpwUU1KVmE5UQ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The New Indian Express on 2026-12-23. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The New Indian Express publication."
       }
     ],
     "canvas_categories": {
       "direct_company_news": "(2026-12-24) Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 amid rupee appreciation? [Livemint]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-23) Infosys, NHAI among top 10 corporate entities named in GST irregularities [The New Indian Express]",
+      "government_policy_changes": "(2026-12-23) Infosys, Deltatech Gaming, NHAI among Top-10 Corporates Named in GST Evasion Cases: Govt [Moneylife]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -1998,6 +1966,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-25",
+        "headline": "Teesta V Power Station NHPC Limited Tenders 2026: 3 Open Now",
+        "category": "Strategic Corporate News",
+        "source_name": "tenders.infralens.in",
+        "source_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVp2a2VYUnV0aU54MHRfSEdxM0xvZ1l1S0FLUzNFRGxyMGpWQUdDd0ROZnVVZl94cEtNc1JFTnJvYzA1alFzWjlsRVAwQXh3M2hSN0REdWExV3l4NmRMaGp0dF9QWHFsRFllMmxDM0JNZUVfTDlFTnZTY3AyZ2NjeTM4VWs3UmRURmpXSEl3d0E0bHM?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by tenders.infralens.in on 2026-12-25. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from tenders.infralens.in publication."
+      },
+      {
         "date": "2026-12-23",
         "headline": "NHPC IN FOCUS Co crossing its 20, 50, 100 and 200 DMA in a single session. Additionally, the tariff petition for the 800 MW Parbati-II project for FY 2025-29 is now at the final stage, with the order reserved by CERC. A favourable tariff determination could be",
         "category": "Order Inflows & Contracts",
@@ -2076,22 +2060,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Kashmir Life publication."
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "NHPC Operates Six Power Projects in Jammu Kashmir With 2,250 MW Capacity: Centre",
-        "category": "Capex & Expansion",
-        "source_name": "Kashmir Life",
-        "source_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHBybVA2d09udXhGSFRoejJoLXFseXNQdnFnYXBIUndVOWRvTUJ4REpQU2l1dkxkOEJncXM4X1VqS0lpeXJGbmE2ZFV2NlZjSDVzcGVkUm9uQmxRYkdTSVF5M1hVTEFTb0E4MGk5S05VMDhVVm5sN2pZVktSNTViMGZ4NE5wSUlmSnhfa21XdlNUSXQ1UzZwbWFLaktxeFA2MzJhTEIxbjJmR1BJcktJ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Kashmir Life on 2026-12-21. Corporate development in Capex & Expansion.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Kashmir Life publication."
       }
     ],
     "canvas_categories": {
@@ -2101,7 +2069,7 @@ const stockData = [
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "(2026-12-21) 13,800 Contract Workers Engaged in NHPC Projects Across Jammu Kashmir: Centre [Kashmir Life]",
-      "demand_cycle_changes": "(2026-12-21) NHPC Operates Six Power Projects in Jammu Kashmir With 2,250 MW Capacity: Centre [Kashmir Life]",
+      "demand_cycle_changes": "(2026-12-23) NHPC: CO DECLARES COMMERCIAL OPERATION OF FIRST 50 MW CAPACITY OF 600 MW KHAVDA SOLAR PV STATION IN GUJARAT FROM DECEMBER 25, 2026 [X]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -2434,26 +2402,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Projects Today publication."
-      },
-      {
-        "date": "2026-12-19",
-        "headline": "Oriental Rail Infrastructure Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends",
-        "category": "Financial Performance & Results",
-        "source_name": "BSE",
-        "source_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDJOeUl6SGJjcVJ1UWV2WS1sYXNpdU1Xbnk1SC1oa09iUjBkZkh5dHNvLXBwV21tMTFnZTM1dF9RMk9xQ3BobUJtaFlTX2ZRbnpTNkRkOHNJTHNVd1hMNVRFdElEcVVON19RbFQxbkZYOGl5WTVoOERQMkpna3hIaG14WW5MUjF6TDhobElBMnVtM0QyMkdDTzJoUlFBLVdQUURJVnFtYUhNbnBPd0pz?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by BSE on 2026-12-19. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from BSE publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-19) Oriental Rail Infrastructure Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends [BSE]",
+      "direct_company_news": "(2026-12-23) Brief: Oriental Rail Infrastructure Sept-Quarter Consol Net Profit 153.1 Million Rupees [Stockopedia]",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2602,22 +2554,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from ClickPe publication."
-      },
-      {
-        "date": "2026-12-18",
-        "headline": "Poonawalla Fincorp Loan App Real or Fake? How to Verify It",
-        "category": "Order Inflows & Contracts",
-        "source_name": "ClickPe",
-        "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZY0h5N2lzbjdzNU5mTTloaW1QRXZpcjgxYnFpU245WV9tOC1wSF9feXNNTmhZX3g2bzJXWFJ2V1FYdFJuSTgzS0llQmZzcENUeHBhbTVNVHJHcDJ2akh6WnVObFY5QQ?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by ClickPe on 2026-12-18. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from ClickPe publication."
       }
     ],
     "canvas_categories": {
@@ -2626,7 +2562,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "(2026-12-20) Is Poonawalla Fincorp RBI Registered? Lender, Partner & Grievance Offi [ClickPe]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-18) Poonawalla Fincorp Loan App Real or Fake? How to Verify It [ClickPe]",
+      "order_inflow_changes": "(2026-12-22) Poonawalla Fincorp Ltd: Loan Apps Listed With the RBI (26) [ClickPe]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2928,6 +2864,22 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-24",
+        "headline": "Bank of India suspends fund transfers after cyber incident; SBI Life flags security event",
+        "category": "Strategic Corporate News",
+        "source_name": "CNBC TV18",
+        "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1UyVGQtdXNONjdZWW9iS29KSHNBRmRwRVU1NlRCdjJxNEg3VXFuY0UzUHdxUEtTVUQxTlZyT3VEdjNxMU85Zk04T2U3NHBSeUNzblo0YS1fQXdUbUptMXJTX2pyVmhUZkdDSHV2Rk1ONjBrck1ycDhZaExyVEpwTXJtdXR2MjFkRTZrX21COEFHU1hhMldmdy1KQnlTMnB1empvbUdRSGZXclJfZmw4Y3hrRkV1TmJfSVRDS08tUVF3cXdTT3RtUjROVHpsNmgtS3NzRNIB2gFBVV95cUxOd2xadHI4Z181bmRfZDVZQUU4VmJGcUVDWVJ2WndhczJkWHBFZTEzLVpCbS1RM1VXanRlc25nM051TFhKXzJHSldxVjc0NXJIcUJ2NmpRUVVvTjRsclE2eC1pTHNrSmRQOGRGUGExUjJ6VzQ2YjhWbkZ1YmVQM2NZOWlqVHhoSnRSQjRqdU4xdmwwaVEyUzRNbndwb016b0lXY0hkSGRwR1lSaHJ5QkZDbzRuSi1zYTRPNzhzeFVaazVTZDY2Um1QZXhTQkc2eTNfVHAxdWNpR2pjQQ?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by CNBC TV18 on 2026-12-24. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from CNBC TV18 publication."
+      },
+      {
+        "date": "2026-12-24",
         "headline": "HDFC Mutual Fund: Eternal, SBI, Bharti Airtel among top 10 stock holdings in November",
         "category": "Strategic Corporate News",
         "source_name": "The Economic Times",
@@ -3005,26 +2957,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Dailyhunt publication."
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "SBI Mutual Fund Buys 44,03,000 Shares of Multibagger EMS Stock That Reported Record Revenue and Profit in Q2 FY27; Check if You Hold",
-        "category": "Financial Performance & Results",
-        "source_name": "Dalal Street Investment Journal",
-        "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNDFtNjlkSXBRd19IdUVJazBrQlJWQkprZGY1SmpFNTRGUG5pSGd1RFY0OEtxa0RpZmF4bjZMM0pBLWhKbjV1M3AzQU4wRmN2YnpIcEkwa2kzd2E1RXJlS2l6bkt4R09CWXo3bVJSSjFlYVZuQ3diZmZiV1N3MERpY3k2RDBIVDV1TWpCTmZHMURoWWZlMVk1R0U5TDlqT1dVZi1lV0o3bXo3ZmhOeHhjVVF0VXdsb3dWOU1ncHMxc1VEUm1LemVTQ3FHd3ZJRDJ5QkpQNHlhZnJXd0EzdzVtZW1jLXNoNHRnNm5ob01tZWFZSVphSU9yUU9WVFZ2S29RU0E?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Dalal Street Investment Journal on 2026-12-23. Corporate development in Financial Performance & Results.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-23) SBI Mutual Fund Buys 44,03,000 Shares of Multibagger EMS Stock That Reported Record Revenue and Profit in Q2 FY27; Check if You Hold [Dalal Street Investment Journal]",
+      "direct_company_news": "(2026-12-24) New fund filing: SBI Mutual Fund files draft documents for business cycle scheme, check details [Dailyhunt]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -4106,6 +4042,22 @@ const stockData = [
         "hidden_implications": "Information verified directly from Projects Today publication."
       },
       {
+        "date": "2026-12-24",
+        "headline": "#StockInNews | Waaree Renewable's arm, Associated Power Structures, wins a transmission line contract from a government PSU. Project execution is slated by FY29. #WaareeRenewable #PowerStocks #RenewableEnergy #StocksToWatch #ETNOW",
+        "category": "Order Inflows & Contracts",
+        "source_name": "X",
+        "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92Nl9xS2R1ZW9kYUVmYWd5SXlNcHRjVUxOM3U3TndvVk1malFUOE95VWpXQ1VLUWNEampzZGhVT01PR0VjaU9JTWdUY1RsZjRDZWpRQ0JUSlY3ei1ZaEp0WVhjUWhsdW54Qnc?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by X on 2026-12-24. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from X publication."
+      },
+      {
         "date": "2026-12-21",
         "headline": "Waaree Renewable Names Madhavan Raghavan CEO Amid Solar Expansion",
         "category": "Capex & Expansion",
@@ -4136,38 +4088,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Projects Today publication."
-      },
-      {
-        "date": "2026-12-19",
-        "headline": "Waaree Renewable Technologies wins EPC order for 300 MW solar project",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Projects Today",
-        "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGxXNVgtcGFvNTQ3ZTVQVTVGTjNMdFJUbmhuUkw0YmNYaWNFTnFNODVJYl83YjJPd1lOQkplR21Ka193ZXM3MGdZVHB5NXA4V2JDd3BTZ1FyRlpkY1M4cHR4MkxsN3kyTDY3UkR6U3l1dXdBSnViWUdkT214d3dCVUppY2lfY1ZZa1V0WjBnSWVHaTFrV3JCNWw4SGV6ZWxMN3Znbm1nd3JhbjA?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Projects Today publication."
-      },
-      {
-        "date": "2026-12-19",
-        "headline": "Waaree Renewable Tech bags Rs 277-cr order for 105 MW solar project",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Projects Today",
-        "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWFhRYnVqd3JMbHk2cUhuTDlJZXljTzdXQ2ZmMXZMamdmZVc3QU8yMmN4Tk12ZVJkUll5Y3RyUDRaLVQ1UEVDMXJ0NGdPTGdaYUI4cUdWNHpXUmQzTnU5Z25sT3d6aXVpcGJjREExUWY2RGNzV1pjOUNYSjk5RVRfRTZ5bktIZ3g1T1NudV9fOEpDdy1oYkZHS0tTcVdwLWI5YnFPZmY3V0s?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Projects Today publication."
       }
     ],
     "canvas_categories": {
@@ -4176,7 +4096,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-19) Waaree Renewable Tech bags Rs 277-cr order for 105 MW solar project [Projects Today]",
+      "order_inflow_changes": "(2026-12-20) Waaree Renewable secures order for 100 MWp solar power project [Projects Today]",
       "demand_cycle_changes": "(2026-12-21) Waaree Renewable Names Madhavan Raghavan CEO Amid Solar Expansion [TradingView]",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
