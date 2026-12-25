@@ -18,7 +18,7 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-21) Olectra Greentech appoints Brijesh Singh as VP of After-Sales Service [ET Auto]",
+    "management_commentary": "(2026-12-22) Olectra Greentech appoints Brijesh Singh as VP of After-Sales Service [ET Auto]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -73,6 +73,22 @@
     },
     {
       "date": "2026-12-22",
+      "headline": "Olectra Greentech appoints Brijesh Singh as VP of After-Sales Service",
+      "category": "Management & Strategy",
+      "source_name": "ET Auto",
+      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZGdxS1gxUjdkRXhkZTFYSzd6RDJXWlo4ZG1YeDBlQTQ1SVhkVUVVdWJ1N0pfZkdycExHY0NuOXlJd0Y1R191ZmttR3lFRmtSMFVsWGdOU0xIU3lESFhSNTFGZVlUN0JpekdfaTR6QUg5WnVmWEJTc3dmUzZDYmQyTmNxUFozc0QybGRGZjd4VktwbnZHTkEyd2F4SlZjVXBUWWMzTWxZQTVrOU4wYXkzWmx3cDF4R01WRGM2M3pZbGNKb1FJcGxPZ2s0UkJoWVUy0gHWAUFVX3lxTE05VDI1V1VsTmVRM0I5LVJCYjdfVmV3T1h3XzlIVnJ1dnZXVndlckgzUWhnQzNkUEF0bnR6ZWpCVDdZRDRWU1pqRlI5SU5WZFpLMW5MNHFkbFAtY3R5YURiRXlKeXg2cHJFeEFwOXVLVE5WaTNQTDNPSzRYZE1tQThJdlVMQVkwdUFINXdqREpUMnAxcnlBZUlQMTlDZWZ4UzZzWVFiWmNCbDNhTXhlVXZXX2dLWjJvQkFzRl9nX0RJVFpqZXdqRFoxNll3ODUtZ3F4Tk81YWc?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by ET Auto on 2026-12-22. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from ET Auto publication."
+    },
+    {
+      "date": "2026-12-22",
       "headline": "Olectra Greentech Ltd Bulk Deals, Olectra Block Deals",
       "category": "Strategic Corporate News",
       "source_name": "BSE",
@@ -86,22 +102,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from BSE publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Olectra Greentech appoints Brijesh Singh as VP of After-Sales Service",
-      "category": "Management & Strategy",
-      "source_name": "ET Auto",
-      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZGdxS1gxUjdkRXhkZTFYSzd6RDJXWlo4ZG1YeDBlQTQ1SVhkVUVVdWJ1N0pfZkdycExHY0NuOXlJd0Y1R191ZmttR3lFRmtSMFVsWGdOU0xIU3lESFhSNTFGZVlUN0JpekdfaTR6QUg5WnVmWEJTc3dmUzZDYmQyTmNxUFozc0QybGRGZjd4VktwbnZHTkEyd2F4SlZjVXBUWWMzTWxZQTVrOU4wYXkzWmx3cDF4R01WRGM2M3pZbGNKb1FJcGxPZ2s0UkJoWVUy0gHWAUFVX3lxTE05VDI1V1VsTmVRM0I5LVJCYjdfVmV3T1h3XzlIVnJ1dnZXVndlckgzUWhnQzNkUEF0bnR6ZWpCVDdZRDRWU1pqRlI5SU5WZFpLMW5MNHFkbFAtY3R5YURiRXlKeXg2cHJFeEFwOXVLVE5WaTNQTDNPSzRYZE1tQThJdlVMQVkwdUFINXdqREpUMnAxcnlBZUlQMTlDZWZ4UzZzWVFiWmNCbDNhTXhlVXZXX2dLWjJvQkFzRl9nX0RJVFpqZXdqRFoxNll3ODUtZ3F4Tk81YWc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by ET Auto on 2026-12-21. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from ET Auto publication."
     }
   ]
 }

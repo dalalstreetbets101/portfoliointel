@@ -2,7 +2,7 @@
   "ticker": "NSE:PNGJL",
   "company_name": "P N Gadgil Jewellers Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
+  "news_found": true,
   "ltp": 566.85,
   "change": 7,
   "change_percent": 1.25,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 503,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-24) P N Gadgil Jewellers Announces Incorporation of Vidhi Fine Jewels Subsidiary on December 24, 2026 [The Globe and Mail]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "P N Gadgil Jewellers Announces Incorporation of Vidhi Fine Jewels Subsidiary on December 24, 2026",
+      "category": "Corporate Action & M&A",
+      "source_name": "The Globe and Mail",
+      "source_link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPM3FHVEhDUTVYeGtmalo5LUgzMWcxakE5U2NhdFBpbHpFY3h6eXJocmdpZEgzeWZkdFVHcUM2bVYyMndZVnlaZTNsRW1DV2JVeERESktEYUJsaUF5QmNwRUNDZGlVUWFvUFJKUjdjS2hjbHN4aGRVa2lidEZObl9PYm1CdmExTXRuNHJaRnEtX2Z5WnMwNko1T3l2TUM2aUlvQlJ2WUg0VG1DUzdHYXFYZE9LTHVfTVdSUFFGWVlidVYxOTQxbU9qakMyLU9HOEFvZ2JhVE5vNTE2WnNyc2FtTktoQ1d3RXpvQlUwY3p0MVZOTm03b2xBV3FmVk9GT0sxMEZ3VXN5ZEU?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Globe and Mail on 2026-12-24. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Globe and Mail publication."
+    }
+  ]
 }

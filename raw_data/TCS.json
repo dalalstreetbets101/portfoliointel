@@ -11,18 +11,34 @@
   "fifty_two_week_low": 1976.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-23) TCS to announce Q3 results on January 12, 2027; board to consider third interim dividend [CNBC TV18]",
+    "direct_company_news": "(2026-12-23) TCS announces record date for 3rd interim dividend; Q3 results scheduled for January 12 [The Economic Times]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
-    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
+    "demand_cycle_changes": "(2026-12-25) TCS, TPG step up data centre bet with fresh ₹850 crore investment [Livemint]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-25",
+      "headline": "TCS, TPG step up data centre bet with fresh ₹850 crore investment",
+      "category": "Capex & Expansion",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMjV6RFZxUmVKeHlhNlNSRjJLeHFNaEFkUUQ0MUJhT0FpT2ZqSjBGOXBwdXFRZWpGNEctdEMzNHNtaVpady1IbTRvVC10Y21jaElEdDl1eWRncG84VTdMRzd5Uzc0d21sdnlBdE5IRUxLQ1BVZnJYQS1XMFh4Q3Vja1JST0xHMmF2Y3lKR0xZQTNPMzlMcExxczByd1JacjRIdXJ1ZGE1XzNuaFRsbXdfYURUaThEeldBTTVsenRBbVZmT2VaUkI1SmU1LUdVOUJkREHSAdcBQVVfeXFMT19kb0htZGdERktROXdHRkVHd0pac0pzRldTaEF2aWprbmdMSGxUaTdCMDFrQTBLbzNmd0xuWkRndTFKOFR1NEZjSmZfMWJWRnJfdjRLUHVNNzFhU1BudnJ5UzRLc2hETHg1SHZOeXExaF9ubWVySnZid2tNdjFNaTZ5c2Z5RHhyV2FJbGpkdmVWNDZIZTQ4cWZaTl9LQmI5NXUzQXluWWY5d0RPWGJacEFWRXlzc0ZzYzFWcTRhRV8yZXJZYlFnNkh6cmRfaHdGUDZ2R2FNUWM?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Livemint on 2026-12-25. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
     {
       "date": "2026-12-24",
       "headline": "TCS, Infosys, Wipro Q3: Rupee gains may test margins, cyber attacks offer limited lift",
@@ -73,22 +89,6 @@
     },
     {
       "date": "2026-12-23",
-      "headline": "TCS announces record date for 3rd interim dividend; Q3 results scheduled for January 12",
-      "category": "Financial Performance & Results",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX0N5b2pHOTdLdEVjbHhMaDRsbTJoaEZGM2k2eTgyVDljbnR0X09VV3V6anNXU3VidjN4NEVUb3F0N0l6VkNoSTFFNEo2ZUk3MVBvYUpDX1pUU0x0TzdNN0NDUThKNkI2YWZ1WllkSnJSalBNYVNiNzhZenNIbkRnbzRzSWNVZmJieUo3b0p5MFJxaWpuOFVveDd6N2xBQzhFR3dpRGhZb192c2xlMWswQ0FOdFI3clVLU3FTb2pIcXRLLThpUTIwUzk4X3FMcHVxR3Z1Z1V1MUs0OGN1SDFVSlhJM1JPTVJkU2M5RFQwRnI0Z9IB9wFBVV95cUxOMFR1eWZZYjNaMXpGbGI2d0Z3RldaM2NKbDBsODY5Tk1CQXFZMUpLVVI0RjY2cEhoVTU0NUJjamR1cTdvU1JjM24yMzk2VEQ0WU4xR0x5TWpiYjZtd1dtc1RSdmtWaWpPaXRzX2lvS2ZWUlpFN2xLWnpkWFNvRGtycmtTNXJLOUFUZjV1UXdJRktTZWctOVRMOTdqT3R2NVV4MkRLR1V4NWJjYXYzNFliNnE3RnFndnljVFVYREp4SXdZaGMtZ0xqVWFuVEdUeG5RM2ZvV09rcmZLZUk1NnpHRnRNTGc2NHBXQW9kS21mbDFZWE5GLWlZ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-23. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-23",
       "headline": "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details",
       "category": "Financial Performance & Results",
       "source_name": "Livemint",
@@ -105,19 +105,19 @@
     },
     {
       "date": "2026-12-23",
-      "headline": "TCS to announce Q3 results on January 12, 2027; board to consider third interim dividend",
+      "headline": "TCS announces record date for 3rd interim dividend; Q3 results scheduled for January 12",
       "category": "Financial Performance & Results",
-      "source_name": "CNBC TV18",
-      "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMTlrME1SY21ETnQzNUhyYkprLU1iT3d1ZG5ZQnFIclBSdkQ4QW5SYUFUN3BvZHVoTXQ1dU5mQnZfQ001N0Y4T201TTA0UjJHOHh0NWpzREMzejY0SG5UcjN3N3Q0N2hzWWlPY2hyYVdvUVJrTXJBR01rT2puY0dtNDYzeE4tSmlhaUg1V0VmZUxDTTdOQ0xQZ3c4dnA2eUlLZVJ3blZ5LWc1MTdIN2M0bDVxT05laG95OXZUN08wOXpFRzlINjY0bHdFOVJIMGhMTlFBVtIB2gFBVV95cUxOaENudW1FNmFIal9RQmxzR1FxVXlrTTlHd1RnYWlnaXJUYnN4YVR6dGdjWjZCZGVvNC1QMWVfcjI0MUJfaUhZeXNnLTBqQV92ZXoxSDhuMFVZVXRRY0VmWGdIczlfQUc2dW5NQUtpUmZZVVZJUWw1MmYwd0lRQUtvRjh5V08xYi1RVV84X1VuTnZJV0hQbHZvdWhUSU5HTVRxbVNIMTFfZ2J4bmxXbWN0emg1R05kcS0wdndjeE9QR18tWWViZGdtUkdSeS1BY0J5TVNUUnpIUlcyUQ?oc=5",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX0N5b2pHOTdLdEVjbHhMaDRsbTJoaEZGM2k2eTgyVDljbnR0X09VV3V6anNXU3VidjN4NEVUb3F0N0l6VkNoSTFFNEo2ZUk3MVBvYUpDX1pUU0x0TzdNN0NDUThKNkI2YWZ1WllkSnJSalBNYVNiNzhZenNIbkRnbzRzSWNVZmJieUo3b0p5MFJxaWpuOFVveDd6N2xBQzhFR3dpRGhZb192c2xlMWswQ0FOdFI3clVLU3FTb2pIcXRLLThpUTIwUzk4X3FMcHVxR3Z1Z1V1MUs0OGN1SDFVSlhJM1JPTVJkU2M5RFQwRnI0Z9IB9wFBVV95cUxOMFR1eWZZYjNaMXpGbGI2d0Z3RldaM2NKbDBsODY5Tk1CQXFZMUpLVVI0RjY2cEhoVTU0NUJjamR1cTdvU1JjM24yMzk2VEQ0WU4xR0x5TWpiYjZtd1dtc1RSdmtWaWpPaXRzX2lvS2ZWUlpFN2xLWnpkWFNvRGtycmtTNXJLOUFUZjV1UXdJRktTZWctOVRMOTdqT3R2NVV4MkRLR1V4NWJjYXYzNFliNnE3RnFndnljVFVYREp4SXdZaGMtZ0xqVWFuVEdUeG5RM2ZvV09rcmZLZUk1NnpHRnRNTGc2NHBXQW9kS21mbDFZWE5GLWlZ?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by CNBC TV18 on 2026-12-23. Corporate development in Financial Performance & Results.",
+      "short_term_impact": "Reported by The Economic Times on 2026-12-23. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }

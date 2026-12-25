@@ -16,8 +16,8 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-24) IREDA crosses \u20b91 lakh crore in loans outstanding as renewable energy financing expands [CNBC TV18]",
-    "demand_cycle_changes": "(2026-12-19) State-owned IREDA launches 1st-ever perpetual bond to raise Rs 1,247 crore [bfsi.economictimes.indiatimes.com]",
+    "order_inflow_changes": "(2026-12-24) IREDA's outstanding loan book crosses Rs 1 lakh crore milestone [PSU Watch]",
+    "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
@@ -25,52 +25,7 @@
   "developments": [
     {
       "date": "2026-12-24",
-      "headline": "Indian Renewable Energy Development Agency Ltd - 544026 - Announcement under Regulation 30 (LODR)-Change in Management",
-      "source_name": "BSE Official Filing (PDF)",
-      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1061bb37-8ce7-494d-b022-3011a40ece80.pdf",
-      "sentiment": "Neutral",
-      "importance_score": 9,
-      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 544026.",
-      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Verified exchange-level corporate action/announcement.",
-      "risks": "Subject to operational execution.",
-      "red_flags": "None",
-      "hidden_implications": "Original signed filing document available at official BSE repository."
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Indian Renewable Energy Development Agency Ltd - 544026 - Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-      "source_name": "BSE Official Filing (PDF)",
-      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b1bb949-2dc3-4fea-83d5-6482ef714717.pdf",
-      "sentiment": "Neutral",
-      "importance_score": 9,
-      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 544026.",
-      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Verified exchange-level corporate action/announcement.",
-      "risks": "Subject to operational execution.",
-      "red_flags": "None",
-      "hidden_implications": "Original signed filing document available at official BSE repository."
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Indian Renewable Energy Development Agency Ltd - 544026 - Closure of Trading Window",
-      "source_name": "BSE Official Filing (PDF)",
-      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0acfbaba-9fb8-4146-bf06-78655c3aed9b.pdf",
-      "sentiment": "Bullish",
-      "importance_score": 9,
-      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 544026.",
-      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Verified exchange-level corporate action/announcement.",
-      "risks": "Subject to operational execution.",
-      "red_flags": "None",
-      "hidden_implications": "Original signed filing document available at official BSE repository."
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "IREDA crosses \u20b91 lakh crore in loans outstanding as renewable energy financing expands",
+      "headline": "IREDA crosses ₹1 lakh crore in loans outstanding as renewable energy financing expands",
       "category": "Order Inflows & Contracts",
       "source_name": "CNBC TV18",
       "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWtOaDFjM21POVNYV0pKbDdxa3l2RzRheWFjLTYtc1JWTDVSal8td3JuUmFHalpnU1R6OXFYZ2hNdEVtYXVBdFhiQmQ0TVRNaGFldHhZSUplV085bTJRaTREUkhlbGRRRXBkTjM2UTRwREhTZTluXzVnOXVGYm1mcUxUNmtONTZheEZlLVhEQUtBOGpqYXlZY1laT3A4QVQ5cWZxSzhkeG44WUZhT3VkRnFxWWNNdV9JTWVjN3paWnB0dU4zUEZ4eGtYT1BnMzI1Zm94aHVQSnNhNkN20gHiAUFVX3lxTFAyTUgybVRHeUtIZlJLalI3NjVEZlNOYkJ4R0RpTzMwem1YcEpERFc0M0xUU1hhLTNlVlFQdG1VamtyQVhqX1ZWSURmdFhhakFLUFlqUGpqQVdSamY2WUdXOVVfaWhwVEFIQjgtM2JoZkJfYlZDemM0MUR4VWNPUi1ESU45VnluRkdVY2l0bkctSVR4TTU2QjhqdDRyUEdXUmM3bC1Oalo2czI4VkVnbWVCanFvNFFVZkdIZkpTZENLeG9wUU51V3habGtxZFFZWkMtZWp3NXVMUmtaMUtndzlxaFE?oc=5",
@@ -83,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from CNBC TV18 publication."
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "IREDA's outstanding loan book crosses Rs 1 lakh crore milestone",
+      "category": "Order Inflows & Contracts",
+      "source_name": "PSU Watch",
+      "source_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFl2SmFHRTB6V1dUazg3UVBUVko4QnprZWFYQWhRWjZ1Nm43OXdwUzZ1TTNoV2JSUG5SSEtpVWhOTkRRWUZDdm1UeHRmVldqMGtkMFNMTmphclpaQkNHTmtRZF9XUXRHQWtNeHVFSXYxWEppSldXbDZZN01yNHZJYnhuMUhMUEYxY3FFcmFLZVk1elduVzNIRTZnRdIBqAFBVV95cUxOVU1xN2lYLXpoZ2F2SElpSENNaU1LQ0stcXdTazRPZEVqMElUNF9fSjZwUXF5WGtFUnE3S3FTS0RwRG56amVqQ1RjMk1aLXo3UjZYbm1pQm14MV9MRlRfcjBsWXZwOHpuc2RMNU9pOXh0N082UllsdG5yTm9ZR3JKajFnWUNDemU0eXNJc3kyMS1iRy1WVG9pclNKZUhubUtpQ2x6R2R0NnI?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by PSU Watch on 2026-12-24. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from PSU Watch publication."
     },
     {
       "date": "2026-12-23",
@@ -147,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Free Press Journal publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "State-owned IREDA launches 1st-ever perpetual bond to raise Rs 1,247 crore",
-      "category": "Capex & Expansion",
-      "source_name": "bfsi.economictimes.indiatimes.com",
-      "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWJCcTdHTC1UdjFaQzZTZG5EU0NHSXN2UkVpajFhaWRjNU1qT0h5SVc4UW5EeUZQRUlIeUVUcERkMjg2Y3B6Vndjd1hxdkh5NWNKajRUaDg4YU1yajduMUhPaDlPN3dQU2ExNU1hSmQzYmVhXzlEaU9JODZRT1lVdkdsbTBJWXRYZ083MmxZU1ZKZlR3bUJsOG9tbkFUazB0dmNSVmJudTlTTFlIbTBJbmd3enFkNTlZS1k2SG1sbVBQY25ubC1qem81QW90b0I5c3pDR01adWc3MzY2TXp30gHPAUFVX3lxTE5wMThuUWVBenJWRF8tNVh1eDc3aV96MnZoTkt2aVZvXzdjZE9FdTJrUk1HOWxrU3NUWmF6cWhLZkViOTAzZzJKNldWbnpWdkxzSWstcnVYeGpvbHFiMjBjb0RYbkwwcEpRXzhWbGEwY3ZFMElKeEhXSzA3U0pNdzhnOGFfdG5BQlJrTnNGeGVLTVRweFJmcFdBNDIzaklJUFMwTjVIbWhsYjhXYy01VEZZQ0x5RnktN2oyZkdGU01iS2ZtUmQtZnhfMkJWZlpyZw?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by bfsi.economictimes.indiatimes.com on 2026-12-19. Corporate development in Capex & Expansion.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from bfsi.economictimes.indiatimes.com publication."
     }
   ]
 }
