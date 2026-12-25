@@ -170,6 +170,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-25",
+        "headline": "BCPL Railway Infrastructure receives LoA from RVNL",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Projects Today",
+        "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGd0UFd3TXN1ZkowMEVVcEpqV2xPb3RmLVcwcll3OFlRQ2FmU0VXMFl4bEM2dzJIamd0aVBjeFU1TFFQb20zZVczX3hhRllWN3BMTnh4U2VwRGpqOVFkdHd0bWJkazNKOXVHU0tUWEJlb3RmbGtyd0RudHRfQ0JmeUR0OXRyTGN3N3VETVB4SmY5Zw?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Projects Today on 2026-12-25. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Projects Today publication."
+      },
+      {
         "date": "2026-12-24",
         "headline": "BCPL Railway Infrastructure Ltd - 542057 - Closure of Trading Window",
         "source_name": "BSE Official Filing (PDF)",
@@ -247,22 +263,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from X publication."
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "🚂 BCPL Railway lands Rs 54.57 crore Eastern Railway contract | MCap 104.56 Cr - New contract: Rs. 54.57 crores (Eastern Railway, Asansol division) - Letter of Acceptance dated 20-12-2026 - Project: replace catenary & contact wires, droppers (Durgapur‑Sit",
-        "category": "Order Inflows & Contracts",
-        "source_name": "X",
-        "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZMGpLTkszWnIxSHBDS1B1bFZRWFZfbWtJcDB5YUNuQXVwMGFLQk5HYUVtUGNqc1dSNDc5Z1dxZGxLZ29WZjd3S2JmZFNpV1VROFdocERSYUFsVGtKWFpkY094YXJTZnM?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by X on 2026-12-21. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from X publication."
       }
     ],
     "canvas_categories": {
@@ -271,7 +271,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-21) 🚂 BCPL Railway lands Rs 54.57 crore Eastern Railway contract | MCap 104.56 Cr - New contract: Rs. 54.57 crores (Eastern Railway, Asansol division) - Letter of Acceptance dated 20-12-2026 - Project: replace catenary & contact wires, droppers (Durgapur‑Sit [X]",
+      "order_inflow_changes": "(2026-12-21) BCPL Railway Infrastructure Limited has bagged a new contract 🤝 valued at ₹54.57 Cr (incl. GST) from Eastern Railway (Asansol division). - Scope: Replacement of overaged catenary wire, contact wire, droppers (Durgapur-Sitarampur), and old structures in P [X]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -698,6 +698,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-25",
+        "headline": "Conart Engineers bags civil works contract from Apothecon Pharmaceuticals in Gujarat",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Projects Today",
+        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXlKOEVkZnhVT2xOX3NTenhPT3o2ZHpfYVhMeHlNUWRwOEhiSU9rbVdXcmN6cmpMdGYxMHlCZGt5RXdwc2VnX003WnNPSVpfcDZjcDJ3TU4wZ1o5TmJTYW96Z3lGaW9KdlBjZ2d4RzVFRGlqNkoyOS1uMEdxT2FZS1A1RlBvSGR0Zl9GaVpocC1fRDhYbDczcGF6U1JhdG9JYXNEcFZzZ0pQT3hKMThZdzJ3VlRSU2NTRDQ5YW1GWQ?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Projects Today on 2026-12-25. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Projects Today publication."
+      },
+      {
         "date": "2026-12-23",
         "headline": "Indian Stock Market Live News (10 New) 1. Diamond Power Infrastructure secures ₹16.61 lakh order from Echo Del Tech 🟢 ──────────────────── 2. Conart Engineers wins Rs 40 crore civil work order from Gulnar Plastics 🟢 ──────",
         "category": "Order Inflows & Contracts",
@@ -728,22 +744,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from X publication."
-      },
-      {
-        "date": "2026-12-19",
-        "headline": "Conart Engineers bags civil works contract from Apothecon Pharmaceuticals in Gujarat",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Projects Today",
-        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXlKOEVkZnhVT2xOX3NTenhPT3o2ZHpfYVhMeHlNUWRwOEhiSU9rbVdXcmN6cmpMdGYxMHlCZGt5RXdwc2VnX003WnNPSVpfcDZjcDJ3TU4wZ1o5TmJTYW96Z3lGaW9KdlBjZ2d4RzVFRGlqNkoyOS1uMEdxT2FZS1A1RlBvSGR0Zl9GaVpocC1fRDhYbDczcGF6U1JhdG9JYXNEcFZzZ0pQT3hKMThZdzJ3VlRSU2NTRDQ5YW1GWQ?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Projects Today publication."
       }
     ],
     "canvas_categories": {
@@ -752,7 +752,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-19) Conart Engineers bags civil works contract from Apothecon Pharmaceuticals in Gujarat [Projects Today]",
+      "order_inflow_changes": "(2026-12-23) Indian Stock Market Live News (10 New) 1. Diamond Power Infrastructure secures ₹16.61 lakh order from Echo Del Tech 🟢 ──────────────────── 2. Conart Engineers wins Rs 40 crore civil work order from Gulnar Plastics 🟢 ────── [X]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "(2026-12-21) Conart Engineers Ltd: Promoter Mr. Jitendra Sura to acquire 11,50,000 shares (18.31%) from his son, Mr. Jimish Sura, via Gift Deed. 🤝 𝗣𝗿𝗼𝗺𝗼𝘁𝗲𝗿 𝗚𝗿𝗼𝘂𝗽 𝗦𝗵𝗮𝗿𝗲 𝗧𝗿𝗮𝗻𝘀𝗳𝗲𝗿: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Mr. Jitendra Sura - 𝗧𝗿𝗮𝗻𝘀𝗳𝗲𝗿𝗼𝗿: Mr. Jimish Sura (Son of A [X]",
@@ -1796,22 +1796,6 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
-        "date": "2026-12-22",
-        "headline": "Likhitha Infrastructure bags Rs 121-cr Oil India contract for pipeline works in Assam",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Projects Today",
-        "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYUE2Uy1Uenl0bHJSQXZkX2JvV0h4d2JQcjJZR08yRXpmQ1JHWEJ5OVlKaHI5ZUVqamZQbDBCaE5tNXh6RUxkSVRwUjNRQ1VMR0tDZTZNV09pWHpKeHBTb3dSVXB4T0FwNmZkTzdSMDlCREJHXzluaVN1eEk1amRya2dDZDc2QmtnMmVieF9lOFBCQjk2NHRsS1NFNFdhbWtKSFZkZjE4SmlMNXQyVVhzbnlqMm1qZHdzVF90YVdkMHY?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Projects Today on 2026-12-22. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Projects Today publication."
-      },
-      {
         "date": "2026-12-21",
         "headline": "Likhitha Infrastructure secures Rs 72.15-cr HPCL order for cross-country pipeline project",
         "category": "Order Inflows & Contracts",
@@ -1842,6 +1826,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from TradingView publication."
+      },
+      {
+        "date": "2026-12-20",
+        "headline": "Likhitha Infrastructure bags Rs 121-cr Oil India contract for pipeline works in Assam",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Projects Today",
+        "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYUE2Uy1Uenl0bHJSQXZkX2JvV0h4d2JQcjJZR08yRXpmQ1JHWEJ5OVlKaHI5ZUVqamZQbDBCaE5tNXh6RUxkSVRwUjNRQ1VMR0tDZTZNV09pWHpKeHBTb3dSVXB4T0FwNmZkTzdSMDlCREJHXzluaVN1eEk1amRya2dDZDc2QmtnMmVieF9lOFBCQjk2NHRsS1NFNFdhbWtKSFZkZjE4SmlMNXQyVVhzbnlqMm1qZHdzVF90YVdkMHY?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Projects Today on 2026-12-20. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Projects Today publication."
       },
       {
         "date": "2026-12-20",
@@ -2585,22 +2585,6 @@ const stockData = [
       },
       {
         "date": "2026-12-25",
-        "headline": "RailTel bags ₹40.5 crore order from Registrar General of Punjab and Haryana High Court",
-        "category": "Order Inflows & Contracts",
-        "source_name": "CNBC TV18",
-        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUF0UzNJd2JRMDRMQWhHMDZJWFBQX2NvZE51NVhqbXo1RVFvVU82akRObGJBQWx2TGhqQ045NDBpX1dDaWRLekJPaUJDRVh4MmdqQ21XbUZwdGFZeTJvUTg0S21xRm1Vejc1cEl1cFhzSjNDVXJPdDlldXpacXhUMXVsSk91ams2M2xVVGVEQXRYSy12NXNaQzhEajNmTVBVZ0ZHdzdaNDJyTEhuQWhzSy14N3BJVFNpV3ZMTVJjNNIBxAFBVV95cUxPbXM5Z3RVR0tkTkxMcWNDM3E4Xy1hbk5sZDZOc3RrLTl1SmxSTXlrMlZCeFpEN1dTYkpwT19xQ2RjZ0RpOEQxNTBJZG5mRnNnelFtSU1BX2h4QVViRHRkLW5CRjQyME5uUzg1WE8xUTlQeUdJVExHQ0hqVndjNlR3NXBSVDlIUFVWUVdhTTdfdHB0ck1BZGpfMlBHb1lIVzk1amNpcmJmNk5iNm5VZm1ITEs5OTFRX0o5eEFpMXk0Y3B3UDl0?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by CNBC TV18 on 2026-12-25. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from CNBC TV18 publication."
-      },
-      {
-        "date": "2026-12-25",
         "headline": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
         "category": "Corporate Action & M&A",
         "source_name": "Livemint",
@@ -2614,6 +2598,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Livemint publication."
+      },
+      {
+        "date": "2026-12-25",
+        "headline": "RailTel bags ₹40.5 crore order from Registrar General of Punjab and Haryana High Court",
+        "category": "Order Inflows & Contracts",
+        "source_name": "CNBC TV18",
+        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUF0UzNJd2JRMDRMQWhHMDZJWFBQX2NvZE51NVhqbXo1RVFvVU82akRObGJBQWx2TGhqQ045NDBpX1dDaWRLekJPaUJDRVh4MmdqQ21XbUZwdGFZeTJvUTg0S21xRm1Vejc1cEl1cFhzSjNDVXJPdDlldXpacXhUMXVsSk91ams2M2xVVGVEQXRYSy12NXNaQzhEajNmTVBVZ0ZHdzdaNDJyTEhuQWhzSy14N3BJVFNpV3ZMTVJjNNIBxAFBVV95cUxPbXM5Z3RVR0tkTkxMcWNDM3E4Xy1hbk5sZDZOc3RrLTl1SmxSTXlrMlZCeFpEN1dTYkpwT19xQ2RjZ0RpOEQxNTBJZG5mRnNnelFtSU1BX2h4QVViRHRkLW5CRjQyME5uUzg1WE8xUTlQeUdJVExHQ0hqVndjNlR3NXBSVDlIUFVWUVdhTTdfdHB0ck1BZGpfMlBHb1lIVzk1amNpcmJmNk5iNm5VZm1ITEs5OTFRX0o5eEFpMXk0Y3B3UDl0?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by CNBC TV18 on 2026-12-25. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from CNBC TV18 publication."
       },
       {
         "date": "2026-12-24",
@@ -2662,22 +2662,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Dailyhunt publication."
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "Nearly 80% of RailTel’s Rs 13,000-crore order book comes from outside Railways: CMD Sanjai Kumar",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Moneycontrol.com",
-        "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNFA0bmZDX1ZtdXFScVp4TUV4MGV6WmRPNDRyT3BSdnpuNWMtWUFrcHFHMEs2QjR5OW5QQ3lLUjhCLWtDc18ya1N4NmtWYy1wSXhYeTJMd3ZUb0NmdTgxdVBmLUp2blpBWjhzYWxSS2ROWTdqOWI0ZzR1UVdaMUJVcjJOeExEV0FnTFRaWnVPU1g2UUVneDNSeHpNUjRuOXZHOG5YVGg4S0Y5OVRMaVFVZG53NEE5eENYRzlQRXFnR1YzaWJvMlFzRGNiT1dYMHBDaktvMFZoZ1UweF9ONXM4RGtrOEszWUVHd3YzdnNrbmLSAfYBQVVfeXFMT0o4UkFfeFRkM0VUXy1QU2FEMXRMNmZfTmJmTEFNZU1COUNYU0N2bVlCNklUNlZZNTFLemplNWdsWHlNRlRsVV84RkFkb0VZNGZsblFFY0I1a25sNktwU01kUHZaVWpiWVgtZ1h1a1FjUWphWDM3aHFYam1TajFvd1NkQmdYSWNpU1JLdG8xeGMyQ1drWnpBUDlETGRNYjlaUXR3NS1jMHpEdlFnMVBuUzJtZF80ZC1udWVOUGNMVXJfVkV0TU1faENxZnRQWEJTYzRidFpIRk5UVS1BMFNSNXRwWGFxa0RvdXgxOW8xUUZ3UXNicTZn?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Moneycontrol.com on 2026-12-23. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Moneycontrol.com publication."
       }
     ],
     "canvas_categories": {
@@ -2686,7 +2670,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-23) Nearly 80% of RailTel’s Rs 13,000-crore order book comes from outside Railways: CMD Sanjai Kumar [Moneycontrol.com]",
+      "order_inflow_changes": "(2026-12-24) RailTel bags Rs 14-cr order from ARCI [Dailyhunt]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -3334,6 +3318,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-26",
+        "headline": "Tata Power's Mundra plant to run at full capacity till May",
+        "category": "Capex & Expansion",
+        "source_name": "The Economic Times",
+        "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVTd0cE5HY1VzdzJkbGx0S3dMeXlTS05zMWhxclVOeVVTT0RzTkVTU1RYejZHNXBBU0x6MlBwdmR6UWZyZ0NQUllBZGxmTlVhQkIzNzkwOU9uTTM1VE1ZcXhmT1ViNjBQNVItMDBHRkpoMDV5b2kyQVhCdGFJb3BpVklvMEM4Tmgtc2RFWXBkYy1lMTRoWTlUUHFhbHBRV3pRZzl3V1F3Y3dYY3JzSHlqTjhobF9Fa2l3R3VSQm8zVUVmMnlwWmFIMGFJTUlaQdIB0wFBVV95cUxPWHlfQUlDN2xXc1NOcDNNMWdRWjVQVS13ZElZbXlFZDRRVUFtRkJlVFhaQ0VFaTlOd0xXbDhvdzVqX3BPNGlGMjVFQUcwRHFIXzY3NzJFMDBNSVZSRmF5cEhVR3NTQjZYcTY1QWhmYU90Vnc2NHg0X29HdTk0Q0wtVFc5T3ZWdEFYMVpqcHR4VDBKUzNOV1pqcnhLTWl5dmxsS29aS1o2VXpLWVFSTExyNFU0QjBRNV9DcUpkTTJ1eDRFRURzVW1sX1p0clZJS09mTjlz?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by The Economic Times on 2026-12-26. Corporate development in Capex & Expansion.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from The Economic Times publication."
+      },
+      {
         "date": "2026-12-25",
         "headline": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027",
         "category": "Order Inflows & Contracts",
@@ -3380,22 +3380,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Rediff Money publication."
-      },
-      {
-        "date": "2026-12-25",
-        "headline": "Tata Power's Mundra plant to run at full capacity till may 2027",
-        "category": "Capex & Expansion",
-        "source_name": "ET EnergyWorld",
-        "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkxPcjBtUXVqS2VkOXV4ZmVSR0puQ29SMTVTeEdTSFBFLUJ2MDdtcTBEbWNvMEc2Q2lTYjM3SlBHV1Z2THJwRTJMTDhoSm5CNmNJU0ctUnczeTdJcXpfZWlpZGlPN1pJM1M3Y0EzM2NZZ0ItV0RBQmt3REJyeEQwQmI3TkQ4V19URld0ZHBrMkxJeE9hcnYwV2xOalBUYnRzZnBMTTV4M2ZFTFVoQUdpdGdYLWotOTBwSS1aNkkzSGtqWlJl0gHKAUFVX3lxTFA5WF9RY1c1cW1qWGJyOTk3RG5qTUhpLWJaR0pIRlVBUlEzNzBTQ1l5X1lvQUxyTUUzbURYbGRFSU55dWhFQU84bjBrSWVGazZnMGJrRXNOVGNuYklvam1SRkdmRjB3aTl1X0JKcF81U2UycUNhSXVaMTI1WFFjbEtORTJEZFFPdURpN2J2UFdYdE9TdXVidDVYUkJ5dnpPcFhMWnVyNkUtVkxoOTZFczNBVFZSTVBzZ0luT1d2aVVLS2s2cGNSeERKelE?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by ET EnergyWorld on 2026-12-25. Corporate development in Capex & Expansion.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from ET EnergyWorld publication."
       },
       {
         "date": "2026-12-24",
@@ -3458,6 +3442,22 @@ const stockData = [
     "risk_level": "Low",
     "action_required": "Accumulate on dips",
     "developments": [
+      {
+        "date": "2026-12-26",
+        "headline": "VTU and Tata technologies sign MoU to establish skill centre in Kanakapura",
+        "category": "Order Inflows & Contracts",
+        "source_name": "The Hindu",
+        "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObDdkYkJNZVhLWFE3NUowdjlvaXZtVVItZUlWQXN5Z3V4TGwtTHNrTDlldUtlZWtUdkR2RjdERW5IVTljcS1hdFdqaHdndUZIb2o2NWRIZWNzNkdhamhUZ3lncm4wTTNsOTdfeWZXWFpEV29xRUdGNC12eFA1Y2EweTdNdUNFeUloZzFyWFVYSEJKYlViNGdvdEkxV1R6cUJpWUlGRGJ3MnBYUktobW1XajhIYl9pUktmSzMxYVRIUHV6NzlYNFJwcHVJUU1QeHVGVVlENTNTQzVjS0HSAeIBQVVfeXFMTlpxT1J5U2dWaDc1TDc3Y1gyOGM5dUMzektwVVJYX0RqT0ZxX1dzcXRDdnFfTGo0WHQ5N01pR3pLRVJ6S2Z6OVMyT0tobUk3U0ltM2pPNnVVelFGZUtnYndQUk9Lb3JBUXU0b2ZfUXNIa0FzZU5STVVYVUplT1haTjVybUhRY0N4RE84eS1OOVhJbjh1TDdKMUZHOW9RSHNZNkdraHVKYXZaNFNPWWdvOGl1ZTRCQ0VRWFY1b1NCX3phVTdfOERlalNDUUpuV0dOUWlLV1BIemYybEpUbDZZbDJhQQ?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by The Hindu on 2026-12-26. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from The Hindu publication."
+      },
       {
         "date": "2026-12-23",
         "headline": "Tata Technologies gets income tax demand order of ₹184 cr for assessment year 2025–26",
@@ -4091,21 +4091,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from X publication."
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "Waaree Renewable Technologies Ltd - 534618 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-        "source_name": "BSE Official Filing (PDF)",
-        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b3159a70-2722-4b91-8f42-96becba83eef.pdf",
-        "sentiment": "Bullish",
-        "importance_score": 9,
-        "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 534618.",
-        "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Verified exchange-level corporate action/announcement.",
-        "risks": "Subject to operational execution.",
-        "red_flags": "None",
-        "hidden_implications": "Original signed filing document available at official BSE repository."
       },
       {
         "date": "2026-12-24",

@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-19) Conart Engineers bags civil works contract from Apothecon Pharmaceuticals in Gujarat [Projects Today]",
+    "order_inflow_changes": "(2026-12-23) Indian Stock Market Live News (10 New) 1. Diamond Power Infrastructure secures ₹16.61 lakh order from Echo Del Tech 🟢 ──────────────────── 2. Conart Engineers wins Rs 40 crore civil work order from Gulnar Plastics 🟢 ────── [X]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "(2026-12-21) Conart Engineers Ltd: Promoter Mr. Jitendra Sura to acquire 11,50,000 shares (18.31%) from his son, Mr. Jimish Sura, via Gift Deed. 🤝 𝗣𝗿𝗼𝗺𝗼𝘁𝗲𝗿 𝗚𝗿𝗼𝘂𝗽 𝗦𝗵𝗮𝗿𝗲 𝗧𝗿𝗮𝗻𝘀𝗳𝗲𝗿: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Mr. Jitendra Sura - 𝗧𝗿𝗮𝗻𝘀𝗳𝗲𝗿𝗼𝗿: Mr. Jimish Sura (Son of A [X]",
     "promoter_activity": "(2026-12-21) Conart Engineers Ltd: Promoter Mr. Jitendra Sura to acquire 11,50,000 shares (18.31%) from his son, Mr. Jimish Sura, via Gift Deed. 🤝 𝗣𝗿𝗼𝗺𝗼𝘁𝗲𝗿 𝗚𝗿𝗼𝘂𝗽 𝗦𝗵𝗮𝗿𝗲 𝗧𝗿𝗮𝗻𝘀𝗳𝗲𝗿: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Mr. Jitendra Sura - 𝗧𝗿𝗮𝗻𝘀𝗳𝗲𝗿𝗼𝗿: Mr. Jimish Sura (Son of A [X]"
   },
   "developments": [
+    {
+      "date": "2026-12-25",
+      "headline": "Conart Engineers bags civil works contract from Apothecon Pharmaceuticals in Gujarat",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Projects Today",
+      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXlKOEVkZnhVT2xOX3NTenhPT3o2ZHpfYVhMeHlNUWRwOEhiSU9rbVdXcmN6cmpMdGYxMHlCZGt5RXdwc2VnX003WnNPSVpfcDZjcDJ3TU4wZ1o5TmJTYW96Z3lGaW9KdlBjZ2d4RzVFRGlqNkoyOS1uMEdxT2FZS1A1RlBvSGR0Zl9GaVpocC1fRDhYbDczcGF6U1JhdG9JYXNEcFZzZ0pQT3hKMThZdzJ3VlRSU2NTRDQ5YW1GWQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Projects Today on 2026-12-25. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Projects Today publication."
+    },
     {
       "date": "2026-12-23",
       "headline": "Indian Stock Market Live News (10 New) 1. Diamond Power Infrastructure secures ₹16.61 lakh order from Echo Del Tech 🟢 ──────────────────── 2. Conart Engineers wins Rs 40 crore civil work order from Gulnar Plastics 🟢 ──────",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from X publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Conart Engineers bags civil works contract from Apothecon Pharmaceuticals in Gujarat",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Projects Today",
-      "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXlKOEVkZnhVT2xOX3NTenhPT3o2ZHpfYVhMeHlNUWRwOEhiSU9rbVdXcmN6cmpMdGYxMHlCZGt5RXdwc2VnX003WnNPSVpfcDZjcDJ3TU4wZ1o5TmJTYW96Z3lGaW9KdlBjZ2d4RzVFRGlqNkoyOS1uMEdxT2FZS1A1RlBvSGR0Zl9GaVpocC1fRDhYbDczcGF6U1JhdG9JYXNEcFZzZ0pQT3hKMThZdzJ3VlRSU2NTRDQ5YW1GWQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Projects Today publication."
     }
   ]
 }
