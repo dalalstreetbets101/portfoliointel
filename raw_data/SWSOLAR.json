@@ -11,18 +11,50 @@
   "fifty_two_week_low": 135.02,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-21) Sterling and Wilson Renewable Energy secures Rs 2,410-crore solar, storage project in UP [The Economic Times]",
+    "direct_company_news": "(2026-12-25) Sterling And Wilson Renewable Energy Ltd Dividend Payout History [Equitymaster]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-21) Sterling and Wilson lands two new domestic orders worth over ₹2,520 crore [Business Standard]",
+    "order_inflow_changes": "(2026-12-22) Sterling and Wilson Renewable Energy Share Price Surges Over 3%; Bags 2 Orders Worth More Than ₹2,520 Crore [Angel One]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-26",
+      "headline": "Order rush: BEL, Sterling & Wilson & 4 companies bag over ₹11,000-cr deals",
+      "category": "Order Inflows & Contracts",
+      "source_name": "The Financial Express",
+      "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUtJNVZPNzBuREFTeU5KclIzaEFSNkRFS2gzbG94RnhKVDJPREhDSTRUeDFBNVFUQkZCNDEtRW1vaVZRU3pxZGFLZnJmcXZnRnREV1dSM1RlSEp3dmNoX0RjMFUtdzdZZzN1NzB0VEF5RkZJaXNGQTVERlJnYzBsRFotVWRnWXhDOHo3WjFKcnhjV3ZpMUp2b1V6d1lqbEd2N3FqMmR6bDZMTUtKRTNaMUg4V2vSAbsBQVVfeXFMTmdSRkI0eTFlb3F6RTExZFlHRUxmdk1FSDB0bmxTM2pGY3h6U3VvV29hZEdIQW96WENydUZYTDV0dnV3Nmplbk1NcHc2b1ktc3g2Z0RaNU1ScTlGTWhvVlk2NzVqazlwX0oyeHZmRHpjTngtYVlqMkVQaS0tUl84SXBHSVM3M0o2YXhyV3Y1a1FSS0ZvdDNHRU1fWDV3WWttQnVsZHpZZnhLWW9FcW1tdGdjQ0Rzb3RGNEg0bw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The Financial Express on 2026-12-26. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Financial Express publication."
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "Sterling And Wilson Renewable Energy Ltd Dividend Payout History",
+      "category": "Corporate Action & M&A",
+      "source_name": "Equitymaster",
+      "source_link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPN0NSM1Ywd2x0czktU0RXZFl6SmlkQjcwUzNRQWRQN0R2WUhxZHJSYmxVdWptcXNWRUFoVEtDZXdvU0lmR29naDQ1bmJEUHM0dEY2NHFrRnZycDNEQnNMbjRtTmtJZzdDNjhoSkUwb0xnb2xMQ21GM3U3SlFVTF9BVy1WTVNnS0ZITTFRR2dlWGYzVE42NUpKOW5oSFpaQy1xb3pEVlBXZW1yU2JsRGhyS3hXSVdhMXhOaTJhUlJNMVRJbHFYRHBnWEVpYWRvdnhLOURsWEgyNGhrdGMzRHRpTzN0UlFrelFMbmU2OGRmR29OX2JOb1Z0X2pSbVdNM3BKZkRzUmtPRzg2NWFGYk9ycWlNcWQ2U0RiZ29FbDl0dFFaZmNKUUhKd0gtcktPMXU2?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Equitymaster on 2026-12-25. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Equitymaster publication."
+    },
     {
       "date": "2026-12-23",
       "headline": "Sterling and Wilson Renewable Energy bags ₹2,520-crore solar and BESS orders",
@@ -86,38 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Angel One publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Sterling and Wilson Renewable Energy secures Rs 2,410-crore solar, storage project in UP",
-      "category": "Strategic Corporate News",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQejZ5ejhoWmlDeXFBVi1lWkl1VklybGQwZGlfamZGNWZDbmowTW1tNnlSTldRMS00NkExZllVUzMtenprNU8tYndfVVhtclZGcDV0MFFsa3hMcWNKbmdKSXhxSGVTaVlyVWFBYm10a2ZRWWkzcDhVdmJKWHFhSXh5VGowdXlQTVJCWkZXRVhrZ1VFTi16ck95RlZ1WElGN3lCSzY0MTBqLUxKc3dPM1F3NWhOV3B5LWNSZl9WdmRTcXNaNVJ5c281MXM3eUo3S3I3VDRwM1VCSzhYY3FNaHl6NGI3a2ZmLUZxWWM3bm4yU0c0UdIB9wFBVV95cUxOV2dRY2JLTElJaXBqRWItVXdpNlp4NlRfbmtEbks5ekRfVkRMS29EQXRyTlYzT2x6N1NuSTVyRWpmamhWcHZBN2xtVVlxRVlWcXdHWkxLOFN6dzctVnJRVHBpTm42RERuV3dzMkpmMldCcUVMMUMxZXVuS1RvaG5na0NFWUpIdDZ3eU9fVi1QTjJyRUk4bHpaVGl6WEZjMGhJdUVDUnVxMXd2OEMxRE9hNVpWRk83d0tvUExXS2xzZWkyOWxHSEtaRWxIRklRMFdVN0dtNS1wcjEwZjlaX3lyQmRUZmtlZ3RvV1hZVHVYLWUtZHNFM3Zv?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-21. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Sterling and Wilson lands two new domestic orders worth over ₹2,520 crore",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3Y5aUhsVVhKUnhuNU50Tzd3MGI1YU9ZLWlyMXRJSDJ2X1ZVZ0VfeVBpWkplWHRRanlWRWZjMG9qMnVxandmTjhYY1B2aGhvTkZIMWxIbERaRzRveU1mcmRsT2FXN0FUYkdaeUhxS0RXRkl6OWh3S3A2eTQzSVJXUnJvVGtKSlk5WHdUZTZMRzFNYU1UQ0ZMYlJFTWY4WFpNY2hPRHVMaE9UZHZFMTQxY1J4OVlaODNjNU1UTk0ycU5hQlZ6Vm5aNmhXaWxPNWPSAdQBQVVfeXFMTkR1YmVZZ1NlTlBhLXNHamk2NGpTcDViN2tSV2RoQUx1ZEdlcVZadDNnNktzbHo4MDZUUlpnZXNrV3FYOU93b2tUb1FGZTRxcjdzUWJpSHJBZzhzMm1uLUVzU2ZTLTV5b2VTa1JMUS1vakV5NkJ4c05tN1lWdHVOc0FINzBYOEpYaHlfbHo2WVlHeWZubzYya0h1REhFMEJnUG1BTG96Ml9aNE5zc0VNaEhpcE13N2liUWdwVUpQTXl5NXFkdHN1c3B0dTBtRk5CQm5iN2E?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Business Standard on 2026-12-21. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
     }
   ]
 }

@@ -11,7 +11,7 @@
   "fifty_two_week_low": 262.65,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-24) Birlasoft Dividend 2026: ₹3.00, Record Date 5 Nov & History [INDmoney]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-24",
+      "headline": "Birlasoft Dividend 2026: ₹3.00, Record Date 5 Nov & History",
+      "category": "Corporate Action & M&A",
+      "source_name": "INDmoney",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MZV9oSmk5V2FaUDhRNnk1VWZYSzl0TWpFQlpTeURnQ21ub192TkhWbjA3enZkT1dzaER5SElGVEk2eUhfQzVzSXN4dXludmoyaFVVbTBjdXpkdnc0dG45aWd1cFdQcmJEWWRCY3ZCd2k?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by INDmoney on 2026-12-24. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from INDmoney publication."
+    },
     {
       "date": "2026-12-22",
       "headline": "Birlasoft Ltd Corporate Governance , Bsoft Corporate Governance, Bsoft Composition of Board of Directors, Bsoft Composition of Committee, Bsoft Meeting of Board of Directors, Bsoft Meeting of Committees, Bsoft Related Party Transactions, Bsoft Affirmations,",
