@@ -3,9 +3,9 @@
   "company_name": "Vishnu Prakash R Punglia Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 22.35,
-  "change": 0.21,
-  "change_percent": 0.95,
+  "ltp": 22.4,
+  "change": 0.26,
+  "change_percent": 1.17,
   "prev_close": 22.14,
   "fifty_two_week_high": 60.7,
   "fifty_two_week_low": 21.6,
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-27",
+      "headline": "Vishnu Prakash R Punglia (VPRPL:NSE) Earnings Call Transcripts",
+      "category": "Financial Performance & Results",
+      "source_name": "gloom.sh",
+      "source_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OdnhjUW4yNHhyVW5mVDNNLVJtWTNPYVZqdWtvYjRXVGJYQ3NzNFduYXJ1V0Zac3JHTElsbFhTNFJoaGJNOVotN0ZTOFd0dEs3T3BJR1U5NzU?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by gloom.sh on 2026-12-27. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from gloom.sh publication."
+    },
     {
       "date": "2026-12-25",
       "headline": "Vishnu Prakash R Punglia IPO subscription and price band",

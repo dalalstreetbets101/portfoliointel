@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-23) Reliance Jio’s cheaper broadband play puts Nokia, Ericsson on notice [Livemint]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-22) India Ratings Affirms Reliance Industries and its Bank Loan Facilities at ‘IND AAA’/Stable; CP at ‘IND A1+’ [India Ratings]",
+    "order_inflow_changes": "(2026-12-25) LCC Projects bags ₹46.97 crore order from Reliance Industries [CNBC TV18]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "Quarterly guidance and management strategic updates.",
+    "management_commentary": "(2026-12-27) YEARENDERS 2026: (left to right) Salman Khan and Varun Dhawan during a press conference for the IIFA Awards in Mumbai on October 22. Singer and Fenty Beauty CEO and Co-Founder Rihanna along with Reliance Industries Non-Executive Director Isha [The Shillong Times]",
     "institutional_activity": "(2026-12-23) Promoter entities transfer 50.94% stake in Network18 to Reliance Industries [The Economic Times]",
     "promoter_activity": "(2026-12-23) Promoter entities transfer 50.94% stake in Network18 to Reliance Industries [The Economic Times]"
   },
   "developments": [
+    {
+      "date": "2026-12-27",
+      "headline": "YEARENDERS 2026: (left to right) Salman Khan and Varun Dhawan during a press conference for the IIFA Awards in Mumbai on October 22. Singer and Fenty Beauty CEO and Co-Founder Rihanna along with Reliance Industries Non-Executive Director Isha",
+      "category": "Management & Strategy",
+      "source_name": "The Shillong Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOSlBiWHdxWlA4dkN5a1UyVXRwZnhMbUp2QjgtcXg1ZC03UzZjcFNZWmh2bkNKSWljeng3YjJKX19fc1JLRzdjanN5V0x4dFdZNU5lM3lrWVZ1blpwRWF1TTBmZlBWd0tMNTZyMmhMN0JSWVFCTHFBN25wVmFxVnlERHY0Q1ZuWHBTYW1RN2tURmdWdk5rVml5Z1FyRkpnZW1SdTNTaC1yVHJBQW1RdXpVUmJnS0ZRSEw3N2NRYUNFYTVqbERmM1c1LThJWnUteEZZUFk4c3dial9vb0ZHNW1OQlVjUUxxS2s3WkpuMVFkTjlqMzYwMzNWZ1V5ZGpGTG1xRzhfOHRRUXJmanNNdDVSX25QMm1OOVpLZEdVTVRhVy1ldXJtZ1c4QUMzQUlrUkpaVkFTSElwaExzcEtlWTMtbHY2NXJyQmQtWVUzVV9mMzA4b3lCYlNqUw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Shillong Times on 2026-12-27. Corporate development in Management & Strategy.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Shillong Times publication."
+    },
     {
       "date": "2026-12-25",
       "headline": "LCC Projects bags ₹46.97 crore order from Reliance Industries",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "India Ratings Affirms Reliance Industries and its Bank Loan Facilities at ‘IND AAA’/Stable; CP at ‘IND A1+’",
-      "category": "Order Inflows & Contracts",
-      "source_name": "India Ratings",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XRzZ0dVlSckQ0SnBueDNGeHhtbG9oNWtjTlpGclZiOVZxbi1vZXNadnJvbWx3NWJUQkVWNlB4djlqc3EyMWgzVXUwenBmbGxOTmVKa29xVldpdGxpLXc?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by India Ratings on 2026-12-22. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from India Ratings publication."
     }
   ]
 }

@@ -3,9 +3,9 @@
   "company_name": "Embassy Developments Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 48.83,
-  "change": -0.54,
-  "change_percent": -1.09,
+  "ltp": 48.72,
+  "change": -0.65,
+  "change_percent": -1.32,
   "prev_close": 49.37,
   "fifty_two_week_high": 75.97,
   "fifty_two_week_low": 39.46,
@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-19) Embassy Developments signs MoU for commercial project in UP [Projects Today]",
+    "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "(2026-12-24) Embassy Developments to launch residential projects valued at Rs 10,300 cr in North Bengaluru [Projects Today]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -38,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Projects Today publication."
+    },
+    {
+      "date": "2026-12-26",
+      "headline": "Embassy Developments Ltd Q2 FY2027 Concall Summary",
+      "category": "Financial Performance & Results",
+      "source_name": "StockScans",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bdnlrc3RGOW1rR2ZjVWJrcFFUaUdnamhBRUFfN1dRakdPam10Yk9PeHpYZ2R5RWd6X2NmWUNlMnVLcW1nWTEtbDFpUkR4bk4wLVNEQkhZLXdvUU8xUkVyWmcwMnNZcDRzZWdz?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by StockScans on 2026-12-26. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from StockScans publication."
     },
     {
       "date": "2026-12-24",
@@ -70,22 +86,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Press Trust of India publication."
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Embassy Developments signs MoU for commercial project in UP",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Projects Today",
-      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjBvS1c5NUlwV0RHMlc0MXVrcXpESkgxWVVodHRQMUlwX3hXc0RNWmZxN3FPcjlLZlJpMDRaTGxPbXh5V0hfeXpORVhTUnctajh3bF9YZDBCaDJpUU1WMHR0dDhEdXZvS1I2U1FkTUhvYWUtR050Zk5BajdYbzJ4UGNhVmE1QnYtNUo2amNuWUVUektVeVRtTWJrWHpoZw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Projects Today on 2026-12-19. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Projects Today publication."
     }
   ]
 }

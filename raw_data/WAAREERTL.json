@@ -3,9 +3,9 @@
   "company_name": "Waaree Renewable Technologies Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 616.8,
-  "change": -17.3,
-  "change_percent": -2.73,
+  "ltp": 618.5,
+  "change": -15.6,
+  "change_percent": -2.46,
   "prev_close": 634.1,
   "fifty_two_week_high": 1202,
   "fifty_two_week_low": 614.05,
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-20) Waaree Renewable secures order for 100 MWp solar power project [Projects Today]",
+    "order_inflow_changes": "(2026-12-25) Waaree Renewable Unit Wins Two Power Projects in Two Days [Equitypandit]",
     "demand_cycle_changes": "(2026-12-21) Waaree Renewable Names Madhavan Raghavan CEO Amid Solar Expansion [TradingView]",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-26",
+      "headline": "Waaree Renewable Arm Secures Major Transmission Project",
+      "category": "Strategic Corporate News",
+      "source_name": "StockGro",
+      "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVZqNW83YW5tUFR5YzI5WHJyTUZ4Q0NZbzFTOEl6QWhmYU9uZkV5U2xMdG5DdWF1SF92V3JmWXpJenNTUzVjS1BWM2Ztck41Tk5BWXZlRmxxWU5BX3RoN1hrU0txNEVHeUdYUDhrT0wtTkRsTHp0NUJpY2RmbzM0WWhUWGpvUUZtVUd2LXc1cU9uTzNkZTZjRTNwRzdHQmJERUwyeVZZam1naDZTbWNMT2pkS1dLdHo3ZlpxRW91Ulp5UG5zQXlLZnBlQklTRHBPcGY3VkJ3?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by StockGro on 2026-12-26. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from StockGro publication."
+    },
     {
       "date": "2026-12-26",
       "headline": "Waaree Renewable Technologies Share Price in Focus as Subsidiary Receives Award for Two Substation Projects in Madhya Pradesh",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from TradingView publication."
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Waaree Renewable secures order for 100 MWp solar power project",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Projects Today",
-      "source_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE5jRS1pTW03UGlaUElYcDVpdFZOcU5ENkswUUd2dTVON3JHR0lZZTlESWdoZDBLcmpmQnBnZDU1dUhjY2NKdXdCTWlOeDdCUDZ5VkNWU2tZMzROUDRCRmlsdXpwLWU3X0xoYU5FbG9pVEFXZi1GdmVfUnRrX1JEVUwyekIzVnRRWjB6WnhWQ0xKY1Y3MFZWZFFicGtDdGN4akE?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Projects Today on 2026-12-20. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Projects Today publication."
     }
   ]
 }

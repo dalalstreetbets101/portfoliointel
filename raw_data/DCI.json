@@ -2,16 +2,16 @@
   "ticker": "NSE:DCI",
   "company_name": "DC Infotech and Communication Limited",
   "sector": "IT & Telecom",
-  "news_found": false,
-  "ltp": 303.9,
-  "change": -3.95,
-  "change_percent": -1.28,
+  "news_found": true,
+  "ltp": 310,
+  "change": 2.15,
+  "change_percent": 0.7,
   "prev_close": 307.85,
   "fifty_two_week_high": 475,
   "fifty_two_week_low": 208.98,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-27) Dc Infotech And Communication (DCI:NSE) Earnings Call Transcripts [gloom.sh]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-27",
+      "headline": "Dc Infotech And Communication (DCI:NSE) Earnings Call Transcripts",
+      "category": "Financial Performance & Results",
+      "source_name": "gloom.sh",
+      "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lV2ZqdHdTS0pVX21zQjVmSXNnaUhkU3BKRXFjY0U2eDlQdnJtdDNUeVVQaTJPd1ljSm43WEdCUXYyQzlXNEZLVUZXZmJob0tHOG80emt3?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by gloom.sh on 2026-12-27. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from gloom.sh publication."
+    }
+  ]
 }
