@@ -3,15 +3,15 @@
   "company_name": "Ircon International Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 106.13,
-  "change": -0.23,
-  "change_percent": -0.22,
-  "prev_close": 106.36,
+  "ltp": 105.19,
+  "change": -0.97,
+  "change_percent": -0.91,
+  "prev_close": 106.16,
   "fifty_two_week_high": 182.37,
   "fifty_two_week_low": 95.76,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-24) IRCON Declares ₹2 Dividend and Responds to Exchange Fines [Equitypandit]",
+    "direct_company_news": "(2026-12-25) Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets [Livemint]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-28",
+      "headline": "Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex-date this week; check VAML buyback record date",
+      "category": "Corporate Action & M&A",
+      "source_name": "Business Today",
+      "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTHpBQUpmWm9yNzV6M3ExWEFjbXVnakhEam8zeVN3R0dGYVdWbV91Q09KaHpVVzVWZGlNOEVKZGdDYmZyYjJMbXZxNnFBYkFLNzVhT1hxN0lYOHJDS044ZjN5aHFBMlZya2ZaNV9VNW14S2FpYUVrTDVkNmwzdDRHbE1STEVjMVBoSTVmZ2dwSUFlZjdfSFpzNjV5OEhPTl9zeE1sQXl2SjdqdHRPOGFNc2NaRHVtNFJ2a1EzV3kxdVB5aHBndDVNdGFOVkJTMUZTLUJuNGpTMkdnTlotcE9uUlQ4YWluUk9wZERBa3dzUmR0N204Y3l6bzN1YnhDRXpkbFHSAYcCQVVfeXFMTjAyeE1idFVseWFlWjFXNmV4aDlEdGw1WlZaT3dXbndFdG9VRjlWYk1mVDBjVUphRjJTTmIwTS05MWZPNHRRWmJ1aGlBTHZIMXVSenlLTlRnOTlHNEc3ZVVtZnE1V25maTRjd3ZpM3NPX2tXVDFQd1lPZ0tIMHhQSWNsOTg5UmEwbWJsQjBIbVVQTmx0b1pjWFlma1p3WlYxcU5HQXAxeE5ud2dPSFBhZnRGT0xuc1Y5bUNZVGhNVjlMY19HVTBWTmZoNnRIX3dfU2ZHa3VxOUlhWmdhUG16VlhvNHVfbTBsSEpFT29vX2F5RU9QcW1XWW5ibFJnb01nV0dqcmhuVlk?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Business Today on 2026-12-28. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Business Today publication."
+    },
     {
       "date": "2026-12-26",
       "headline": "Sivok-Rangpo railway: Boost for Sikkim’s first route as HCC nabs Rs 234 cr IRCON contract",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Livemint publication."
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "IRCON Declares ₹2 Dividend and Responds to Exchange Fines",
-      "category": "Corporate Action & M&A",
-      "source_name": "Equitypandit",
-      "source_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakk3NktqcFctd2I0d2tTbDR5VkFtMlkyeVJvMmYzT01ySWowNzF1ZzFzRkxSSUh0VzVYYzFkZTk0VHBrVmVlZ2g0eXlfWUNXVjRlb05nZzhWdXpIaHlacTVzYUY0MnJfejhUQ1ZrWl8wR2FvV2VVYVpCX3NhMmtQMWF6QkRZRllMRTBtRDVtbEJNMExfVUVoS3dGWQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Equitypandit on 2026-12-24. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Equitypandit publication."
     }
   ]
 }

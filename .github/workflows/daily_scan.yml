@@ -2,11 +2,15 @@ name: Daily Stock Scan & Website Update
 
 on:
   schedule:
-    # Runs at off-peak minutes after Indian market close (5:55 PM IST & 6:25 PM IST fallback)
-    # Using non-zero minutes (:25, :55) avoids GitHub Actions :00 peak queue drops and delays
-    - cron: '25 12 * * 1-5'
-    - cron: '55 12 * * 1-5'
+    # Two spread-out off-peak weekday slots avoiding congested 12:xx UTC queue:
+    # 11:17 UTC = 4:47 PM IST (after NSE close), 13:43 UTC = 7:13 PM IST (fallback)
+    - cron: '17 11 * * 1-5'
+    - cron: '43 13 * * 1-5'
   workflow_dispatch: # Allows manual trigger button from GitHub Actions UI
+
+concurrency:
+  group: daily-stock-scan
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -47,4 +51,17 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add raw_data/ data.js health_status.js Daily_Stock_Update_Report.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-Update: Live Market Data, BSE Filings & 7-Day Verified News [skip ci]" && git push)
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Auto-Update: Live Market Data, BSE Filings & 7-Day Verified News [skip ci]"
+          if ! git push origin main; then
+            echo "Push rejected — syncing cleanly on top of origin/main..."
+            git fetch origin main
+            git reset --mixed origin/main
+            git add raw_data/ data.js health_status.js Daily_Stock_Update_Report.md
+            git checkout -- .
+            git commit -m "Auto-Update: Live Market Data, BSE Filings & 7-Day Verified News [skip ci]"
+            git push origin main
+          fi

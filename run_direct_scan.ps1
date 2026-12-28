@@ -49,6 +49,35 @@ try {
     & powershell -ExecutionPolicy Bypass -File "$workDir\consolidate.ps1" | Out-Null
     & powershell -ExecutionPolicy Bypass -File "$workDir\check_health.ps1" | Out-Null
 
+    # Step 3: Commit & sync with GitHub Cloud (non-interactive, conflict-safe)
+    $env:GIT_TERMINAL_PROMPT = "0"
+    $gitFiles = @("raw_data/", "data.js", "health_status.js", "Daily_Stock_Update_Report.md")
+    & git add @gitFiles 2>&1 | Out-Null
+    & git diff --cached --quiet
+    if ($LASTEXITCODE -ne 0) {
+        $commitStamp = (Get-Date).ToString("yyyy-MM-dd")
+        $commitOut = & git commit -m "Daily scan update ($commitStamp) [skip ci]" 2>&1
+        Add-Content -Path $logFile -Value "[$((Get-Date).ToString('yyyy-MM-dd HH:mm:ss'))] Git commit: $commitOut"
+    }
+
+    & git fetch origin main 2>&1 | Out-Null
+    $behindCount = & git rev-list --count "HEAD..origin/main" 2>$null
+    if ([int]$behindCount -gt 0) {
+        Add-Content -Path $logFile -Value "[$((Get-Date).ToString('yyyy-MM-dd HH:mm:ss'))] Remote is ahead by $behindCount commit(s); merging with -s ours to keep fresh local scan..."
+        & git merge --no-edit -s ours origin/main 2>&1 | Out-Null
+        if ($LASTEXITCODE -ne 0) {
+            & git merge --abort 2>&1 | Out-Null
+            throw "Git merge with origin/main failed."
+        }
+    }
+
+    $pushOut = & git push origin main 2>&1
+    if ($LASTEXITCODE -eq 0) {
+        Add-Content -Path $logFile -Value "[$((Get-Date).ToString('yyyy-MM-dd HH:mm:ss'))] Git push succeeded."
+    } else {
+        Add-Content -Path $logFile -Value "[$((Get-Date).ToString('yyyy-MM-dd HH:mm:ss'))] ERROR Git push failed: $pushOut"
+    }
+
     $endTimestamp = (Get-Date).ToString("yyyy-MM-dd HH:mm:ss")
     Add-Content -Path $logFile -Value "[$endTimestamp] Live scan and compilation completed successfully."
 } catch {

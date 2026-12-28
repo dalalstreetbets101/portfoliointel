@@ -3,15 +3,15 @@
   "company_name": "Indian Renewable Energy Development Agency Ltd",
   "sector": "Power & Renewables",
   "news_found": true,
-  "ltp": 115.4,
-  "change": -1.34,
-  "change_percent": -1.15,
-  "prev_close": 116.74,
+  "ltp": 113.92,
+  "change": -1.13,
+  "change_percent": -0.98,
+  "prev_close": 115.05,
   "fifty_two_week_high": 149.48,
   "fifty_two_week_low": 98.78,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-23) IREDA Shares Surge 9%, Premier Energies, Waaree Energies Rise As PM Surya Ghar Portal Set To Reopen On January [Free Press Journal]",
+    "direct_company_news": "(2026-12-23) IREDA shares jump 10%, most in eight months, trim December and 2026 losses; Here's why [CNBC TV18]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-28",
+      "headline": "IREDA shares in focus after loan book crosses Rs 1 lakh crore mark; Navratna NBFC calls it a historic mile",
+      "category": "Order Inflows & Contracts",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPS2hrT3hiSG5sTUM0ZXBUeFcyM1J0Y1JyWkRIanNoaWs2ZXZ6Ukg1X0x6NVIwQVFPTzZzQ1I1RDU2M01jUWJLQVpTTkVwUkp6Y0NJd3ZfalB6NzlGNDVaS2VWYlNySURVejA5Y1U4Y2w1THVaRmpXaTUwYXNzYm96TnNWcDhvaVJwclJrNWNqU0JnZWRhUVNGMEh0Y2IyLW8tREd1TklDM1k1eTNaZ3hTVjgzMGFGaFhGRXJjSFprRWlqWmRBc1NGWjJoTkZSME43RmdYWXR4X0tGbHVsdnNTT0NlZ3N1Z1BFaTFPR2xFcG5aOFkwQlhldzRfNFhwNk8yZFpocEVlX1lhS1pJWktzZXR30gGXAkFVX3lxTE8tQ0tNLVEtVW5pV2NLeTMwRERPZVc1bWdPdFNjdTNXOENDZGd6dmFUZGRzNldWOGhzVHZrVTBabmhnc1JBLXd3OVBzMW1vNFpZWnNBVDNydHZOejhVMFFORS1lNXhJWTBZZDFkVGVwNXA0dUtaYmQ0TjhOTUJTUkE4NUFUaGo5V3ZxQWVPcGRQN2FZUTlJZnlOcWJ0V3RKVm5yTUlHZGNuXzYtTHhOUEUxaG94d2NIVWotWnpTWkQ3Znl6Nmk1X2xhQzdBTFlJeExOaDVrNjNWTW5PU3BZbmZRRG9sZXdsOWF6WlVSUENaTVNkMHhTR29uMk1tVnVZX1RRckRiZVFtdjUxQVhubGliY1h1WHpsTQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The Economic Times on 2026-12-28. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Economic Times publication."
+    },
     {
       "date": "2026-12-24",
       "headline": "IREDA crosses ₹1 lakh crore in loans outstanding as renewable energy financing expands",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "IREDA Shares Surge 9%, Premier Energies, Waaree Energies Rise As PM Surya Ghar Portal Set To Reopen On January",
-      "category": "Strategic Corporate News",
-      "source_name": "Free Press Journal",
-      "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQemczMEt6X1ByTjU2RGdzaEpCclVYWjhjQUJTcEtWYk81clpzNG83S3Z3aTRJaFZSTnZiQXlVMHRJc0VUMkVXaXZvbWlXODhoRTM2cXhIaDQtZlpnYlM5QTd2VVVSQ1RJd3dDeUFjaXNNTnNmWTFlZTFHbmlsZkJxWFB4V00tdDdROW8ycGVrN2M2V0hOaG92T3VSQjlJb0pvUUh4cktZVjRjMERhMUFVc3lpd3ZaN0FZY3h6YW94Qy05VWF6STFpTEcwMXFlNVoyd3RhTnIxVENKSEJaQkJQMGw0VXPSAeoBQVVfeXFMTVkyZ01BS1ZCc1FvX3lMYjNQQXFVMHRfb09TS05Kc2xzWGNubGF5a2VxSk95R2hER3A3MWJ2c3lZZUNEZEU1UXhpUjVVTGdSeVV2ZzIzRnZuSmNCa3UtdHIxMWkycEZ6Z242TVRTdHVlYVBrVTJITjJZeG1td2R6UWpsNTJqWGltdy02U2hjbW13V2MyRUs3VjNPOXQwbFI5bDhuNnpOU2lzWlVKUFc1ZGFydWVGay1OYWhMRHZuQ0U3LWNHOGxUQVUxTlhSOVhRdTNGQkxzd0poRXV0WThOV1p0VXFyb1A1OXVR?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Free Press Journal on 2026-12-23. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Free Press Journal publication."
     }
   ]
 }
