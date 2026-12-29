@@ -24,6 +24,36 @@
   },
   "developments": [
     {
+      "date": "2026-12-29",
+      "headline": "Embassy Developments Ltd - 532832 - Closure of Trading Window",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd771b47-666a-409c-b623-275e155d6643.pdf",
+      "sentiment": "Bullish",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 532832.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "Embassy Developments Ltd - 532832 - Promoter''s Acquisition Of Equity Shares Of The Company - Disclosure Pursuant To Regulation 7(2)(B) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015 ('SEBI PIT Regulations')",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d76f31e8-e717-446d-8ad2-f461be7e7738.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 532832.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
       "date": "2026-12-28",
       "headline": "Embassy Developments to launch residential projects valued at Rs 10,300 cr in North Bengaluru",
       "category": "Capex & Expansion",

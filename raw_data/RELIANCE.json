@@ -14,7 +14,7 @@
     "direct_company_news": "(2026-12-23) Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore [BusinessLine]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-23) Reliance Jio’s cheaper broadband play puts Nokia, Ericsson on notice [Livemint]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "(2026-12-25) LCC Projects bags ₹46.97 crore order from Reliance Industries [CNBC TV18]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-29",
+      "headline": "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit",
+      "category": "Financial Performance & Results",
+      "source_name": "NDTV Profit",
+      "source_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdENDSmJrV3dQLUZQN3NPODNxaktSZUxoMHZXaTFKakUxeUdlSW0zYW5hYzcxT1BrRWhGOFFkdUFhTFJUNW9TczB0eXViWjBsZS1vZGM0SDlQbnJFSGVkaWV1MGp6eXpoaFEzTVJxY2xQeTFlZUJNVk9hTG15MHNBX3B3TE4xbkJhdFcyUTU3bVZLMlR6UDN4emI4bnJjQjBSNjlTenprZXNoWlhwd3pkbnFIX3BkTXRhOHpNRExhUENneDMyNVhLT05HONIB0wFBVV95cUxONHlSUGFiY3JQYWV2NS1zeXRPX1g2akZ0b05fRVJPcXV5a2xyR1c1Z2lIQzRzekNaTzdadlBvMFVFbUMzQWNMUFFjRV9weURLa2JIMWIzanZRRFo5VU9vTEg0eE5sWVl2bm4wWUJ1b2M5V01rbFpfZHR2QUdZZy1GbldCdEVoczZ5MC1wWEFjUl9rUGQtc2FuQ2plZHMtV1lyNU5ZbVpLMW5JS0JrSTc4bkZwWldtdUV4OHlZQXRYbm9mZmY2c3JWSXNTTWJqRi04RC1r?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by NDTV Profit on 2026-12-29. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from NDTV Profit publication."
+    },
     {
       "date": "2026-12-29",
       "headline": "Bikewo Green Tech’s Reliance Industries Contracts Rise to Rs 88.50 Crore",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from BusinessLine publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Reliance Jio’s cheaper broadband play puts Nokia, Ericsson on notice",
-      "category": "Government Policy & Regulatory",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDNXXzM3bXJZZDMtRHFpNXZzdU9BcFlQQ1daM05LaDMxMW1VOGxKNFVfTUEtYjlQU3RxeU03UUtReVpROC1qcFhldlNzdE1iRXl2ZjlHZjZsLTRwTkh2RDBPSVpWMUo1OTlyS3JYNGdlNm81VE80cHI1Vl9wNFZUTHNpdTl1THZ2QVJwOXVIdDE5eGdCMmdwc2V6N0VKbVZLMURWejBNUVg5akhFWVJBT1AtWklpbHVhejdsMkx30gHDAUFVX3lxTE56b1JRS3RkcUJPb1dRY0FDVnl2TTUyYnpEN2plcklqdHA5WmM5cmotaTRRSGl2bTFuMnF1LTVhc1g4QnZSdjhZN094R3B3QlowZEIxTWJGb01ZbWtEZW9HRUFubEJvazExdENLQllWdG9XWDRGYmd0ZUFjSVkwS2tVdXd6UVFBMnQ1bnE3RWZYYkVUSkpOM1hHUTBsQnptVldYUjhONnU4MkVPZW9XM3ViZG5wRkhudDdKcnQ3V1g2eWpiRQ?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Livemint on 2026-12-23. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
     }
   ]
 }
