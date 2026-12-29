@@ -95,6 +95,22 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-29",
+        "headline": "Plane crash in Owerri: XEJet Ukrainian pilot and four oda victims die as authorities recova black box for Imo State, sole survivor in ICU",
+        "category": "Strategic Corporate News",
+        "source_name": "BBC",
+        "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lNWE3NUZBVDMxaXdVZi00WXBKSk5qOXFEOUxiekdsM08zUHBkNEktNWNMVDRZYkNaNThvUVllTjBGZUlGa2c0RDRVZnZfdEs1SDJGTWpnM1JLMGwtdWfSAWNBVV95cUxPeU04ZGlQWHFCUnphNTkyZ09XUGQxVHJEWDhqcWlDa2xwZHZ2X2tZeDZ6bXlGM0VFY2dEX3ZsTm5NeUFvZm41RGdXVDhhSy1GSXNNX0dNY3ozb3Q5c3pXRmFuM2c?oc=5",
+        "sentiment": "Bearish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by BBC on 2026-12-29. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bearish",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Near-term market volatility or earnings/regulatory headwind.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from BBC publication."
+      },
+      {
+        "date": "2026-12-29",
         "headline": "Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo https://t.co/pmZ3vOfWMa",
         "category": "Strategic Corporate News",
         "source_name": "X",
@@ -1765,26 +1781,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Inc42 publication."
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "Jio Financial Services Share Price in Focus; Invests ₹100 Crore in Allianz Jio Reinsurance JV",
-        "category": "Corporate Action & M&A",
-        "source_name": "Angel One",
-        "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1Bpa2J5SWkwa2FUdjE2QWZpN1dDWncyZkdJVTJPSi02bEJzY1c0WVVIakNJbkRRcEprM1dGOTVqRlRXQW9pbXpVazBURjY1WWozc2Y1Ym1oOVN0SzJTME5WemZUYWpfSXpjb21WNGhlWnFrZTJFd0xkWnFjMHJkeFVOT2ZwRDRrX0did3VYdzFCVnhvWmtpeXhWVkM4NFJQb3dOTUlRVEZWZ2hxMlNYTm9Ma1pXekhVcVJXR3F2UlM4UFFRZlE?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Angel One on 2026-12-23. Corporate development in Corporate Action & M&A.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Angel One publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-23) Jio Financial Services Share Price in Focus; Invests ₹100 Crore in Allianz Jio Reinsurance JV [Angel One]",
+      "direct_company_news": "(2026-12-23) Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV [Inc42]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2398,47 +2398,15 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from X publication."
-      },
-      {
-        "date": "2026-12-25",
-        "headline": "Poonawalla Fincorp DCM deals in 2026",
-        "category": "Strategic Corporate News",
-        "source_name": "Krugman Insights",
-        "source_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QQmozWHh1VDlUQ0tZblFxdThLX21KSDFMSkVmcnpJWGJhTmZxUlI5VnU4QVFZUXItMXd0MDlXMkxqelYyc2VWUHI4LW92ZXN5b1ptWlZkVzNSVTY1NDJlNGJSZ0N2RnZTUUNEc1kzX3hfVFRyOVBBb0ZPdGt6Zw?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Krugman Insights on 2026-12-25. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Krugman Insights publication."
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "@GroverKavy83223 Hi, we understand the concern. Please ask the loan account holder to share their contact details with us at Social.Support@poonawallafincorp.com so our team can look into the matter and assist further. Regards, Poonawalla Fincorp",
-        "category": "Order Inflows & Contracts",
-        "source_name": "X",
-        "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMzFBb3laa29RSDcyV0xDSml3SkIxNFBUdXp2VkNYV040c0tRZHl2UnlBMm5Jc2dKWWJoZGh4aEpfNkFxa3V0NmtsRU1MTERQQ1VVYU93WmJwTEN1SFN6Q1hEQW9vTk0?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by X on 2026-12-24. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from X publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-25) Poonawalla Fincorp DCM deals in 2026 [Krugman Insights]",
+      "direct_company_news": "(2026-12-29) Poonawalla Fincorp Ltd - 524000 - Intimation W.R.T Grant Of Esops [BSE Official Filing (PDF)]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-24) @GroverKavy83223 Hi, we understand the concern. Please ask the loan account holder to share their contact details with us at Social.Support@poonawallafincorp.com so our team can look into the matter and assist further. Regards, Poonawalla Fincorp [X]",
+      "order_inflow_changes": "(2026-12-25) Unwrap a little more joy this Christmas! 🎄🎁 From the latest gadgets to your favourite home appliances, make this festive season special by bringing home the upgrades you've been dreaming of with Poonawalla Fincorp Consumer Durable Loan. Wishing you a [X]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "(2026-12-26) @Mohamme07716582 Hi Rafiulla, Greetings from Poonawalla Fincorp Limited! We have already taken customer's request on board. Rest assured, we will connect with the customer to address the concern. Regards, Poonawalla Fincorp [X]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2788,22 +2756,6 @@ const stockData = [
       },
       {
         "date": "2026-12-29",
-        "headline": "MeitY taps SBI Funds to handle $25 mn DPI fund",
-        "category": "Strategic Corporate News",
-        "source_name": "The New Indian Express",
-        "source_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcy15aUpZQXdOZ1ZwbmdhS0JJdzFpUjVoM1c2TmE3ZmduUU53V2MzaXEwaDNhRGhpcEtuQ3NueTBIU2k0bDhJVm9fdTlSYzh4Qmd3ckxHbGdtMlpDem1xX0ljdFUwSmlONktkWS1lS2s5S1FYREpTNTc1R2o3NHNWeXo5Sk9kTlE3RGEzSDByS1NtenlQUy1NUE4yelAtNno40gGuAUFVX3lxTE5zQ1VrWHNVSzVyR1ByNWhWNkpudFdGVDl2Ymo4V3NCaE5CenRVYjZ1cl9FRG9mWUFGbWw3WEIxWE9jLWVLekRXa0R3SmRVNTV4bWNlWGFtSzNHellyWkw1ejR4TmR6S2VqeWZTWmlHWU85X2xqUlhUMnNISklxVjM0c09GSnR1UHJXUWVXcTV2blFtM1hueEZpMmhfRmI1TTBjcWk5cE9SMU5mRmhJQQ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The New Indian Express on 2026-12-29. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The New Indian Express publication."
-      },
-      {
-        "date": "2026-12-29",
         "headline": "SBI Funds International to manage $200-mn Social Impact Fund for DPI adoption in Global South",
         "category": "Strategic Corporate News",
         "source_name": "ET Telecom",
@@ -2817,6 +2769,38 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from ET Telecom publication."
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "SBI PO final result 2026 released at sbi.bank.in: Direct link to download list of selected candidates her",
+        "category": "Financial Performance & Results",
+        "source_name": "The Times of India",
+        "source_link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbUlobVk1Z194ckxBNHFpbldhNFV1ZXpZc2tGTjBzT1lMNk1xemlSUTdfc2ZVM1BpbW5pNmh2S2o5bmVZOG9wMFloMVNaODVHbTBMQkF0R3drVHYyUzNuMFpZUnQ4YlJiSE1aMGJqaXo1YWYza0VpUHk2bUdybjAzcDZTUnZNWnRSWG9adWQyU0RHWFNXLWszYm5sUlhjeUo1eXRHWWNYeHZsRFRkWUNfenhHSTVEb0FsbHBQUFRWbU9MOUE2QW5uRGd1RUk2OVNQdnJuUUhiMWhrWjVBSnJVZDQwTWY0RjJBUUJ0RWFQUHZKclh6VXFVUTFqOXgxUExoVFFMSHB3bW1pTi1PZmhB0gGUAkFVX3lxTE15RFB1Mk0wRFZkUlIyODk4ZUJDd09qRWJKc1NvcElxeHZCeUxSWGt4V19obmFwVm55azZ6d0tjcERyb09iZU90cHNRX0NLVnpUVHh4Mmtub09PMmNVRm9OUWpRbmdkZjl0c21weVM3V0dXYzlQRDRyaW5RVGlLYVJnQ2hFTjU0LUZSQkFlamVxU29BOW9NR1JlcGt0Q004ckhjVkZZVXFDcTZXZnRFWGlwU2hGZVNheVZBOFVFZmZJTzhzblo1N2xZdXRteVA3WlBXbEpVSHFLa0o0cEVacWNtd01WX1NKSW9IelE3RlRaT3E3cDVBSUZ6X1R3X2lQb1VwUWpRQjU1Qm1zSk1qaEVaOFhKZg?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by The Times of India on 2026-12-29. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from The Times of India publication."
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "MeitY taps SBI Funds to handle $25 mn DPI fund",
+        "category": "Strategic Corporate News",
+        "source_name": "The New Indian Express",
+        "source_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcy15aUpZQXdOZ1ZwbmdhS0JJdzFpUjVoM1c2TmE3ZmduUU53V2MzaXEwaDNhRGhpcEtuQ3NueTBIU2k0bDhJVm9fdTlSYzh4Qmd3ckxHbGdtMlpDem1xX0ljdFUwSmlONktkWS1lS2s5S1FYREpTNTc1R2o3NHNWeXo5Sk9kTlE3RGEzSDByS1NtenlQUy1NUE4yelAtNno40gGuAUFVX3lxTE5zQ1VrWHNVSzVyR1ByNWhWNkpudFdGVDl2Ymo4V3NCaE5CenRVYjZ1cl9FRG9mWUFGbWw3WEIxWE9jLWVLekRXa0R3SmRVNTV4bWNlWGFtSzNHellyWkw1ejR4TmR6S2VqeWZTWmlHWU85X2xqUlhUMnNISklxVjM0c09GSnR1UHJXUWVXcTV2blFtM1hueEZpMmhfRmI1TTBjcWk5cE9SMU5mRmhJQQ?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by The New Indian Express on 2026-12-29. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from The New Indian Express publication."
       },
       {
         "date": "2026-12-28",
@@ -2833,42 +2817,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Rediff MoneyWiz publication."
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "SBI and other PSU bank stocks eye a big FII money trigger. Can the government's 49% plan fuel a fresh rall",
-        "category": "Institutional & Promoter Activity",
-        "source_name": "The Economic Times",
-        "source_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONE9RbGpjVE9ieUlvUjE1YkNWUVhIcVVrR05xOXYzNkNZeUJNV0xpQ3ZtUUZUUU4yN3oxLWNrNGZ5dVZFd25zSUhTX0hXX0VBa0JsSTFWM19qb0NkdHdrbExSNVpSU2duWVJnMmJYMnR6V1A4WlhjN21TZEhhc3NrV3M4RFVSY29tZ2l6VU1XMWhuZVMtdDdFLUg0TWd4VXlvUlFjSTgxczZqTjFnWWpta0lObG5jQ1FaM19UdUlIWmdkaU5BOGtBV3pnektkR19VVzVaRXdqOGI5ZFdMQmdkRkc3TDJyM2Rncjl2aTFZZFpqSTJ3RWxJYV9zWG9FQ241RG5PNV9ERjVkd9IBjwJBVV95cUxPaDlHNUxyZlVGWjNseGJ4MTBPTXctcGV1NkttM2xhMXRjWTVWRC1XNFBXX1gxb1ZDZUxTcDZpdDdsbXpLNUxnbEJfLW9GY3RRV0FSSGFlTXFQcUxuWklDRGtZRmdleUJCZnR0Z1M0OWtFbEpmbl80Y0Z1eTJ1TlZLT01KZ1E5OGdDSWp1N3czRF8zZWk2eTktRnVtTXZZV196RTdfNkRra2ZTUV9ORXpxRmJJMEFpeHJ6cEpYRWpJNi1rRWZGcmhKc3ItS0o0eG5zRE1UV1pTUXB5QURGZGE4YlZVVWQ0ZHJzcGh2S0M1ZTUyUGE0elhaVnEtU0xpaG1hNW9KZ1kxU25hU0M0WnVF?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The Economic Times on 2026-12-28. Corporate development in Institutional & Promoter Activity.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The Economic Times publication."
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "SBI Funds to manage $200 million social impact fund for Global South’s digital infrastructure",
-        "category": "Strategic Corporate News",
-        "source_name": "The Economic Times",
-        "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2pXZkgxblRZeXcwcUE3NXI5QkpQV2daUWZVSEVnR29kaEltZFVaOWdZU2QtVE1xX1U1TFpWNTQwMVY5S0ZiMlYyS0oxb216TEZFU2p0X1B2eWNGbjZDa2JmbFdpQlY1RnNnV3N6b3ZOS1A4elhtUFh2Q243WlM1RVNrZTBWN2lqbUxlUlhWMFVIM0FLUFVqWDZvcW82c1l5WG0wdjd2NVZKQUxwb2ZDLUVVZ29xd0dwVFZXNFk0STRKMVZFMXNvbGR6QnBMMXZ1aWhHR2VDZ1hERmlHQmZsYmhNMmNOTzVn0gHuAUFVX3lxTE1MZVI2ejNObnI4UTRfNUZfMS02ZkE4OW1SdldvRXcwSjN6aEd1QmN4VkdERlFCR181a0ZaUDdSalZoZGJvNldVWXNwcUMyMHVUOFBVemM4ZFE2VHRmSTd5dzRQWUFLR2txMnA0WHJ2TkpWMHBkTHBYSW5jUllCWXplR0lhVFhCMjdGQ1pJVVQ1YnBBYUJSVllYSTJHOG43LTRSSVBMbDBfOTlNUXBWbEw3LVphckx1Q21wbklHZWZ2UDVCVkVvOVpjM3lGZWFoeVRkY0hHbXRSNUhqYk1vVFBMc2xPbmNLazIxSUVHZ3c?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The Economic Times on 2026-12-28. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The Economic Times publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-28) SBI Funds to manage $200 million social impact fund for Global South’s digital infrastructure [The Economic Times]",
+      "direct_company_news": "(2026-12-28) SBI Funds to Manage $200M Social Impact Fund for Global South DPI [Rediff MoneyWiz]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2876,8 +2828,8 @@ const stockData = [
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "(2026-12-29) CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names [cfo.economictimes.indiatimes.com]",
-      "institutional_activity": "(2026-12-28) SBI and other PSU bank stocks eye a big FII money trigger. Can the government's 49% plan fuel a fresh rall [The Economic Times]",
-      "promoter_activity": "(2026-12-28) SBI and other PSU bank stocks eye a big FII money trigger. Can the government's 49% plan fuel a fresh rall [The Economic Times]"
+      "institutional_activity": "FII/DII holding changes and block trading trends.",
+      "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
   },
   {
@@ -3038,22 +2990,6 @@ const stockData = [
       },
       {
         "date": "2026-12-24",
-        "headline": "Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Prysm Finance",
-        "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWJ0dG1YSHVMMzVubU0tVEYzNHR6OUJrbFFQaWdFZVk2TjlEVVRacWR2UHNKY2dKV1ZDZk5ZOFBXSkVRemx4bFM3VFJLZ0MzQ19odjZ5QTFsenNZcDU5US03Z3R3T2J1aFh4TmN4aHlWODd0VmpUTTZEcXhXcTRJc2Z2eTJSTnZXeEhFTEdPUWhBUjJDU181dXpKQ3lreUk5N2VrLWo3ZTAtdw?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Prysm Finance on 2026-12-24. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Prysm Finance publication."
-      },
-      {
-        "date": "2026-12-24",
         "headline": "⚖️ SKIPPER LTD: RECEIVES ₹26.48 LAKH GST DEMAND ORDER Skipper Limited has received a GST demand order from the Office of the Joint Commissioner-B, Business Audit Wing-IV, Rajasthan, Jaipur, following discrepancies identified during a GST a",
         "category": "Order Inflows & Contracts",
         "source_name": "X",
@@ -3067,6 +3003,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from X publication."
+      },
+      {
+        "date": "2026-12-24",
+        "headline": "Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Prysm Finance",
+        "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWJ0dG1YSHVMMzVubU0tVEYzNHR6OUJrbFFQaWdFZVk2TjlEVVRacWR2UHNKY2dKV1ZDZk5ZOFBXSkVRemx4bFM3VFJLZ0MzQ19odjZ5QTFsenNZcDU5US03Z3R3T2J1aFh4TmN4aHlWODd0VmpUTTZEcXhXcTRJc2Z2eTJSTnZXeEhFTEdPUWhBUjJDU181dXpKQ3lreUk5N2VrLWo3ZTAtdw?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Prysm Finance on 2026-12-24. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Prysm Finance publication."
       }
     ],
     "canvas_categories": {
@@ -3075,7 +3027,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-24) ⚖️ SKIPPER LTD: RECEIVES ₹26.48 LAKH GST DEMAND ORDER Skipper Limited has received a GST demand order from the Office of the Joint Commissioner-B, Business Audit Wing-IV, Rajasthan, Jaipur, following discrepancies identified during a GST a [X]",
+      "order_inflow_changes": "(2026-12-24) Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities [Prysm Finance]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -3518,26 +3470,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from The Economic Times publication."
-      },
-      {
-        "date": "2026-12-26",
-        "headline": "H-1B approvals surge for Amazon, Infosys and TCS as Indian IT firms feature among top US employers: Report | Hindustan Times",
-        "category": "Strategic Corporate News",
-        "source_name": "Hindustan Times",
-        "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlgwTEJKenUyaWQ3NENOSjc4VlBJTmw4RUNEdnA3SjR0cnF2V3luam5QMmpxSER4SkdEQkJkZVFJb3pKUHYtMzRFZFM1cDhLNzdDRTU1d3h4QXBzUWRjSktXRWxuVmNGUUFIWUladE84N1JJQ2JMdmZLZ211MWoyTHZyQlZPcHhVSjc1bkNRV21uNmQwVllWR3FjU2Q3bXFQVU9BWUt6U3g0T0lueE1CWlhFM0ttTXBpcTllQXF1TXU3bnZiajRhMWdpQXBwMjU1YmltRWlCcFNDNmhBbXlaRVZmN0VyU1NOWUlDUGRmSUbSAfYBQVVfeXFMUFFZRUM5MThVRjEzTER2c1VVcFpJUVp0aFJLcUlsaUR0UmhFNlRQRjBGRkJ4cmVNclNIRXFkdWlBSU9vQklUNXF5WGNlNXoxNHUzZzVHb2kxaHdYVnIwVDBwYldfNl9qZHNrNWctUlMyRl92YWJjUVp5QUs3VDBhU2F1RjNxb3dCX25adWEyTFNGd2RMRmM3aTJUWTdRSENnTVZYNmFxU3poMkZ3eTlqX2Z3R0ZJdkFTSjhMN2NES3RWTk1aRHBIbTZtNWFEcWdOVGZIVVhqZUswU3UxUjdHNU1mTF93VElFNTYyeU5VM2dTalRZQmN3?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Hindustan Times on 2026-12-26. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Hindustan Times publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-26) H-1B approvals surge for Amazon, Infosys and TCS as Indian IT firms feature among top US employers: Report | Hindustan Times [Hindustan Times]",
+      "direct_company_news": "(2026-12-26) TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators [The Economic Times]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",

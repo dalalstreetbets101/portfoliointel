@@ -11,7 +11,7 @@
   "fifty_two_week_low": 200.32,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-23) Jio Financial Services Share Price in Focus; Invests \u20b9100 Crore in Allianz Jio Reinsurance JV [Angel One]",
+    "direct_company_news": "(2026-12-23) Jio Financial Services, Allianz Infuse \u20b9200 Cr Into Reinsurance JV [Inc42]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -117,22 +117,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Inc42 publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Jio Financial Services Share Price in Focus; Invests \u20b9100 Crore in Allianz Jio Reinsurance JV",
-      "category": "Corporate Action & M&A",
-      "source_name": "Angel One",
-      "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1Bpa2J5SWkwa2FUdjE2QWZpN1dDWncyZkdJVTJPSi02bEJzY1c0WVVIakNJbkRRcEprM1dGOTVqRlRXQW9pbXpVazBURjY1WWozc2Y1Ym1oOVN0SzJTME5WemZUYWpfSXpjb21WNGhlWnFrZTJFd0xkWnFjMHJkeFVOT2ZwRDRrX0did3VYdzFCVnhvWmtpeXhWVkM4NFJQb3dOTUlRVEZWZ2hxMlNYTm9Ma1pXekhVcVJXR3F2UlM4UFFRZlE?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Angel One on 2026-12-23. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Angel One publication."
     }
   ]
 }

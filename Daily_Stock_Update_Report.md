@@ -9,10 +9,6 @@
 
 | Stock | News Count | Sentiment | Risk Level | Most Important Development |
 | :--- | :---: | :---: | :---: | :--- |
-| **NSE:POONAWALLA**<br>Poonawalla Fincorp Limited | 8 | Neutral | Low | Poonawalla Fincorp Ltd - 524000 - Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS |
-| **NSE:JIOFIN**<br>Jio Financial Services Limited | 7 | Neutral | Low | Jio Financial Services Ltd - 543940 - Grant Of Certificate Of Registration By IRDAI To Jio Allianz General Insurance Limited To Commence Business As General Insurance Company |
-| **NSE:SBIN**<br>State Bank of India | 7 | Neutral | Low | State Bank of India - 500112 - Announcement under Regulation 30 (LODR)-Allotment |
-| **NSE:TCS**<br>Tata Consultancy Services Limited | 7 | Neutral | Low | Tata Consultancy Services Ltd - 532540 - Announcement under Regulation 30 (LODR)-Newspaper Publication |
 | **NSE:BSOFT**<br>Birlasoft Limited | 6 | Bullish | Low | `Management & Strategy` Madhavan H Takes Charge As Birlasoft CEO & MD, Innovation Takes Centre Stage |
 | **NSE:CDSL**<br>Central Depository Services (India) Limited | 6 | Bearish | Medium | `Management & Strategy` Got 2x gains in cdsl pe in dec Now time for jan series Trade if you can take risk, otherwise wait for next cash trade CDSL Trade if you can take risk Buy CDSL 1220 pe Cmp 7.1 Stop loss 0 Target 15 - 25 - 36 - 49 - 60 - 70 Lot size 475 Risk per lot rs 3372 *jan se |
 | **NSE:CEIGALL**<br>Ceigall India Ltd | 6 | Bullish | Low | `Strategic Corporate News` Ceigall India Ltd secured shareholders' approval through a postal ballot concluded on December 24, 2026, to raise up to ₹𝟭,𝟬𝟬𝟬 𝗖𝗿 and execute asset monetization initiatives. 💰 𝗖𝗮𝗽𝗶𝘁𝗮𝗹 𝗥𝗮𝗶𝘀𝗲 & 𝗗𝗲𝗽𝗹𝗼𝘆𝗺𝗲𝗻𝘁: - 𝗙𝘂𝗻𝗱𝗿𝗮𝗶𝘀𝗶𝗻𝗴 𝗧𝗮𝗿𝗴𝗲𝘁: Up to |
@@ -21,18 +17,22 @@
 | **NSE:IOC**<br>Indian Oil Corporation Ltd | 6 | Bullish | Low | `Corporate Action & M&A` Indian Oil Corporation dividend record date on Dec 30: Last day to buy for payout |
 | **NSE:IRCON**<br>Ircon International Ltd | 6 | Bullish | Low | `Corporate Action & M&A` PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets |
 | **NSE:IREDA**<br>Indian Renewable Energy Development Agency Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` IREDA Shares Surge 5% as Loan Book Tops ₹1 Lakh Crore |
+| **NSE:JIOFIN**<br>Jio Financial Services Limited | 6 | Neutral | Low | Jio Financial Services Ltd - 543940 - Grant Of Certificate Of Registration By IRDAI To Jio Allianz General Insurance Limited To Commence Business As General Insurance Company |
 | **NSE:OLECTRA**<br>Olectra Greentech Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Olectra Greentech bags ₹800 crore order for 700 electric buses |
 | **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Oriental Rail Infrastructure Ltd announced that its wholly-owned subsidiary, Oriental Foundry Private Limited, secured an order 🤝 worth ₹𝟰.𝟳𝟴 𝗖𝗿 from the Ministry of Railways. |
+| **NSE:POONAWALLA**<br>Poonawalla Fincorp Limited | 6 | Neutral | Low | Poonawalla Fincorp Ltd - 524000 - Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS |
 | **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` RailTel Secures Rs 40.50 Crore Work Order for Digitisation of 45 Crore Judicial Record Pages |
 | **NSE:RELIANCE**<br>Reliance Industries Ltd | 6 | Bullish | Low | `Financial Performance & Results` Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit |
+| **NSE:SBIN**<br>State Bank of India | 6 | Neutral | Low | State Bank of India - 500112 - Announcement under Regulation 30 (LODR)-Allotment |
 | **NSE:TATAPOWER**<br>Tata Power Company Ltd | 6 | Bullish | Low | `Management & Strategy` Public EV chargers need 12-13% utilisation to turn profitable: Tata Power CEO |
+| **NSE:TCS**<br>Tata Consultancy Services Limited | 6 | Neutral | Low | Tata Consultancy Services Ltd - 532540 - Announcement under Regulation 30 (LODR)-Newspaper Publication |
 | **NSE:WAAREERTL**<br>Waaree Renewable Technologies Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` WAAREE RENEWABLE TECHNOLOGIES | BSE Block Deal WAAREE RENEWA-T 40,403 shares at 2331.05 INR |
+| **NSE:BBOX**<br>Black Box Limited | 5 | Bearish | Medium | `Strategic Corporate News` Plane crash in Owerri: XEJet Ukrainian pilot and four oda victims die as authorities recova black box for Imo State, sole survivor in ICU |
 | **NSE:EMBDL**<br>Embassy Developments Ltd | 5 | Bullish | Low | Embassy Developments Ltd - 532832 - Closure of Trading Window |
 | **NSE:ORIENTTECH**<br>Orient Technologies Limited | 5 | Bullish | Low | `Corporate Action & M&A` Orient Technologies Ltd announced that its board approved the acquisition of an additional 𝟮𝟵% 𝗲𝗾𝘂𝗶𝘁𝘆 𝘀𝘁𝗮𝗸𝗲 in two existing associate companies, Athena IT & Telecom Private Limited and AIT Internet Services Private Limited, transitioning them into su |
 | **NSE:SJVN**<br>SJVN Ltd | 5 | Bullish | Low | `Financial Performance & Results` Juniper Green Energy signs SJVN PPA for 300 MW project, expects ₹265 crore annual revenue |
 | **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 5 | Bullish | Low | `Order Inflows & Contracts` Order rush: BEL, Sterling & Wilson & 4 companies bag over ₹11,000-cr deals |
 | **NSE:TITAGARH**<br>Titagarh Rail Systems Ltd | 5 | Bullish | Low | `Financial Performance & Results` Titagarh Rail: Growth, Margin Expansion & Execution Targets VC & MD, Umesh Chowdhary @CNBCTV18News - Expect to hit our target of 1,000 wagons per month in Q4 - Target passenger segment to account for 60-70% of overall revenue by FY30 @_prash |
-| **NSE:BBOX**<br>Black Box Limited | 4 | Bearish | Medium | `Strategic Corporate News` Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo https://t.co/pmZ3vOfWMa |
 | **NSE:BCPL**<br>BCPL Railway Infrastructure Ltd | 4 | Bullish | Low | `Financial Performance & Results` Aticles Market > BCPL Railway Infrastructure Q2 2026 Earnings Revenue Jumps 307 Yo Y EPS Prints At 385 51 14047 |
 | **NSE:SKIPPER**<br>Skipper Ltd | 4 | Bullish | Low | `Financial Performance & Results` Skipper Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends |
 | **NSE:TATATECH**<br>Tata Technologies Ltd | 4 | Bullish | Low | `Order Inflows & Contracts` VTU and Tata technologies sign MoU to establish skill centre in Kanakapura |
@@ -86,6 +86,14 @@
 ---
 
 ### Ticker: NSE:BBOX - Name: Black Box Limited (LTP: ₹981.65)
+
+**A. News Summary:**
+- **Headline:** Plane crash in Owerri: XEJet Ukrainian pilot and four oda victims die as authorities recova black box for Imo State, sole survivor in ICU
+- **Category:** `Strategic Corporate News`
+- **Date:** 2026-12-29 | **Source:** [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lNWE3NUZBVDMxaXdVZi00WXBKSk5qOXFEOUxiekdsM08zUHBkNEktNWNMVDRZYkNaNThvUVllTjBGZUlGa2c0RDRVZnZfdEs1SDJGTWpnM1JLMGwtdWfSAWNBVV95cUxPeU04ZGlQWHFCUnphNTkyZ09XUGQxVHJEWDhqcWlDa2xwZHZ2X2tZeDZ6bXlGM0VFY2dEX3ZsTm5NeUFvZm41RGdXVDhhSy1GSXNNX0dNY3ozb3Q5c3pXRmFuM2c?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bearish
+- **Short-Term Impact:** Reported by BBC on 2026-12-29. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo https://t.co/pmZ3vOfWMa
@@ -749,14 +757,6 @@
 - **Short-Term Impact:** Reported by Inc42 on 2026-12-23. Corporate development in Corporate Action & M&A.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Jio Financial Services Share Price in Focus; Invests ₹100 Crore in Allianz Jio Reinsurance JV
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-23 | **Source:** [Angel One](https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1Bpa2J5SWkwa2FUdjE2QWZpN1dDWncyZkdJVTJPSi02bEJzY1c0WVVIakNJbkRRcEprM1dGOTVqRlRXQW9pbXpVazBURjY1WWozc2Y1Ym1oOVN0SzJTME5WemZUYWpfSXpjb21WNGhlWnFrZTJFd0xkWnFjMHJkeFVOT2ZwRDRrX0did3VYdzFCVnhvWmtpeXhWVkM4NFJQb3dOTUlRVEZWZ2hxMlNYTm9Ma1pXekhVcVJXR3F2UlM4UFFRZlE?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Angel One on 2026-12-23. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:LIKHITHA - Name: Likhitha Infrastructure Ltd (LTP: ₹180.73)
@@ -993,22 +993,6 @@
 - **Short-Term Impact:** Reported by X on 2026-12-25. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Poonawalla Fincorp DCM deals in 2026
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-25 | **Source:** [Krugman Insights](https://news.google.com/rss/articles/CBMifkFVX3lxTE1QQmozWHh1VDlUQ0tZblFxdThLX21KSDFMSkVmcnpJWGJhTmZxUlI5VnU4QVFZUXItMXd0MDlXMkxqelYyc2VWUHI4LW92ZXN5b1ptWlZkVzNSVTY1NDJlNGJSZ0N2RnZTUUNEc1kzX3hfVFRyOVBBb0ZPdGt6Zw?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Krugman Insights on 2026-12-25. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** @GroverKavy83223 Hi, we understand the concern. Please ask the loan account holder to share their contact details with us at Social.Support@poonawallafincorp.com so our team can look into the matter and assist further. Regards, Poonawalla Fincorp
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-24 | **Source:** [X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMzFBb3laa29RSDcyV0xDSml3SkIxNFBUdXp2VkNYV040c0tRZHl2UnlBMm5Jc2dKWWJoZGh4aEpfNkFxa3V0NmtsRU1MTERQQ1VVYU93WmJwTEN1SFN6Q1hEQW9vTk0?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by X on 2026-12-24. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:PPL - Name: Prakash Pipes Ltd (LTP: ₹188.78)
@@ -1146,14 +1130,6 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** MeitY taps SBI Funds to handle $25 mn DPI fund
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-29 | **Source:** [The New Indian Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcy15aUpZQXdOZ1ZwbmdhS0JJdzFpUjVoM1c2TmE3ZmduUU53V2MzaXEwaDNhRGhpcEtuQ3NueTBIU2k0bDhJVm9fdTlSYzh4Qmd3ckxHbGdtMlpDem1xX0ljdFUwSmlONktkWS1lS2s5S1FYREpTNTc1R2o3NHNWeXo5Sk9kTlE3RGEzSDByS1NtenlQUy1NUE4yelAtNno40gGuAUFVX3lxTE5zQ1VrWHNVSzVyR1ByNWhWNkpudFdGVDl2Ymo4V3NCaE5CenRVYjZ1cl9FRG9mWUFGbWw3WEIxWE9jLWVLekRXa0R3SmRVNTV4bWNlWGFtSzNHellyWkw1ejR4TmR6S2VqeWZTWmlHWU85X2xqUlhUMnNISklxVjM0c09GSnR1UHJXUWVXcTV2blFtM1hueEZpMmhfRmI1TTBjcWk5cE9SMU5mRmhJQQ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The New Indian Express on 2026-12-29. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** SBI Funds International to manage $200-mn Social Impact Fund for DPI adoption in Global South
 - **Category:** `Strategic Corporate News`
 - **Date:** 2026-12-29 | **Source:** [ET Telecom](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTzJ1alV6QWlpQkJ0LTRDRTBBWkJnVGVneDRxaXlXYzFsYlVlUGliUmczRE5YMnViOHBXMnJGNGIzbUZCM0JyS1VQcnZBblN0WHpvVVlMRHhEcTFjaXB2NDA5WV9PV1VoaHpYWU9wNmV3bHJSUl9rS3g1emU4LWRpZHhFbk5HMUwwWlZRd1FpRzFIQlJaVnlySUQwQi15ZXFQU2ZtZk03SzVkNWtkVnZqQk00YUdmb1FrdmxUWVhnUlZYcDBBTng2dkg0ZDZ6UXZHXzZWb0xONjVGdXlwZHVxY2tyLUdFSlHSAfYBQVVfeXFMUFdGalBuRXpJTkROOHNzc3h3NkdtWXZLcDdXVmkzY25Tbk5vMDlXamwtT1JlS2ZMYjc4Zmx1WXFHYm9EWG5xMUlLTXdaRTl0NzJaWkRhUW9tTHFEVklGQkctYnU4YnhWSXVrenN1YXVaR25XbVAwUXRPUmxoM2Z2U1JfdzVtVjZ2Nmk4RGNFVk9IWWVmZlBBSnFEc2tJVGRKXzRMeTJ5S1FaN01LV3BEQlJIMk5WMDk0THgyVTloZmhwRHpicGM0clo0OXVjaXJZbDRKdElzbm8zVnUySDhNdVphSXlYWkNvbkprOFowQXVsN05QU1pR?oc=5)
@@ -1162,27 +1138,27 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
+- **Headline:** SBI PO final result 2026 released at sbi.bank.in: Direct link to download list of selected candidates her
+- **Category:** `Financial Performance & Results`
+- **Date:** 2026-12-29 | **Source:** [The Times of India](https://news.google.com/rss/articles/CBMijwJBVV95cUxPbUlobVk1Z194ckxBNHFpbldhNFV1ZXpZc2tGTjBzT1lMNk1xemlSUTdfc2ZVM1BpbW5pNmh2S2o5bmVZOG9wMFloMVNaODVHbTBMQkF0R3drVHYyUzNuMFpZUnQ4YlJiSE1aMGJqaXo1YWYza0VpUHk2bUdybjAzcDZTUnZNWnRSWG9adWQyU0RHWFNXLWszYm5sUlhjeUo1eXRHWWNYeHZsRFRkWUNfenhHSTVEb0FsbHBQUFRWbU9MOUE2QW5uRGd1RUk2OVNQdnJuUUhiMWhrWjVBSnJVZDQwTWY0RjJBUUJ0RWFQUHZKclh6VXFVUTFqOXgxUExoVFFMSHB3bW1pTi1PZmhB0gGUAkFVX3lxTE15RFB1Mk0wRFZkUlIyODk4ZUJDd09qRWJKc1NvcElxeHZCeUxSWGt4V19obmFwVm55azZ6d0tjcERyb09iZU90cHNRX0NLVnpUVHh4Mmtub09PMmNVRm9OUWpRbmdkZjl0c21weVM3V0dXYzlQRDRyaW5RVGlLYVJnQ2hFTjU0LUZSQkFlamVxU29BOW9NR1JlcGt0Q004ckhjVkZZVXFDcTZXZnRFWGlwU2hGZVNheVZBOFVFZmZJTzhzblo1N2xZdXRteVA3WlBXbEpVSHFLa0o0cEVacWNtd01WX1NKSW9IelE3RlRaT3E3cDVBSUZ6X1R3X2lQb1VwUWpRQjU1Qm1zSk1qaEVaOFhKZg?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by The Times of India on 2026-12-29. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** MeitY taps SBI Funds to handle $25 mn DPI fund
+- **Category:** `Strategic Corporate News`
+- **Date:** 2026-12-29 | **Source:** [The New Indian Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcy15aUpZQXdOZ1ZwbmdhS0JJdzFpUjVoM1c2TmE3ZmduUU53V2MzaXEwaDNhRGhpcEtuQ3NueTBIU2k0bDhJVm9fdTlSYzh4Qmd3ckxHbGdtMlpDem1xX0ljdFUwSmlONktkWS1lS2s5S1FYREpTNTc1R2o3NHNWeXo5Sk9kTlE3RGEzSDByS1NtenlQUy1NUE4yelAtNno40gGuAUFVX3lxTE5zQ1VrWHNVSzVyR1ByNWhWNkpudFdGVDl2Ymo4V3NCaE5CenRVYjZ1cl9FRG9mWUFGbWw3WEIxWE9jLWVLekRXa0R3SmRVNTV4bWNlWGFtSzNHellyWkw1ejR4TmR6S2VqeWZTWmlHWU85X2xqUlhUMnNISklxVjM0c09GSnR1UHJXUWVXcTV2blFtM1hueEZpMmhfRmI1TTBjcWk5cE9SMU5mRmhJQQ?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by The New Indian Express on 2026-12-29. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** SBI Funds to Manage $200M Social Impact Fund for Global South DPI
 - **Category:** `Strategic Corporate News`
 - **Date:** 2026-12-28 | **Source:** [Rediff MoneyWiz](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXZxWG51c0dqTGNEY3MtczVrZm1wRXRaUjdHcWNtR2FJMzZpbUMwS1RUVTVLZk9RYllnMmlaUk5KNlRHR2owZWpjdUJkb1VkOFdteEpZQ2Y3NTVidktJY3ZtMDZ4MEtRMWwtdXpHbXFKQS1naE1aZW5jWnhKQkdrdVc5Wl9LalVaeHlScHBOQXFPWlNJa3NvWTREcWlOX1RDdFdqUEhoVENjZ2FOVHZUSkRjNFZYcXPSAbwBQVVfeXFMT1pCOUhaUlJYZWNBSDJHOVlwdUpfeV9kWjVSQkpILUdDQ0FCRlNmS3lOelJ2TnF4QWM0ZUdNS3BQOG5saFRxekRyYU9zS08yUDRHbkttNHp6V3BldE5DdVBibXMzZUJLR0htMnJLQWh5eDdHM05pSkwtbld0em1GUjQ0V3M3OXZvYW9lbjJkd0dZREpfeXNPdzUyRVNhTVB5UWJoZDBtaWctV2FEMkVfa1NhTHFlYnl5bHYtc3k?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by Rediff MoneyWiz on 2026-12-28. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** SBI and other PSU bank stocks eye a big FII money trigger. Can the government's 49% plan fuel a fresh rall
-- **Category:** `Institutional & Promoter Activity`
-- **Date:** 2026-12-28 | **Source:** [The Economic Times](https://news.google.com/rss/articles/CBMiigJBVV95cUxONE9RbGpjVE9ieUlvUjE1YkNWUVhIcVVrR05xOXYzNkNZeUJNV0xpQ3ZtUUZUUU4yN3oxLWNrNGZ5dVZFd25zSUhTX0hXX0VBa0JsSTFWM19qb0NkdHdrbExSNVpSU2duWVJnMmJYMnR6V1A4WlhjN21TZEhhc3NrV3M4RFVSY29tZ2l6VU1XMWhuZVMtdDdFLUg0TWd4VXlvUlFjSTgxczZqTjFnWWpta0lObG5jQ1FaM19UdUlIWmdkaU5BOGtBV3pnektkR19VVzVaRXdqOGI5ZFdMQmdkRkc3TDJyM2Rncjl2aTFZZFpqSTJ3RWxJYV9zWG9FQ241RG5PNV9ERjVkd9IBjwJBVV95cUxPaDlHNUxyZlVGWjNseGJ4MTBPTXctcGV1NkttM2xhMXRjWTVWRC1XNFBXX1gxb1ZDZUxTcDZpdDdsbXpLNUxnbEJfLW9GY3RRV0FSSGFlTXFQcUxuWklDRGtZRmdleUJCZnR0Z1M0OWtFbEpmbl80Y0Z1eTJ1TlZLT01KZ1E5OGdDSWp1N3czRF8zZWk2eTktRnVtTXZZV196RTdfNkRra2ZTUV9ORXpxRmJJMEFpeHJ6cEpYRWpJNi1rRWZGcmhKc3ItS0o0eG5zRE1UV1pTUXB5QURGZGE4YlZVVWQ0ZHJzcGh2S0M1ZTUyUGE0elhaVnEtU0xpaG1hNW9KZ1kxU25hU0M0WnVF?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The Economic Times on 2026-12-28. Corporate development in Institutional & Promoter Activity.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** SBI Funds to manage $200 million social impact fund for Global South’s digital infrastructure
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-28 | **Source:** [The Economic Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2pXZkgxblRZeXcwcUE3NXI5QkpQV2daUWZVSEVnR29kaEltZFVaOWdZU2QtVE1xX1U1TFpWNTQwMVY5S0ZiMlYyS0oxb216TEZFU2p0X1B2eWNGbjZDa2JmbFdpQlY1RnNnV3N6b3ZOS1A4elhtUFh2Q243WlM1RVNrZTBWN2lqbUxlUlhWMFVIM0FLUFVqWDZvcW82c1l5WG0wdjd2NVZKQUxwb2ZDLUVVZ29xd0dwVFZXNFk0STRKMVZFMXNvbGR6QnBMMXZ1aWhHR2VDZ1hERmlHQmZsYmhNMmNOTzVn0gHuAUFVX3lxTE1MZVI2ejNObnI4UTRfNUZfMS02ZkE4OW1SdldvRXcwSjN6aEd1QmN4VkdERlFCR181a0ZaUDdSalZoZGJvNldVWXNwcUMyMHVUOFBVemM4ZFE2VHRmSTd5dzRQWUFLR2txMnA0WHJ2TkpWMHBkTHBYSW5jUllCWXplR0lhVFhCMjdGQ1pJVVQ1YnBBYUJSVllYSTJHOG43LTRSSVBMbDBfOTlNUXBWbEw3LVphckx1Q21wbklHZWZ2UDVCVkVvOVpjM3lGZWFoeVRkY0hHbXRSNUhqYk1vVFBMc2xPbmNLazIxSUVHZ3c?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The Economic Times on 2026-12-28. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -1250,19 +1226,19 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-24 | **Source:** [Prysm Finance](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWJ0dG1YSHVMMzVubU0tVEYzNHR6OUJrbFFQaWdFZVk2TjlEVVRacWR2UHNKY2dKV1ZDZk5ZOFBXSkVRemx4bFM3VFJLZ0MzQ19odjZ5QTFsenNZcDU5US03Z3R3T2J1aFh4TmN4aHlWODd0VmpUTTZEcXhXcTRJc2Z2eTJSTnZXeEhFTEdPUWhBUjJDU181dXpKQ3lreUk5N2VrLWo3ZTAtdw?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Prysm Finance on 2026-12-24. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** ⚖️ SKIPPER LTD: RECEIVES ₹26.48 LAKH GST DEMAND ORDER Skipper Limited has received a GST demand order from the Office of the Joint Commissioner-B, Business Audit Wing-IV, Rajasthan, Jaipur, following discrepancies identified during a GST a
 - **Category:** `Order Inflows & Contracts`
 - **Date:** 2026-12-24 | **Source:** [X](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BWENUb1VMYTRkbFh1b3E3cnJoLXcwOVVnQWlDaHZrYUhTYTBteU9hcU5SQ3VtRGR5bXJNdnh5UzRZRlBGQzdhN0NtY0VwN3R4M0NGbWpRaFlJb1VIV3hQY21QN0JJZw?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by X on 2026-12-24. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2026-12-24 | **Source:** [Prysm Finance](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWJ0dG1YSHVMMzVubU0tVEYzNHR6OUJrbFFQaWdFZVk2TjlEVVRacWR2UHNKY2dKV1ZDZk5ZOFBXSkVRemx4bFM3VFJLZ0MzQ19odjZ5QTFsenNZcDU5US03Z3R3T2J1aFh4TmN4aHlWODd0VmpUTTZEcXhXcTRJc2Z2eTJSTnZXeEhFTEdPUWhBUjJDU181dXpKQ3lreUk5N2VrLWo3ZTAtdw?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Prysm Finance on 2026-12-24. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -1447,14 +1423,6 @@
 - **Date:** 2026-12-26 | **Source:** [The Economic Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxQTFBZNmhGNnZhQi0wTTNJQWhhdS1NWXE0Tm5KaVFLTnl0bGZZMmpwWWNfb1A2NkZUX1o3ZlM1Q0l4eENmY2RHTlJNOXVfY1ZaeHhjd1hpRmF0RjV3ZUFUUU80QjVWQk9PT0Z0Vno4eEF0M2JmMDg0NGRoTVRoTUFiWHNzNTdRNjctbEdSNW13MUxRQjZEbm1ReG42TDFFbnduLUFReVFGc2stVUM2NGxNWV9YZHQybDlPUm1mSm5YOEtXWnE5TUplREJHMC1DbEx5U00zbkhDSXVqemhOV1dLVmdnUkxTSlZvbUQ1eXhVcWNSOElNYlpBdU9vWHpTcjVnbjRrNUpHNE9ZTjNTZTVDOQ?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by The Economic Times on 2026-12-26. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** H-1B approvals surge for Amazon, Infosys and TCS as Indian IT firms feature among top US employers: Report | Hindustan Times
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-26 | **Source:** [Hindustan Times](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlgwTEJKenUyaWQ3NENOSjc4VlBJTmw4RUNEdnA3SjR0cnF2V3luam5QMmpxSER4SkdEQkJkZVFJb3pKUHYtMzRFZFM1cDhLNzdDRTU1d3h4QXBzUWRjSktXRWxuVmNGUUFIWUladE84N1JJQ2JMdmZLZ211MWoyTHZyQlZPcHhVSjc1bkNRV21uNmQwVllWR3FjU2Q3bXFQVU9BWUt6U3g0T0lueE1CWlhFM0ttTXBpcTllQXF1TXU3bnZiajRhMWdpQXBwMjU1YmltRWlCcFNDNmhBbXlaRVZmN0VyU1NOWUlDUGRmSUbSAfYBQVVfeXFMUFFZRUM5MThVRjEzTER2c1VVcFpJUVp0aFJLcUlsaUR0UmhFNlRQRjBGRkJ4cmVNclNIRXFkdWlBSU9vQklUNXF5WGNlNXoxNHUzZzVHb2kxaHdYVnIwVDBwYldfNl9qZHNrNWctUlMyRl92YWJjUVp5QUs3VDBhU2F1RjNxb3dCX25adWEyTFNGd2RMRmM3aTJUWTdRSENnTVZYNmFxU3poMkZ3eTlqX2Z3R0ZJdkFTSjhMN2NES3RWTk1aRHBIbTZtNWFEcWdOVGZIVVhqZUswU3UxUjdHNU1mTF93VElFNTYyeU5VM2dTalRZQmN3?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Hindustan Times on 2026-12-26. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---

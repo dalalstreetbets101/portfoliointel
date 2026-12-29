@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-24) ⚖️ SKIPPER LTD: RECEIVES ₹26.48 LAKH GST DEMAND ORDER Skipper Limited has received a GST demand order from the Office of the Joint Commissioner-B, Business Audit Wing-IV, Rajasthan, Jaipur, following discrepancies identified during a GST a [X]",
+    "order_inflow_changes": "(2026-12-24) Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities [Prysm Finance]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -57,22 +57,6 @@
     },
     {
       "date": "2026-12-24",
-      "headline": "Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Prysm Finance",
-      "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWJ0dG1YSHVMMzVubU0tVEYzNHR6OUJrbFFQaWdFZVk2TjlEVVRacWR2UHNKY2dKV1ZDZk5ZOFBXSkVRemx4bFM3VFJLZ0MzQ19odjZ5QTFsenNZcDU5US03Z3R3T2J1aFh4TmN4aHlWODd0VmpUTTZEcXhXcTRJc2Z2eTJSTnZXeEhFTEdPUWhBUjJDU181dXpKQ3lreUk5N2VrLWo3ZTAtdw?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Prysm Finance on 2026-12-24. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Prysm Finance publication."
-    },
-    {
-      "date": "2026-12-24",
       "headline": "⚖️ SKIPPER LTD: RECEIVES ₹26.48 LAKH GST DEMAND ORDER Skipper Limited has received a GST demand order from the Office of the Joint Commissioner-B, Business Audit Wing-IV, Rajasthan, Jaipur, following discrepancies identified during a GST a",
       "category": "Order Inflows & Contracts",
       "source_name": "X",
@@ -86,6 +70,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from X publication."
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Skipper Limited Receives GST Demand Order of ₹26.48 Lakhs from Rajasthan Authorities",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Prysm Finance",
+      "source_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWJ0dG1YSHVMMzVubU0tVEYzNHR6OUJrbFFQaWdFZVk2TjlEVVRacWR2UHNKY2dKV1ZDZk5ZOFBXSkVRemx4bFM3VFJLZ0MzQ19odjZ5QTFsenNZcDU5US03Z3R3T2J1aFh4TmN4aHlWODd0VmpUTTZEcXhXcTRJc2Z2eTJSTnZXeEhFTEdPUWhBUjJDU181dXpKQ3lreUk5N2VrLWo3ZTAtdw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Prysm Finance on 2026-12-24. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Prysm Finance publication."
     }
   ]
 }
