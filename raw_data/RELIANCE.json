@@ -3,10 +3,10 @@
   "company_name": "Reliance Industries Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 1230.4,
-  "change": 1.6,
-  "change_percent": 0.13,
-  "prev_close": 1228.8,
+  "ltp": 1221,
+  "change": -9.4,
+  "change_percent": -0.76,
+  "prev_close": 1230.4,
   "fifty_two_week_high": 1611.8,
   "fifty_two_week_low": 1152.2,
   "currency": "INR",
@@ -19,10 +19,26 @@
     "order_inflow_changes": "(2026-12-25) LCC Projects bags ₹46.97 crore order from Reliance Industries [CNBC TV18]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-12-27) YEARENDERS 2026: (left to right) Salman Khan and Varun Dhawan during a press conference for the IIFA Awards in Mumbai on October 22. Singer and Fenty Beauty CEO and Co-Founder Rihanna along with Reliance Industries Non-Executive Director Isha [The Shillong Times]",
-    "institutional_activity": "(2026-12-23) Promoter entities transfer 50.94% stake in Network18 to Reliance Industries [The Economic Times]",
-    "promoter_activity": "(2026-12-23) Promoter entities transfer 50.94% stake in Network18 to Reliance Industries [The Economic Times]"
+    "institutional_activity": "FII/DII holding changes and block trading trends.",
+    "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-29",
+      "headline": "Bikewo Green Tech’s Reliance Industries Contracts Rise to Rs 88.50 Crore",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Dalal Street Investment Journal",
+      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOamdMYzI0Tzk1RHdyMmdySmN6TFE0YnJCN1dFSFBNMlpvSGQyUDVDN1pxbks2YWRLLW11SlEyX3k4ZERmYjF6NkhlRHNSRVlYVWxwWGYwM0xHUm9SUUVKSWR6a295bWxqN3l3MEhIQkpFN3NTa0pSNlctT0FnbktFNjdUeEo3aGx0b1hLd3pmTVNkcTlwLURkelhfbkQtTXlWNlYza3lDdmc3enFLbEVNaEdMaWRTQmpBODNn?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Dalal Street Investment Journal on 2026-12-29. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
+    },
     {
       "date": "2026-12-27",
       "headline": "YEARENDERS 2026: (left to right) Salman Khan and Varun Dhawan during a press conference for the IIFA Awards in Mumbai on October 22. Singer and Fenty Beauty CEO and Co-Founder Rihanna along with Reliance Industries Non-Executive Director Isha",
@@ -102,22 +118,6 @@
       "risks": "Near-term market volatility or earnings/regulatory headwind.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Livemint publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Promoter entities transfer 50.94% stake in Network18 to Reliance Industries",
-      "category": "Institutional & Promoter Activity",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSFR5RWRYaDN1dUxrYnhKN0hST2cwVml1SXdsMGc1bmozLVdxWVRYQzRzQl8xdzdyY1QzaWVfcnFrNEprc3ZxUmthVkpGenlwaWZzVXBMSXdidHBjX2puN0VKemZfTS1rWldlOG0xWE9FQ0otVnJaNzhLSE8tZzU4dGhtV1kyWUVPQzFVWUlwM2FjWGJub3RyV2dzZmxVNHRnQzdaSEliU01fZlJRNmNoSGJrZUxqSlA4aVJYRGwzNXd4ME1fTjU5UENBeXdmUmRTU2tBN21lTG5YZGpYWTg0NWViWDVsSldIX3A3dUlOM3Z3S3VmR2o3RVZVc9IBgAJBVV95cUxON3VLcWRDZGtaS0NpLTh3NEJTeERReUVuYXVwS1lCVGRTQk5wY1dieHdNNGVMaG1OMkJ2dVl3WjM4cUl4NDUxbVA1Z04tUVp6QXcxcnZPNDluaXNkZzhrWjN6Rl9jU1JBVFJTMmlKMkhVOThBRGQtdTA3U1FHdkJyRFJXbXZPaWRKODBSQ0xOUDZKbkxhYTd6RHlRT0dncklVc3FGS0xac2Q3elBGbjVzNHJfcXIzT05QemFpUlVuRnBVTXV1aGdpMXY4YVpMODRkcU9HM01XOWtudm1hQW44bFhOdVprUUVjOVZNdFZJb25pdFR4cGhSeFFkU05tT0NJ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-23. Corporate development in Institutional & Promoter Activity.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }
