@@ -3,15 +3,15 @@
   "company_name": "Tata Consultancy Services Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 2470.7,
-  "change": -21.7,
-  "change_percent": -0.87,
-  "prev_close": 2492.4,
+  "ltp": 2432.4,
+  "change": -38.3,
+  "change_percent": -1.55,
+  "prev_close": 2470.7,
   "fifty_two_week_high": 3350,
   "fifty_two_week_low": 1976.8,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-26) D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India [Livemint]",
+    "direct_company_news": "(2026-12-26) H-1B approvals surge for Amazon, Infosys and TCS as Indian IT firms feature among top US employers: Report | Hindustan Times [Hindustan Times]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-30",
+      "headline": "IT companies may see muted Q3 growth as seasonal softness weighs on TCS, Infosys, Wipro",
+      "category": "Financial Performance & Results",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT2N2dWxHMHFfdFRaZ3B1QS04c3lsNElNZm5mb0lKMEI3cWN2aUpMRUptbFBxenhBMTJJak9YUzJNYzNfTU9RMVkzYmZEQUs1SnZ3eHYza1BjRmFJZWRKeWVCbUxnUlYzbldxVGlKZ19QNjRkc2tXOXJIUWNVSnhWWDdfODlQN2VOZ1ZjVHpfZlk5QVBObG8yQWdxVDV1UjVIaEhOeTF0b0ZRc013UEdzVmJ0cTlFN1c4bDFnZGk3cUUwZ1dDLWh2NExBVFhDODg0RC01S19mcFNEWUFld0w0blFrX0gxT0lxQTJGYUp3d3dnUVnSAfgBQVVfeXFMT2JoclpudzdWUFpnZG9TMG1FZ1dZd2JEajJaVjlfRmg3bjJfMHVyY3VYTTVXUnBMRVpBSzZsWFlnMG1yYi14QUk4Z0lENHF3Qk9UNG5ZZmtVU000UU9oVm9GLTR2OURYQVhZUmtVVWZuaWNtNWhUbkJYQnY0NFJNOUd6NVRSZEtNWm83OFJMTmhNMXU3aVhodkhBcHhDLTB3SlNwbm9LWGEzQ2VSaUluVEtzbXN1bE1hZVlSTDJQTWtBU1FyLUhpQW9FdG5aY2tHaGs5SFNnLTFMVS1kZElyNGJIbVo5NklWUGZOSGdERVMtcExQZl9lbTQ?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by The Economic Times on 2026-12-30. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Economic Times publication."
+    },
     {
       "date": "2026-12-29",
       "headline": "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
@@ -89,35 +105,19 @@
     },
     {
       "date": "2026-12-26",
-      "headline": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
-      "category": "Corporate Action & M&A",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTFBZNmhGNnZhQi0wTTNJQWhhdS1NWXE0Tm5KaVFLTnl0bGZZMmpwWWNfb1A2NkZUX1o3ZlM1Q0l4eENmY2RHTlJNOXVfY1ZaeHhjd1hpRmF0RjV3ZUFUUU80QjVWQk9PT0Z0Vno4eEF0M2JmMDg0NGRoTVRoTUFiWHNzNTdRNjctbEdSNW13MUxRQjZEbm1ReG42TDFFbnduLUFReVFGc2stVUM2NGxNWV9YZHQybDlPUm1mSm5YOEtXWnE5TUplREJHMC1DbEx5U00zbkhDSXVqemhOV1dLVmdnUkxTSlZvbUQ1eXhVcWNSOElNYlpBdU9vWHpTcjVnbjRrNUpHNE9ZTjNTZTVDOQ?oc=5",
+      "headline": "H-1B approvals surge for Amazon, Infosys and TCS as Indian IT firms feature among top US employers: Report | Hindustan Times",
+      "category": "Strategic Corporate News",
+      "source_name": "Hindustan Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlgwTEJKenUyaWQ3NENOSjc4VlBJTmw4RUNEdnA3SjR0cnF2V3luam5QMmpxSER4SkdEQkJkZVFJb3pKUHYtMzRFZFM1cDhLNzdDRTU1d3h4QXBzUWRjSktXRWxuVmNGUUFIWUladE84N1JJQ2JMdmZLZ211MWoyTHZyQlZPcHhVSjc1bkNRV21uNmQwVllWR3FjU2Q3bXFQVU9BWUt6U3g0T0lueE1CWlhFM0ttTXBpcTllQXF1TXU3bnZiajRhMWdpQXBwMjU1YmltRWlCcFNDNmhBbXlaRVZmN0VyU1NOWUlDUGRmSUbSAfYBQVVfeXFMUFFZRUM5MThVRjEzTER2c1VVcFpJUVp0aFJLcUlsaUR0UmhFNlRQRjBGRkJ4cmVNclNIRXFkdWlBSU9vQklUNXF5WGNlNXoxNHUzZzVHb2kxaHdYVnIwVDBwYldfNl9qZHNrNWctUlMyRl92YWJjUVp5QUs3VDBhU2F1RjNxb3dCX25adWEyTFNGd2RMRmM3aTJUWTdRSENnTVZYNmFxU3poMkZ3eTlqX2Z3R0ZJdkFTSjhMN2NES3RWTk1aRHBIbTZtNWFEcWdOVGZIVVhqZUswU3UxUjdHNU1mTF93VElFNTYyeU5VM2dTalRZQmN3?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-26. Corporate development in Corporate Action & M&A.",
+      "short_term_impact": "Reported by Hindustan Times on 2026-12-26. Corporate development in Strategic Corporate News.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
-    },
-    {
-      "date": "2026-12-26",
-      "headline": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
-      "category": "Corporate Action & M&A",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Livemint on 2026-12-26. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
+      "hidden_implications": "Information verified directly from Hindustan Times publication."
     }
   ]
 }

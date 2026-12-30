@@ -3,15 +3,15 @@
   "company_name": "Tata Motors Commercial Vehicles Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 392.65,
-  "change": -2.3,
-  "change_percent": -0.58,
-  "prev_close": 394.95,
+  "ltp": 382.2,
+  "change": -10.45,
+  "change_percent": -2.66,
+  "prev_close": 392.65,
   "fifty_two_week_high": 509,
   "fifty_two_week_low": 357.05,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-30) Avendus on CVs Initiate Buy on Tata Motors CV – TP Rs 500 TMCV leads MHCV goods segment, with a 49% volume share in 1HFY27 Maintain BUY on Ashok Leyland – TP Rs 170 Replacement demand and OEM pricing discipline should support earnings e [X]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2026-12-29) Meesho, Ola Electric, Tata Motors CV: F&O from Jan 27. Myth: F&O entry is a quality stamp. Reality 👇 • SEBI checks size, liquidity, trading • Not profits • Exits happen too (NBCC, Feb 24) Takeaway: F&O means a stock trades a lot, not that it's a good business. [X]",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-30",
+      "headline": "Avendus on CVs Initiate Buy on Tata Motors CV – TP Rs 500 TMCV leads MHCV goods segment, with a 49% volume share in 1HFY27 Maintain BUY on Ashok Leyland – TP Rs 170 Replacement demand and OEM pricing discipline should support earnings e",
+      "category": "Financial Performance & Results",
+      "source_name": "X",
+      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYN0dsekY0MXNYVzBYdUlKVVJDeGp3RlgxOVRSSDVhalI2RXU2dktoOFYzMTlpWnM4ZngwYkFKVGs0QXhaMWl5di02VW1jNE95Zk9rQ0pLcU9BZ3ZBdFJKemVB?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by X on 2026-12-30. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from X publication."
+    },
     {
       "date": "2026-12-29",
       "headline": "Meesho, Ola Electric, Tata Motors CV: F&O from Jan 27. Myth: F&O entry is a quality stamp. Reality 👇 • SEBI checks size, liquidity, trading • Not profits • Exits happen too (NBCC, Feb 24) Takeaway: F&O means a stock trades a lot, not that it's a good business.",

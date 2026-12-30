@@ -3,15 +3,15 @@
   "company_name": "Indian Oil Corporation Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 147,
-  "change": 0.02,
-  "change_percent": 0.01,
-  "prev_close": 146.98,
+  "ltp": 146.57,
+  "change": -0.43,
+  "change_percent": -0.29,
+  "prev_close": 147,
   "fifty_two_week_high": 188.96,
   "fifty_two_week_low": 124.92,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-23) Indian Oil Corporation board approves interim dividend of ₹3 per share of FY27; check record date [Dailyhunt]",
+    "direct_company_news": "(2026-12-24) Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns [Livemint]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-30",
+      "headline": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns",
+      "category": "Corporate Action & M&A",
+      "source_name": "Livemint",
+      "source_link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaFdxWmRUV2VxZ1VuQmVNYlJONU1aQmR1bWpHbzJlMkd2S0dfX3ZCOUFWTWVfSThaT2VzVDBmMi1vVTdpMzZYMWJpWjB2R2djMHNNd3RPOHhud1NqLUNNRUd4ZTBPWnQ1NFZ4RktIalF1T0hDSDJOcFBpOGc5ZXA4MTh0ZmRBTTBETExNVHpiODJBWENZcFg5TDRYS1Z1Q1JvQzVRWjQxRzA5bWJRaXgwZ1dhaUg2bTI1X1diOF9RTnEzd0kzQkN3TnZWcFp4Rjk1WHJNTzIzWXF2MFFZVFo1OC0zQ0RaWVNyaWxpZ01hZGFfMXNTc2J0S2c5dDZJdFJ0dFQzSlRWYVN6LVBT0gGSAkFVX3lxTE96QmxQWjVVdVJrV1I3SFpZci04UDh4RWg2SjFDMzFiUVlFdWFqQTlKSjJsZHNLNUNNbnNTNUtDRUUzNF9pRkN2blo0R2FUc3poSTR4ajVUd1MwMkZ4WGxLaTNzOVltMGtGZ2tPYjdQTGhSaHZnMnFlZnBadXphZ1dKQzd4UUV1YVNQTUZEZmpzejNtcVVZd0lqQVVGWm0wT3lRQnRJWjJ1aUtsWTNla3lpbG13TENSRWVEUWhwN1lEdEJNNnpUVkUwLW5CVklVQUliN1FYYmxxdUt3ZkYyWDc3ZXNNcnZqdW9zTXF2dlJoNGVwYUNEcnEzZ2JtZmxUcE92NFhpVFBaM2FGX1V3SmZsZUE?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Livemint on 2026-12-30. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Livemint publication."
+    },
     {
       "date": "2026-12-29",
       "headline": "Indian Oil Corporation dividend record date on Dec 30: Last day to buy for payout",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Livemint publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Indian Oil Corporation board approves interim dividend of ₹3 per share of FY27; check record date",
-      "category": "Corporate Action & M&A",
-      "source_name": "Dailyhunt",
-      "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUmZ4eUlNSmd4aWxjUHJZZldTVWRhNXJ5ZDFOdnlkeC1neDgwTjdXaGpVLUZWcl90MEVqUXpRYWtqODZrSTRVQjROZng4MlRWQW9aRzVUS3dWWTJWMnR1UzE1VlZyeTM1VWo3MDE1TjI4UVR1Q252NTdhSFFWTVlrWEpSa1RzTjc5TjhPMENsOGY1NnJyVWFOYV9kSlQxa1dsM1ZUTld3YkpleEtOd2Y2UkNWNnBNUVU0amJQaUVLajF1YmEzbmR0VGV0VHFQZi1Uc1I0REg4d2hhcmRNTHNtRm9URGlzdDlQQ3VZYUdDb0syUUEyQTlHTUNyOFNrclJicVVpaTJZMA?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Dailyhunt on 2026-12-23. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Dailyhunt publication."
     }
   ]
 }

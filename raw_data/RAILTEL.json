@@ -3,12 +3,12 @@
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 231.03,
-  "change": -1.95,
-  "change_percent": -0.84,
-  "prev_close": 232.98,
+  "ltp": 208.51,
+  "change": -22.52,
+  "change_percent": -9.75,
+  "prev_close": 231.03,
   "fifty_two_week_high": 381,
-  "fifty_two_week_low": 220.06,
+  "fifty_two_week_low": 205.99,
   "currency": "INR",
   "canvas_categories": {
     "direct_company_news": "(2026-12-25) RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details [Livemint]",
@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-24) RailTel Bags ₹14.25 Crore Order From ARCI, Network Infrastructure & Surveillance Upgrade In Focus [Free Press Journal]",
+    "order_inflow_changes": "(2026-12-25) RailTel bags ₹40.5 crore order from Registrar General of Punjab and Haryana High Court [CNBC TV18]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-30",
+      "headline": "RailTel shares fall to 52-week low, after seeing biggest single-day fall in 30 months",
+      "category": "Strategic Corporate News",
+      "source_name": "CNBC TV18",
+      "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOODdwVXdXc0lYUHY2X2h5WUlwMWlxYmZ0UV9MTzhXcTBCRWNNSFVFbVVmNi0xNnpsem1GR0pwTXFhVDhFbkI1aXpKaVVYWEFKRUhoSjV4LV93bEVfM01pNC1Nb2RlSFdwRHZ3N0s2VWl2WjFSNjl5ZkxlTkVTYWJkSEdzZkZtVEczaml6QWU2SHEzQi02dE9mdWVvd203WWpQQWR0Y1ltN0lrRW1JektYYVFGLTE3ODhtdmVraE5JeFBEX0VqQTBteHZBTW9qNHhuNnp1UVNsSkZnYjF3NFF4b0pId2hJMzFLVVNSWXc2MEpzR09McGfSAfsBQVVfeXFMTzMzbFA0ZVFaMmRHZDd4dFJ1VUJsSnBTY0pUbUhOZ0QxXzFUQnB0ejc5ZFd6YVdJTV80a2htRWZsbkZJREtjSmk5VFhjcm8wdkxFX0lKUlhPUWhVeHRoaTdOWTU5aEZlLWx3M1FvejBhNGt1MVlYNTNLZ2VDdnhGOVhmaDI5el9rRWdYb0lwT090Y2ZTUXd2OHZvMGZENXpxa1ppMmR4RDYtRXktX25ZaVhpNl8xaEdMWXRUR3lBZVN4WTFBb2twRngwazRTdjh1T2NLaHBUQ3RGVUl0cEZqMWtCeHd1LWExU0VtdUtJeElrUlJGWHV3dExYYUk?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by CNBC TV18 on 2026-12-30. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+    },
     {
       "date": "2026-12-26",
       "headline": "RailTel Secures Rs 40.50 Crore Work Order for Digitisation of 45 Crore Judicial Record Pages",
@@ -40,20 +56,20 @@
       "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
     },
     {
-      "date": "2026-12-25",
-      "headline": "RailTel wins ₹14.25 crore ARCI network and surveillance upgrade",
+      "date": "2026-12-26",
+      "headline": "RailTel bags Rs 40-cr order from Punjab and Haryana High Court",
       "category": "Order Inflows & Contracts",
-      "source_name": "facilities.economictimes.indiatimes.com",
-      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON1pUMUJZRlRaMGQ5c3VzcTN5X1dYQWxCT1FacXdsNFhTcTZMQ0ZfQWxBWGFvUzVIbVZOSUhlajhqTDhiZGpIMEhFQW52ZGtseFZtSTNNMHRTd0FZX0o0SWRzZkc5cWxmUHhXVFRmenJKSjAxVjYwTGtJVjY3TndxdUhOU2F0MmtGa1ZwNVVoQmZHMFZuYXNSRVFxeEVOS1lWUHJ2dkY2N21NVjBDTmtRekNQbm9XNjBsUnpvcURja29fTkYydE44NDRfYUZkc3VqcjdmRHJXNlRtN1ox0gHiAUFVX3lxTE5OLUQ3a3BkVmNwekFET3E3NWQzMWtKVTdyYnFvVXNUVGhhd25QX3Bod3FGd0puOEE4X1NTNXVjWDkzVTZKRmQwbXJrbHVQd0VOYUZPRlJ2Z25JR1BjTkFyd3hwSl9VelNibEdUZGZjUmVvVENMb2Jac3ZjZDl1SlFTQnZRVHdXeGlhMWRpbjE0VnVSc29ac19TTV9wTDZQbmpTQjBZOUZuSDZsVXQ4WVdvdzBKRWIwSWdHejVUNjF0cGxFVFVRTXVPc0loU2d0UGlsN2oyc0NsZXlZdUVORHRfMVE?oc=5",
+      "source_name": "Dailyhunt",
+      "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVDFELUo3MnY5RkRzRmgyOE95OUVMVkxwd3h4bFR2U2hiYXVJUTBpM2YxTTFqZXpqekdoNjdaWWRDMEIzYm1nMW5qQmVkYnU1d3FtWkd0RkdMUW0xYURXU2M1cUdsMG9KZzNRdWg0eDhPUHp5TFdrMUdCY3d5Q3RSd1RVY0Q2ZlNJNk5QdUZKWXlDSDU4cC1wWU90RnZxeTdBT3VsZ1BSa0hudGFMcjNBU0xfWGxOd1BPRy1UVVc3TFZZSV9DdXhLejJ6ZVE3Y2N6c2EtZDRITGtjOWVDc3lFTXFuaEs?oc=5",
       "sentiment": "Bullish",
       "importance_score": 7,
-      "short_term_impact": "Reported by facilities.economictimes.indiatimes.com on 2026-12-25. Corporate development in Order Inflows & Contracts.",
+      "short_term_impact": "Reported by Dailyhunt on 2026-12-26. Corporate development in Order Inflows & Contracts.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from facilities.economictimes.indiatimes.com publication."
+      "hidden_implications": "Information verified directly from Dailyhunt publication."
     },
     {
       "date": "2026-12-25",
@@ -73,6 +89,22 @@
     },
     {
       "date": "2026-12-25",
+      "headline": "RailTel wins ₹14.25 crore ARCI network and surveillance upgrade",
+      "category": "Order Inflows & Contracts",
+      "source_name": "facilities.economictimes.indiatimes.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON1pUMUJZRlRaMGQ5c3VzcTN5X1dYQWxCT1FacXdsNFhTcTZMQ0ZfQWxBWGFvUzVIbVZOSUhlajhqTDhiZGpIMEhFQW52ZGtseFZtSTNNMHRTd0FZX0o0SWRzZkc5cWxmUHhXVFRmenJKSjAxVjYwTGtJVjY3TndxdUhOU2F0MmtGa1ZwNVVoQmZHMFZuYXNSRVFxeEVOS1lWUHJ2dkY2N21NVjBDTmtRekNQbm9XNjBsUnpvcURja29fTkYydE44NDRfYUZkc3VqcjdmRHJXNlRtN1ox0gHiAUFVX3lxTE5OLUQ3a3BkVmNwekFET3E3NWQzMWtKVTdyYnFvVXNUVGhhd25QX3Bod3FGd0puOEE4X1NTNXVjWDkzVTZKRmQwbXJrbHVQd0VOYUZPRlJ2Z25JR1BjTkFyd3hwSl9VelNibEdUZGZjUmVvVENMb2Jac3ZjZDl1SlFTQnZRVHdXeGlhMWRpbjE0VnVSc29ac19TTV9wTDZQbmpTQjBZOUZuSDZsVXQ4WVdvdzBKRWIwSWdHejVUNjF0cGxFVFVRTXVPc0loU2d0UGlsN2oyc0NsZXlZdUVORHRfMVE?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by facilities.economictimes.indiatimes.com on 2026-12-25. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from facilities.economictimes.indiatimes.com publication."
+    },
+    {
+      "date": "2026-12-25",
       "headline": "RailTel bags ₹40.5 crore order from Registrar General of Punjab and Haryana High Court",
       "category": "Order Inflows & Contracts",
       "source_name": "CNBC TV18",
@@ -86,38 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Ref: RailTel/Sectt/21/SE/S-16 Date: 23-Dec-2026 Sub: Intimation regarding major order secured. Dear Sir/Madam, Pursuant to Regul",
-      "category": "Order Inflows & Contracts",
-      "source_name": "BSE India",
-      "source_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnlFUkV2RVdnR3p3ZmtKcHY3M2pBTHpWTUd1YmFiQXV6OFk0TWV6b1B3XzhXR1RFOWdYZmhJZEVhWWJMMGt2YXRkcE1HcXJXaDdHeTNNYWJDS3gteXdPcm9NQXR2ZFlEa0JJZzhHS0doQjdlLUJkOHBIUmp5VnBRUnRLdTNNS290TWFLUElweG9hYU1aM0NBcWhKYmE?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by BSE India on 2026-12-24. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from BSE India publication."
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "RailTel Bags ₹14.25 Crore Order From ARCI, Network Infrastructure & Surveillance Upgrade In Focus",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Free Press Journal",
-      "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMmk0NEpyNlp0TXRkanBsdGUtaW1KWlRLdjlJUEk2QlFjT084V3g5RjFtYzVlV1pVc2VmeHBrX3dmdEpLU1pZRTFXZGo5QnFTX1JKQUltSGNxUm1NeGNZNHdDcWQ2MDMtM2ZDSF9yUXlTTXR4RllNZEhlMjVSaTJlZ0pyTHJ3ZlZEZTFkUjJXUV9wSkhNRGlXYl9NakdScmNlSDdxVU53WTByajRUMWxfTS1QMm8tbjBIZ0UwSENiekM5ajNMd3I3em9vNTBRQdIB0wFBVV95cUxPaDZIbk9OWUtjUzBieVJiTUhKRnJfYnNmWmpxdnd4bG1melFsTWdPWXBudjJ1Zm1QbGhOOUhHTjZONFBjRWM4Nk5hTlNCeGhqOUlWdVY4NTg0R3JaSFB4MDRMcDQ0VTFEU1d4RlFhRDhrV0trR0tYQzNfbHhJeEVaMUhlaHNmeU5HVnEybVFkQjI1WWxIekVYcVhJSnRYaHpiMmhjTW5qbC0yVW1MR1plSlhlcWo0b0x1My1Xa0EtU3BFTXRJeEpvWm9HOXZVNW9aSmtr?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Free Press Journal on 2026-12-24. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Free Press Journal publication."
     }
   ]
 }
