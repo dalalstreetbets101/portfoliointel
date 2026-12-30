@@ -14,7 +14,7 @@
     "direct_company_news": "(2026-12-28) H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs [Business Standard]",
     "sector_news": "Sector developments monitored across IT & Telecom.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-28) Infosys CTO’s bold claim on tech race: ‘India is the front office of AI revolution’ [The Economic Times]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -54,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from The Financial Express publication."
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Nomura estimates Infosys cybersecurity revenue at $1-1.5 billion a year",
+      "category": "Financial Performance & Results",
+      "source_name": "NewsBytes",
+      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX25xSk50TFdDRWNxTkpxNDNsT0lYYVduVTdOMDhiNWpYbVlIMVpRVW8zTmQ0dy0wbnVZLU5EaTFodkFPQTIzRFNsZHAxSElnZVNhRGJubFlYczMyeG9KM08zRlNPNmJodDdlYnM1UWFPRGNmQ0NyeVNiTWJXcFVvaVBiQUdFZFR3c3RYTjdSY1JVM1NVZkFyaGItWWpJSXdLVTV1aXN6dWVRUmhfM0FPdURoWVlMQzZq?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by NewsBytes on 2026-12-30. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from NewsBytes publication."
     },
     {
       "date": "2026-12-30",
@@ -102,22 +118,6 @@
       "risks": "Near-term market volatility or earnings/regulatory headwind.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Business Standard publication."
-    },
-    {
-      "date": "2026-12-28",
-      "headline": "Infosys CTO’s bold claim on tech race: ‘India is the front office of AI revolution’",
-      "category": "Government Policy & Regulatory",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXM1OFJnc056VWlrV2MxTjMxRTcxVXFyR0NLc0I0V05xQXRxd3cyOFhTX0lSdFRXd19DdDNKVklDaTRzQ21YbzVEcERxa1NrSm0zMXhRcTBCOXJ4UUJWZEZxYVVSUnZQTVkzSzdkOVZOOGVlUk9xWTF4ZlVrd3FmXzYtVURFdEJvN1dXY0ZOMDhoaHgtbG1qT3dpNHFPd3dMc2Zva0lOU1hSSnozVnEtd1NMOTdwZ2dqYmVJeHh2aWZvbVlnb2R0SndORUFsWnhOSmg0YkZmRk9waGhXc2xkcjV30gHnAUFVX3lxTFBaZGtRVVhfeGYzV2dUSEQ1bzEya0VDNUZZeHN2UkpXdlZLQ3NLdnZJUkx6SUhLMndIM1lpeGlleEhNTTJSa2FBVDIxMWhoU2JFUERlYmhlbGgtTXRfLUVWeDhxTC1rUFQ2NFZ0VEM4OXNjMVN2Vkt0YVEzOU5rRzRQZDh1dFpxeWxrLXlnRl8tTGZCV09FVXRBektUMUxldzkxVUxCOEE1WXhVeUpDOW43QkpTOHIxclUtOGdfQkpPTURJakdWQk9lbFRTaS10dWE2ZW9MejFTc2pVNzZUSzBFcThuSExFZw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-28. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }

@@ -159,19 +159,19 @@ const stockData = [
       },
       {
         "date": "2026-12-29",
-        "headline": "Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo https://t.co/XHziIXvcVk",
+        "headline": "Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo",
         "category": "Strategic Corporate News",
-        "source_name": "X",
-        "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91UmZCeWRyQU96OTA4TGJKMGIyaG1qQ19JMHdhSncwX194enpoQnRVaUY3NjhCbnJBT1RMXzhhOXNnbUVnMUtrcEFjZ2FaZE45RTlkdExIRldiNC05eHNsMFItMjM3UQ?oc=5",
+        "source_name": "Premium Times Nigeria",
+        "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXlCTUs2UnlPZWt3U1UzYl94OEJrWnlZS2VfX0NmTXBYeUhvS3hIMVhyaEhpOFEzLVpBY2UwcDl6WUZFb1JNNWhMNl9PYTlSakxmVGhWdXhTZ2xIbmdRem93REUwSEMwLWFSSXJweS1UTW1vOU9KcEVfcU5WVHRacEpleU53MDlFT1RhR09JWngtdHVlSk1sdzEyV0Z5bFhtY3R3NmZjUnYzWmpVend5b2JoRjlISVE2MzR2aTVBQV9xeXlmVHRQbQ?oc=5",
         "sentiment": "Bearish",
         "importance_score": 7,
-        "short_term_impact": "Reported by X on 2026-12-29. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by Premium Times Nigeria on 2026-12-29. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Bearish",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Near-term market volatility or earnings/regulatory headwind.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from X publication."
+        "hidden_implications": "Information verified directly from Premium Times Nigeria publication."
       },
       {
         "date": "2026-12-29",
@@ -685,9 +685,9 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-30",
-        "headline": "Conart Engineers Ltd-$ - 522231 - The Exchange Has Received The Disclosure Under Regulation 10(6) Of SEBI (Substantial Acquisition Of Shares & Takeovers) Regulations, 2011 For Mr.Jitendra Sura",
+        "headline": "Conart Engineers Ltd-$ - 522231 - The Exchange Has Received The Disclosure Under Regulation 29(2) Of SEBI (Substantial Acquisition Of Shares & Takeovers) Regulations, 2011 For Jitendra Sura",
         "source_name": "BSE Official Filing (PDF)",
-        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2355c6e6-59b1-4697-b180-6d7cd32fd97a.pdf",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a1cdd727-31c0-4280-a06d-4066557816b6.pdf",
         "sentiment": "Neutral",
         "importance_score": 9,
         "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 522231.",
@@ -700,9 +700,9 @@ const stockData = [
       },
       {
         "date": "2026-12-30",
-        "headline": "Conart Engineers Ltd-$ - 522231 - The Exchange Has Received The Disclosure Under Regulation 29(2) Of SEBI (Substantial Acquisition Of Shares & Takeovers) Regulations, 2011 For Jitendra Sura",
+        "headline": "Conart Engineers Ltd-$ - 522231 - The Exchange Has Received The Disclosure Under Regulation 10(6) Of SEBI (Substantial Acquisition Of Shares & Takeovers) Regulations, 2011 For Mr.Jitendra Sura",
         "source_name": "BSE Official Filing (PDF)",
-        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a1cdd727-31c0-4280-a06d-4066557816b6.pdf",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2355c6e6-59b1-4697-b180-6d7cd32fd97a.pdf",
         "sentiment": "Neutral",
         "importance_score": 9,
         "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 522231.",
@@ -742,10 +742,26 @@ const stockData = [
         "risks": "Subject to operational execution.",
         "red_flags": "None",
         "hidden_implications": "Original signed filing document available at official BSE repository."
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Conart Engineers Ltd promoter Jitendra Sura acquired 𝟭𝟭,𝟱𝟬,𝟬𝟬𝟬 𝗲𝗾𝘂𝗶𝘁𝘆 𝘀𝗵𝗮𝗿𝗲𝘀 📈 representing 𝟭𝟴.𝟯𝟭% of the company's shareholding via an off-market gift deed. 📋 𝗧𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻 𝗗𝗲𝘁𝗮𝗶𝗹𝘀: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Jitendra Sura (Promoter & Director)",
+        "category": "Institutional & Promoter Activity",
+        "source_name": "X",
+        "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFb0Z2YTd4bmRBd0d6VjVkRUZ0Wk9ka25fLU42bjROWW9nOUZUUEFMT25ndk81NjE5N0pRMTRaTU5BUGlBOTF3QVdDMFVjTUVrZkpJUFhETi1LWUVSTG1jeWV3UDFSMWV0emc?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by X on 2026-12-30. Corporate development in Institutional & Promoter Activity.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from X publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate news reported in the last 7 days.",
+      "direct_company_news": "(2026-12-30) Conart Engineers Ltd-$ - 522231 - The Company Has Received Disclosure From Mr. Jitendra Sura (Acquirer) Promoter Of The Company For Acquisition Of 11,50,000 Equity Shares Constituting 18.31% Of The Shareholding Of The Company Pursuant To Inter-Se Transfer Of Shares Through Gift Deed Off-Market Transactions. [BSE Official Filing (PDF)]",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -753,8 +769,8 @@ const stockData = [
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
-      "institutional_activity": "FII/DII holding changes and block trading trends.",
-      "promoter_activity": "Promoter shareholding stability and pledge tracking."
+      "institutional_activity": "(2026-12-30) Conart Engineers Ltd promoter Jitendra Sura acquired 𝟭𝟭,𝟱𝟬,𝟬𝟬𝟬 𝗲𝗾𝘂𝗶𝘁𝘆 𝘀𝗵𝗮𝗿𝗲𝘀 📈 representing 𝟭𝟴.𝟯𝟭% of the company's shareholding via an off-market gift deed. 📋 𝗧𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻 𝗗𝗲𝘁𝗮𝗶𝗹𝘀: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Jitendra Sura (Promoter & Director) [X]",
+      "promoter_activity": "(2026-12-30) Conart Engineers Ltd promoter Jitendra Sura acquired 𝟭𝟭,𝟱𝟬,𝟬𝟬𝟬 𝗲𝗾𝘂𝗶𝘁𝘆 𝘀𝗵𝗮𝗿𝗲𝘀 📈 representing 𝟭𝟴.𝟯𝟭% of the company's shareholding via an off-market gift deed. 📋 𝗧𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻 𝗗𝗲𝘁𝗮𝗶𝗹𝘀: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Jitendra Sura (Promoter & Director) [X]"
     }
   },
   {
@@ -1101,26 +1117,26 @@ const stockData = [
       },
       {
         "date": "2026-12-29",
-        "headline": "US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank",
-        "category": "Government Policy & Regulatory",
-        "source_name": "Deccan Chronicle",
-        "source_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3BubzNDYzlPX1BWb3pkVGFHb2Rfb3FhTVdXZ3Z2OFFtUG1NeTFfZFRvTjJVWXEyYjRmMG5oNHhzVTRLWmwtZjlodWFSN3pwMXFGbHUxY2hZUGdCVi1tOHhRZVpWc2VrOU5rMmpqbTJTVVgzUWRveG5Gb2JSTUJSSmdISlowaU1fY21CaFlyRjN3TTJJYW9rVWlNbHQtR04wcnRYR2ZTYlkwcmhLUXFHXzFXd011UHfSAbwBQVVfeXFMUGxNWkVjX29NT0l2X2szOE13bGFpZGpNbEZLc0VPSUpzTFlJZzVOQ3lWN01YTHpXZmNVNEZPWnItc1JsQ3ZoVlRXVHdYSl9Ba01hRUJZaFVIa3NzeUZFWDhBVFpXYzRjaFhmNU5DVkFBYzN3NDJDdk5pVTRmUF9laFRvMWtZZGV3cVhEbDdULVBNZFgzTzdDMkRlX2tGNWp0T2dFNWozYlIza0FST3BxdzZmLTJ3ZmxWYlpiNWQ?oc=5",
+        "headline": "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
+        "category": "Strategic Corporate News",
+        "source_name": "Business Standard",
+        "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLVBablQ1Sm40elZVczZ2Z1FSUEZ4dGFNdFBoREdHRnlDVC1rdkRWa0RZc3liMS05a3Bla2R1V3BxbHI2cERfd2FvU0R0dlg3WnczT0cxWnZVWlpyTGJCdHZVZVpVYzA4N0x6bW9KY2dScDhkWTZBYXRSLTh2QjBjbm9qQ0pjb2w3cEEtOTY1dm94YTN1OHNOV2FoLUFiYVhXVGFlbUFtZS1XaFVBeVVkSjJZeFEyOHlsRUR5aG80MlRydzBCN2RRejRwUlNBTURFcVY0b0tPM0kyeFBZV2VZTGRMYWpvZ191dUHSAe8BQVVfeXFMT2JYS2Mzc0ttVUFfT1NmTUJSNjlVZnEyT3J2TUdGcVhoc1F6YlgtSklLamNlaWl4NmdDd3BXQjJaVHRWM2F5R1hBTVY3UFc5Q0laT1ZvZFhnWi1HUmNlLTJRZEFsWVowTzdIeVl2QjNqTW40aDRHeTcxZndEQVlzYVRkeW1RRWFRaGdZYlVnM3ZuZ2xJYzVTWUhnWXhkSW04aFg0TE5QMFdEUWV3c0Nta1hIN29TOXdfcldaQ1dURmM0VlBaallzb1Q1YlBUQTBHRFAzeUZRM2t6Ym9EQ0p5Tk9FZVlDeVJ5ZWE3SEU1c3M?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Deccan Chronicle on 2026-12-29. Corporate development in Government Policy & Regulatory.",
+        "short_term_impact": "Reported by Business Standard on 2026-12-29. Corporate development in Strategic Corporate News.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Deccan Chronicle publication."
+        "hidden_implications": "Information verified directly from Business Standard publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-29) Stock Market Today: Sensex Down, Nifty Drops 0.66% as HDFC Bank, BEL Drag Market; 5 Reasons Behind Fall Here [Goodreturns]",
+      "direct_company_news": "(2026-12-29) Dutch fund to lead US class action against HDFC Bank over MSRDC payments [Business Standard]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-29) US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank [Deccan Chronicle]",
+      "government_policy_changes": "(2026-12-29) HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case? [Livemint]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -1223,6 +1239,22 @@ const stockData = [
       },
       {
         "date": "2026-12-30",
+        "headline": "Nomura estimates Infosys cybersecurity revenue at $1-1.5 billion a year",
+        "category": "Financial Performance & Results",
+        "source_name": "NewsBytes",
+        "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX25xSk50TFdDRWNxTkpxNDNsT0lYYVduVTdOMDhiNWpYbVlIMVpRVW8zTmQ0dy0wbnVZLU5EaTFodkFPQTIzRFNsZHAxSElnZVNhRGJubFlYczMyeG9KM08zRlNPNmJodDdlYnM1UWFPRGNmQ0NyeVNiTWJXcFVvaVBiQUdFZFR3c3RYTjdSY1JVM1NVZkFyaGItWWpJSXdLVTV1aXN6dWVRUmhfM0FPdURoWVlMQzZq?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by NewsBytes on 2026-12-30. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from NewsBytes publication."
+      },
+      {
+        "date": "2026-12-30",
         "headline": "Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in",
         "category": "Management & Strategy",
         "source_name": "Business Today",
@@ -1268,29 +1300,13 @@ const stockData = [
         "risks": "Near-term market volatility or earnings/regulatory headwind.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Business Standard publication."
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Infosys CTO’s bold claim on tech race: ‘India is the front office of AI revolution’",
-        "category": "Government Policy & Regulatory",
-        "source_name": "The Economic Times",
-        "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXM1OFJnc056VWlrV2MxTjMxRTcxVXFyR0NLc0I0V05xQXRxd3cyOFhTX0lSdFRXd19DdDNKVklDaTRzQ21YbzVEcERxa1NrSm0zMXhRcTBCOXJ4UUJWZEZxYVVSUnZQTVkzSzdkOVZOOGVlUk9xWTF4ZlVrd3FmXzYtVURFdEJvN1dXY0ZOMDhoaHgtbG1qT3dpNHFPd3dMc2Zva0lOU1hSSnozVnEtd1NMOTdwZ2dqYmVJeHh2aWZvbVlnb2R0SndORUFsWnhOSmg0YkZmRk9waGhXc2xkcjV30gHnAUFVX3lxTFBaZGtRVVhfeGYzV2dUSEQ1bzEya0VDNUZZeHN2UkpXdlZLQ3NLdnZJUkx6SUhLMndIM1lpeGlleEhNTTJSa2FBVDIxMWhoU2JFUERlYmhlbGgtTXRfLUVWeDhxTC1rUFQ2NFZ0VEM4OXNjMVN2Vkt0YVEzOU5rRzRQZDh1dFpxeWxrLXlnRl8tTGZCV09FVXRBektUMUxldzkxVUxCOEE1WXhVeUpDOW43QkpTOHIxclUtOGdfQkpPTURJakdWQk9lbFRTaS10dWE2ZW9MejFTc2pVNzZUSzBFcThuSExFZw?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The Economic Times on 2026-12-28. Corporate development in Government Policy & Regulatory.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The Economic Times publication."
       }
     ],
     "canvas_categories": {
       "direct_company_news": "(2026-12-28) H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs [Business Standard]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
-      "government_policy_changes": "(2026-12-28) Infosys CTO’s bold claim on tech race: ‘India is the front office of AI revolution’ [The Economic Times]",
+      "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
@@ -1690,6 +1706,22 @@ const stockData = [
         "hidden_implications": "Information verified directly from BSE India publication."
       },
       {
+        "date": "2026-12-28",
+        "headline": "ITC Share Has Fallen 35% In Two Years, Can A Cigarette Earnings Recovery Finally Turn The Tide In 2027?",
+        "category": "Financial Performance & Results",
+        "source_name": "NDTV Profit",
+        "source_link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZS1mb1JsQm5semh4Sl92cWhDblZ6UjZxcTE0amdXYTE2SzRxRUtLMkNkekd3OHN1ZGphM3Nnb0xZZUtVSjFOcGtLTVVSZjFUaFlHdkUwUkxlRzVYZF9XX2hlTjRfa1B6NHpfN1JiZnd4YzhHSTh3c1ByM0RKNTFrVFNWQ0FpYkdfSE5ZQk5Jclp0emZKNXJqRHRVUU5mWS1oUUdLaE1HLVZIOWNMY3FnUVJnaWZVWFc3Y3FYZjYyWFZWQXlmWGtxS3R0ZHd3TUs2TERpN09RUDE4Z0Noal9CTVBJc1RJMFZ5cmIzNVM4VDdQZUl2VXFnRTdVZlFZRTRYdGdoQ0tVY1BLWEt4M3EzVU1oak1CenkzU1d5cTZ3RdIBpwJBVV95cUxQdzJNWmQ0SjlZcjE4UFhGQnhDZzk4VGZhNHRGOTJGN0ZISWgwb2ZwQ09aYnRuTk5QWHQ5LWZPSEZHNkhJVGlhZ19XaU5YRnpDdUwxekRoSVpTMjktMGFRVHFOaEtiOEY4QjNsOWJJNzNuTllwMWNBLUVHY04xZHRHQ25DS3lBM2tJd08tMWU3TFpWa2JibUtIczJYTkp0ay11RFJ0OGFST2I4STJacEkzTG41YWhjVTBMWHR2LXkyN3pMQWlFdEJ6U3lfcG1BVWRXeHdEdjB3QjgxNFFxQlQtNjdqa0pjUFdzcTBlQ09RTFFINk9jQmpUcG9tWmoyUlpZVEhod0tfTzNhRWRocU5XdUVJWnlyczBWMFZvenNCeFk4VUJhZDJn?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by NDTV Profit on 2026-12-28. Corporate development in Financial Performance & Results.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from NDTV Profit publication."
+      },
+      {
         "date": "2026-12-26",
         "headline": "Circular - E-Quote Tender Sale - By Welcome Auctioneers ITC Limited, Agri Business Division, Anaparti-533 342. East Godavari Di",
         "category": "Order Inflows & Contracts",
@@ -1707,7 +1739,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-30) Itc Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends [BSE India]",
+      "direct_company_news": "(2026-12-28) ITC Share Has Fallen 35% In Two Years, Can A Cigarette Earnings Recovery Finally Turn The Tide In 2027? [NDTV Profit]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2337,6 +2369,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2026-12-30",
+        "headline": "Poonawalla Fincorp Personal Loan vs Unity SFB Personal Loan: Which Should You Pick?",
+        "category": "Order Inflows & Contracts",
+        "source_name": "GroMo",
+        "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0pTM2w5bWN0Mzk3SGNJVEpERzZqMy01cGtuSHNRVmtxc2tzdHlTTmQwUXJuY1B2ejJsTUNtN2VhYk53aTFwX1kwZ1BzOUp2OFV5UHNTeEFsdE1Qc0pRZHpIMHYzX2pXenV6WWlQbVRTdHllU1B4Xzh5S3hrRTlBOWl0UGs2UVJiRGJCSHAwOXVjMUJtZXF6eDhpSjIybm1VWGNKeEtiRXhhX1k?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by GroMo on 2026-12-30. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from GroMo publication."
+      },
+      {
         "date": "2026-12-26",
         "headline": "@SaloniC10498 Hi, we understand the concern and would like to help. Please ask the loan account holder to write to us at Social.Support@poonawallafincorp.com along with their contact details for further assistance. Regards, Poonawalla Fincorp",
         "category": "Order Inflows & Contracts",
@@ -2415,22 +2463,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Krugman Insights publication."
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "@GroverKavy83223 Hi, we understand the concern. Please ask the loan account holder to share their contact details with us at Social.Support@poonawallafincorp.com so our team can look into the matter and assist further. Regards, Poonawalla Fincorp",
-        "category": "Order Inflows & Contracts",
-        "source_name": "X",
-        "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMzFBb3laa29RSDcyV0xDSml3SkIxNFBUdXp2VkNYV040c0tRZHl2UnlBMm5Jc2dKWWJoZGh4aEpfNkFxa3V0NmtsRU1MTERQQ1VVYU93WmJwTEN1SFN6Q1hEQW9vTk0?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by X on 2026-12-24. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from X publication."
       }
     ],
     "canvas_categories": {
@@ -2439,7 +2471,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-24) @GroverKavy83223 Hi, we understand the concern. Please ask the loan account holder to share their contact details with us at Social.Support@poonawallafincorp.com so our team can look into the matter and assist further. Regards, Poonawalla Fincorp [X]",
+      "order_inflow_changes": "(2026-12-25) Unwrap a little more joy this Christmas! 🎄🎁 From the latest gadgets to your favourite home appliances, make this festive season special by bringing home the upgrades you've been dreaming of with Poonawalla Fincorp Consumer Durable Loan. Wishing you a [X]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "(2026-12-26) @Mohamme07716582 Hi Rafiulla, Greetings from Poonawalla Fincorp Limited! We have already taken customer's request on board. Rest assured, we will connect with the customer to address the concern. Regards, Poonawalla Fincorp [X]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -3358,10 +3390,25 @@ const stockData = [
     "fifty_two_week_high": 3350,
     "fifty_two_week_low": 1976.8,
     "news_found": true,
-    "sentiment": "Bullish",
+    "sentiment": "Neutral",
     "risk_level": "Low",
-    "action_required": "Accumulate on dips",
+    "action_required": "Hold/Monitor",
     "developments": [
+      {
+        "date": "2026-12-30",
+        "headline": "Tata Consultancy Services Ltd - 532540 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+        "source_name": "BSE Official Filing (PDF)",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd4a35b4-f0c6-4478-8fb4-131e9bff5399.pdf",
+        "sentiment": "Neutral",
+        "importance_score": 9,
+        "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 532540.",
+        "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Verified exchange-level corporate action/announcement.",
+        "risks": "Subject to operational execution.",
+        "red_flags": "None",
+        "hidden_implications": "Original signed filing document available at official BSE repository."
+      },
       {
         "date": "2026-12-30",
         "headline": "IT companies may see muted Q3 growth as seasonal softness weighs on TCS, Infosys, Wipro",
@@ -3444,23 +3491,23 @@ const stockData = [
       },
       {
         "date": "2026-12-26",
-        "headline": "H-1B approvals surge for Amazon, Infosys and TCS as Indian IT firms feature among top US employers: Report | Hindustan Times",
-        "category": "Strategic Corporate News",
-        "source_name": "Hindustan Times",
-        "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlgwTEJKenUyaWQ3NENOSjc4VlBJTmw4RUNEdnA3SjR0cnF2V3luam5QMmpxSER4SkdEQkJkZVFJb3pKUHYtMzRFZFM1cDhLNzdDRTU1d3h4QXBzUWRjSktXRWxuVmNGUUFIWUladE84N1JJQ2JMdmZLZ211MWoyTHZyQlZPcHhVSjc1bkNRV21uNmQwVllWR3FjU2Q3bXFQVU9BWUt6U3g0T0lueE1CWlhFM0ttTXBpcTllQXF1TXU3bnZiajRhMWdpQXBwMjU1YmltRWlCcFNDNmhBbXlaRVZmN0VyU1NOWUlDUGRmSUbSAfYBQVVfeXFMUFFZRUM5MThVRjEzTER2c1VVcFpJUVp0aFJLcUlsaUR0UmhFNlRQRjBGRkJ4cmVNclNIRXFkdWlBSU9vQklUNXF5WGNlNXoxNHUzZzVHb2kxaHdYVnIwVDBwYldfNl9qZHNrNWctUlMyRl92YWJjUVp5QUs3VDBhU2F1RjNxb3dCX25adWEyTFNGd2RMRmM3aTJUWTdRSENnTVZYNmFxU3poMkZ3eTlqX2Z3R0ZJdkFTSjhMN2NES3RWTk1aRHBIbTZtNWFEcWdOVGZIVVhqZUswU3UxUjdHNU1mTF93VElFNTYyeU5VM2dTalRZQmN3?oc=5",
+        "headline": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+        "category": "Corporate Action & M&A",
+        "source_name": "Livemint",
+        "source_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
-        "short_term_impact": "Reported by Hindustan Times on 2026-12-26. Corporate development in Strategic Corporate News.",
+        "short_term_impact": "Reported by Livemint on 2026-12-26. Corporate development in Corporate Action & M&A.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Bullish",
         "opportunities": "Positive operational and institutional sentiment momentum.",
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
-        "hidden_implications": "Information verified directly from Hindustan Times publication."
+        "hidden_implications": "Information verified directly from Livemint publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-26) H-1B approvals surge for Amazon, Infosys and TCS as Indian IT firms feature among top US employers: Report | Hindustan Times [Hindustan Times]",
+      "direct_company_news": "(2026-12-26) D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India [Livemint]",
       "sector_news": "Sector developments monitored across IT & Telecom.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
