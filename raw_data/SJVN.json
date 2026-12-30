@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "Commercial order book and revenue visibility.",
+    "order_inflow_changes": "(2026-12-30) Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN [Business Today]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -38,6 +38,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Business Standard publication."
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Business Today",
+      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmlWei1OY3E3TzRVc2N1UXptUUFFX0JyV1gtTzJxSXk4MDVlcF83V3JXSUc0Nl9lVWVub2pTWjNYRDhnbVpGMHo4a2F2MEl6dTdMRndjWTVnQ3pfaXNhTkN2WW9rOUtvRUpVLTY2eTMwRlk3bUk5TlQ1VTFhVW1JaUJjNEp6Ym5DTlI4QVl2UWdzektmNzRsZ3MxYXpOYk1lQjU1Z3BDZElfTGlfTGNtTER0VWtuazZHWHNhSDJ1bWNGelpjTjVFX3ZwQXFwZmo20gHWAUFVX3lxTFBNTmM2QWlWTk1TQmtmY0w2WGhvempWSVB4cDl5Zm5RNnpDWGJoYlFyVG9VSGEtWmJnM0stUjFSdWFmRk5IU2F4eFNTdzVJQndfN085N2JIRmhuRnBwUTA3TDFJSXFUVlFHSUdiYTNIYlE5TGp3aF9ldDcwX0ptYlZaM0Jwdjc2ZWZwLVlFbGhLSjZCQmQ1eTE4UXpJUDRwUWx3UWQ4dnpzSkQyR2diY2RubDVlVjc1ellBMER2a2swV3dHMUp6amU3OFM0cjZfdHR5YkNDUXc?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Business Today on 2026-12-30. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Business Today publication."
     },
     {
       "date": "2026-12-29",

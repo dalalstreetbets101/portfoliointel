@@ -11,7 +11,7 @@
   "fifty_two_week_low": 43.335,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-23) Tembo Global Subsidiary Raises Rs 99 Cr At Rs 1,000 Cr Valuation To Expand Defence Business [TradingView]",
+    "direct_company_news": "(2026-12-28) Tembo Global Industries TEMBO Trading Window Closure Q3 FY27 [Kalkine India]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-29",
+      "headline": "Tembo Global Industries consolidated net profit rises 15.09% in the September 2026 quarter",
+      "category": "Financial Performance & Results",
+      "source_name": "BlinkX",
+      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQklvQ1dKOXRDU28tM2JnZnRYNTd6dlpnMXE3UEpOT3l0ZVZiUlVyS04zbHZuNVo3TTdPSkdMS2ltZTVJQUYtLW9jRXdxQ3NZYWVIcVhqbWtrUEdEQjBYaUMxb082YXBEWFk0UTB4OGUxZVhYNmZwWkxndEx5c2VJeklDQnluc0RqTFpHY2dIdXRwZEFUSVNiME5SZFZlZktUM0gzbDFGbFhSR2QzM29qNF9aZzBVZlg5NmkwaE13N1gyWDBmOXJ3X0lfX2I0UjJqRlVBYzZjRmstZ0VGaG5nQW9uZml3U2M?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by BlinkX on 2026-12-29. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from BlinkX publication."
+    },
     {
       "date": "2026-12-28",
       "headline": "Tembo Global Industries commissions integrated facility in Maharashtra",
@@ -54,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Kalkine India publication."
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Tembo Global Subsidiary Raises Rs 99 Cr At Rs 1,000 Cr Valuation To Expand Defence Business",
-      "category": "Corporate Action & M&A",
-      "source_name": "TradingView",
-      "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeGJKbl9UZ013TzByM1BjTHhONEdEdERXakw0bFR1WUdFdjBISHhOOU1YR181dU9rcXloMWQ2WC1ZVzdnR29nRUp1Z29vV0wxc0tCRzdJZHBMZ1BZRXJsc2wxOTNabmxOVmhQelgzRGdPSzFxYkdSYUpjUTYxYk1RcFNUSVliMFJYcFlDanZ2Tjh6VnNyUERtUjlJanA4TnZHQ2YxTHV4S0pwVkxkbWVJTEdwamtsbUdLYWlmdkw4NzBnWEdPX0NjNjB3UEZmZ1U3d2QzNXBObHh3M0ZSSXpHX1Z3?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by TradingView on 2026-12-23. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from TradingView publication."
     }
   ]
 }

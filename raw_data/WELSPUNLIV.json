@@ -2,7 +2,7 @@
   "ticker": "NSE:WELSPUNLIV",
   "company_name": "Welspun Living Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
+  "news_found": true,
   "ltp": 269.6,
   "change": 2.15,
   "change_percent": 0.8,
@@ -11,7 +11,7 @@
   "fifty_two_week_low": 107.1,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-27) Welspun Living (WELSPUNLIV:NSE) Earnings Call Transcripts [gloom.sh]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-27",
+      "headline": "Welspun Living (WELSPUNLIV:NSE) Earnings Call Transcripts",
+      "category": "Financial Performance & Results",
+      "source_name": "gloom.sh",
+      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01aHk4WC1oVU1kQkZ1ZjJVMXg4d1hoM1ZiU1FUbmtYbXJUUU1PRVdLSFZ6b3oxVHdzcTFPczZ1aVdXbTNiU1l0dXRuMlFTRnhwUG1ySy1fc2pMY1NpQjJv?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by gloom.sh on 2026-12-27. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from gloom.sh publication."
+    }
+  ]
 }
