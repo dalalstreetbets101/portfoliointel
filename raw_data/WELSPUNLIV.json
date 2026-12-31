@@ -2,16 +2,16 @@
   "ticker": "NSE:WELSPUNLIV",
   "company_name": "Welspun Living Ltd",
   "sector": "Auto, FMCG & Energy",
-  "news_found": false,
-  "ltp": 269.6,
-  "change": 2.15,
-  "change_percent": 0.8,
-  "prev_close": 267.45,
+  "news_found": true,
+  "ltp": 271.65,
+  "change": 2.05,
+  "change_percent": 0.76,
+  "prev_close": 269.6,
   "fifty_two_week_high": 302.85,
   "fifty_two_week_low": 107.1,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2026-12-31) Welspun Living Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends [BSE India]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -22,5 +22,22 @@
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
-  "developments": []
+  "developments": [
+    {
+      "date": "2026-12-31",
+      "headline": "Welspun Living Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends",
+      "category": "Financial Performance & Results",
+      "source_name": "BSE India",
+      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2lJRDJHQ04tUXZXdzZWbWlmbFBQV3dkQ1kwcTJoazl6MUZ1N04wWEN4U0E0MERLZW9JdUF3elZPSmlveWxNby01b0k4RTVrNmJyR0tQVjZCTHNhdjZBRVQ2a0dJY1FIcGUyNjZGTzA3c3R6Smo3NldlRFBHV2tmOEtMeVk4YTBYYVkxenFVX05Za1hlSmthOGd0NGI2U193U2lNS2E4SkFUTmFYRGc?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by BSE India on 2026-12-31. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from BSE India publication."
+    }
+  ]
 }
