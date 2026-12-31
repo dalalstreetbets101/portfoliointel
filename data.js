@@ -143,22 +143,6 @@ const stockData = [
       },
       {
         "date": "2026-12-29",
-        "headline": "Owerri Aircraft Crash: Black Box Recovered As First Officer Remains In ICU",
-        "category": "Strategic Corporate News",
-        "source_name": "Arise News",
-        "source_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnoyQV9PcWFELU51NUx2LUd4eVJJYUJHYmVBaTBwVWcyU3pMTTdQcWJ3RUJPODZLTUZNWWFtYzJBUkVlS0ZWWWZodXMwSXdfZG9DVUhMMFp0S2daODVxRy1nYUZ5aC1lLW1saE1haHJTdUVlLXJSUm1tR1VicHBMZjhnREtKR3l0VVdrYlFpQU1oNHZ1NG9BRURxSQ?oc=5",
-        "sentiment": "Bearish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Arise News on 2026-12-29. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bearish",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Near-term market volatility or earnings/regulatory headwind.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Arise News publication."
-      },
-      {
-        "date": "2026-12-29",
         "headline": "Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo",
         "category": "Strategic Corporate News",
         "source_name": "Premium Times Nigeria",
@@ -172,6 +156,22 @@ const stockData = [
         "risks": "Near-term market volatility or earnings/regulatory headwind.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Premium Times Nigeria publication."
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Owerri Aircraft Crash: Black Box Recovered As First Officer Remains In ICU",
+        "category": "Strategic Corporate News",
+        "source_name": "Arise News",
+        "source_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnoyQV9PcWFELU51NUx2LUd4eVJJYUJHYmVBaTBwVWcyU3pMTTdQcWJ3RUJPODZLTUZNWWFtYzJBUkVlS0ZWWWZodXMwSXdfZG9DVUhMMFp0S2daODVxRy1nYUZ5aC1lLW1saE1haHJTdUVlLXJSUm1tR1VicHBMZjhnREtKR3l0VVdrYlFpQU1oNHZ1NG9BRURxSQ?oc=5",
+        "sentiment": "Bearish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Arise News on 2026-12-29. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bearish",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Near-term market volatility or earnings/regulatory headwind.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Arise News publication."
       },
       {
         "date": "2026-12-29",
@@ -607,14 +607,14 @@ const stockData = [
         "hidden_implications": "Information verified directly from X publication."
       },
       {
-        "date": "2026-12-29",
+        "date": "2026-12-28",
         "headline": "Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales",
         "category": "Institutional & Promoter Activity",
         "source_name": "Dailyhunt",
         "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSE5kblNQNkhLUXJhMzY4V1BybWRmdEhjWHd5alBueXBDcWdUNDFlSGozRWRTYzdackFJenpnZFJZbEh5Ujh6aUUtYlVFQXlvTzQyd2dPdmwtd1huQmc1V0pwZDJ3WnhZRnRrdDBDQ1lTX3QzMEludjJiMTJtVXA1bTY5SjBpU2JzY1BYaEdqaDJkWllzdlZvb0djZHA1UlZnSWYxYmd3N0RmTE5WS0dfdmpubXpZZlQ5dUNSUmhLRGVmaEZRSHNQZ2ZoMmdKbkN3cXpqNFh6ZTBtN2ZDTHczS295bzloZ2hyc3RwUjRZdUczOVZ0M0JxS2pNLXptUnEtd2R4c3pWbw?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Dailyhunt on 2026-12-29. Corporate development in Institutional & Promoter Activity.",
+        "short_term_impact": "Reported by Dailyhunt on 2026-12-28. Corporate development in Institutional & Promoter Activity.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
@@ -632,8 +632,8 @@ const stockData = [
       "order_inflow_changes": "(2026-12-30) CEIGALL INDIA: CO CEIGALL INFRA PROJECTS PRIVATE LIMITED EMERGES AS L1 BIDDER FOR TRANSMISSION SERVICE PROVIDER PROJECT; AWARDED BY CENTRAL TRANSMISSION UTILITY OF INDIA LIMITED; CONTRACT SIZE OF ₹969.51 [X]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
-      "institutional_activity": "(2026-12-29) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]",
-      "promoter_activity": "(2026-12-29) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]"
+      "institutional_activity": "(2026-12-28) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]",
+      "promoter_activity": "(2026-12-28) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]"
     }
   },
   {
@@ -929,9 +929,9 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-31",
-        "headline": "HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Management",
+        "headline": "HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Directorate",
         "source_name": "BSE Official Filing (PDF)",
-        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4241160-b19e-4b3a-ad9d-81c84abc5eb3.pdf",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/98f7bde9-9581-48f7-895e-681a047cdca7.pdf",
         "sentiment": "Neutral",
         "importance_score": 9,
         "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 500180.",
@@ -944,9 +944,9 @@ const stockData = [
       },
       {
         "date": "2026-12-31",
-        "headline": "HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Directorate",
+        "headline": "HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Management",
         "source_name": "BSE Official Filing (PDF)",
-        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/98f7bde9-9581-48f7-895e-681a047cdca7.pdf",
+        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4241160-b19e-4b3a-ad9d-81c84abc5eb3.pdf",
         "sentiment": "Neutral",
         "importance_score": 9,
         "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 500180.",
@@ -1036,22 +1036,6 @@ const stockData = [
         "risks": "Near-term market volatility or earnings/regulatory headwind.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Goodreturns publication."
-      },
-      {
-        "date": "2026-12-29",
-        "headline": "CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names",
-        "category": "Management & Strategy",
-        "source_name": "cfo.economictimes.indiatimes.com",
-        "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNS1iUzBlRWVLdDJZbVFUNFdPV3NLSTFzelkzV1ZsYURNVXpQaU1JLVdxeTlrTkNGUmR4a0RaRTVPNnRVd2NoQkwzZkp2R1ZoMjZaSDRrakVZVEtaTzZrQy1HVHZLWFhRYkZzVmdSbElqVHRoaFF3SlZ4SHZ4ZW16ZWlMeFJTOEJRRmdPWnpuYkY2OUlqRUM0VWdVM0hPQk4zQ21oYnhVcWJac2g5RTFkM01XT3NGaG1yTUNFNElNcGkxX3diZkFZQ3FqeGh5WXRCX0NHX1ZJWGx0N2ppbmMzRVhIX01xbjBRMDFyU0dzX3DSAfYBQVVfeXFMT1hRdmFUcEp5RTFRNkFPdU9QU0FWXzJIWmg5WWhSZzVwdVA2Qy1URW1GbXJNZ1lET1g2Qm1rSzhzWTJPczdpYkoyUk1uc2tObTVUbkYtNDZtNVl2RDlvenJCY0YzVlJtRDRnbUtOVl8tTFU4TXFFMWcwN21hT2FFRU1ma3o3dlB5ZXZXT21mSWMtMDZKYWtGeWxuODdhaE8yTS10SEpfQkJ4R1NIb3BLSDl0MU1oZEhhOEFLT00wb1g1T0ZEQ0o2NUwxQWNZbUFsQXFjbTI0N2l0dF9uWURsQ1NGc2loNjRrLXZZRXVVelRfbWt6d0pR?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by cfo.economictimes.indiatimes.com on 2026-12-29. Corporate development in Management & Strategy.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from cfo.economictimes.indiatimes.com publication."
       }
     ],
     "canvas_categories": {
@@ -1062,7 +1046,7 @@ const stockData = [
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-      "management_commentary": "(2026-12-29) CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names [cfo.economictimes.indiatimes.com]",
+      "management_commentary": "(2026-12-30) HDFC Bank faces US investor class action over alleged Rs 45-crore MSRDC payments; Dutch fund appointed... [Moneycontrol.com]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
@@ -1902,22 +1886,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Sahi publication."
-      },
-      {
-        "date": "2026-12-30",
-        "headline": "Replus Engitech Secures ₹25.76-Crore BESS Contract for NHPC Project in Karnataka",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Autocar Professional",
-        "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1lyejB6Wi1yRWRYdXdoLXFqMUo3TFp6bV9KZGVJMk9YNXYtcVNqcWR3bTRvVGdXLXAxTjNFUDljZC1OYUg1WEE0bTQtMVZ5UFlWT3hlZDVuLWdyU1czT3ktOVNKZmJYZUcwTGFxdE1fdDVxcVNKLUJOQkhwcTFEVU1OQVQ1SDVwZi05SGtVUWl2eFoycmJmWjlTazBSZEJXLTZRWnpDWlB3VHVtY2x5WFJrYnVldm9vRHpJ0gHDAUFVX3lxTFB0Qlo5MlNZM2hKM1dPck1TcTdIOW5jb3JFYm1pYVJGSWpxYW1QU2hwaTJ4b1BLdW1tYm9IYjRVQkdNakw3S3RHbW1felB1QlRXRjNidWZ4YWlZY3BtYzhiNTE0T28zQkRkdkpWMnpFUXdFdmpTVEZYSG56cWNjOE5MVk1TY2pwMXRZRnlmemdneHJiM010VjJLUkREeW5ycWwtY25MRmF3LUZ1emFOMGk3NjVRczFCR1Y3OGl6eUM5RWtScw?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Autocar Professional on 2026-12-30. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Autocar Professional publication."
       }
     ],
     "canvas_categories": {
@@ -1926,7 +1894,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-30) Replus Engitech Secures ₹25.76-Crore BESS Contract for NHPC Project in Karnataka [Autocar Professional]",
+      "order_inflow_changes": "(2026-12-30) HEG Advanced Materials Unit Secures ₹25.76 Crore BESS Contract For NHPC Karnataka Project [Sahi]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "(2026-12-31) NHPC Executive Director Sandeep Batra retires on December 31 https://t.co/U3a2JST6Qt NHPC Limited [X]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2429,33 +2397,17 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from X publication."
-      },
-      {
-        "date": "2026-12-26",
-        "headline": "@Mohamme07716582 Hi Rafiulla, Greetings from Poonawalla Fincorp Limited! We have already taken customer's request on board. Rest assured, we will connect with the customer to address the concern. Regards, Poonawalla Fincorp",
-        "category": "Management & Strategy",
-        "source_name": "X",
-        "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQngwYnhhMW1rRGZtclFJMFVFY28zM3BVSjhiTGNBZFY2cGVLaVpmWlItSk1MeE5zcENuTE9nMktKRGhxWDkzVU0wYnVRb0NvN2ItZHFNTkhfZ2xQSHVlZS1GdWNBTDA?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by X on 2026-12-26. Corporate development in Management & Strategy.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from X publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate news reported in the last 7 days.",
+      "direct_company_news": "(2026-12-31) Poonawalla Fincorp Ltd - 524000 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot [BSE Official Filing (PDF)]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "(2026-12-26) @gauravexpertpan Hi Gaurav, we understand the concern and would like to help. Please ask the loan account holder to write to us at Social.Support@poonawallafincorp.com along with their contact details for further assistance. Regards, Poonawalla Fincorp [X]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-      "management_commentary": "(2026-12-26) @Mohamme07716582 Hi Rafiulla, Greetings from Poonawalla Fincorp Limited! We have already taken customer's request on board. Rest assured, we will connect with the customer to address the concern. Regards, Poonawalla Fincorp [X]",
+      "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
@@ -2614,22 +2566,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Dailyhunt publication."
-      },
-      {
-        "date": "2026-12-25",
-        "headline": "RailTel wins ₹14.25 crore ARCI network and surveillance upgrade",
-        "category": "Order Inflows & Contracts",
-        "source_name": "facilities.economictimes.indiatimes.com",
-        "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON1pUMUJZRlRaMGQ5c3VzcTN5X1dYQWxCT1FacXdsNFhTcTZMQ0ZfQWxBWGFvUzVIbVZOSUhlajhqTDhiZGpIMEhFQW52ZGtseFZtSTNNMHRTd0FZX0o0SWRzZkc5cWxmUHhXVFRmenJKSjAxVjYwTGtJVjY3TndxdUhOU2F0MmtGa1ZwNVVoQmZHMFZuYXNSRVFxeEVOS1lWUHJ2dkY2N21NVjBDTmtRekNQbm9XNjBsUnpvcURja29fTkYydE44NDRfYUZkc3VqcjdmRHJXNlRtN1ox0gHiAUFVX3lxTE5OLUQ3a3BkVmNwekFET3E3NWQzMWtKVTdyYnFvVXNUVGhhd25QX3Bod3FGd0puOEE4X1NTNXVjWDkzVTZKRmQwbXJrbHVQd0VOYUZPRlJ2Z25JR1BjTkFyd3hwSl9VelNibEdUZGZjUmVvVENMb2Jac3ZjZDl1SlFTQnZRVHdXeGlhMWRpbjE0VnVSc29ac19TTV9wTDZQbmpTQjBZOUZuSDZsVXQ4WVdvdzBKRWIwSWdHejVUNjF0cGxFVFVRTXVPc0loU2d0UGlsN2oyc0NsZXlZdUVORHRfMVE?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by facilities.economictimes.indiatimes.com on 2026-12-25. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from facilities.economictimes.indiatimes.com publication."
       }
     ],
     "canvas_categories": {
@@ -2638,7 +2574,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-25) RailTel wins ₹14.25 crore ARCI network and surveillance upgrade [facilities.economictimes.indiatimes.com]",
+      "order_inflow_changes": "(2026-12-26) RailTel bags Rs 40-cr order from Punjab and Haryana High Court [Dailyhunt]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2999,6 +2935,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Stockopedia publication."
+      },
+      {
+        "date": "2026-12-31",
+        "headline": "Sterling and Wilson Renewable wins new order worth Rs 1,535 cr in Gujarat",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Projects Today",
+        "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHBVUUtBNV9sdm1BZzJlbXJOOWM3YVR0bXpiQzZLYUZVUGpwRGdmeGE3YVNMTlEzOElyMWVIZzdFa0hjLUxfYWVYc281WHM5SGx6V0hJV2JhdnZmZnJWbEFFbDIydUEzQkp4aVBOeDZrTmdueHlvVTM1UWR2LWNzMTE1ZzBHeGtCOXJ2dVdDenk0MDA5cTVqUUcyd3dEcGRyU2xFcDJlU0Z6Q2Fjbzh2NFVPVkhpUQ?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Projects Today on 2026-12-31. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Projects Today publication."
       },
       {
         "date": "2026-12-30",
@@ -3700,7 +3652,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate news reported in the last 7 days.",
+      "direct_company_news": "(2026-12-31) Tata Motors Passenger Vehicles Ltd - 500570 - Special Window For Re-Lodgement Of Transfer Deeds Of Physical Shares. [BSE Official Filing (PDF)]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -3729,22 +3681,6 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-31",
-        "headline": "Vishnu Prakash R Punglia IPO subscription and price band",
-        "category": "Strategic Corporate News",
-        "source_name": "Tapetide",
-        "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HcFUwN1pXSmEtMi15VlBpOUdzTENOZmxmUGJhNlVvOUtfczZGZXdBWWlfV21EdFZmUkFvbm1wQ0JyYTlneUpCS0M0VmhBOWpWLXhXd2hPZGhYa0VaZ1F6aDFwelBrNzlZ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Tapetide on 2026-12-31. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Tapetide publication."
-      },
-      {
-        "date": "2026-12-31",
         "headline": "Vishnu Prakash R Punglia Ltd Bulk Deals, Vprpl Block Deals",
         "category": "Strategic Corporate News",
         "source_name": "BSE India",
@@ -3758,6 +3694,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from BSE India publication."
+      },
+      {
+        "date": "2026-12-31",
+        "headline": "Vishnu Prakash R Punglia IPO subscription and price band",
+        "category": "Strategic Corporate News",
+        "source_name": "Tapetide",
+        "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HcFUwN1pXSmEtMi15VlBpOUdzTENOZmxmUGJhNlVvOUtfczZGZXdBWWlfV21EdFZmUkFvbm1wQ0JyYTlneUpCS0M0VmhBOWpWLXhXd2hPZGhYa0VaZ1F6aDFwelBrNzlZ?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by Tapetide on 2026-12-31. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Tapetide publication."
       },
       {
         "date": "2026-12-27",
