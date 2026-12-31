@@ -14,30 +14,60 @@
     "direct_company_news": "(2026-12-29) Stock Market Today: Sensex Down, Nifty Drops 0.66% as HDFC Bank, BEL Drag Market; 5 Reasons Behind Fall Here [Goodreturns]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-29) HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case? [Livemint]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-29) CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names [cfo.economictimes.indiatimes.com]",
+    "management_commentary": "(2026-12-29) CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestl\u00e9, SBI among key names [cfo.economictimes.indiatimes.com]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
     {
-      "date": "2026-12-30",
-      "headline": "Dutch fund to lead HDFC Bank class action suit",
-      "category": "Strategic Corporate News",
-      "source_name": "The Times of India",
-      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5",
+      "date": "2026-12-31",
+      "headline": "HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Management",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4241160-b19e-4b3a-ad9d-81c84abc5eb3.pdf",
       "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 500180.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Directorate",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/98f7bde9-9581-48f7-895e-681a047cdca7.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 500180.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "HDFC Bank faces growth strategy reset, higher costs and provisioning pressure in Q3",
+      "category": "Financial Performance & Results",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbzMxeXBkQUdkejFkbW10OHNLNEFTemtlQndaWW5qQ1dUM3F0STJuYlJvNEt2OThScG1rMl9IQlppVlBwSE9TTHJIRmRYdHRfd1A3cThYNU5CcWE2bFZGRnlhdEJ3ZlJ5YjUwYmdYNXNCeGx6Y0RKTnVGSC1QaUExWXc0ZUhGWmdLYnpoZ3NhMm9Yc0R1VTA2T25LVXdiOHpYTW1zbl9hZjgxTFM0bDZhTFp0VWEzZEg4UkVZbjF2WnJJVjNrZzJMdGp1VEJ5RVg5djVYMHFPZ3g1MXPSAeABQVVfeXFMTVNEWWtLUjNPb2N0TjhKV2R1b3hMZlRGUWxwTXBWVy1maFd5N21EZ3lJeFFXaDVHT21LSHkxZ3MwVEI3UHg4RE1lYjZpeEdlam1rZEJVMGRtcHNWdkd4clBwYV90dkR2ekMzY0VIQnk2bEJGZlBSdmVrTVZYaEM5MWtpVFR6R0V0OHZZcTduX2VLUnRIX0kxbmRWbU1YOG1nRkUyRU52X3ZYbHc5UXZKMVBGTnhEdk5Hbi1rbWxZY3hTUzZkMW1DcE5uSldBOVRKNDRuZlVXTmxmNTZiSy1uOW8?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by bfsi.economictimes.indiatimes.com on 2026-12-31. Corporate development in Financial Performance & Results.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Times of India publication."
+      "hidden_implications": "Information verified directly from bfsi.economictimes.indiatimes.com publication."
     },
     {
       "date": "2026-12-30",
@@ -54,6 +84,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Rediff.com publication."
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Dutch fund to lead HDFC Bank class action suit",
+      "category": "Strategic Corporate News",
+      "source_name": "The Times of India",
+      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from The Times of India publication."
     },
     {
       "date": "2026-12-30",
@@ -89,7 +135,7 @@
     },
     {
       "date": "2026-12-29",
-      "headline": "CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names",
+      "headline": "CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestl\u00e9, SBI among key names",
       "category": "Management & Strategy",
       "source_name": "cfo.economictimes.indiatimes.com",
       "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNS1iUzBlRWVLdDJZbVFUNFdPV3NLSTFzelkzV1ZsYURNVXpQaU1JLVdxeTlrTkNGUmR4a0RaRTVPNnRVd2NoQkwzZkp2R1ZoMjZaSDRrakVZVEtaTzZrQy1HVHZLWFhRYkZzVmdSbElqVHRoaFF3SlZ4SHZ4ZW16ZWlMeFJTOEJRRmdPWnpuYkY2OUlqRUM0VWdVM0hPQk4zQ21oYnhVcWJac2g5RTFkM01XT3NGaG1yTUNFNElNcGkxX3diZkFZQ3FqeGh5WXRCX0NHX1ZJWGx0N2ppbmMzRVhIX01xbjBRMDFyU0dzX3DSAfYBQVVfeXFMT1hRdmFUcEp5RTFRNkFPdU9QU0FWXzJIWmg5WWhSZzVwdVA2Qy1URW1GbXJNZ1lET1g2Qm1rSzhzWTJPczdpYkoyUk1uc2tObTVUbkYtNDZtNVl2RDlvenJCY0YzVlJtRDRnbUtOVl8tTFU4TXFFMWcwN21hT2FFRU1ma3o3dlB5ZXZXT21mSWMtMDZKYWtGeWxuODdhaE8yTS10SEpfQkJ4R1NIb3BLSDl0MU1oZEhhOEFLT00wb1g1T0ZEQ0o2NUwxQWNZbUFsQXFjbTI0N2l0dF9uWURsQ1NGc2loNjRrLXZZRXVVelRfbWt6d0pR?oc=5",
@@ -102,22 +148,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from cfo.economictimes.indiatimes.com publication."
-    },
-    {
-      "date": "2026-12-29",
-      "headline": "HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?",
-      "category": "Government Policy & Regulatory",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVjBzUEEzMjJDUnRiRHJrODg1YlZBZVA2T2wyU0E5RWg5UkR5emh3RTBwTllsUnFUMkRVRncxT3U5TXdKdmd6Z1dPVFh6YVNRb2czMGhFb1Q4SUJfUElxTVdLRFhyeXFJVjJQWEJCSzlMeFlrS0tac0VoU2NjN3QtLVVrckVuZW1WeXc5UzRqdWpzZlZDakZoMlR5ejVhNTNXQllTbUxnTDdTNl9pTWhld2txeXRGa2JZVkM5U1RUcVdlWVNpbkFqM1dZSWN3WkFFNnQtRnhQdHk3Z1V1akU1TFVR0gHnAUFVX3lxTE5fWTF3STJpZEdTZ1hnRjduLVpQVV9QajUwUXgtQ0xqdzZyMlFMbTBoRUhXT1M5ZUhINDFOcGF1NTNSekREMF84VWQ0T0dQOGNyNVZsNWF5NUN3dlRaUWdSOXlGNXN5RDRzRjlPU3FwVXNLYzI0b0QzNmUwOGZuTGRYRjBueXlUbHpJdVRDdHdUYzlDNlEzOWZKZ1d6ek9JQzMxMEdlZU9fQk12bEVObTJGeVNTbTEzQVZ2dkQxSVdEenNfaV9jdzJzdzd1ZmhLbmluWjZxekNtaGdZSnM0Q2NoOHdzcWFDYw?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Livemint on 2026-12-29. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
     }
   ]
 }

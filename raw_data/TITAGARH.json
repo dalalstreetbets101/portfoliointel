@@ -11,10 +11,10 @@
   "fifty_two_week_low": 568.7,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-29) Passenger rail to drive 60-70% of Titagarh's revenue by FY30: MD Umesh Chowdhary [CNBC TV18]",
+    "direct_company_news": "(2026-12-29) Titagarh Rail Systems Slows Wagon Production, Targets 1,000 Wagons Monthly by Q4 [Sahi]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
-    "government_policy_changes": "(2026-12-27) Titagarh Rail Systems Limited vs Railway Board, Ministry Of Railways, ... on 13 April, 2026 [Indian Kanoon]",
+    "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "(2026-12-29) In conversation with CNBC-TV18, Shri Umesh Chowdhary shares insights on India's railway growth, rising wagon demand and Titagarh's expansion in passenger rail systems. #TitagarhRail #IndianRailways #RailwayInfrastructure [X]",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2026-12-31",
+      "headline": "Vande Bharat Sleeper, Siemens Partnership and Metro Expansion: Can Titagarh Rail Systems Regain Its Momentum?",
+      "category": "Capex & Expansion",
+      "source_name": "Trade Brains",
+      "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPejJMd2hIb1BaenhycWxDbWZYM1pRQUJ1a3lVTTIzQlo3bDd6Si03Qmc2X1lSVmJONkU1NC1WamlHSnBmd2E1ajhpTmRBS1hYQ0xhNU05S00xcS0tVElTT2VqV19QUlRwZ192SXBTRTdjZ2s0ckc3dHd2MFIzWW1JYUw3Q1hfZzdmNnV3OG5FeF9FMFRhMzZEaEFucWdQNFBGS0taeFNTa1QwZ2tVOUtIQjNINEtmc2NNalVuNXBPMXRNOHZybFY0b2RQb3JseWVmdUl0NzVGWm9aQnhOeElGNEFLUFN1aEUy?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Trade Brains on 2026-12-31. Corporate development in Capex & Expansion.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Trade Brains publication."
+    },
     {
       "date": "2026-12-30",
       "headline": "Titagarh Rail Systems Ltd management interview: Target Passenger Segment To Account For 60-70% Of Overall Revenue By FY30: Titagarh Rail",
@@ -57,6 +73,22 @@
     },
     {
       "date": "2026-12-29",
+      "headline": "Passenger rail to drive 60-70% of Titagarh's revenue by FY30: MD Umesh Chowdhary",
+      "category": "Financial Performance & Results",
+      "source_name": "CNBC TV18",
+      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVg3djE2MUY0WnNVb2JhT1ZEOEtSTndzbjFLbTJTTXk5NGtvekNCandNNWk5aTkwTFRCUnBnNll2MERJZ1Z2dUJGQ09wblNkY2l4ejJ6U0lmcnM5SGMyYzZ6cjI0LTB1YUZ5Njl1Y0d4elV6XzRHOU11blNyazdXREpjRTVuZzhJR0VvQUZUQWVnaUUwOWtzdWFOb1JDa2JtSE5JZWN0eG1LU1VBVGNVQkVsSUZERWxINTl30gHAAUFVX3lxTE9oNHNWWTBMbGNrTjhmZXhXYTBXSG5qUGdiQ2NfaFByYnpLRFlKNE1GTkV0c0Q4ZWFaNFRYQUhGLVZMcTU0Q19aYVFwWXZjMnhrUXJsTEVDbHRUbmxuOHhPbFVUWWJjbUtsU0xkejV5VUtQNWJ2dEVRMkdTT2hQM2xZVXFaLWlndHh6Sko2ZWotenN5NEF1YndXbnFBbjF3UUFIZFdQT0o4LXNwUVV5ZUNZS3IzaTUyLWZlYl9mWUtJZA?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by CNBC TV18 on 2026-12-29. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+    },
+    {
+      "date": "2026-12-29",
       "headline": "Titagarh Rail targets 1,000 wagons a month by March 2027, says MD Umesh Chowdhary",
       "category": "Management & Strategy",
       "source_name": "CNBC TV18",
@@ -86,38 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Sahi publication."
-    },
-    {
-      "date": "2026-12-29",
-      "headline": "Passenger rail to drive 60-70% of Titagarh's revenue by FY30: MD Umesh Chowdhary",
-      "category": "Financial Performance & Results",
-      "source_name": "CNBC TV18",
-      "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVg3djE2MUY0WnNVb2JhT1ZEOEtSTndzbjFLbTJTTXk5NGtvekNCandNNWk5aTkwTFRCUnBnNll2MERJZ1Z2dUJGQ09wblNkY2l4ejJ6U0lmcnM5SGMyYzZ6cjI0LTB1YUZ5Njl1Y0d4elV6XzRHOU11blNyazdXREpjRTVuZzhJR0VvQUZUQWVnaUUwOWtzdWFOb1JDa2JtSE5JZWN0eG1LU1VBVGNVQkVsSUZERWxINTl30gHAAUFVX3lxTE9oNHNWWTBMbGNrTjhmZXhXYTBXSG5qUGdiQ2NfaFByYnpLRFlKNE1GTkV0c0Q4ZWFaNFRYQUhGLVZMcTU0Q19aYVFwWXZjMnhrUXJsTEVDbHRUbmxuOHhPbFVUWWJjbUtsU0xkejV5VUtQNWJ2dEVRMkdTT2hQM2xZVXFaLWlndHh6Sko2ZWotenN5NEF1YndXbnFBbjF3UUFIZFdQT0o4LXNwUVV5ZUNZS3IzaTUyLWZlYl9mWUtJZA?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by CNBC TV18 on 2026-12-29. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Titagarh Rail Systems Limited vs Railway Board, Ministry Of Railways, ... on 13 April, 2026",
-      "category": "Government Policy & Regulatory",
-      "source_name": "Indian Kanoon",
-      "source_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMklnQmcwMkgxYmNldnJPZGEwX2pYTkdwc1lhcTVoRHBDc1dCUzREaVItUUhoR1R5REdFM2F4T1piX2lva0I5OHpDcVlJa0FjdGlmQy0tUWpUbUgzaFN1YlBUX3M5eTk1NlhoQUJMS3U4RXlqWGtzQ0JfQUQ2Y1RfSWdVakdhQQ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Indian Kanoon on 2026-12-27. Corporate development in Government Policy & Regulatory.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Indian Kanoon publication."
     }
   ]
 }

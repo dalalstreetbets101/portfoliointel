@@ -11,7 +11,7 @@
   "fifty_two_week_low": 46.08,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-24) SJVN shares tumble 7% as 27% rally in two days hits brakes. Here's why [The Economic Times]",
+    "direct_company_news": "(2026-12-29) Juniper Green Energy signs SJVN PPA for 300 MW project, expects ₹265 crore annual revenue [CNBC TV18]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,22 +23,6 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-30",
-      "headline": "Juniper Green Energy shares jump over 5% after signing 300 MW PPA with SJVN",
-      "category": "Strategic Corporate News",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObmNWYzdnTEFMNHMwMmhxXzB5czZJSWpXWkFsYmFtNUpTZGlnQ0t6WmcyX0R3Z3hkdkduM2ZWNnRmSktCRTJEUzVWVXdvX0pTUHcwSEpiUm1kR2gtSmdxXzd2YjFqMDRLeV9UcUJuQU42WmZnYkdMTjlqYk55M3plMmc0ZV9nR1FydzBpZk8yY2pSZ2lLZXRmQWJuZEJQQlQ1dUlPbWY3VmtyZ1FBdXhtb19XYXlnWS1KU0ZkUGI2ZjdiVVplUjRfaUNVTEFsQ0Mzb05NVER4NU_SAd4BQVVfeXFMUHNhUU5qdllMbzd5NXl3QUQxMU1CWW9TZjlhR0xBc0FHeFpZSS01RmFrek5DdEoxWmhaQ2xKRW1xbzdvREd4aTA4LUhjSTJiRy1NNmxOYUxjWTdCUUpfRF80UlJOcFRCSmFYckJBeUZQbXBJMGh4TVo2TEhHbVlWelc3b1FTQUNPLS1YNDZ0bzBXV3BtLW8telplWGJ1OUVvSE5XS0lnUGVPdDctY2xWMlgtaGw1SVdHZHRnUDBuZFB2Wng1X0RrSENJYnNJVHVEdmpVMlZNNEJXaE9mOXhR?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Business Standard on 2026-12-30. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
-    },
     {
       "date": "2026-12-30",
       "headline": "Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN",
@@ -56,6 +40,22 @@
       "hidden_implications": "Information verified directly from Business Today publication."
     },
     {
+      "date": "2026-12-30",
+      "headline": "Juniper Green Energy shares jump over 5% after signing 300 MW PPA with SJVN",
+      "category": "Strategic Corporate News",
+      "source_name": "Business Standard",
+      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObmNWYzdnTEFMNHMwMmhxXzB5czZJSWpXWkFsYmFtNUpTZGlnQ0t6WmcyX0R3Z3hkdkduM2ZWNnRmSktCRTJEUzVWVXdvX0pTUHcwSEpiUm1kR2gtSmdxXzd2YjFqMDRLeV9UcUJuQU42WmZnYkdMTjlqYk55M3plMmc0ZV9nR1FydzBpZk8yY2pSZ2lLZXRmQWJuZEJQQlQ1dUlPbWY3VmtyZ1FBdXhtb19XYXlnWS1KU0ZkUGI2ZjdiVVplUjRfaUNVTEFsQ0Mzb05NVER4NU_SAd4BQVVfeXFMUHNhUU5qdllMbzd5NXl3QUQxMU1CWW9TZjlhR0xBc0FHeFpZSS01RmFrek5DdEoxWmhaQ2xKRW1xbzdvREd4aTA4LUhjSTJiRy1NNmxOYUxjWTdCUUpfRF80UlJOcFRCSmFYckJBeUZQbXBJMGh4TVo2TEhHbVlWelc3b1FTQUNPLS1YNDZ0bzBXV3BtLW8telplWGJ1OUVvSE5XS0lnUGVPdDctY2xWMlgtaGw1SVdHZHRnUDBuZFB2Wng1X0RrSENJYnNJVHVEdmpVMlZNNEJXaE9mOXhR?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Business Standard on 2026-12-30. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Business Standard publication."
+    },
+    {
       "date": "2026-12-29",
       "headline": "Juniper Green Energy signs SJVN PPA for 300 MW project, expects ₹265 crore annual revenue",
       "category": "Financial Performance & Results",
@@ -70,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "SJVN shares tumble 7% as 27% rally in two days hits brakes. Here's why",
-      "category": "Strategic Corporate News",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNWh4Q3VocEJmOGwzdUprOXhtb3VSdElRd0k4WnZNZS0tY1ZjOFFBcFpTRktBUHdqQ0pOM1otSU5WbUZVQmtSN19WQ1BLc1FCUWZwdUwydDA3VjNraldfcHdFekZyZDNWWEd1QXRodHY3VlRxYnhWUDgzT1JqRWszMHkwU28yMjluV2I1OGJkRlhrLVkyUHlqOUJMTXpCNGhoWFljaV9lY0E4RERPS3pDcVNHdmpEalJMSVpFMjN1WXNzZmRfbG9NaktWcHpLNHR6MV9WelZtQdIB3AFBVV95cUxQcENFS1QtU1lrUmxSNWpYaVZqWnhrZXlyTlJxQzZuY2JYNF9LdkxpOTYyQTFIOVFSeS12VGREOWtwQjVXbk92SGhjUlMzMzJvOHFRZ0hhNWppQzlidWZlMHVMWmc1cXc5RnVib2JVRElWUGpEV29xeGFHblZuN0h5OVVRRVhDZFRFM1d4X3F6TWNHbnludWd4aXJhOGx6ck5Da0dCUW11ZG56YlgzWUlwOXd4a3FKYVZjU0xRSF9ydXotUGg0bk1qWVBvSnpIaW11U2pPY2QyU1ZCUXVx?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-24. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     }
   ]
 }
