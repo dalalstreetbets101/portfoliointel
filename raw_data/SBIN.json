@@ -11,14 +11,14 @@
   "fifty_two_week_low": 933.9,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-31) SBI Customers Report Digital Banking Disruptions, Fund Transfers and App Services Hit [Gujarat Samachar]",
+    "direct_company_news": "(2027-01-01) State Bank of India - 500112 - Disclosure Under Regulation 30 Of SEBI (LODR) Regulations [BSE Official Filing (PDF)]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "(2027-01-01) SBI, TVS Supply Chain Solutions face GST demands worth \u20b9491 crore across 7 states [CNBC TV18]",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-31) Pankaj Kandwal Appointed MD & CEO of SBI Pension Funds [Rediff Money]",
+    "management_commentary": "(2026-12-31) SBI Pension Funds appoints Pankaj Kandwal as Managing Director & Chief Executive Officer [ETHRWorld]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
@@ -116,38 +116,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from ETHRWorld publication."
-    },
-    {
-      "date": "2026-12-31",
-      "headline": "Pankaj Kandwal Appointed MD & CEO of SBI Pension Funds",
-      "category": "Management & Strategy",
-      "source_name": "Rediff Money",
-      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzV2REJ5VjlJRGZtNGFLcGc5RllRU1U0T1F6b0JERkhIN1VvQWxVY2Y1MmFOSllmME1WZ2NoZGZEVEw5RlY0VmphVmNpY2x1cGZ3cUMySmltWGthWUV1OVJoaVVuRnFfaFFfRlFXZXBSNjU5QnRfYVpCVVlXQ1I5MXZEbUREMWs1bWhiclVZRjZXdngxLS1WdGdjWndDZ1EwczR2V0EwVdIBrAFBVV95cUxQR1hpYWMtXzdjSmRqbW5FeURDLWJ4WUpFQmt5R0l0Y0RabnA4NjRtVk9VYmJhbGNBZV9ibUFsY21OOGJtb2hnNjMyR09kNjNCWkprZy13MmpmVC1RWWk5VkR0aWxlUE4yeHVzUmhIV3Y5NmM3Mm1tVjRkTTRScm5LeTlLQ2JNMnZxN1BDZ3pCeEI0N3lITkpHNDFFNEdXQWp4bmk2Q2JINVowTVJZ?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Rediff Money on 2026-12-31. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Rediff Money publication."
-    },
-    {
-      "date": "2026-12-31",
-      "headline": "SBI Customers Report Digital Banking Disruptions, Fund Transfers and App Services Hit",
-      "category": "Strategic Corporate News",
-      "source_name": "Gujarat Samachar",
-      "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS3A4ZVUwblRzc0xVaFplWk1aUEtOUEpuZVctLU9rSHBzYmI0VG95ZV9MbVVyWmI0QlFIdWNKWENvSHpObmV3LW9sYXJ3N0ZUMmd3VjJQN3lSaHJaZHFFMHhmT2FuMmFHSnFEVGQwRThTWjJ5NzVPNmsyOW96RzVjRkJCVml5eG1SckNwdWdXb3BsRW11WnAzSHR4bkhNTF82eXFjR3lLMXZyQkptcExYODJoTUhnSzZlUmFRTGhVWm00clVXRURBMUctaGoyb3ZJVWtQaGQzeS02cVVBbUF3?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Gujarat Samachar on 2026-12-31. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Gujarat Samachar publication."
     }
   ]
 }

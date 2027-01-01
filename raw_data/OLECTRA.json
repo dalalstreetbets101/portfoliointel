@@ -16,13 +16,29 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-28) Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order [Business Standard]",
+    "order_inflow_changes": "(2026-12-28) Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors [Livemint]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "(2026-12-30) Olectra Greentech targets 20% share of upcoming 20,000 electric bus tenders: MD Mahesh Babu [CNBC TV18]",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2027-01-01",
+      "headline": "Olectra Greentech bags Rs 800 cr order to supply 700 electric buses to BMTC",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Press Trust of India",
+      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0Q2MXV2SjNKdVAzNWNGbkxSeFY0N3UwX1hndkpHRTJLNEVSam9qcW1lRkE3dDlRYWhBbjVtQlI2Z29BWXdfYmFVYXd4MzhYdnI4eUMyM2E0ZzBvTzNZRFNnY0lkWU1Ta09UODdNdlZWU294RC1SWk5uRFRaRHRZeUZBR1BYaUVSczRTYkx5eVhGbUpRbkNJOGNXQXBQUWhqWWVTazFIa0lMaHNhZHd4a05SNjVVWlltVDdEREJ6WXk?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Press Trust of India on 2027-01-01. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Press Trust of India publication."
+    },
     {
       "date": "2026-12-30",
       "headline": "Olectra Greentech targets 16-18% margin after ₹800 crore BMTC order: MD Mahesh Babu",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Livemint publication."
-    },
-    {
-      "date": "2026-12-28",
-      "headline": "Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Business Standard",
-      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjh2OThpZHJXc3FtZW9yLUVXVm9Wb2JRX19UT3gtRVB6RzV0bzltSldGUmN5d2tNbWdaTlExZzFwN3JKMXpiUk85X3NaWDhRZXdWSVhMUkFIQ2ZZQUZoaUdHa2VSalhwRzNLc0d3NjlRZUN1TGJwLWs3eGlfS2xuNmhKcXZtajNtdGk0ejcxTkZZbm5JeUhJbUJ4TmpJaEJUYXVlQUVBVE82S1ZSOVdWNjhUbEdTZmVXcmpZYnZpRmotREJqVlcyd2d4TzdXZEZsSGNzV3NCQjjSAd4BQVVfeXFMTmVLN0ZpWnFVeFAtOFNTdXFLOUlXNTBPRThtRk4xQ0VxX2lJdGF1aFVyZDJqbTFWVjAyLTNuMEF1bVhCTU41QnVTOTdTc296SmhRYnpkRjZTTmVYcnBuS2VVOC1mNkliTjlfQ1NqTE1nb1YteWtoUUxlOFFUcWNVdk5FdmxaVnAwQ1JFREplZ2hXS2R5OTFkMDkwWTJPSmZsdERjOVJJSnEtWkZrZUxvaUdHNlc2S3lUaHZMVHZqN25peWNxVU1oSHZSa1ZtVVRCRkt3MUJMajJpbWdubHZR?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Business Standard on 2026-12-28. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Standard publication."
     }
   ]
 }

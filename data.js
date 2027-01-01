@@ -607,14 +607,14 @@ const stockData = [
         "hidden_implications": "Information verified directly from X publication."
       },
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "headline": "Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales",
         "category": "Institutional & Promoter Activity",
         "source_name": "Dailyhunt",
         "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSE5kblNQNkhLUXJhMzY4V1BybWRmdEhjWHd5alBueXBDcWdUNDFlSGozRWRTYzdackFJenpnZFJZbEh5Ujh6aUUtYlVFQXlvTzQyd2dPdmwtd1huQmc1V0pwZDJ3WnhZRnRrdDBDQ1lTX3QzMEludjJiMTJtVXA1bTY5SjBpU2JzY1BYaEdqaDJkWllzdlZvb0djZHA1UlZnSWYxYmd3N0RmTE5WS0dfdmpubXpZZlQ5dUNSUmhLRGVmaEZRSHNQZ2ZoMmdKbkN3cXpqNFh6ZTBtN2ZDTHczS295bzloZ2hyc3RwUjRZdUczOVZ0M0JxS2pNLXptUnEtd2R4c3pWbw?oc=5",
         "sentiment": "Neutral",
         "importance_score": 6,
-        "short_term_impact": "Reported by Dailyhunt on 2026-12-28. Corporate development in Institutional & Promoter Activity.",
+        "short_term_impact": "Reported by Dailyhunt on 2026-12-29. Corporate development in Institutional & Promoter Activity.",
         "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
         "thesis_impact": "Neutral",
         "opportunities": "Monitoring risk factors and entry levels.",
@@ -632,8 +632,8 @@ const stockData = [
       "order_inflow_changes": "(2026-12-30) CEIGALL INDIA: CO CEIGALL INFRA PROJECTS PRIVATE LIMITED EMERGES AS L1 BIDDER FOR TRANSMISSION SERVICE PROVIDER PROJECT; AWARDED BY CENTRAL TRANSMISSION UTILITY OF INDIA LIMITED; CONTRACT SIZE OF ₹969.51 [X]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "Quarterly guidance and management strategic updates.",
-      "institutional_activity": "(2026-12-28) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]",
-      "promoter_activity": "(2026-12-28) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]"
+      "institutional_activity": "(2026-12-29) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]",
+      "promoter_activity": "(2026-12-29) Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales [Dailyhunt]"
     }
   },
   {
@@ -960,6 +960,22 @@ const stockData = [
       },
       {
         "date": "2026-12-30",
+        "headline": "Dutch fund to lead HDFC Bank class action suit",
+        "category": "Strategic Corporate News",
+        "source_name": "The Times of India",
+        "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5",
+        "sentiment": "Neutral",
+        "importance_score": 6,
+        "short_term_impact": "Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Neutral",
+        "opportunities": "Monitoring risk factors and entry levels.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from The Times of India publication."
+      },
+      {
+        "date": "2026-12-30",
         "headline": "Dutch fund named lead plaintiff in US class action against HDFC Bank",
         "category": "Strategic Corporate News",
         "source_name": "Rediff.com",
@@ -989,26 +1005,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Moneycontrol.com publication."
-      },
-      {
-        "date": "2026-12-30",
-        "headline": "Dutch fund to lead HDFC Bank class action suit",
-        "category": "Strategic Corporate News",
-        "source_name": "The Times of India",
-        "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from The Times of India publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-30) Dutch fund to lead HDFC Bank class action suit [The Times of India]",
+      "direct_company_news": "(2026-12-30) Dutch fund named lead plaintiff in US class action against HDFC Bank [Rediff.com]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -1440,26 +1440,10 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Livemint publication."
-      },
-      {
-        "date": "2026-12-29",
-        "headline": "PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets",
-        "category": "Corporate Action & M&A",
-        "source_name": "Livemint",
-        "source_link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcVhwR255YTg3SUhXY1htM3UtNWJTZGN2UkVTcGdIdmFZaUM3NmhrcVlwNEdwU3hhajl3V21qTzVDYXdMUUdrdnphaVNsLURPb21ZRm9LQjdFOGdLZ3JkbkxLSFNycGdLOEVIWS1iUlpiWUZKWVJmV1N0WUNUYld5VUZZeENyNW1lZ0lzdXN3ZVQwQUhJeDE2MFlRUkNlOVZCRmxWQ1pHLXRabWRwLWNqcmlVcFdLeXlnNWJLcVc3UWVxWVktZV80T05BWXhVa0h0d0V1WUJEQUV6LXlNbnRqR3JWV2pzS0pjRlBveXJzMzVIMzBBS2s2bEI0OTVqaGhVSnZ6Y0ZEXzZQR3NIeEs5SUVDVGnSAZoCQVVfeXFMTnlzck5SLVNrYWFIaWhGajhSV1I3N21kaEFCUlE2RTcwX09vZEtybVMyOU9ad3ZRYlh2cEQ2S1lYZFl5NmFmbkszVUNrSi1hMy1UNURHRTVON0FxSmJOQzE3WHdfeXNVOWNyazI4NldPSlhSVmlnazF2NFNwSUlFaFpRWjRiZmoyWlFBVkExTEc1cEYwc2ZCQU1YcWJoYzNGM0xOa1RGQ2FNdHd2eHRrTllhN1V5bzRVRHdCeXdSRUtyUml3YTJQMlNwR1F5Ykw3b3ZHNlA5cVNhaGFrU3J4UjZLRUdldWNINWw5SUl6Rk5GYXlRd3h2Rk9PaEVRWlQ2eE8tMVk2cERlTkxLX1BBbHhJaGZtMUp4WmtR?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Livemint on 2026-12-29. Corporate development in Corporate Action & M&A.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Livemint publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-29) PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets [Livemint]",
+      "direct_company_news": "(2026-12-30) PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns [Livemint]",
       "sector_news": "Sector developments monitored across Infra & Railways.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -1949,6 +1933,22 @@ const stockData = [
     "action_required": "Accumulate on dips",
     "developments": [
       {
+        "date": "2027-01-01",
+        "headline": "Olectra Greentech bags Rs 800 cr order to supply 700 electric buses to BMTC",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Press Trust of India",
+        "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0Q2MXV2SjNKdVAzNWNGbkxSeFY0N3UwX1hndkpHRTJLNEVSam9qcW1lRkE3dDlRYWhBbjVtQlI2Z29BWXdfYmFVYXd4MzhYdnI4eUMyM2E0ZzBvTzNZRFNnY0lkWU1Ta09UODdNdlZWU294RC1SWk5uRFRaRHRZeUZBR1BYaUVSczRTYkx5eVhGbUpRbkNJOGNXQXBQUWhqWWVTazFIa0lMaHNhZHd4a05SNjVVWlltVDdEREJ6WXk?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Press Trust of India on 2027-01-01. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Press Trust of India publication."
+      },
+      {
         "date": "2026-12-30",
         "headline": "Olectra Greentech targets 16-18% margin after ₹800 crore BMTC order: MD Mahesh Babu",
         "category": "Order Inflows & Contracts",
@@ -2027,22 +2027,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Livemint publication."
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Business Standard",
-        "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjh2OThpZHJXc3FtZW9yLUVXVm9Wb2JRX19UT3gtRVB6RzV0bzltSldGUmN5d2tNbWdaTlExZzFwN3JKMXpiUk85X3NaWDhRZXdWSVhMUkFIQ2ZZQUZoaUdHa2VSalhwRzNLc0d3NjlRZUN1TGJwLWs3eGlfS2xuNmhKcXZtajNtdGk0ejcxTkZZbm5JeUhJbUJ4TmpJaEJUYXVlQUVBVE82S1ZSOVdWNjhUbEdTZmVXcmpZYnZpRmotREJqVlcyd2d4TzdXZEZsSGNzV3NCQjjSAd4BQVVfeXFMTmVLN0ZpWnFVeFAtOFNTdXFLOUlXNTBPRThtRk4xQ0VxX2lJdGF1aFVyZDJqbTFWVjAyLTNuMEF1bVhCTU41QnVTOTdTc296SmhRYnpkRjZTTmVYcnBuS2VVOC1mNkliTjlfQ1NqTE1nb1YteWtoUUxlOFFUcWNVdk5FdmxaVnAwQ1JFREplZ2hXS2R5OTFkMDkwWTJPSmZsdERjOVJJSnEtWkZrZUxvaUdHNlc2S3lUaHZMVHZqN25peWNxVU1oSHZSa1ZtVVRCRkt3MUJMajJpbWdubHZR?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Business Standard on 2026-12-28. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Business Standard publication."
       }
     ],
     "canvas_categories": {
@@ -2051,7 +2035,7 @@ const stockData = [
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
-      "order_inflow_changes": "(2026-12-28) Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order [Business Standard]",
+      "order_inflow_changes": "(2026-12-28) Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors [Livemint]",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
       "management_commentary": "(2026-12-30) Olectra Greentech targets 20% share of upcoming 20,000 electric bus tenders: MD Mahesh Babu [CNBC TV18]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -2111,6 +2095,22 @@ const stockData = [
         "category": "Corporate Action & M&A",
         "source_name": "X",
         "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sb0JmZmlkQmNmSDhJcG0yUWJTNXhMZ2tmVkVBZUtFQ2wzTW5sd3VRVXZ2RnFleGtNWldUNDF4SWk2TnVyM0ViZVkzc3h0ZEFSMTVia0YtVUJuQ3A4VUdV?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by X on 2026-12-28. Corporate development in Corporate Action & M&A.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from X publication."
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Orient Technologies Ltd announced on December 28, 2026, that its Board of Directors approved the acquisition of an additional 29% equity stake each in its existing associate companies, Athena IT & Telecom Private Limited and AIT Internet Services Private L",
+        "category": "Corporate Action & M&A",
+        "source_name": "X",
+        "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pQkgzbzYzMUpSNF9UdEVqbDludkFoc2lvcW01dkJKTDNqaS0yMjg2emtJUTdLYTlaY2xESVJTRXJTM01LSWNQMGRhTFU1R2hubVpZMVMzcUZHbFY5R2Y0?oc=5",
         "sentiment": "Bullish",
         "importance_score": 7,
         "short_term_impact": "Reported by X on 2026-12-28. Corporate development in Corporate Action & M&A.",
@@ -2492,7 +2492,7 @@ const stockData = [
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "No material corporate news reported in the last 7 days.",
+      "direct_company_news": "(2027-01-01) Prakash Pipes Ltd - 542684 - Announcement under Regulation 30 (LODR)-Newspaper Publication [BSE Official Filing (PDF)]",
       "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -2549,21 +2549,6 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Dailyhunt publication."
-      },
-      {
-        "date": "2026-12-31",
-        "headline": "RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-        "source_name": "BSE Official Filing (PDF)",
-        "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/564416a5-0cce-413f-87e9-f9babdc45adc.pdf",
-        "sentiment": "Bullish",
-        "importance_score": 9,
-        "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 543265.",
-        "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Verified exchange-level corporate action/announcement.",
-        "risks": "Subject to operational execution.",
-        "red_flags": "None",
-        "hidden_implications": "Original signed filing document available at official BSE repository."
       },
       {
         "date": "2026-12-31",
@@ -2796,49 +2781,17 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from ETHRWorld publication."
-      },
-      {
-        "date": "2026-12-31",
-        "headline": "Pankaj Kandwal Appointed MD & CEO of SBI Pension Funds",
-        "category": "Management & Strategy",
-        "source_name": "Rediff Money",
-        "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzV2REJ5VjlJRGZtNGFLcGc5RllRU1U0T1F6b0JERkhIN1VvQWxVY2Y1MmFOSllmME1WZ2NoZGZEVEw5RlY0VmphVmNpY2x1cGZ3cUMySmltWGthWUV1OVJoaVVuRnFfaFFfRlFXZXBSNjU5QnRfYVpCVVlXQ1I5MXZEbUREMWs1bWhiclVZRjZXdngxLS1WdGdjWndDZ1EwczR2V0EwVdIBrAFBVV95cUxQR1hpYWMtXzdjSmRqbW5FeURDLWJ4WUpFQmt5R0l0Y0RabnA4NjRtVk9VYmJhbGNBZV9ibUFsY21OOGJtb2hnNjMyR09kNjNCWkprZy13MmpmVC1RWWk5VkR0aWxlUE4yeHVzUmhIV3Y5NmM3Mm1tVjRkTTRScm5LeTlLQ2JNMnZxN1BDZ3pCeEI0N3lITkpHNDFFNEdXQWp4bmk2Q2JINVowTVJZ?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Rediff Money on 2026-12-31. Corporate development in Management & Strategy.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Rediff Money publication."
-      },
-      {
-        "date": "2026-12-31",
-        "headline": "SBI Customers Report Digital Banking Disruptions, Fund Transfers and App Services Hit",
-        "category": "Strategic Corporate News",
-        "source_name": "Gujarat Samachar",
-        "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS3A4ZVUwblRzc0xVaFplWk1aUEtOUEpuZVctLU9rSHBzYmI0VG95ZV9MbVVyWmI0QlFIdWNKWENvSHpObmV3LW9sYXJ3N0ZUMmd3VjJQN3lSaHJaZHFFMHhmT2FuMmFHSnFEVGQwRThTWjJ5NzVPNmsyOW96RzVjRkJCVml5eG1SckNwdWdXb3BsRW11WnAzSHR4bkhNTF82eXFjR3lLMXZyQkptcExYODJoTUhnSzZlUmFRTGhVWm00clVXRURBMUctaGoyb3ZJVWtQaGQzeS02cVVBbUF3?oc=5",
-        "sentiment": "Neutral",
-        "importance_score": 6,
-        "short_term_impact": "Reported by Gujarat Samachar on 2026-12-31. Corporate development in Strategic Corporate News.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Neutral",
-        "opportunities": "Monitoring risk factors and entry levels.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Gujarat Samachar publication."
       }
     ],
     "canvas_categories": {
-      "direct_company_news": "(2026-12-31) SBI Customers Report Digital Banking Disruptions, Fund Transfers and App Services Hit [Gujarat Samachar]",
+      "direct_company_news": "(2027-01-01) State Bank of India - 500112 - Disclosure Under Regulation 30 Of SEBI (LODR) Regulations [BSE Official Filing (PDF)]",
       "sector_news": "Sector developments monitored across Financials.",
       "competitor_news": "Peer performance and market share movements.",
       "government_policy_changes": "(2027-01-01) SBI, TVS Supply Chain Solutions face GST demands worth ₹491 crore across 7 states [CNBC TV18]",
       "raw_material_changes": "Input cost trends monitored against operating margins.",
       "order_inflow_changes": "Commercial order book and revenue visibility.",
       "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-      "management_commentary": "(2026-12-31) Pankaj Kandwal Appointed MD & CEO of SBI Pension Funds [Rediff Money]",
+      "management_commentary": "(2026-12-31) SBI Pension Funds appoints Pankaj Kandwal as Managing Director & Chief Executive Officer [ETHRWorld]",
       "institutional_activity": "FII/DII holding changes and block trading trends.",
       "promoter_activity": "Promoter shareholding stability and pledge tracking."
     }
@@ -2860,22 +2813,6 @@ const stockData = [
     "developments": [
       {
         "date": "2026-12-30",
-        "headline": "Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN",
-        "category": "Order Inflows & Contracts",
-        "source_name": "Business Today",
-        "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmlWei1OY3E3TzRVc2N1UXptUUFFX0JyV1gtTzJxSXk4MDVlcF83V3JXSUc0Nl9lVWVub2pTWjNYRDhnbVpGMHo4a2F2MEl6dTdMRndjWTVnQ3pfaXNhTkN2WW9rOUtvRUpVLTY2eTMwRlk3bUk5TlQ1VTFhVW1JaUJjNEp6Ym5DTlI4QVl2UWdzektmNzRsZ3MxYXpOYk1lQjU1Z3BDZElfTGlfTGNtTER0VWtuazZHWHNhSDJ1bWNGelpjTjVFX3ZwQXFwZmo20gHWAUFVX3lxTFBNTmM2QWlWTk1TQmtmY0w2WGhvempWSVB4cDl5Zm5RNnpDWGJoYlFyVG9VSGEtWmJnM0stUjFSdWFmRk5IU2F4eFNTdzVJQndfN085N2JIRmhuRnBwUTA3TDFJSXFUVlFHSUdiYTNIYlE5TGp3aF9ldDcwX0ptYlZaM0Jwdjc2ZWZwLVlFbGhLSjZCQmQ1eTE4UXpJUDRwUWx3UWQ4dnpzSkQyR2diY2RubDVlVjc1ellBMER2a2swV3dHMUp6amU3OFM0cjZfdHR5YkNDUXc?oc=5",
-        "sentiment": "Bullish",
-        "importance_score": 7,
-        "short_term_impact": "Reported by Business Today on 2026-12-30. Corporate development in Order Inflows & Contracts.",
-        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-        "thesis_impact": "Bullish",
-        "opportunities": "Positive operational and institutional sentiment momentum.",
-        "risks": "Broad market swings and execution risk.",
-        "red_flags": "None",
-        "hidden_implications": "Information verified directly from Business Today publication."
-      },
-      {
-        "date": "2026-12-30",
         "headline": "Juniper Green Energy shares jump over 5% after signing 300 MW PPA with SJVN",
         "category": "Strategic Corporate News",
         "source_name": "Business Standard",
@@ -2889,6 +2826,22 @@ const stockData = [
         "risks": "Broad market swings and execution risk.",
         "red_flags": "None",
         "hidden_implications": "Information verified directly from Business Standard publication."
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN",
+        "category": "Order Inflows & Contracts",
+        "source_name": "Business Today",
+        "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmlWei1OY3E3TzRVc2N1UXptUUFFX0JyV1gtTzJxSXk4MDVlcF83V3JXSUc0Nl9lVWVub2pTWjNYRDhnbVpGMHo4a2F2MEl6dTdMRndjWTVnQ3pfaXNhTkN2WW9rOUtvRUpVLTY2eTMwRlk3bUk5TlQ1VTFhVW1JaUJjNEp6Ym5DTlI4QVl2UWdzektmNzRsZ3MxYXpOYk1lQjU1Z3BDZElfTGlfTGNtTER0VWtuazZHWHNhSDJ1bWNGelpjTjVFX3ZwQXFwZmo20gHWAUFVX3lxTFBNTmM2QWlWTk1TQmtmY0w2WGhvempWSVB4cDl5Zm5RNnpDWGJoYlFyVG9VSGEtWmJnM0stUjFSdWFmRk5IU2F4eFNTdzVJQndfN085N2JIRmhuRnBwUTA3TDFJSXFUVlFHSUdiYTNIYlE5TGp3aF9ldDcwX0ptYlZaM0Jwdjc2ZWZwLVlFbGhLSjZCQmQ1eTE4UXpJUDRwUWx3UWQ4dnpzSkQyR2diY2RubDVlVjc1ellBMER2a2swV3dHMUp6amU3OFM0cjZfdHR5YkNDUXc?oc=5",
+        "sentiment": "Bullish",
+        "importance_score": 7,
+        "short_term_impact": "Reported by Business Today on 2026-12-30. Corporate development in Order Inflows & Contracts.",
+        "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+        "thesis_impact": "Bullish",
+        "opportunities": "Positive operational and institutional sentiment momentum.",
+        "risks": "Broad market swings and execution risk.",
+        "red_flags": "None",
+        "hidden_implications": "Information verified directly from Business Today publication."
       },
       {
         "date": "2026-12-29",

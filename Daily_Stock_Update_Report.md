@@ -9,18 +9,19 @@
 
 | Stock | News Count | Sentiment | Risk Level | Most Important Development |
 | :--- | :---: | :---: | :---: | :--- |
-| **NSE:SBIN**<br>State Bank of India | 8 | Bullish | Low | State Bank of India - 500112 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order |
-| **NSE:IRCON**<br>Ircon International Ltd | 7 | Bullish | Low | IRCON International Ltd - 541956 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) |
-| **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 7 | Neutral | Low | RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Change in Directorate |
 | **NSE:BBOX**<br>Black Box Limited | 6 | Bullish | Low | `Capex & Expansion` OT launches Black Box Insights, a free resource for exploring local public records and data |
 | **NSE:HDFCBANK**<br>HDFC Bank Limited | 6 | Neutral | Low | HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Directorate |
 | **NSE:INFY**<br>Infosys Limited | 6 | Bullish | Low | `Financial Performance & Results` IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps |
 | **NSE:IOC**<br>Indian Oil Corporation Ltd | 6 | Bearish | Medium | `Strategic Corporate News` IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90 |
+| **NSE:IRCON**<br>Ircon International Ltd | 6 | Bullish | Low | IRCON International Ltd - 541956 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) |
 | **NSE:JIOFIN**<br>Jio Financial Services Limited | 6 | Bullish | Low | `Strategic Corporate News` Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait? |
 | **NSE:NHPC**<br>NHPC Ltd | 6 | Neutral | Low | NHPC Ltd - 533098 - Announcement under Regulation 30 (LODR)-Change in Management |
-| **NSE:OLECTRA**<br>Olectra Greentech Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Olectra Greentech targets 16-18% margin after ₹800 crore BMTC order: MD Mahesh Babu |
+| **NSE:OLECTRA**<br>Olectra Greentech Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Olectra Greentech bags Rs 800 cr order to supply 700 electric buses to BMTC |
+| **NSE:ORIENTTECH**<br>Orient Technologies Limited | 6 | Bullish | Low | `Strategic Corporate News` Orient Technologies IPO Videos: Watch Orient Technologies IPO News Video |
 | **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` 📦 Orderbook Update: Oriental Rail Infrastructure's subsidiary bags Rs. 4,78,28,272.50 contract from RDSO for SMART WAGON module | MCap 740.67 Cr - Wholly-owned subsidiary Oriental Foundry gets LoA from RDSO - Contract value: Rs. 4,78,28,272.50 - |
 | **NSE:POONAWALLA**<br>Poonawalla Fincorp Limited | 6 | Neutral | Low | Poonawalla Fincorp Ltd - 524000 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot |
+| **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 6 | Neutral | Low | RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Change in Directorate |
+| **NSE:SBIN**<br>State Bank of India | 6 | Bullish | Low | State Bank of India - 500112 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order |
 | **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` STERLING AND WILSON RENEWABLE ENERGY | India's Sterling and Wilson rises on $141 mln order win |
 | **NSE:TCS**<br>Tata Consultancy Services Limited | 6 | Bullish | Low | `Corporate Action & M&A` Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates |
 | **NSE:TITAGARH**<br>Titagarh Rail Systems Ltd | 6 | Bullish | Low | `Capex & Expansion` Ramkrishna Titagarh Rail Wheels commences commercial production at ₹2,181-crore Chennai facility |
@@ -29,7 +30,6 @@
 | **NSE:CDSL**<br>Central Depository Services (India) Limited | 5 | Bearish | Medium | `Strategic Corporate News` Cdsl 1220 pe About to get double 7.1 to 12.8 Rs 2700 profits per lot 🙏❤️ |
 | **NSE:CEIGALL**<br>Ceigall India Ltd | 5 | Bullish | Low | `Order Inflows & Contracts` Ceigall India JV wins Rs 918-cr contract for Jaipur Metro Phase-II expansion works |
 | **NSE:IREDA**<br>Indian Renewable Energy Development Agency Ltd | 5 | Neutral | Low | Indian Renewable Energy Development Agency Ltd - 544026 - Announcement under Regulation 30 (LODR)-Change in Directorate |
-| **NSE:ORIENTTECH**<br>Orient Technologies Limited | 5 | Bullish | Low | `Strategic Corporate News` Orient Technologies IPO Videos: Watch Orient Technologies IPO News Video |
 | **NSE:TATAPOWER**<br>Tata Power Company Ltd | 5 | Neutral | Low | `Management & Strategy` Public EV charging profitable at 12-13% utilisation: Tata Power CEO |
 | **NSE:BSE**<br>BSE Limited | 4 | Bullish | Low | `Government Policy & Regulatory` 31.12.2026 BSE Limited Listing Centre Scrip Code: 523116 Dear Sir / Madam Sub: Disclosure under Regulation 30 of SEBI (Listi |
 | **NSE:TEMBO**<br>Tembo Global Industries Ltd | 4 | Bullish | Low | `Financial Performance & Results` Tembo Global result | PDF | Companies | Regulation |
@@ -38,7 +38,7 @@
 | **NSE:DCI**<br>DC Infotech and Communication Limited | 3 | Neutral | Low | `Strategic Corporate News` DC Infotech SME IPO subscription and price band |
 | **NSE:EMBDL**<br>Embassy Developments Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Embassy Developments signs MoU for commercial project in UP |
 | **NSE:ITC**<br>ITC Ltd | 3 | Neutral | Low | `Financial Performance & Results` Itc Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends |
-| **NSE:SJVN**<br>SJVN Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN |
+| **NSE:SJVN**<br>SJVN Ltd | 3 | Bullish | Low | `Strategic Corporate News` Juniper Green Energy shares jump over 5% after signing 300 MW PPA with SJVN |
 | **NSE:VPRPL**<br>Vishnu Prakash R Punglia Ltd | 3 | Neutral | Low | `Strategic Corporate News` Vishnu Prakash R Punglia Ltd Bulk Deals, Vprpl Block Deals |
 | **NSE:EMSLIMITED**<br>EMS Ltd | 2 | Neutral | Low | `Institutional & Promoter Activity` 🔄 EMS LTD | PROMOTER PLEDGES 3 LAKH SHARES TO TATA CAPITAL 🔹 Chairman and Promoter Director Ramveer Singh created a pledge over 3,00,000 equity shares in favour of Tata Capital Limited. KEY DETAILS: ▪️ Shares pledged: 3,00,000 (0.54% |
 | **NSE:HUDCO**<br>Housing and Urban Development Corporation Limited | 2 | Bullish | Low | `Order Inflows & Contracts` HUDCO business update: Loan sanctions at ₹1.3 lakh crore in 9 months, disbursements up 31% |
@@ -294,9 +294,9 @@
 **A. News Summary:**
 - **Headline:** Ceigall India shares rise 3% as shareholders clear ₹1,000 crore fundraise, two road SPV stake sales
 - **Category:** `Institutional & Promoter Activity`
-- **Date:** 2026-12-28 | **Source:** [Dailyhunt](https://news.google.com/rss/articles/CBMihwJBVV95cUxOSE5kblNQNkhLUXJhMzY4V1BybWRmdEhjWHd5alBueXBDcWdUNDFlSGozRWRTYzdackFJenpnZFJZbEh5Ujh6aUUtYlVFQXlvTzQyd2dPdmwtd1huQmc1V0pwZDJ3WnhZRnRrdDBDQ1lTX3QzMEludjJiMTJtVXA1bTY5SjBpU2JzY1BYaEdqaDJkWllzdlZvb0djZHA1UlZnSWYxYmd3N0RmTE5WS0dfdmpubXpZZlQ5dUNSUmhLRGVmaEZRSHNQZ2ZoMmdKbkN3cXpqNFh6ZTBtN2ZDTHczS295bzloZ2hyc3RwUjRZdUczOVZ0M0JxS2pNLXptUnEtd2R4c3pWbw?oc=5)
+- **Date:** 2026-12-29 | **Source:** [Dailyhunt](https://news.google.com/rss/articles/CBMihwJBVV95cUxOSE5kblNQNkhLUXJhMzY4V1BybWRmdEhjWHd5alBueXBDcWdUNDFlSGozRWRTYzdackFJenpnZFJZbEh5Ujh6aUUtYlVFQXlvTzQyd2dPdmwtd1huQmc1V0pwZDJ3WnhZRnRrdDBDQ1lTX3QzMEludjJiMTJtVXA1bTY5SjBpU2JzY1BYaEdqaDJkWllzdlZvb0djZHA1UlZnSWYxYmd3N0RmTE5WS0dfdmpubXpZZlQ5dUNSUmhLRGVmaEZRSHNQZ2ZoMmdKbkN3cXpqNFh6ZTBtN2ZDTHczS295bzloZ2hyc3RwUjRZdUczOVZ0M0JxS2pNLXptUnEtd2R4c3pWbw?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Dailyhunt on 2026-12-28. Corporate development in Institutional & Promoter Activity.
+- **Short-Term Impact:** Reported by Dailyhunt on 2026-12-29. Corporate development in Institutional & Promoter Activity.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -416,6 +416,14 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
+- **Headline:** Dutch fund to lead HDFC Bank class action suit
+- **Category:** `Strategic Corporate News`
+- **Date:** 2026-12-30 | **Source:** [The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** Dutch fund named lead plaintiff in US class action against HDFC Bank
 - **Category:** `Strategic Corporate News`
 - **Date:** 2026-12-30 | **Source:** [Rediff.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0hGMENvRUZjSy0zZUJCbFM1SXBzSkNsdXE4VkRqVnE0blM0eUFZWGJDUEtEZWhjd0hqR19UUF9PZWZ5ek91S0htWEx6UnM5bElhQlA3WWlfS1B6ZWZBSTd2b0xoTF9zd2ZBQWJybmdsQlc1bFdzTXlDZm4tdHVhRHJBNGl2UzI2TjF5NVItUEZiZUVQMEdJbVo2RXNrUzVuYTMzazRJTDh1M1l6M1RyLW1na9IBtgFBVV95cUxPUnpLS2NnNTFFQ2RFZ3g5enJyMkMtZGRpUmJic082VWVtSkFQRjZlVnBUalUzeTl0Rzg3V1ZYalEwdm8ya0x5bVhSeGxsTzBoTEgycFFZc1I0QlpRU3hCMWZIT1l5UW1senV4M1Q2ZTMwc3JfZlEyNTg5d2dxREZmT2Vqd29OYXRwaGNJUzJFTE9ObkZVQndhQVVNVWU2dHBHdS10dkZQNkh0OGpiU0xwek4zN2Rzdw?oc=5)
@@ -429,14 +437,6 @@
 - **Date:** 2026-12-30 | **Source:** [Moneycontrol.com](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTFCNWpZblFkVFl2ZGEwTUJOTnUwckd0bUFGaHNFcGFlVHBQZHB4RnlSVTR6QnBmbjFST3lydUJBRUZLNU5NWktWeHQydS1jUlV4X213RDNQU1FhQUtKb0U5R0lpV2N4WVkzeGRiV1hTMWs0QmpSU21CNG1zc3RYMUViM0tKaTJfR3lQVUxDWnhGakV3Tk1SRHlPeWs2YlF0cnpmYzY5dzdkdlduTjYtNVNSY0c1WU85akNSV1J6NEktVkE0cms0Sk5ISFF3bHRhYVhrdmtYVHgzdHpnUWUxeHdWaGNQcGNNNEpGb2pQaFNvcVNMYWtuSnNqdlRibGJ1Q0JhRGJLTzJvQ2PSAZACQVVfeXFMTmotMkV4cjV2YjhSRjJ2VV9qbWsxZkxHNExSRnN1VzZGai02VzgyWnhKcDFYdlh4dnpaeWtzZXRCTDhNd3RtWlNQYXl5R3ZhLWxIUGo0dFVKeExKdUlaMXJEUG5LbkdpV25ZS1h5NU5Kc00wYW4ycU92azFSTmNOM3FrbHNES3RMc3lfRlBYTmJRUFVrVGotcXQtMU5JR3RJY2dnZlZtVnpvcDdzSzNCaFdiSjY2ZHRsZ1JBVEFuRGo2VVFrR2VtQWtkemFINUwwQWpKWm4wVEptZko0ZzdSYWo4M3d3d2xMWnl4ZTBwUUlOQVFWWExNQ21zTjNmemhfWUx3YUtneEZjR21zandGQUs?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by Moneycontrol.com on 2026-12-30. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Dutch fund to lead HDFC Bank class action suit
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-30 | **Source:** [The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -613,14 +613,6 @@
 - **Date:** 2026-12-30 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMijAJBVV95cUxQaFdxWmRUV2VxZ1VuQmVNYlJONU1aQmR1bWpHbzJlMkd2S0dfX3ZCOUFWTWVfSThaT2VzVDBmMi1vVTdpMzZYMWJpWjB2R2djMHNNd3RPOHhud1NqLUNNRUd4ZTBPWnQ1NFZ4RktIalF1T0hDSDJOcFBpOGc5ZXA4MTh0ZmRBTTBETExNVHpiODJBWENZcFg5TDRYS1Z1Q1JvQzVRWjQxRzA5bWJRaXgwZ1dhaUg2bTI1X1diOF9RTnEzd0kzQkN3TnZWcFp4Rjk1WHJNTzIzWXF2MFFZVFo1OC0zQ0RaWVNyaWxpZ01hZGFfMXNTc2J0S2c5dDZJdFJ0dFQzSlRWYVN6LVBT0gGSAkFVX3lxTE96QmxQWjVVdVJrV1I3SFpZci04UDh4RWg2SjFDMzFiUVlFdWFqQTlKSjJsZHNLNUNNbnNTNUtDRUUzNF9pRkN2blo0R2FUc3poSTR4ajVUd1MwMkZ4WGxLaTNzOVltMGtGZ2tPYjdQTGhSaHZnMnFlZnBadXphZ1dKQzd4UUV1YVNQTUZEZmpzejNtcVVZd0lqQVVGWm0wT3lRQnRJWjJ1aUtsWTNla3lpbG13TENSRWVEUWhwN1lEdEJNNnpUVkUwLW5CVklVQUliN1FYYmxxdUt3ZkYyWDc3ZXNNcnZqdW9zTXF2dlJoNGVwYUNEcnEzZ2JtZmxUcE92NFhpVFBaM2FGX1V3SmZsZUE?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by Livemint on 2026-12-30. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-29 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMilAJBVV95cUxQcVhwR255YTg3SUhXY1htM3UtNWJTZGN2UkVTcGdIdmFZaUM3NmhrcVlwNEdwU3hhajl3V21qTzVDYXdMUUdrdnphaVNsLURPb21ZRm9LQjdFOGdLZ3JkbkxLSFNycGdLOEVIWS1iUlpiWUZKWVJmV1N0WUNUYld5VUZZeENyNW1lZ0lzdXN3ZVQwQUhJeDE2MFlRUkNlOVZCRmxWQ1pHLXRabWRwLWNqcmlVcFdLeXlnNWJLcVc3UWVxWVktZV80T05BWXhVa0h0d0V1WUJEQUV6LXlNbnRqR3JWV2pzS0pjRlBveXJzMzVIMzBBS2s2bEI0OTVqaGhVSnZ6Y0ZEXzZQR3NIeEs5SUVDVGnSAZoCQVVfeXFMTnlzck5SLVNrYWFIaWhGajhSV1I3N21kaEFCUlE2RTcwX09vZEtybVMyOU9ad3ZRYlh2cEQ2S1lYZFl5NmFmbkszVUNrSi1hMy1UNURHRTVON0FxSmJOQzE3WHdfeXNVOWNyazI4NldPSlhSVmlnazF2NFNwSUlFaFpRWjRiZmoyWlFBVkExTEc1cEYwc2ZCQU1YcWJoYzNGM0xOa1RGQ2FNdHd2eHRrTllhN1V5bzRVRHdCeXdSRUtyUml3YTJQMlNwR1F5Ykw3b3ZHNlA5cVNhaGFrU3J4UjZLRUdldWNINWw5SUl6Rk5GYXlRd3h2Rk9PaEVRWlQ2eE8tMVk2cERlTkxLX1BBbHhJaGZtMUp4WmtR?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Livemint on 2026-12-29. Corporate development in Corporate Action & M&A.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
@@ -810,6 +802,14 @@
 ### Ticker: NSE:OLECTRA - Name: Olectra Greentech Ltd (LTP: ₹980.35)
 
 **A. News Summary:**
+- **Headline:** Olectra Greentech bags Rs 800 cr order to supply 700 electric buses to BMTC
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2027-01-01 | **Source:** [Press Trust of India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0Q2MXV2SjNKdVAzNWNGbkxSeFY0N3UwX1hndkpHRTJLNEVSam9qcW1lRkE3dDlRYWhBbjVtQlI2Z29BWXdfYmFVYXd4MzhYdnI4eUMyM2E0ZzBvTzNZRFNnY0lkWU1Ta09UODdNdlZWU294RC1SWk5uRFRaRHRZeUZBR1BYaUVSczRTYkx5eVhGbUpRbkNJOGNXQXBQUWhqWWVTazFIa0lMaHNhZHd4a05SNjVVWlltVDdEREJ6WXk?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Press Trust of India on 2027-01-01. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** Olectra Greentech targets 16-18% margin after ₹800 crore BMTC order: MD Mahesh Babu
 - **Category:** `Order Inflows & Contracts`
 - **Date:** 2026-12-30 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMDRyYUlZLXFhRWw4NDdRdFg3a0J1VzNqUFFScGExaURZN0M0bFNCcTdYV0RuaXl3Zmsta0NaNTFTbldDQTNEUHlsM0gwcl9wbExremc4blJfVnFuV2lmRUJoNDRwUTd6ZUtrRHZxSU0wVnc5MUx1VzZwbXYtTHVUT0tubEgwZ0ZMc2hybVNXZFI3MlBlSTdhWkJmcXpfZGJMaGJ2dTUtb3I2VWtmWWFna3JweWZZcm9iWFUzdkhLX2F1X3JzcTg4dHBhUHJDSmZLMnZhRXlYQ0hoQdIB3wFBVV95cUxObU5xbjE2dzkyMGVCTTJOVlJUUmluZ3FfZi0xS29Bak5jZkg5TG5ENkpKLVhGQ1ByUHdhR0UzbGlsbmI4ZjJuZVlKb0lzNEFPN3VONk9ESHJvLWluVk5maG94LXhtdE1zQ3RZTzlVTloyN08yRU5nSHBxYjVPRWxaaUJpUWNvcThpRnJRWm9FaUZPaV9nekNPR3lPak44X2oyblFHU1VQZUVvNmpXdDdOYTFET0lCaFR2TFI5ektUQkJhbGFIbVY3MlVvSmI3Vl85Z21XZFNBaXhGN1BhZVBj?oc=5)
@@ -849,14 +849,6 @@
 - **Short-Term Impact:** Reported by Livemint on 2026-12-28. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-28 | **Source:** [Business Standard](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjh2OThpZHJXc3FtZW9yLUVXVm9Wb2JRX19UT3gtRVB6RzV0bzltSldGUmN5d2tNbWdaTlExZzFwN3JKMXpiUk85X3NaWDhRZXdWSVhMUkFIQ2ZZQUZoaUdHa2VSalhwRzNLc0d3NjlRZUN1TGJwLWs3eGlfS2xuNmhKcXZtajNtdGk0ejcxTkZZbm5JeUhJbUJ4TmpJaEJUYXVlQUVBVE82S1ZSOVdWNjhUbEdTZmVXcmpZYnZpRmotREJqVlcyd2d4TzdXZEZsSGNzV3NCQjjSAd4BQVVfeXFMTmVLN0ZpWnFVeFAtOFNTdXFLOUlXNTBPRThtRk4xQ0VxX2lJdGF1aFVyZDJqbTFWVjAyLTNuMEF1bVhCTU41QnVTOTdTc296SmhRYnpkRjZTTmVYcnBuS2VVOC1mNkliTjlfQ1NqTE1nb1YteWtoUUxlOFFUcWNVdk5FdmxaVnAwQ1JFREplZ2hXS2R5OTFkMDkwWTJPSmZsdERjOVJJSnEtWkZrZUxvaUdHNlc2S3lUaHZMVHZqN25peWNxVU1oSHZSa1ZtVVRCRkt3MUJMajJpbWdubHZR?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Business Standard on 2026-12-28. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:ORIENTTECH - Name: Orient Technologies Limited (LTP: ₹178.96)
@@ -881,6 +873,14 @@
 - **Headline:** Orient Technologies Ltd announced that its board approved the acquisition of an additional 𝟮𝟵% 𝗲𝗾𝘂𝗶𝘁𝘆 𝘀𝘁𝗮𝗸𝗲 in two existing associate companies, Athena IT & Telecom Private Limited and AIT Internet Services Private Limited, transitioning them into su
 - **Category:** `Corporate Action & M&A`
 - **Date:** 2026-12-28 | **Source:** [X](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sb0JmZmlkQmNmSDhJcG0yUWJTNXhMZ2tmVkVBZUtFQ2wzTW5sd3VRVXZ2RnFleGtNWldUNDF4SWk2TnVyM0ViZVkzc3h0ZEFSMTVia0YtVUJuQ3A4VUdV?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by X on 2026-12-28. Corporate development in Corporate Action & M&A.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Orient Technologies Ltd announced on December 28, 2026, that its Board of Directors approved the acquisition of an additional 29% equity stake each in its existing associate companies, Athena IT & Telecom Private Limited and AIT Internet Services Private L
+- **Category:** `Corporate Action & M&A`
+- **Date:** 2026-12-28 | **Source:** [X](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pQkgzbzYzMUpSNF9UdEVqbDludkFoc2lvcW01dkJKTDNqaS0yMjg2emtJUTdLYTlaY2xESVJTRXJTM01LSWNQMGRhTFU1R2hubVpZMVMzcUZHbFY5R2Y0?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by X on 2026-12-28. Corporate development in Corporate Action & M&A.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
@@ -1052,14 +1052,6 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-31 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/564416a5-0cce-413f-87e9-f9babdc45adc.pdf)
-- **Importance Score:** **9/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 543265.
-- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
-
-**A. News Summary:**
 - **Headline:** RailTel secures ₹27 crore order from Department of Posts for last-mile delivery services
 - **Category:** `Order Inflows & Contracts`
 - **Date:** 2026-12-31 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaGdhVG9aTjJBUzhJRzZCdkFjcUpPYXVvSjMyMHJkTUtxcUVWUFF2cG4wRVJaUWhCcURjek1VaUZXM1A0YU9MeUlscHlocjJDMEl0T19aeEgtMDVOUlZIemN0YkZTdE9NM0VnYTV6NUVUd2tZOTJRb2RoeVJiRW5vYkdJaXFCaDkwQVNfcDVUd0V5cm1JOUZzdHBTS0pRSFY3LTY1dDByUnRmMWhaUG1UTGtpdGJjQ0RYMk5oOEY2aWJkRFZ2Rl9UMTRuMjVobW10MFpHNTAyR2dtVTdEbWhr?oc=5)
@@ -1155,33 +1147,9 @@
 - **Short-Term Impact:** Reported by ETHRWorld on 2026-12-31. Corporate development in Management & Strategy.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Pankaj Kandwal Appointed MD & CEO of SBI Pension Funds
-- **Category:** `Management & Strategy`
-- **Date:** 2026-12-31 | **Source:** [Rediff Money](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzV2REJ5VjlJRGZtNGFLcGc5RllRU1U0T1F6b0JERkhIN1VvQWxVY2Y1MmFOSllmME1WZ2NoZGZEVEw5RlY0VmphVmNpY2x1cGZ3cUMySmltWGthWUV1OVJoaVVuRnFfaFFfRlFXZXBSNjU5QnRfYVpCVVlXQ1I5MXZEbUREMWs1bWhiclVZRjZXdngxLS1WdGdjWndDZ1EwczR2V0EwVdIBrAFBVV95cUxQR1hpYWMtXzdjSmRqbW5FeURDLWJ4WUpFQmt5R0l0Y0RabnA4NjRtVk9VYmJhbGNBZV9ibUFsY21OOGJtb2hnNjMyR09kNjNCWkprZy13MmpmVC1RWWk5VkR0aWxlUE4yeHVzUmhIV3Y5NmM3Mm1tVjRkTTRScm5LeTlLQ2JNMnZxN1BDZ3pCeEI0N3lITkpHNDFFNEdXQWp4bmk2Q2JINVowTVJZ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Rediff Money on 2026-12-31. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** SBI Customers Report Digital Banking Disruptions, Fund Transfers and App Services Hit
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-31 | **Source:** [Gujarat Samachar](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS3A4ZVUwblRzc0xVaFplWk1aUEtOUEpuZVctLU9rSHBzYmI0VG95ZV9MbVVyWmI0QlFIdWNKWENvSHpObmV3LW9sYXJ3N0ZUMmd3VjJQN3lSaHJaZHFFMHhmT2FuMmFHSnFEVGQwRThTWjJ5NzVPNmsyOW96RzVjRkJCVml5eG1SckNwdWdXb3BsRW11WnAzSHR4bkhNTF82eXFjR3lLMXZyQkptcExYODJoTUhnSzZlUmFRTGhVWm00clVXRURBMUctaGoyb3ZJVWtQaGQzeS02cVVBbUF3?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Gujarat Samachar on 2026-12-31. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
 ### Ticker: NSE:SJVN - Name: SJVN Ltd (LTP: ₹57.21)
-
-**A. News Summary:**
-- **Headline:** Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-30 | **Source:** [Business Today](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmlWei1OY3E3TzRVc2N1UXptUUFFX0JyV1gtTzJxSXk4MDVlcF83V3JXSUc0Nl9lVWVub2pTWjNYRDhnbVpGMHo4a2F2MEl6dTdMRndjWTVnQ3pfaXNhTkN2WW9rOUtvRUpVLTY2eTMwRlk3bUk5TlQ1VTFhVW1JaUJjNEp6Ym5DTlI4QVl2UWdzektmNzRsZ3MxYXpOYk1lQjU1Z3BDZElfTGlfTGNtTER0VWtuazZHWHNhSDJ1bWNGelpjTjVFX3ZwQXFwZmo20gHWAUFVX3lxTFBNTmM2QWlWTk1TQmtmY0w2WGhvempWSVB4cDl5Zm5RNnpDWGJoYlFyVG9VSGEtWmJnM0stUjFSdWFmRk5IU2F4eFNTdzVJQndfN085N2JIRmhuRnBwUTA3TDFJSXFUVlFHSUdiYTNIYlE5TGp3aF9ldDcwX0ptYlZaM0Jwdjc2ZWZwLVlFbGhLSjZCQmQ1eTE4UXpJUDRwUWx3UWQ4dnpzSkQyR2diY2RubDVlVjc1ellBMER2a2swV3dHMUp6amU3OFM0cjZfdHR5YkNDUXc?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Business Today on 2026-12-30. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Juniper Green Energy shares jump over 5% after signing 300 MW PPA with SJVN
@@ -1189,6 +1157,14 @@
 - **Date:** 2026-12-30 | **Source:** [Business Standard](https://news.google.com/rss/articles/CBMi2AFBVV95cUxObmNWYzdnTEFMNHMwMmhxXzB5czZJSWpXWkFsYmFtNUpTZGlnQ0t6WmcyX0R3Z3hkdkduM2ZWNnRmSktCRTJEUzVWVXdvX0pTUHcwSEpiUm1kR2gtSmdxXzd2YjFqMDRLeV9UcUJuQU42WmZnYkdMTjlqYk55M3plMmc0ZV9nR1FydzBpZk8yY2pSZ2lLZXRmQWJuZEJQQlQ1dUlPbWY3VmtyZ1FBdXhtb19XYXlnWS1KU0ZkUGI2ZjdiVVplUjRfaUNVTEFsQ0Mzb05NVER4NU_SAd4BQVVfeXFMUHNhUU5qdllMbzd5NXl3QUQxMU1CWW9TZjlhR0xBc0FHeFpZSS01RmFrek5DdEoxWmhaQ2xKRW1xbzdvREd4aTA4LUhjSTJiRy1NNmxOYUxjWTdCUUpfRF80UlJOcFRCSmFYckJBeUZQbXBJMGh4TVo2TEhHbVlWelc3b1FTQUNPLS1YNDZ0bzBXV3BtLW8telplWGJ1OUVvSE5XS0lnUGVPdDctY2xWMlgtaGw1SVdHZHRnUDBuZFB2Wng1X0RrSENJYnNJVHVEdmpVMlZNNEJXaE9mOXhR?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by Business Standard on 2026-12-30. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2026-12-30 | **Source:** [Business Today](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmlWei1OY3E3TzRVc2N1UXptUUFFX0JyV1gtTzJxSXk4MDVlcF83V3JXSUc0Nl9lVWVub2pTWjNYRDhnbVpGMHo4a2F2MEl6dTdMRndjWTVnQ3pfaXNhTkN2WW9rOUtvRUpVLTY2eTMwRlk3bUk5TlQ1VTFhVW1JaUJjNEp6Ym5DTlI4QVl2UWdzektmNzRsZ3MxYXpOYk1lQjU1Z3BDZElfTGlfTGNtTER0VWtuazZHWHNhSDJ1bWNGelpjTjVFX3ZwQXFwZmo20gHWAUFVX3lxTFBNTmM2QWlWTk1TQmtmY0w2WGhvempWSVB4cDl5Zm5RNnpDWGJoYlFyVG9VSGEtWmJnM0stUjFSdWFmRk5IU2F4eFNTdzVJQndfN085N2JIRmhuRnBwUTA3TDFJSXFUVlFHSUdiYTNIYlE5TGp3aF9ldDcwX0ptYlZaM0Jwdjc2ZWZwLVlFbGhLSjZCQmQ1eTE4UXpJUDRwUWx3UWQ4dnpzSkQyR2diY2RubDVlVjc1ellBMER2a2swV3dHMUp6amU3OFM0cjZfdHR5YkNDUXc?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Business Today on 2026-12-30. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
