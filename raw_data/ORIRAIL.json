@@ -3,10 +3,10 @@
   "company_name": "Oriental Rail Infrastructure Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 110.11,
-  "change": 2.62,
-  "change_percent": 2.44,
-  "prev_close": 107.49,
+  "ltp": 109.64,
+  "change": -0.47,
+  "change_percent": -0.43,
+  "prev_close": 110.11,
   "fifty_two_week_high": 142,
   "fifty_two_week_low": 102.8,
   "currency": "INR",
@@ -23,22 +23,6 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
-    {
-      "date": "2026-12-28",
-      "headline": "Oriental Rail Infrastructure Ltd announced that its wholly-owned subsidiary, Oriental Foundry Private Limited, secured an order 🤝 worth ₹𝟰.𝟳𝟴 𝗖𝗿 from the Ministry of Railways.",
-      "category": "Order Inflows & Contracts",
-      "source_name": "X",
-      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaV0VyZEdJd21Wdzhia1Q5SXBIMG5LWGtoU1BuaVFUc0k3am5YdkZHckFzbktYOC1OMllZM2h0TzdhdEdvMHZQVDFZenFENk0wS0dGaWlndmk3MHdOMVRLTA?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by X on 2026-12-28. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from X publication."
-    },
     {
       "date": "2026-12-28",
       "headline": "📦 Orderbook Update: Oriental Rail Infrastructure's subsidiary bags Rs. 4,78,28,272.50 contract from RDSO for SMART WAGON module | MCap 740.67 Cr - Wholly-owned subsidiary Oriental Foundry gets LoA from RDSO - Contract value: Rs. 4,78,28,272.50 -",
@@ -70,6 +54,22 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Sahi publication."
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Oriental Rail Infrastructure Ltd announced that its wholly-owned subsidiary, Oriental Foundry Private Limited, secured an order 🤝 worth ₹𝟰.𝟳𝟴 𝗖𝗿 from the Ministry of Railways.",
+      "category": "Order Inflows & Contracts",
+      "source_name": "X",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaV0VyZEdJd21Wdzhia1Q5SXBIMG5LWGtoU1BuaVFUc0k3am5YdkZHckFzbktYOC1OMllZM2h0TzdhdEdvMHZQVDFZenFENk0wS0dGaWlndmk3MHdOMVRLTA?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by X on 2026-12-28. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from X publication."
     },
     {
       "date": "2026-12-28",

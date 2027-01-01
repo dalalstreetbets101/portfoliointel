@@ -3,10 +3,10 @@
   "company_name": "Infosys Limited",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 1086.4,
-  "change": -1.6,
-  "change_percent": -0.15,
-  "prev_close": 1088,
+  "ltp": 1074,
+  "change": -12.4,
+  "change_percent": -1.14,
+  "prev_close": 1086.4,
   "fifty_two_week_high": 1728,
   "fifty_two_week_low": 980.4,
   "currency": "INR",
@@ -18,11 +18,43 @@
     "raw_material_changes": "Input cost trends monitored against operating margins.",
     "order_inflow_changes": "Commercial order book and revenue visibility.",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
-    "management_commentary": "(2026-12-30) Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in [Business Today]",
+    "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2027-01-01",
+      "headline": "IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps",
+      "category": "Financial Performance & Results",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOFpoUUppb3c2N0t2d1piUkY3SW9iZ3lfQ2lfeExSX0Nja1h0MjQyQjA3SHNaTWRmeXdBV3ZBYXdWVzlaSEhGaGdUTUoxYWZMTDhOZFFaRXRsaXlialRRTmtFN3pub0kybGxXT3hnYkdBUEVISVM0eVkxbkNWQTdDSXFJNlFhS3NpaDhjYzVrdmlydEhJYjhhSG1uZjJ0R3N3VFNuNC1NNTY2NEltQ2FxWTB1eXp2R3h1T2tVWHlub2d3UXdpVUlvR25QWWJ6MnRBNjIwOF9jbEpNWVhUdUlNRG5DbzBWd3dsQXp4TThmVVdFOERBYVA3eFBJONIBgAJBVV95cUxQSDB3MnkyelFBMzRwS0FuVnZ3bGVJUk1tNzFqWlRfaUFnVlhtNVFvWEtrNU1ncWFuLXRNX3M0WU5JR1ZISVdtb1V3TFJlQTgtUWRrZVhHdXR3Qk5NdzZkLVpmTzFFS3Ntb1dxVHVlM0JOVTVBNUNJNEtBWXZvaWg3T3Ztc3FTNzVfUXkwTE8wcE4zZU1aSlc4Y3Y4M3RfckdoQ2JVU0ZFcXExdEdQMWZZRUlaNUtoQ3ZkUVl1c25uaWpacHZXVUtlUnNBOF90YllWRHhpaU1VWkVGRTRDVzlIM2lmUGV4U3ZhdGpsVHhpeHE4RzdjbjUtMVZZMlVobk1q?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Moneycontrol.com on 2027-01-01. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "Infosys discloses $1 billion cybersecurity revenue, outpaces rival TCS https://t.co/GH5I76xN20",
+      "category": "Financial Performance & Results",
+      "source_name": "X",
+      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NQ1R2Rkl2a1lyRm1rMG5JMnpxM1A3V1lycGZ4WF9tVzhGeVhLZldCSGdSMDdWN2dmUkc2cjhlcXJvcEUzYTFBOVdqMVkyMGNrY1EyYmljZ1VpM1FmSjR4Smd3ek8?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by X on 2027-01-01. Corporate development in Financial Performance & Results.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from X publication."
+    },
     {
       "date": "2026-12-31",
       "headline": "TCS, Infosys, Wipro, HCLTech: Citi Stays Bearish On IT Stocks, Sees Muted Earnings Growth Through FY29",
@@ -38,22 +70,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from NDTV Profit publication."
-    },
-    {
-      "date": "2026-12-31",
-      "headline": "Infosys discloses $1 billion cybersecurity revenue, outpaces rival TCS",
-      "category": "Financial Performance & Results",
-      "source_name": "The Economic Times",
-      "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFkxaWxDcHF1VHE1LXc5MmVEcGpXX1pzMTlWT2NMYU96NXlLZURNYVJyR0kyc3hybE8wR2NpWEI5bU9YOHRnVG8zQ3lRSGV5UlpDWWZjVXVudFBWS1dpTnJ5ZHhjNFZ6N0I3MEUwU2p0aVB1WVhWR1NZUTFUTXNycFRYX3lRZmVTTzZmSkhwbUp4ZldSSFRnaDZDV3kxa09LUkgtUlhZY1pIXzlEcTByajhnUjZTYnJoMTNwMFN0OEtFbjBJREdkTWJwX3RKd20waV8tVkVBMXB2LWpo0gHiAUFVX3lxTFB0a1hKSGpIM3dVLWtvY2lIVk5BRGJ2VFNLdnNnYmhZLWNvOU1ZR21FQ2p5em8wallNdzZYSlRGcHdIYlowSHU4S1hQTnRVdDd0YnUzS0YxeHZYS00xQUVWWDBDbkw1eVRZRG43M1AzRXFCMDhJdWVBYlhfSEk0LS1hcTZhdjI5NktDWnpQTF9BeDdaNm1EVE9EV3Y5VUJhWVVYaXZDNVhyTWxMb01lNXUyQkQ3OU04Umo5U2hKa3J3Sk1rbkpnYmFleXR1Y3ZtaGUwODV3Ym1QdWVvWUk2dzlodnc?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by The Economic Times on 2026-12-31. Corporate development in Financial Performance & Results.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from The Economic Times publication."
     },
     {
       "date": "2026-12-30",
@@ -102,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from NewsBytes publication."
-    },
-    {
-      "date": "2026-12-30",
-      "headline": "Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in",
-      "category": "Management & Strategy",
-      "source_name": "Business Today",
-      "source_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNll5QWdSdjhzSGJVbDRKazBPSVB0ejZIRUFnS2tYNkxISVVTM0VISkFCcGtVT0RRSTNsSU9EdVFwNjY4eEI0THRFSm5jUkJxaTB5X2dSYjhpbDVxTEpOaGMta3ZVSHZTLXdvSDFhbXFLNlF3aVRDaWlzZkkzdjVzX3ViZDhoRmRKeHh0dzE2VFl4SEtGYjhlMjdQblNWWDZfZWdYTjBXRlkwdC1qaFEtN09zTWt5MDBOc2RoVkttZEQxNkNqaVRudGRZTWg5UUVZV2VVbXc0Yy1sdVdHRDVKOGpVYmtTSWFEbEsxR2JmQ0FLTFhlNC13aVl3YjhQTlpjdG10aTBOeTJJQdIBjwJBVV95cUxOdHJzNzlwa3N2TjhKUHM4Yl9TUENyUGJKMHZxbWFlcmV4OUxUVGJ0NndEcFVvVEVndmFiQjlfR25POC1jS3FJNi14T3J5SVRVbFVpVGpjb3hpUURGRDF3N2FaTVNfUWxuM2N1QlVfY3Z6UTVERXl2UzJtRGk1bDhZRVFaSi16Q1hCR3ZuT0VmZlVSYThxTFZoWmNvbHpXb0tkZ0RHWnJ4RFNDMG03c2hPVTZROHdkYjNQamo2UEFHUkxlUUdJb0lwVUtfalVxYXo0aWlZYmlYOGJSaHVEWmgzbHQzc2UtY3J3ZjRwZkdfa29Vd2hjMS0zakc2dExDSWktdnBNYW5UNUVFTFpObjhj?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by Business Today on 2026-12-30. Corporate development in Management & Strategy.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Business Today publication."
     }
   ]
 }

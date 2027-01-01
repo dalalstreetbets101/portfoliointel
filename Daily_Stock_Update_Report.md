@@ -1,5 +1,5 @@
 # UMAR'S PORTFOLIO INTELLIGENCE REPORT: 7-DAY ROLLING UPDATE
-**Date:** January 01, 2027 (2026-12-25 to 2027-01-01 IST)  
+**Date:** January 02, 2027 (2026-12-26 to 2027-01-02 IST)  
 **Retention Policy:** Rolling 7-day active window. Developments older than 7 days are automatically purged. Stale aggregators (including scanx.trade) are blocked.  
 **Analyst:** Buy-Side Equity Research Unit (JETRO CANVAS Style Format)
 
@@ -9,47 +9,47 @@
 
 | Stock | News Count | Sentiment | Risk Level | Most Important Development |
 | :--- | :---: | :---: | :---: | :--- |
-| **NSE:HDFCBANK**<br>HDFC Bank Limited | 7 | Neutral | Low | HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Directorate |
-| **NSE:BBOX**<br>Black Box Limited | 6 | Bearish | Medium | `Strategic Corporate News` Owerri Plane Crash: Black Box recovered as investigation begins |
-| **NSE:INFY**<br>Infosys Limited | 6 | Bullish | Low | `Financial Performance & Results` TCS, Infosys, Wipro, HCLTech: Citi Stays Bearish On IT Stocks, Sees Muted Earnings Growth Through FY29 |
-| **NSE:IOC**<br>Indian Oil Corporation Ltd | 6 | Bullish | Low | `Corporate Action & M&A` State govt gives in-principle nod for VISL-IOCL bunkering JV at Vizhinjam |
-| **NSE:IRCON**<br>Ircon International Ltd | 6 | Bullish | Low | `Corporate Action & M&A` Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline |
+| **NSE:SBIN**<br>State Bank of India | 8 | Bullish | Low | State Bank of India - 500112 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order |
+| **NSE:IRCON**<br>Ircon International Ltd | 7 | Bullish | Low | IRCON International Ltd - 541956 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) |
+| **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 7 | Neutral | Low | RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Change in Directorate |
+| **NSE:BBOX**<br>Black Box Limited | 6 | Bullish | Low | `Capex & Expansion` OT launches Black Box Insights, a free resource for exploring local public records and data |
+| **NSE:HDFCBANK**<br>HDFC Bank Limited | 6 | Neutral | Low | HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Directorate |
+| **NSE:INFY**<br>Infosys Limited | 6 | Bullish | Low | `Financial Performance & Results` IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps |
+| **NSE:IOC**<br>Indian Oil Corporation Ltd | 6 | Bearish | Medium | `Strategic Corporate News` IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90 |
+| **NSE:JIOFIN**<br>Jio Financial Services Limited | 6 | Bullish | Low | `Strategic Corporate News` Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait? |
 | **NSE:NHPC**<br>NHPC Ltd | 6 | Neutral | Low | NHPC Ltd - 533098 - Announcement under Regulation 30 (LODR)-Change in Management |
 | **NSE:OLECTRA**<br>Olectra Greentech Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Olectra Greentech targets 16-18% margin after ₹800 crore BMTC order: MD Mahesh Babu |
-| **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` Oriental Rail Infrastructure Ltd announced that its wholly-owned subsidiary, Oriental Foundry Private Limited, secured an order 🤝 worth ₹𝟰.𝟳𝟴 𝗖𝗿 from the Ministry of Railways. |
+| **NSE:ORIRAIL**<br>Oriental Rail Infrastructure Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` 📦 Orderbook Update: Oriental Rail Infrastructure's subsidiary bags Rs. 4,78,28,272.50 contract from RDSO for SMART WAGON module | MCap 740.67 Cr - Wholly-owned subsidiary Oriental Foundry gets LoA from RDSO - Contract value: Rs. 4,78,28,272.50 - |
 | **NSE:POONAWALLA**<br>Poonawalla Fincorp Limited | 6 | Neutral | Low | Poonawalla Fincorp Ltd - 524000 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot |
-| **NSE:RAILTEL**<br>RailTel Corporation of India Ltd | 6 | Bullish | Low | RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order |
-| **NSE:SBIN**<br>State Bank of India | 6 | Neutral | Low | `Management & Strategy` SBI Pension Funds appoints Pankaj Kandwal as Managing Director & Chief Executive Officer |
-| **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` India's Sterling and Wilson rises on order wins worth 10.80 bln rupees |
-| **NSE:TATAPOWER**<br>Tata Power Company Ltd | 6 | Bullish | Low | `Management & Strategy` Public EV charging profitable at 12-13% utilisation: Tata Power CEO |
-| **NSE:TCS**<br>Tata Consultancy Services Limited | 6 | Bullish | Low | `Corporate Action & M&A` Dividend alert: TCS to IRCTC, record dates coming up for 3 stocks – Check details |
-| **NSE:TITAGARH**<br>Titagarh Rail Systems Ltd | 6 | Bullish | Low | `Capex & Expansion` Vande Bharat Sleeper, Siemens Partnership and Metro Expansion: Can Titagarh Rail Systems Regain Its Momentum? |
-| **NSE:WAAREERTL**<br>Waaree Renewable Technologies Ltd | 6 | Bullish | Low | `Management & Strategy` Waaree Renewable Tech board appoints M V Raghavan as additional director |
+| **NSE:SWSOLAR**<br>Sterling and Wilson Renewable Energy Ltd | 6 | Bullish | Low | `Order Inflows & Contracts` STERLING AND WILSON RENEWABLE ENERGY | India's Sterling and Wilson rises on $141 mln order win |
+| **NSE:TCS**<br>Tata Consultancy Services Limited | 6 | Bullish | Low | `Corporate Action & M&A` Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates |
+| **NSE:TITAGARH**<br>Titagarh Rail Systems Ltd | 6 | Bullish | Low | `Capex & Expansion` Ramkrishna Titagarh Rail Wheels commences commercial production at ₹2,181-crore Chennai facility |
+| **NSE:TMCV**<br>Tata Motors Commercial Vehicles Ltd | 6 | Bullish | Low | `Financial Performance & Results` Tata Motors CV Sales Jump 18% in December, Q3 Up 21% |
+| **NSE:WAAREERTL**<br>Waaree Renewable Technologies Ltd | 6 | Bullish | Low | `Strategic Corporate News` Waaree Renewable Technologies stock jumps 13.6% after 40% decline in six months - What's sparking sudden rebound? |
 | **NSE:CDSL**<br>Central Depository Services (India) Limited | 5 | Bearish | Medium | `Strategic Corporate News` Cdsl 1220 pe About to get double 7.1 to 12.8 Rs 2700 profits per lot 🙏❤️ |
 | **NSE:CEIGALL**<br>Ceigall India Ltd | 5 | Bullish | Low | `Order Inflows & Contracts` Ceigall India JV wins Rs 918-cr contract for Jaipur Metro Phase-II expansion works |
-| **NSE:JIOFIN**<br>Jio Financial Services Limited | 5 | Bullish | Low | `Strategic Corporate News` Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait? |
+| **NSE:IREDA**<br>Indian Renewable Energy Development Agency Ltd | 5 | Neutral | Low | Indian Renewable Energy Development Agency Ltd - 544026 - Announcement under Regulation 30 (LODR)-Change in Directorate |
 | **NSE:ORIENTTECH**<br>Orient Technologies Limited | 5 | Bullish | Low | `Strategic Corporate News` Orient Technologies IPO Videos: Watch Orient Technologies IPO News Video |
+| **NSE:TATAPOWER**<br>Tata Power Company Ltd | 5 | Neutral | Low | `Management & Strategy` Public EV charging profitable at 12-13% utilisation: Tata Power CEO |
 | **NSE:BSE**<br>BSE Limited | 4 | Bullish | Low | `Government Policy & Regulatory` 31.12.2026 BSE Limited Listing Centre Scrip Code: 523116 Dear Sir / Madam Sub: Disclosure under Regulation 30 of SEBI (Listi |
+| **NSE:TEMBO**<br>Tembo Global Industries Ltd | 4 | Bullish | Low | `Financial Performance & Results` Tembo Global result | PDF | Companies | Regulation |
 | **NSE:ADCINDIA**<br>ADC India Communications Ltd | 3 | Neutral | Low | `Financial Performance & Results` Adc India Communications Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends |
 | **NSE:BSOFT**<br>Birlasoft Limited | 3 | Neutral | Low | `Management & Strategy` Birlasoft names Madhavan Hariharan as CEO and managing director |
 | **NSE:DCI**<br>DC Infotech and Communication Limited | 3 | Neutral | Low | `Strategic Corporate News` DC Infotech SME IPO subscription and price band |
 | **NSE:EMBDL**<br>Embassy Developments Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Embassy Developments signs MoU for commercial project in UP |
-| **NSE:EMSLIMITED**<br>EMS Ltd | 3 | Bearish | Medium | `Institutional & Promoter Activity` 🔄 EMS LTD | PROMOTER PLEDGES 3 LAKH SHARES TO TATA CAPITAL 🔹 Chairman and Promoter Director Ramveer Singh created a pledge over 3,00,000 equity shares in favour of Tata Capital Limited. KEY DETAILS: ▪️ Shares pledged: 3,00,000 (0.54% |
-| **NSE:IREDA**<br>Indian Renewable Energy Development Agency Ltd | 3 | Bullish | Low | `Management & Strategy` IREDA shares rise 4% today after 15% fall in 2026 | What's behind the rally? Check target price, stop-loss, returns |
 | **NSE:ITC**<br>ITC Ltd | 3 | Neutral | Low | `Financial Performance & Results` Itc Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends |
 | **NSE:SJVN**<br>SJVN Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN |
-| **NSE:SKIPPER**<br>Skipper Ltd | 3 | Bullish | Low | `Order Inflows & Contracts` Skipper Limited GST Demand Order Dec 2026 | NSE:SKIPPER |
-| **NSE:TEMBO**<br>Tembo Global Industries Ltd | 3 | Bullish | Low | `Financial Performance & Results` Tembo Global Industries consolidated net profit rises 15.09% in the September 2026 quarter |
-| **NSE:TMCV**<br>Tata Motors Commercial Vehicles Ltd | 3 | Neutral | Low | `Financial Performance & Results` Avendus on CVs Initiate Buy on Tata Motors CV – TP Rs 500 TMCV leads MHCV goods segment, with a 49% volume share in 1HFY27 Maintain BUY on Ashok Leyland – TP Rs 170 Replacement demand and OEM pricing discipline should support earnings e |
 | **NSE:VPRPL**<br>Vishnu Prakash R Punglia Ltd | 3 | Neutral | Low | `Strategic Corporate News` Vishnu Prakash R Punglia Ltd Bulk Deals, Vprpl Block Deals |
-| **NSE:HUDCO**<br>Housing and Urban Development Corporation Limited | 2 | Neutral | Low | Housing & Urban Development Corporation Ltd - 540530 - Business Performance |
-| **NSE:TMPV**<br>Tata Motors Passenger Vehicles Ltd | 2 | Bullish | Low | Tata Motors Passenger Vehicles Ltd - 500570 - Special Window For Re-Lodgement Of Transfer Deeds Of Physical Shares. |
+| **NSE:EMSLIMITED**<br>EMS Ltd | 2 | Neutral | Low | `Institutional & Promoter Activity` 🔄 EMS LTD | PROMOTER PLEDGES 3 LAKH SHARES TO TATA CAPITAL 🔹 Chairman and Promoter Director Ramveer Singh created a pledge over 3,00,000 equity shares in favour of Tata Capital Limited. KEY DETAILS: ▪️ Shares pledged: 3,00,000 (0.54% |
+| **NSE:HUDCO**<br>Housing and Urban Development Corporation Limited | 2 | Bullish | Low | `Order Inflows & Contracts` HUDCO business update: Loan sanctions at ₹1.3 lakh crore in 9 months, disbursements up 31% |
+| **NSE:PPL**<br>Prakash Pipes Ltd | 2 | Neutral | Low | Prakash Pipes Ltd - 542684 - Announcement under Regulation 30 (LODR)-Newspaper Publication |
+| **NSE:SKIPPER**<br>Skipper Ltd | 2 | Bullish | Low | `Financial Performance & Results` Skipper Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends |
+| **NSE:WELSPUNLIV**<br>Welspun Living Ltd | 2 | Neutral | Low | `Financial Performance & Results` Welspun Living Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends |
 | **NSE:BCPL**<br>BCPL Railway Infrastructure Ltd | 1 | Bullish | Low | `Financial Performance & Results` Aticles Market > BCPL Railway Infrastructure Q2 2026 Earnings Revenue Jumps 307 Yo Y EPS Prints At 385 51 14047 |
 | **NSE:CONART**<br>Conart Engineers Ltd | 1 | Neutral | Low | `Institutional & Promoter Activity` Conart Engineers Ltd promoter Jitendra Sura acquired 𝟭𝟭,𝟱𝟬,𝟬𝟬𝟬 𝗲𝗾𝘂𝗶𝘁𝘆 𝘀𝗵𝗮𝗿𝗲𝘀 📈 representing 𝟭𝟴.𝟯𝟭% of the company's shareholding via an off-market gift deed. 📋 𝗧𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻 𝗗𝗲𝘁𝗮𝗶𝗹𝘀: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Jitendra Sura (Promoter & Director) |
-| **NSE:PPL**<br>Prakash Pipes Ltd | 1 | Neutral | Low | `Institutional & Promoter Activity` Prakash Pipes Shareholding Pattern: Promoter, FII & DII Holding |
 | **NSE:RELIANCE**<br>Reliance Industries Ltd | 1 | Neutral | Low | `Strategic Corporate News` Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy? |
 | **NSE:TATATECH**<br>Tata Technologies Ltd | 1 | Neutral | Low | `Order Inflows & Contracts` VTU and Tata technologies sign MoU to establish skill centre in Kanakapura |
-| **NSE:WELSPUNLIV**<br>Welspun Living Ltd | 1 | Neutral | Low | `Financial Performance & Results` Welspun Living Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends |
+| **NSE:TMPV**<br>Tata Motors Passenger Vehicles Ltd | 1 | Bullish | Low | Tata Motors Passenger Vehicles Ltd - 500570 - Special Window For Re-Lodgement Of Transfer Deeds Of Physical Shares. |
 | **NSE:LIKHITHA**<br>Likhitha Infrastructure Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 | **NSE:PNGJL**<br>P N Gadgil Jewellers Ltd | 0 | Neutral | Low | No major developments in the last 7 days. |
 
@@ -57,7 +57,7 @@
 
 ## 2. INDIVIDUAL STOCK INTELLIGENCE REPORTS
 
-### Ticker: NSE:ADCINDIA - Name: ADC India Communications Ltd (LTP: ₹1971.8)
+### Ticker: NSE:ADCINDIA - Name: ADC India Communications Ltd (LTP: ₹1947.55)
 
 **A. News Summary:**
 - **Headline:** Adc India Communications Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends
@@ -85,7 +85,15 @@
 
 ---
 
-### Ticker: NSE:BBOX - Name: Black Box Limited (LTP: ₹1023.4)
+### Ticker: NSE:BBOX - Name: Black Box Limited (LTP: ₹1051.1)
+
+**A. News Summary:**
+- **Headline:** OT launches Black Box Insights, a free resource for exploring local public records and data
+- **Category:** `Capex & Expansion`
+- **Date:** 2027-01-01 | **Source:** [The Owensboro Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON2Fya2hYNzdtRWVqczA4QmhzQkpKaUhoanVuU3NDTTNTOE41aTRsZFEyU0lYRUxBWHg5SXNhMnRYcHVoLW5BX180dmdDQ3pQOE1Od2plbU4zbU53NTJKMWdqZDFsZkdweVM3emFXRkhPTTVJZVVvbEdtdXRCNGwwcF85X0pKc3N0d2IxWnRrVkVCVG9BUUp5MkhvSWpfTUhDU2kza21La1gwSHk5OF9VNXNfbHNDb1l3bl84UHJseXhGMDdMT1o5TXRwWnRXLXF2?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by The Owensboro Times on 2027-01-01. Corporate development in Capex & Expansion.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Owerri Plane Crash: Black Box recovered as investigation begins
@@ -112,14 +120,6 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-29 | **Source:** [Premium Times Nigeria](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXlCTUs2UnlPZWt3U1UzYl94OEJrWnlZS2VfX0NmTXBYeUhvS3hIMVhyaEhpOFEzLVpBY2UwcDl6WUZFb1JNNWhMNl9PYTlSakxmVGhWdXhTZ2xIbmdRem93REUwSEMwLWFSSXJweS1UTW1vOU9KcEVfcU5WVHRacEpleU53MDlFT1RhR09JWngtdHVlSk1sdzEyV0Z5bFhtY3R3NmZjUnYzWmpVend5b2JoRjlISVE2MzR2aTVBQV9xeXlmVHRQbQ?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bearish
-- **Short-Term Impact:** Reported by Premium Times Nigeria on 2026-12-29. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** Owerri Aircraft Crash: Black Box Recovered As First Officer Remains In ICU
 - **Category:** `Strategic Corporate News`
 - **Date:** 2026-12-29 | **Source:** [Arise News](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnoyQV9PcWFELU51NUx2LUd4eVJJYUJHYmVBaTBwVWcyU3pMTTdQcWJ3RUJPODZLTUZNWWFtYzJBUkVlS0ZWWWZodXMwSXdfZG9DVUhMMFp0S2daODVxRy1nYUZ5aC1lLW1saE1haHJTdUVlLXJSUm1tR1VicHBMZjhnREtKR3l0VVdrYlFpQU1oNHZ1NG9BRURxSQ?oc=5)
@@ -128,16 +128,16 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Owerri Plane Crash: Black Box recovered as Keyamo gives update on only survivor https://t.co/lW3GoEBzDa
+- **Headline:** Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo
 - **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-29 | **Source:** [X](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5na2dlSEhLQ25JMTYtdkZRSWRoeS1JenR6QnZOd3p2UUExY2NvaTR3NHBsQ1pXalN2bWlsMFNNYmJNZTVHYzRGREZ4R2UzeGRkVmF0ZjFKaWZ2S0dtbUdoNFlsWQ?oc=5)
+- **Date:** 2026-12-29 | **Source:** [Premium Times Nigeria](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXlCTUs2UnlPZWt3U1UzYl94OEJrWnlZS2VfX0NmTXBYeUhvS3hIMVhyaEhpOFEzLVpBY2UwcDl6WUZFb1JNNWhMNl9PYTlSakxmVGhWdXhTZ2xIbmdRem93REUwSEMwLWFSSXJweS1UTW1vOU9KcEVfcU5WVHRacEpleU53MDlFT1RhR09JWngtdHVlSk1sdzEyV0Z5bFhtY3R3NmZjUnYzWmpVend5b2JoRjlISVE2MzR2aTVBQV9xeXlmVHRQbQ?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bearish
-- **Short-Term Impact:** Reported by X on 2026-12-29. Corporate development in Strategic Corporate News.
+- **Short-Term Impact:** Reported by Premium Times Nigeria on 2026-12-29. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
 
-### Ticker: NSE:BCPL - Name: BCPL Railway Infrastructure Ltd (LTP: ₹60.01)
+### Ticker: NSE:BCPL - Name: BCPL Railway Infrastructure Ltd (LTP: ₹61.27)
 
 **A. News Summary:**
 - **Headline:** Aticles Market > BCPL Railway Infrastructure Q2 2026 Earnings Revenue Jumps 307 Yo Y EPS Prints At 385 51 14047
@@ -149,7 +149,7 @@
 
 ---
 
-### Ticker: NSE:BSE - Name: BSE Limited (LTP: ₹4149.9)
+### Ticker: NSE:BSE - Name: BSE Limited (LTP: ₹4170)
 
 **A. News Summary:**
 - **Headline:** 31.12.2026 BSE Limited Listing Centre Scrip Code: 523116 Dear Sir / Madam Sub: Disclosure under Regulation 30 of SEBI (Listi
@@ -185,7 +185,7 @@
 
 ---
 
-### Ticker: NSE:BSOFT - Name: Birlasoft Limited (LTP: ₹261.4)
+### Ticker: NSE:BSOFT - Name: Birlasoft Limited (LTP: ₹260.6)
 
 **A. News Summary:**
 - **Headline:** Birlasoft names Madhavan Hariharan as CEO and managing director
@@ -213,7 +213,7 @@
 
 ---
 
-### Ticker: NSE:CDSL - Name: Central Depository Services (India) Limited (LTP: ₹1340)
+### Ticker: NSE:CDSL - Name: Central Depository Services (India) Limited (LTP: ₹1341.3)
 
 **A. News Summary:**
 - **Headline:** Cdsl 1220 pe About to get double 7.1 to 12.8 Rs 2700 profits per lot 🙏❤️
@@ -257,7 +257,7 @@
 
 ---
 
-### Ticker: NSE:CEIGALL - Name: Ceigall India Ltd (LTP: ₹370.95)
+### Ticker: NSE:CEIGALL - Name: Ceigall India Ltd (LTP: ₹376.85)
 
 **A. News Summary:**
 - **Headline:** Ceigall India JV wins Rs 918-cr contract for Jaipur Metro Phase-II expansion works
@@ -301,7 +301,7 @@
 
 ---
 
-### Ticker: NSE:CONART - Name: Conart Engineers Ltd (LTP: ₹67.21)
+### Ticker: NSE:CONART - Name: Conart Engineers Ltd (LTP: ₹68.04)
 
 **A. News Summary:**
 - **Headline:** Conart Engineers Ltd promoter Jitendra Sura acquired 𝟭𝟭,𝟱𝟬,𝟬𝟬𝟬 𝗲𝗾𝘂𝗶𝘁𝘆 𝘀𝗵𝗮𝗿𝗲𝘀 📈 representing 𝟭𝟴.𝟯𝟭% of the company's shareholding via an off-market gift deed. 📋 𝗧𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻 𝗗𝗲𝘁𝗮𝗶𝗹𝘀: - 𝗔𝗰𝗾𝘂𝗶𝗿𝗲𝗿: Jitendra Sura (Promoter & Director)
@@ -313,7 +313,7 @@
 
 ---
 
-### Ticker: NSE:DCI - Name: DC Infotech and Communication Limited (LTP: ₹306.35)
+### Ticker: NSE:DCI - Name: DC Infotech and Communication Limited (LTP: ₹303.25)
 
 **A. News Summary:**
 - **Headline:** DC Infotech SME IPO subscription and price band
@@ -341,7 +341,7 @@
 
 ---
 
-### Ticker: NSE:EMBDL - Name: Embassy Developments Ltd (LTP: ₹46.39)
+### Ticker: NSE:EMBDL - Name: Embassy Developments Ltd (LTP: ₹46.07)
 
 **A. News Summary:**
 - **Headline:** Embassy Developments signs MoU for commercial project in UP
@@ -369,7 +369,7 @@
 
 ---
 
-### Ticker: NSE:EMSLIMITED - Name: EMS Ltd (LTP: ₹236.2)
+### Ticker: NSE:EMSLIMITED - Name: EMS Ltd (LTP: ₹226.62)
 
 **A. News Summary:**
 - **Headline:** 🔄 EMS LTD | PROMOTER PLEDGES 3 LAKH SHARES TO TATA CAPITAL 🔹 Chairman and Promoter Director Ramveer Singh created a pledge over 3,00,000 equity shares in favour of Tata Capital Limited. KEY DETAILS: ▪️ Shares pledged: 3,00,000 (0.54%
@@ -387,17 +387,9 @@
 - **Short-Term Impact:** Reported by X on 2026-12-30. Corporate development in Institutional & Promoter Activity.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** EMS Ltd Shares Trade Near All-Time Lows: Can Shareholders Recover Their Losses?
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-25 | **Source:** [Trade Brains](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHQ2T1ktVXRINVpBSXZUZEI2QWNNSUtmTTdTUFd4eUMwX09mNlpONHhzWDNiWnp2aEpEN3NQQmtNblJOZUFNdC1YQV85bDZlQ0JTSy1aaFhvMnQxc0hrMXlTYXdIT2k2aktmWU1tbFBvWmUtR0dTMTFTWktCNkpKRHl5UWw5d0FJYXhiVTVLLTFYRzNnaE14YkFZVkE1NnlMNENiSFF3SF8tNnp5WHl3RWhjREdSMkpiQl9ZWmhxNi1adw?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bearish
-- **Short-Term Impact:** Reported by Trade Brains on 2026-12-25. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:HDFCBANK - Name: HDFC Bank Limited (LTP: ₹847.9)
+### Ticker: NSE:HDFCBANK - Name: HDFC Bank Limited (LTP: ₹842.5)
 
 **A. News Summary:**
 - **Headline:** HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Directorate
@@ -408,12 +400,12 @@
 - **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
 
 **A. News Summary:**
-- **Headline:** HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Management
+- **Headline:** HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14%
 - **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-31 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4241160-b19e-4b3a-ad9d-81c84abc5eb3.pdf)
-- **Importance Score:** **9/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 500180.
-- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
+- **Date:** 2026-12-31 | **Source:** [Business Today](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYXFWdWdFcU1HZGxyWVZueW9Mc1ZnMTZaSWNpbEl6VHBKc1F6ekREczlaNEdENDVGQTl3MllnWnJZbVhXTnZBZ2ppZ2VzRXF3eG1RbVlrVVp5eDM3Z0I2NEJPazVyV2RKdHdVU0JvcWVnR2NvQVh5XzIyNTR1UFZkbW1Scm9pS3pRdHAzWlJzUmhrbndaa1M0al93ckctMUdCYkxQSGZXaGJaQi1WN0UxazFySlpxRGFONXlNaVBuUTZDbWdxMW92dWRjNTQ4VDdkSDQ1STdVNkhGUU5qbUk40gHkAUFVX3lxTE5tUWcwaE90cnJTSUoxTmNPcDk1YktiZnZBS1Zqa1ZkQUNsMnRNU2xXYndTUVlLVkt2WDhuRzl5VkpnUkt3LTR3NWpqbnlES1p0dGVES29jT21MR19FZFk4V2pzd1JycVNkWU0xUk1BMUJYUF8yRURhZlkwM1Q4OFYtNjFRRGJOTFMzdmF0cFJ1RU1nQnFVRThVN05wUUV5b1NYNmpRNzA2QmxVeUM5d29WN1hnU1BrTEd0T2lnLVdyQ2ZfOWRWZVotbnZhdGNxbTlyX0tRaEh4Sy1tbWdNQm1lSmJKeA?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bearish
+- **Short-Term Impact:** Reported by Business Today on 2026-12-31. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** HDFC Bank faces growth strategy reset, higher costs and provisioning pressure in Q3
@@ -432,14 +424,6 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Dutch fund to lead HDFC Bank class action suit
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-30 | **Source:** [The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** HDFC Bank faces US investor class action over alleged Rs 45-crore MSRDC payments; Dutch fund appointed...
 - **Category:** `Management & Strategy`
 - **Date:** 2026-12-30 | **Source:** [Moneycontrol.com](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTFCNWpZblFkVFl2ZGEwTUJOTnUwckd0bUFGaHNFcGFlVHBQZHB4RnlSVTR6QnBmbjFST3lydUJBRUZLNU5NWktWeHQydS1jUlV4X213RDNQU1FhQUtKb0U5R0lpV2N4WVkzeGRiV1hTMWs0QmpSU21CNG1zc3RYMUViM0tKaTJfR3lQVUxDWnhGakV3Tk1SRHlPeWs2YlF0cnpmYzY5dzdkdlduTjYtNVNSY0c1WU85akNSV1J6NEktVkE0cms0Sk5ISFF3bHRhYVhrdmtYVHgzdHpnUWUxeHdWaGNQcGNNNEpGb2pQaFNvcVNMYWtuSnNqdlRibGJ1Q0JhRGJLTzJvQ2PSAZACQVVfeXFMTmotMkV4cjV2YjhSRjJ2VV9qbWsxZkxHNExSRnN1VzZGai02VzgyWnhKcDFYdlh4dnpaeWtzZXRCTDhNd3RtWlNQYXl5R3ZhLWxIUGo0dFVKeExKdUlaMXJEUG5LbkdpV25ZS1h5NU5Kc00wYW4ycU92azFSTmNOM3FrbHNES3RMc3lfRlBYTmJRUFVrVGotcXQtMU5JR3RJY2dnZlZtVnpvcDdzSzNCaFdiSjY2ZHRsZ1JBVEFuRGo2VVFrR2VtQWtkemFINUwwQWpKWm4wVEptZko0ZzdSYWo4M3d3d2xMWnl4ZTBwUUlOQVFWWExNQ21zTjNmemhfWUx3YUtneEZjR21zandGQUs?oc=5)
@@ -448,24 +432,24 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Stock Market Today: Sensex Down, Nifty Drops 0.66% as HDFC Bank, BEL Drag Market; 5 Reasons Behind Fall Here
+- **Headline:** Dutch fund to lead HDFC Bank class action suit
 - **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-29 | **Source:** [Goodreturns](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOExsZmljTGJocmpQVzZBOTh5SS1CUG0xWnp6UldFZmJOcW5IdnNmdDlwN1JPMndTY0JJcnZnMWFVZkFXY3diMzBFTmF0NU41TTk3cE1UWTE3VkMwb0s1cHIxdWV5azJ0THZoVzY4bHl3clUyNjVxYlZydW5Hb1F1MVdoU1hjbC1XN1BFbUtaaWNvZzZZZnNtY1lhMm1DZVFIREpfUWRwd0Rma21iZVQxR2c3c3pOOGowUXlkMFNEUXRrN29jTzhiY2V6SjNfQWVoRFBoUjdHTktIZG8?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bearish
-- **Short-Term Impact:** Reported by Goodreturns on 2026-12-29. Corporate development in Strategic Corporate News.
+- **Date:** 2026-12-30 | **Source:** [The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlZ5R0R3a01GbzZOSENlazZiVUVMN0tRbzlsQ0JJeU5jSG1xRjB4R2ZwOUo2T2x6bjJkd2ZEMmJDNDhVVVFsZ2IzcXhBSHhEZGJVNUUwZWNHT2dQNXBERGdySldOdnlmeVVET1Y4aENYekhsYktXcTJ4OVdwMUtZYzN4c0R5ODBCZ05FV1RjNno1N2ltUHJvSXY4OV8tbDAyU0dxcjJOZnFsLUFDTTZXSG54ZjB5TnF4SnVpbVhWbjdJaTVVc1RhYTR3WHDSAdIBQVVfeXFMTndrSWR0V0NXT1VXeks4TmFSWFFQRmVWQUVRZXRrNWExdkFZUEMxeHRTLThnVEtEZEVKWGQwWVliUHRuRU5BdFM3cTdOQVZuTXg5RjRlT211bHA4SjRJREpyUTFxOV85bVlobVg5T2tBT1VrN0hrM0h0UWZRSlFxQVJSRHB0cWZwMER2SzJabG14RUtiTUozNzZDOVhCdUFpOWNkVC1STWZOQko5LUZFYW1nQkFZLTV2cmVRWVBjYmg1ZVhhR2pQMXV3YXhpaWdyZ0NR?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by The Times of India on 2026-12-30. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
 
-### Ticker: NSE:HUDCO - Name: Housing and Urban Development Corporation Limited (LTP: ₹148.83)
+### Ticker: NSE:HUDCO - Name: Housing and Urban Development Corporation Limited (LTP: ₹148.61)
 
 **A. News Summary:**
-- **Headline:** Housing & Urban Development Corporation Ltd - 540530 - Business Performance
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-31 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0109475-0e31-4ad7-8a5f-498bda97e439.pdf)
-- **Importance Score:** **9/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 540530.
-- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
+- **Headline:** HUDCO business update: Loan sanctions at ₹1.3 lakh crore in 9 months, disbursements up 31%
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2027-01-01 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUzZqSWFfZThjbFZ3RWRRLTA2Z3FCTTlGa3ZpeXROeklvTVAwUENpNW9qbEtCTmhzdjd0WFhod2oyQ1V4LVQxNkNUcTZ6ZUtvVFh5SjdEV3UzRGpqM2NaTjQtelFCeWc3Z0kxcDJJdzkwVERBNENSMEFqMGVwNm5mWlM2Umt5bEFjNlhMaEdfWWh1Y0UxNUtCZE9UMEFGZHlWanFzbzlzaE9xbDJoRUdlbm1Nbzhod0xIQ0VURHBVNjduZ3Nsdl9HQmtiQ3pJVi1NSlNYS2RESXJUa3fSAeABQVVfeXFMT1p4YW1YU3NhY3Bsd3BJV25DV0F1aUExajZtU2drQXplbWJXTFJjT2Q3UE9YX09ta0Y0T1BKVEZGWHdkLS1sb2lnVDJtbTduNkt2RVJBdENQMG1qZmI3eHJNTjhEeXpRcUZUaWhuUFN5N19tVDlvX3J2eDFCZF9nblJuYnZWUEM0a1Uyc3FBZTFwdmhaajRyNXEwbE02Nzl4dldFQWNkRkptazZxb2hHd0NlbzVQUkJENEUxVk1MWkJyYTZDTkZUaWFjMlF5dEE3SVExVTlycFJBWG5WLTBjZTA?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by CNBC TV18 on 2027-01-01. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Telangana approves ₹9,161 crore HUDCO loan for HAM roads
@@ -477,7 +461,23 @@
 
 ---
 
-### Ticker: NSE:INFY - Name: Infosys Limited (LTP: ₹1086.4)
+### Ticker: NSE:INFY - Name: Infosys Limited (LTP: ₹1074)
+
+**A. News Summary:**
+- **Headline:** IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps
+- **Category:** `Financial Performance & Results`
+- **Date:** 2027-01-01 | **Source:** [Moneycontrol.com](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOFpoUUppb3c2N0t2d1piUkY3SW9iZ3lfQ2lfeExSX0Nja1h0MjQyQjA3SHNaTWRmeXdBV3ZBYXdWVzlaSEhGaGdUTUoxYWZMTDhOZFFaRXRsaXlialRRTmtFN3pub0kybGxXT3hnYkdBUEVISVM0eVkxbkNWQTdDSXFJNlFhS3NpaDhjYzVrdmlydEhJYjhhSG1uZjJ0R3N3VFNuNC1NNTY2NEltQ2FxWTB1eXp2R3h1T2tVWHlub2d3UXdpVUlvR25QWWJ6MnRBNjIwOF9jbEpNWVhUdUlNRG5DbzBWd3dsQXp4TThmVVdFOERBYVA3eFBJONIBgAJBVV95cUxQSDB3MnkyelFBMzRwS0FuVnZ3bGVJUk1tNzFqWlRfaUFnVlhtNVFvWEtrNU1ncWFuLXRNX3M0WU5JR1ZISVdtb1V3TFJlQTgtUWRrZVhHdXR3Qk5NdzZkLVpmTzFFS3Ntb1dxVHVlM0JOVTVBNUNJNEtBWXZvaWg3T3Ztc3FTNzVfUXkwTE8wcE4zZU1aSlc4Y3Y4M3RfckdoQ2JVU0ZFcXExdEdQMWZZRUlaNUtoQ3ZkUVl1c25uaWpacHZXVUtlUnNBOF90YllWRHhpaU1VWkVGRTRDVzlIM2lmUGV4U3ZhdGpsVHhpeHE4RzdjbjUtMVZZMlVobk1q?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by Moneycontrol.com on 2027-01-01. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Infosys discloses $1 billion cybersecurity revenue, outpaces rival TCS https://t.co/GH5I76xN20
+- **Category:** `Financial Performance & Results`
+- **Date:** 2027-01-01 | **Source:** [X](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NQ1R2Rkl2a1lyRm1rMG5JMnpxM1A3V1lycGZ4WF9tVzhGeVhLZldCSGdSMDdWN2dmUkc2cjhlcXJvcEUzYTFBOVdqMVkyMGNrY1EyYmljZ1VpM1FmSjR4Smd3ek8?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by X on 2027-01-01. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** TCS, Infosys, Wipro, HCLTech: Citi Stays Bearish On IT Stocks, Sees Muted Earnings Growth Through FY29
@@ -485,14 +485,6 @@
 - **Date:** 2026-12-31 | **Source:** [NDTV Profit](https://news.google.com/rss/articles/CBMinwJBVV95cUxOWHduc3NhcHdLTzEzdV94aHVfRU9RVHRGcmdkczlCUkM1YXAtWnFvSTdLaC1JZnpCQXFtVlpwa3ZETmVhQzVoQWs3NUNDVEoxOFpxdk85eDVlVGJLbUJfVEh4a2cyYmN3bDhzU3JnRmVRdEJJZW1aLTFqTWV0UzZPdVNXNVVyOHFwTy1CbWVaN1JScTV0WTI1TWFoS0YwX1hRcHBxTFp4YmJ0Y1U1N0VVQ2ZCVXVvaWt2RXY5NHdQN1JNRkx0dzZVUlhSZUZudUg5ekNrU0dqdUlVUmd1VlFzWHVnZHpmdDBxaC1qM2RJTWFpcm9CMF9sdFNCOVh1ZFUxellDcG4yeVdsUlJldGRHWm0tcjFOOElsdnFuTHFGWdIBpwJBVV95cUxPbE9sMVNXUm9xY3Jja0lSSTh6MXE1WHJGa1BEOWdaVXhfZUV3eTJpazZWeUVLUlBoQjd4c19lYlJNSHBxZk5GcDUtWV8yNmxUUU1lQ2xvR1F3SXJiQ3JOcGdRaXpCVmlRTVdOemFUQkxhSXJmODJMcWYwRnhOUUpZU3dtbWEwZW5rMVkwZ1NrN3E5MUsyZ0N6REtzYjlwc0kzN0RHYVBPOUZ1TlpGRXNrVi1yUUYzVlRnTWhhQU9xXzBjdFlYQktULWRNVld0WmdZcGV3LTdlQjc0MGZqUWFrS09BQlZaN2Q1aVU4aXE1MHNxR3dPVExaTzdTZ1Z6LUYyTl9iSTZQQ01hOGttMG8zek96NkI5OWtkZ0dxWGZOYlRQWDRINmxV?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by NDTV Profit on 2026-12-31. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Infosys discloses $1 billion cybersecurity revenue, outpaces rival TCS
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-31 | **Source:** [The Economic Times](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFkxaWxDcHF1VHE1LXc5MmVEcGpXX1pzMTlWT2NMYU96NXlLZURNYVJyR0kyc3hybE8wR2NpWEI5bU9YOHRnVG8zQ3lRSGV5UlpDWWZjVXVudFBWS1dpTnJ5ZHhjNFZ6N0I3MEUwU2p0aVB1WVhWR1NZUTFUTXNycFRYX3lRZmVTTzZmSkhwbUp4ZldSSFRnaDZDV3kxa09LUkgtUlhZY1pIXzlEcTByajhnUjZTYnJoMTNwMFN0OEtFbjBJREdkTWJwX3RKd20waV8tVkVBMXB2LWpo0gHiAUFVX3lxTFB0a1hKSGpIM3dVLWtvY2lIVk5BRGJ2VFNLdnNnYmhZLWNvOU1ZR21FQ2p5em8wallNdzZYSlRGcHdIYlowSHU4S1hQTnRVdDd0YnUzS0YxeHZYS00xQUVWWDBDbkw1eVRZRG43M1AzRXFCMDhJdWVBYlhfSEk0LS1hcTZhdjI5NktDWnpQTF9BeDdaNm1EVE9EV3Y5VUJhWVVYaXZDNVhyTWxMb01lNXUyQkQ3OU04Umo5U2hKa3J3Sk1rbkpnYmFleXR1Y3ZtaGUwODV3Ym1QdWVvWUk2dzlodnc?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The Economic Times on 2026-12-31. Corporate development in Financial Performance & Results.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
@@ -519,17 +511,25 @@
 - **Short-Term Impact:** Reported by NewsBytes on 2026-12-30. Corporate development in Financial Performance & Results.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in
-- **Category:** `Management & Strategy`
-- **Date:** 2026-12-30 | **Source:** [Business Today](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNll5QWdSdjhzSGJVbDRKazBPSVB0ejZIRUFnS2tYNkxISVVTM0VISkFCcGtVT0RRSTNsSU9EdVFwNjY4eEI0THRFSm5jUkJxaTB5X2dSYjhpbDVxTEpOaGMta3ZVSHZTLXdvSDFhbXFLNlF3aVRDaWlzZkkzdjVzX3ViZDhoRmRKeHh0dzE2VFl4SEtGYjhlMjdQblNWWDZfZWdYTjBXRlkwdC1qaFEtN09zTWt5MDBOc2RoVkttZEQxNkNqaVRudGRZTWg5UUVZV2VVbXc0Yy1sdVdHRDVKOGpVYmtTSWFEbEsxR2JmQ0FLTFhlNC13aVl3YjhQTlpjdG10aTBOeTJJQdIBjwJBVV95cUxOdHJzNzlwa3N2TjhKUHM4Yl9TUENyUGJKMHZxbWFlcmV4OUxUVGJ0NndEcFVvVEVndmFiQjlfR25POC1jS3FJNi14T3J5SVRVbFVpVGpjb3hpUURGRDF3N2FaTVNfUWxuM2N1QlVfY3Z6UTVERXl2UzJtRGk1bDhZRVFaSi16Q1hCR3ZuT0VmZlVSYThxTFZoWmNvbHpXb0tkZ0RHWnJ4RFNDMG03c2hPVTZROHdkYjNQamo2UEFHUkxlUUdJb0lwVUtfalVxYXo0aWlZYmlYOGJSaHVEWmgzbHQzc2UtY3J3ZjRwZkdfa29Vd2hjMS0zakc2dExDSWktdnBNYW5UNUVFTFpObjhj?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Business Today on 2026-12-30. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:IOC - Name: Indian Oil Corporation Ltd (LTP: ₹147.3)
+### Ticker: NSE:IOC - Name: Indian Oil Corporation Ltd (LTP: ₹144.71)
+
+**A. News Summary:**
+- **Headline:** IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [Business Standard](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZzlweVNUTk5WTG5EbjMtdldkNW9ON3VmNTVSV1dzU1VPTnh4a0RxMk5rQXNJZ1JEOTQ2Yjl1RGhHTUdUQl9fNXdIaEZsYW8zaWZNQVZBVzQ0dENGaGRjWUctU3JNaDRXdXhNQlYxWW1vbm9EZ29YYVV6YU90eGNLQ2pITnQ3aFBlREdtb0xfTDJSNFRTaTFsQnd2emNPS0ZJenRQY19FTGJnMjhMZDlBVVltWllEYmxEOElTNzU2cWhoR0NTaHRRbzEybldhYnBjQ2NpVmpR0gHbAUFVX3lxTE1ZU1h0T1BJbjRxanlFUDMxZW1heVlRTHNUdUJjZkVUdjJNTDR1dnQ0VjhxTkF3bkZHaUdXUHRBaXF0Q1M1WlhnZUg4M1pIWGN6ZU83UHQycFhHM1F6US1Yb2FpNlYxN3gtNUVzX1F1bXRGckMtakdZMGxyZ3lxalFfdEo5Q2ZyQWtrZ3o1a0dkRFFvUmlEa2N4cnVrbnUxZzlQX2RCRXhDRTlKZ3gtTFNFeHdQazdiczNYNEViVDk5bmlOd0tEeUFVNVBzY2wtVEJwd3BvSlFtbExtRQ?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bearish
+- **Short-Term Impact:** Reported by Business Standard on 2027-01-01. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [Moneycontrol.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUW45U1g3eU5zSC1HWkFXV0JkenhrVVluNmlvaTBXQUIzZFZiRVJMVE81YTZmWnVJRzQtTXZJZ2NWMFdlOU1XVHZBa2hiM2dOcjhNckt5Zkh5S0NINzlRdHctQ1h0SDJEOXNjV1Nzb0lsWFduWE1teVZXR0F6Q2FTRS1HZkx3SEtoNjQ0aDdQWmtVVm5nWFNUeWF3bGpvbWEtVTNjdy1FVzB5d19aelhydExwTVJSVHhrQmxqN2JyNDdmalNkdkljWjZNdXp1VkFnX3BwNHhVMG9pTkRJM3kxMWF5LXBNVmvSAewBQVVfeXFMTThUanM2U2tNMk85Zk04ZERjeUJiMmVidEhqa1Jxc1BnWWpoWmIyejV4OTltWmVhNWNTY1dUaGI3eHdlNlp4dmR3Z3I0aDdxdW9wR0w3LXZZdXRUdUo3N1B3Y180amtrMC1hbGVlV0c4OV92TGdBZ0NFcHMzcTBJQmRMUTg1TkxuR3BuTUhCSXJhNS1HRDk4V002ZWk1S3NfZ05zZHRLT044SFNHSkx5VEphLWV2TUtaTXJ2aVIxTjFDOW01NlBGRVY0MnNPbEdrS1VPTFFsb0I1MF9tcVo1MUpmTmhlbDBySUg5OS0?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bearish
+- **Short-Term Impact:** Reported by Moneycontrol.com on 2027-01-01. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** State govt gives in-principle nod for VISL-IOCL bunkering JV at Vizhinjam
@@ -563,25 +563,33 @@
 - **Short-Term Impact:** Reported by Dailyhunt on 2026-12-29. Corporate development in Corporate Action & M&A.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-28 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMihwJBVV95cUxQZHlabzRVcFpJVVN2TXlUN1ZFSTVVOU5mdGdmOVNWeFg3VFA0ZXlZNUJEVmlTYjRQdHZNZGdmNEgxRlRJOVJkUGRRd0RCMjh4ZHJJUVhac19UZ3ZmUDJwSm5xenREcWFpM01NbEtMdy1weERBOUJlbmRRdmpmTTNPSC1ZRkVPYXBTN0hNT3JqYTQ2Z0k5VWxNZnNSV1hpQmNTLTAzaUEyWmNKbXpMaGU2VHZaT3hWbEZrZENzczFVTG5kd2tWZ2dfZWVBRFJFY3FiVU1VZzJrLW0zWXFIdXFMRDVySktDNG1MNnN5LTNVY2hiSlRGa0Z0NzRLSUp6eS1NLWh4cWREQdIBjAJBVV95cUxQSW5qNGlpOVRlWF9rV1czYlNaYk9UY1o1YXBEdWg3cHRHZmtqQlV1SXJFd3JscEVhZU1GOWQtX2RqaVhHaE82X2J1cGd1MHYxV2xicnZmR1MzcGRMQ1JTM3pVWFJJNi1TUmJOX2pqTVUxWW5mRFJmek9JVHI3RjRjdTBPOWR6d1J2QkZuMVN3SnF0UUFjWnk1TXpGSzNSazl5Yi05cnhWUUttZHZTSUgyZGpYWFVaTFRqbkpTNUhJcFlEeHN3VDI5TXFtMlQwbGxFczl1WjFyN0VXMU13N2ZhRWRqdFlpVkFLc1pkX0RmTFE5RGswSVdFbE90alNSX2l0a1B6SnMzaEZnQ2Y2?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Livemint on 2026-12-28. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** 10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-27 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMihgJBVV95cUxPalhqckplV0NobkpfUkU1VFlYZTV5YmpiWUFFSGdoRnNSTjNjTzFPRUYyMzcyQ0RTRGV3NUwzcUNWM0p4eGdDa3c4RjNzWHBMOWhWUHhoY1RMUFpGLW9rVFVnXzhxaW95dUlvMHE4RExlSTIxd0s5Rl9XRjVCWWJUT2QtRTBVWXlUZnl1WVA3RlhKMk15cEFqYmJvQ2I2NWNKdkRobnd4MnpmRmViMjE0cjhDZmZHaU5yc2M4MmJ5TWREelhnR1N0QTA2eWNma090bTV6NUtSNVYzOGNQenZITFlOUFNJV0R1UXJST3BvWThyanRrZWxjeEdwMzNKYWdzT3hWd3Jn0gGLAkFVX3lxTE1hTFRnTWMyaDVSbGpVbUFPeWJ5dE5JWE5NNHBYQWdNcXlOYUhuS2Rpb3QxYzB2YUc4SjBjc1diaU91N2p1WGNhbUVFZnJOd09qcHFoRmdnTHVpMlpOeU82cUVYeEtaX3VzLXFfQTkyR3dZRnVTMGp4aFlyTkViUi1VN2hMX3NvRmY3M2VJTG5Dclk4X0U5UXFwYXdEeklPT01jaTB5TDFBSW5yZXVUZG5TdVg5RnJXWWZfVzdZbTJ5NElOOEgydUM2elFHb0xDN09vcUdnMHoyRFJnbDZEYmNnNW9rWVQ0VVNTMDZUeTFySldFVmxEZEpsRHE5ZkI3Um5KdU8ta0JJWDlvWQ?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Livemint on 2026-12-27. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:IRCON - Name: Ircon International Ltd (LTP: ₹101.46)
+### Ticker: NSE:IRCON - Name: Ircon International Ltd (LTP: ₹101.91)
+
+**A. News Summary:**
+- **Headline:** IRCON International Ltd - 541956 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/2bec755f-610b-448e-8ee5-05f3484fd532.pdf)
+- **Importance Score:** **9/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 541956.
+- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
+
+**A. News Summary:**
+- **Headline:** IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2027-01-01 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYl9FOUJOclMzN3lWZm9YWFExN1FHQ0g5TlpPWlhkZnJWaDVOU1ZPbEZEUjZSVFBSeVV5eWhpY0x4cVJQY211WVYyYkVkY3BZYkt4aWdKMUFpMWEySEhGS3Bwc0dNbEtlUW5pMjJWTGdwSEREZ29MT3lkYmxEYW01LVZNcnpjd0RKSzRzRFpFeVdzOUtVMWpmMzc1dWREM0xFeEF5ZjZwWmRDUVpzbS1FTEJhbTRfaG5WbU8zZzBXZDJZeWNZVWoweVhKR182TU03eFZuZXdBV2dvMlFSTEczRE5MLUVBd05IOTdVd0pyd0x3X0VMQXl1MnEzbTJRN1V5QTVmVDhrdWVmU3fSAZACQVVfeXFMT1F2LWxnbERFQVJUQWNUeVNlT1cxM3NkRkduOUdwQ25yQlBNbnNZR2lUZDVFbi01TjVHajJjYjYwUHo5dkFjVXQyVmNNZGlkTlYyS1Q4cFdmVkVpOFBBOEtJaGRzM3pRWEhkTUlLYW9kQ2pHQjZtYUFmVDFTaUtkT3A2SEd3UGlJRkVyb2I1MTktVDJyVnNncjhzT2xPUXM0elB2dXhwLVpWUE9MeXBTWUx6ZTJIcUFQRi02UkczNlo4OWNxT2hhV0k2eFNLM0RSTHlla1AwSW5jVjg2TmZmUHhpTWZaaDhyS0REYU1jMFZ5ZlM4X3RpVFZZLUNZMnpsZ0N1TzJVM1dnYVRhQ19ubTk?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Livemint on 2027-01-01. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** BRIEF-Ircon International Says JV With Co, Patel Infra Engineering Gets Contract Worth 9.2 Billion Rupees
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2027-01-01 | **Source:** [NewsX](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGZyVlJJUWVudjM4aTZKR196NGhQUEstd2lpelBCNmJtMEV5TXI5VVo2T25Id0VubHVpdHlZcWxjc3dscEd6aG56NHhYTk9lQmtZQXhucWVGT3RsZlFVSVkxZDNHY29MeGFBUkxUa0pvTTJENUJnRkFTcnZBYi1zUC1mS3VrUEVrSXRwSmRyc3RGNk8zSWpVdzM2Z09aWV9odUtiVTdkNHFLdzZ0RnJrR2hna2IzZ2pFNUl1blFDQjRCV1U3MWVuNVltNEFmQzdISTV1dHBvZnhvQdIB3wFBVV95cUxNa2hiNm5FbFpIenN0TVpUZk9YczlNNXcyYmI1R2ktTERWOHdzZjJDVkozbWxrQzlBQi1yRXdkeVoxYW8tZzRDWldvUkRYejRfN2psS2N5cEU4WmZOQkVfSkNSX3B6dG1IcDhQek9TZXdldVJfYm8xQ1Y0aEtVamw5d3F2aWJpSXZ3dFVwX3ltTXJkNUlBTzhndjFrSGF6MmpoUGZRMTJZUnpMbTVha2luUXpicGozNGY2T3VJSmtFSnlQX1g0ZTJ2UWdkMnZ0Q3VnVk1FeFhGYU9kNk5sSmdr?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by NewsX on 2027-01-01. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline
@@ -615,25 +623,25 @@
 - **Short-Term Impact:** Reported by Livemint on 2026-12-29. Corporate development in Corporate Action & M&A.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-29 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMikwJBVV95cUxOaW5sVEtmaU9Hem9hSHlJM013b0wyZWhHOHN0M3VvOXZHa1BVQTVkRlZ2YVl0RDJ2SENBSkxxaEJuQU1NUWdUNFdnaWVWYmlOdVR6Yk5zYmV2SzhKdzNCalE5UDRpSW10LUxzcURyYndoNllENHN6VEhOaXFNVWxzaC1ObGRmTFdJVHN5U1pIRUhTWWYzeEhQWUxNUXdHQzRHaDBGVFphc1hIZXlsVWtpZ3VYRVJlangwd0tvNlZhVDA5RnVDRFNwVnZ5SkJ6anU0UjZQUG5Lb1RMZUY0MkdYQkdGU2NFay1PdENrT1RiZUxtNlRDVG1NdHVXYnY1Y01QamRhQmVuQ3QySzBRaE9OZEV4QdIBmAJBVV95cUxPUkhLcFVuYU0tekpHbjQ3czYyUExsdDdLWkw5Q2x2V0dRV0tQT3A3VXBoRU4tS1ZFZlhkQjE5SnNZSWtvc0NhLTdXMmk4ajQzT0xPQlMwUGpfaW83eXVnSnVvYnk3WlBoY3B5ZFZrb2VnQjhXMndkZDdYUDBKWTBNZFdyTnZGX3FSb1VWcjhxTkFJR2RtQmxTaTUyaW5mcFoydVl3d3lybkxINjBLRlJMa1E4cE1vQTlOSHNJRzYxYksyTUdqQ0V3X1NieEdxb2hKdTNHOXlfdUZYX2ppVXhmSmpnNGxCVVFIdElDMThnZUF3dVFaYi0wQjNtWUN4ZkNXN0h6OEwxZFlPNWhEYjBRYWNwVGN2ZXBF?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Livemint on 2026-12-29. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex-date this week; check VAML buyback record date
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-28 | **Source:** [Business Today](https://news.google.com/rss/articles/CBMiggJBVV95cUxOTHpBQUpmWm9yNzV6M3ExWEFjbXVnakhEam8zeVN3R0dGYVdWbV91Q09KaHpVVzVWZGlNOEVKZGdDYmZyYjJMbXZxNnFBYkFLNzVhT1hxN0lYOHJDS044ZjN5aHFBMlZya2ZaNV9VNW14S2FpYUVrTDVkNmwzdDRHbE1STEVjMVBoSTVmZ2dwSUFlZjdfSFpzNjV5OEhPTl9zeE1sQXl2SjdqdHRPOGFNc2NaRHVtNFJ2a1EzV3kxdVB5aHBndDVNdGFOVkJTMUZTLUJuNGpTMkdnTlotcE9uUlQ4YWluUk9wZERBa3dzUmR0N204Y3l6bzN1YnhDRXpkbFHSAYcCQVVfeXFMTjAyeE1idFVseWFlWjFXNmV4aDlEdGw1WlZaT3dXbndFdG9VRjlWYk1mVDBjVUphRjJTTmIwTS05MWZPNHRRWmJ1aGlBTHZIMXVSenlLTlRnOTlHNEc3ZVVtZnE1V25maTRjd3ZpM3NPX2tXVDFQd1lPZ0tIMHhQSWNsOTg5UmEwbWJsQjBIbVVQTmx0b1pjWFlma1p3WlYxcU5HQXAxeE5ud2dPSFBhZnRGT0xuc1Y5bUNZVGhNVjlMY19HVTBWTmZoNnRIX3dfU2ZHa3VxOUlhWmdhUG16VlhvNHVfbTBsSEpFT29vX2F5RU9QcW1XWW5ibFJnb01nV0dqcmhuVlk?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Business Today on 2026-12-28. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:IREDA - Name: Indian Renewable Energy Development Agency Ltd (LTP: ₹114.16)
+### Ticker: NSE:IREDA - Name: Indian Renewable Energy Development Agency Ltd (LTP: ₹113.87)
+
+**A. News Summary:**
+- **Headline:** Indian Renewable Energy Development Agency Ltd - 544026 - Announcement under Regulation 30 (LODR)-Change in Directorate
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6e6081a7-7d0c-4b4f-b7cc-f8f5837bf15f.pdf)
+- **Importance Score:** **9/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 544026.
+- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
+
+**A. News Summary:**
+- **Headline:** IREDA Launches IGGEFIL Website at GIFT City
+- **Category:** `Capex & Expansion`
+- **Date:** 2027-01-01 | **Source:** [Rediff MoneyWiz](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0Z4MWU2cDZ1elFpZWY2SVJQRTNkajkxbHFDYXlJMTVILUtySzNzRGNwVEdpdDA4STRDc1ZMbEl4Nm9yeWtjLVJBRmRkSFJKWGNxdHRGOUotekltVmhZMVE5V09pSl9zdzFLMS16RnFYWERKWFR3SC1YNV9JMjRLTlVJeE9EWC1ldWVvOU9HT0xIcDRYSzZtbVdSVdIBoAFBVV95cUxQc0N4MUdqazljaXdPbGkxRFVkRFFvOHVJalhsbFRjMWtCVFJENGxnSXU2UUs3Smo1MlBOdllReEtENHNrby1KUVlsNDdEdVZZRklQMTYzOEpyNUFOVGszRHV2U2wzNXRZcXRTcFhXWGp5djBZb0FKMXVDMzdmWVQ2b1dkRjJtcmRqZHh1anphR29Sdlh0cWhESHZGcm1WU3ZV?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Rediff MoneyWiz on 2027-01-01. Corporate development in Capex & Expansion.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** IREDA shares rise 4% today after 15% fall in 2026 | What's behind the rally? Check target price, stop-loss, returns
@@ -661,7 +669,7 @@
 
 ---
 
-### Ticker: NSE:ITC - Name: ITC Ltd (LTP: ₹296.3)
+### Ticker: NSE:ITC - Name: ITC Ltd (LTP: ₹297.25)
 
 **A. News Summary:**
 - **Headline:** Itc Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends
@@ -689,7 +697,7 @@
 
 ---
 
-### Ticker: NSE:JIOFIN - Name: Jio Financial Services Limited (LTP: ₹199.89)
+### Ticker: NSE:JIOFIN - Name: Jio Financial Services Limited (LTP: ₹201.34)
 
 **A. News Summary:**
 - **Headline:** Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?
@@ -716,6 +724,22 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
+- **Headline:** Jio Financial Services and @Allianz have received IRDAI approval to enter India’s general insurance market through their 50:50 joint venture, Jio Allianz. The two partners have already invested ₹640.1 Cr in the venture, with each contributing ₹320.05 Cr. The
+- **Category:** `Corporate Action & M&A`
+- **Date:** 2026-12-30 | **Source:** [X](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YLXZlT05leVdLVm5LLWsxTXpfdUJhMEk4VmlHRk5HQkkxSmJpOVI4aGc3bmVsaXhEZTl1VnNRTlZoRVpmNDlZcFpuWGJ6WXY4anNnZmlTaFc3aV9zVzV2SnRIOGY?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by X on 2026-12-30. Corporate development in Corporate Action & M&A.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Shares of Jio Financial Services slide nearly 4% on Wednesday after the Reliance Group company confirmed a cyber incident at its subsidiary Jio Payments Bank, adding to the long list of institutions facing cyberattacks in recent days. Read more here https://t.
+- **Category:** `Corporate Action & M&A`
+- **Date:** 2026-12-30 | **Source:** [X](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfQjdJTm9QWGFhdm9WcHE2R1Q3MmxGdlhmYmJvVFkxcU9zMHo1VGQ5YXFSZjhSMlJQVmk1NVNVdjBTWnNnX3V0a005blhyVzJGeXh3RVRoeE5DSXR1VGRr?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by X on 2026-12-30. Corporate development in Corporate Action & M&A.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** Jio Financial, Allianz get IRDAI nod to launch general insurance business in India
 - **Category:** `Capex & Expansion`
 - **Date:** 2026-12-29 | **Source:** [Business Today](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYWFnaTlQNEt5dFJxNldEMHBpNmdvUUdDb2lRWHo3d1A2X29lS1BCUG5Qb2dyMS1fV29rZEdkYURtaWxHdGRXX1JSZXlxeXV0TGxkOEhOd2hHa24tdTRMSnJHaVUyNHVwSlZQNFVFSnROWWpuVVZKWGdfR09kM2lKZnNKbHJUbkFJMHJCR0EwMnJFV2dKeFY5S2g5b1NyMF9rdXlGQUdMNzJjWV83TmNvOTlwVTUyekhvbVR0YVByZmFKNXBjLU1XUEhuYTM0MXQ2SWhOUm9seEE5TU1sUVJVVnNFaUpSZ9IB6wFBVV95cUxPWkFVTUZZaVpxM3N5bHFITEduZGJiR1lScDVVSEFoQ3pNRmw0U2p2VllrM3hxSWVJNlBpeFY2UWlVa3JNTWxrSnEzUUFjWWRtUjhkWDJjMG80bUhhWE9Fa1pRam1wR1VEekJIU0wzdFFFd3FiUGVNd2RQb19fSzJSVjA0MkVlaGJFNFVCbEM0U1VMWjZWam42YzB2d3R6ZWxPVjkzZ0ROTXMzbnRUZy1yQW1iTGt3aHFScVVHa3RSM1BOV0dtcUlrdm1NWE11MnQtVTg5a3k5YWJPa0VsQmRrLTRibEtpalJfd1Zv?oc=5)
@@ -723,23 +747,15 @@
 - **Short-Term Impact:** Reported by Business Today on 2026-12-29. Corporate development in Capex & Expansion.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Jio Financial- Allianz JV gets IRDAI nod to commence general insurance business
-- **Category:** `Corporate Action & M&A`
-- **Date:** 2026-12-29 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFhoTU1GVzhqb29zb2FQZ2txMDRURWktY3U3d3ZZemYzbHNHUzY2RXdsYml0Tm54RjdyakUwQ20yUHViV0tiTEY3blRyVHhnNG15b3c0eGtkbDNGRllBdEZja3hsc0otMDZWUGRUVDQ4VlNnN05GUmJ6VHlUbGhVT0xGQ3RTN3hpS1lrQm03aTM1YnJYUFNrb01JS1ZSbUN4dG1UZG1aQ1RmUEhwcDY4eVY2QnlRVlo1cGxLOXg1QnFlMENBbUtLUk1wdzZ6WEV20gHWAUFVX3lxTE1remxPN29aTHM3VU5IeXBNUUxRbjFBY3RTZlNDRmFSeU1wVjJxNnEyWjBiVkFmbEZGb2dNZGpmc3pDdFdxcEJXM0lRclRWcUVvcDk5XzcxeURTVWpjRVdXdUluNS10TVJTNXFmTVFObHBNU0dhb04za1dIeEpydERGSnFoeU9lUEdlYUpLeDJvNmx6NXFwNW1JbDV5WTFuTFAtZUVjTGpwaVY1Y0h3SXpNVU02UjNzNTJaMnhRSlVBMkVtZ2pzMTU1Y1BESFRnTlVsbW1DOFE?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by CNBC TV18 on 2026-12-29. Corporate development in Corporate Action & M&A.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+---
+
+### Ticker: NSE:LIKHITHA - Name: Likhitha Infrastructure Ltd (LTP: ₹173.98)
+
+> **News Status:** No direct company news reported in the last 7 days (2026-12-26 to 2027-01-02). Stale developments older than 1 week are automatically purged.
 
 ---
 
-### Ticker: NSE:LIKHITHA - Name: Likhitha Infrastructure Ltd (LTP: ₹173.05)
-
-> **News Status:** No direct company news reported in the last 7 days (2026-12-25 to 2027-01-01). Stale developments older than 1 week are automatically purged.
-
----
-
-### Ticker: NSE:NHPC - Name: NHPC Ltd (LTP: ₹77.5)
+### Ticker: NSE:NHPC - Name: NHPC Ltd (LTP: ₹76.73)
 
 **A. News Summary:**
 - **Headline:** NHPC Ltd - 533098 - Announcement under Regulation 30 (LODR)-Change in Management
@@ -768,7 +784,7 @@
 **A. News Summary:**
 - **Headline:** NHPC Executive Director Sandeep Batra retires on December 31 https://t.co/U3a2JST6Qt NHPC Limited
 - **Category:** `Management & Strategy`
-- **Date:** 2026-12-31 | **Source:** [X](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ITW1OanZYLXVQUy01LVAxWVplQ1U3eVUtQ3pKVUxUbUxsS0U3cFdzUU1hdWxMdXdFRExaR1Znal9meXVCU0ZGWVB1WFZQSVpmOVVjaWRoZm1SdnVodE9keDZtRXRjX1F1ZXRj?oc=5)
+- **Date:** 2026-12-31 | **Source:** [X](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uMTJrYzFkQV9UMy1xRk9QM1FhYW5WYW5GM1RZQktMa0tzT3JfZUZWUkVTeE9mcDQzVXROMDVUWG1UV3NfSXhGbERrWTFjQ1l4ekstbl9lZHowckcwX3FXRQ?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by X on 2026-12-31. Corporate development in Management & Strategy.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
@@ -782,16 +798,16 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** HEG Advanced Materials Unit Secures ₹25.76 Crore BESS Contract For NHPC Karnataka Project
+- **Headline:** Replus Engitech Secures ₹25.76-Crore BESS Contract for NHPC Project in Karnataka
 - **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-30 | **Source:** [Sahi](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUZGdDVMenBnQ2xhbHpxYUhKbmtJeWk3VGZvLXFpUGQxZS1sbk9WZnozZ2Q4cVlUM2lpcWxFUkI1OW9iSVZtc1U4eDI2QVpWVmFIc1Z4YVBqRXRMdHl4aFo5ZjFzQWY0anpfcmhRRDF5TWFkcy1LLTR5dTFjWDY0dG5OcEJJLTE0VGozQ1QwM3FfbnRXZFItdl9QWG54WGt6WjlZRGZRUnQwUklRMzk4SUNxOVA?oc=5)
+- **Date:** 2026-12-30 | **Source:** [Autocar Professional](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1lyejB6Wi1yRWRYdXdoLXFqMUo3TFp6bV9KZGVJMk9YNXYtcVNqcWR3bTRvVGdXLXAxTjNFUDljZC1OYUg1WEE0bTQtMVZ5UFlWT3hlZDVuLWdyU1czT3ktOVNKZmJYZUcwTGFxdE1fdDVxcVNKLUJOQkhwcTFEVU1OQVQ1SDVwZi05SGtVUWl2eFoycmJmWjlTazBSZEJXLTZRWnpDWlB3VHVtY2x5WFJrYnVldm9vRHpJ0gHDAUFVX3lxTFB0Qlo5MlNZM2hKM1dPck1TcTdIOW5jb3JFYm1pYVJGSWpxYW1QU2hwaTJ4b1BLdW1tYm9IYjRVQkdNakw3S3RHbW1felB1QlRXRjNidWZ4YWlZY3BtYzhiNTE0T28zQkRkdkpWMnpFUXdFdmpTVEZYSG56cWNjOE5MVk1TY2pwMXRZRnlmemdneHJiM010VjJLUkREeW5ycWwtY25MRmF3LUZ1emFOMGk3NjVRczFCR1Y3OGl6eUM5RWtScw?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Sahi on 2026-12-30. Corporate development in Order Inflows & Contracts.
+- **Short-Term Impact:** Reported by Autocar Professional on 2026-12-30. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
 
-### Ticker: NSE:OLECTRA - Name: Olectra Greentech Ltd (LTP: ₹955.1)
+### Ticker: NSE:OLECTRA - Name: Olectra Greentech Ltd (LTP: ₹980.35)
 
 **A. News Summary:**
 - **Headline:** Olectra Greentech targets 16-18% margin after ₹800 crore BMTC order: MD Mahesh Babu
@@ -843,7 +859,7 @@
 
 ---
 
-### Ticker: NSE:ORIENTTECH - Name: Orient Technologies Limited (LTP: ₹177.33)
+### Ticker: NSE:ORIENTTECH - Name: Orient Technologies Limited (LTP: ₹178.96)
 
 **A. News Summary:**
 - **Headline:** Orient Technologies IPO Videos: Watch Orient Technologies IPO News Video
@@ -887,15 +903,7 @@
 
 ---
 
-### Ticker: NSE:ORIRAIL - Name: Oriental Rail Infrastructure Ltd (LTP: ₹110.11)
-
-**A. News Summary:**
-- **Headline:** Oriental Rail Infrastructure Ltd announced that its wholly-owned subsidiary, Oriental Foundry Private Limited, secured an order 🤝 worth ₹𝟰.𝟳𝟴 𝗖𝗿 from the Ministry of Railways.
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-28 | **Source:** [X](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaV0VyZEdJd21Wdzhia1Q5SXBIMG5LWGtoU1BuaVFUc0k3am5YdkZHckFzbktYOC1OMllZM2h0TzdhdEdvMHZQVDFZenFENk0wS0dGaWlndmk3MHdOMVRLTA?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by X on 2026-12-28. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+### Ticker: NSE:ORIRAIL - Name: Oriental Rail Infrastructure Ltd (LTP: ₹109.64)
 
 **A. News Summary:**
 - **Headline:** 📦 Orderbook Update: Oriental Rail Infrastructure's subsidiary bags Rs. 4,78,28,272.50 contract from RDSO for SMART WAGON module | MCap 740.67 Cr - Wholly-owned subsidiary Oriental Foundry gets LoA from RDSO - Contract value: Rs. 4,78,28,272.50 -
@@ -911,6 +919,14 @@
 - **Date:** 2026-12-28 | **Source:** [Sahi](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGVHdE1nUTJJVkJzM0lvUmlwMWtGLWRHVWpUUjRwSy1MMy1PTDFOTUlYb3JFWFhOU2lLRjBEQnZVc04wbGpwOUxDeWxqVFhPRnplYjdFOWNxaEhrQ0NuenNtVDc5ZWdnSTZRRUR2TkpvZUpWbDlLS0FwMW01cFZRWkliOURzcGczS21IN2ExTTJxSzgwT2txSmVYYXF3eG4tTVM5dFVNeURSYkppTnFFU1VFQ3FBdw?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by Sahi on 2026-12-28. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Oriental Rail Infrastructure Ltd announced that its wholly-owned subsidiary, Oriental Foundry Private Limited, secured an order 🤝 worth ₹𝟰.𝟳𝟴 𝗖𝗿 from the Ministry of Railways.
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2026-12-28 | **Source:** [X](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaV0VyZEdJd21Wdzhia1Q5SXBIMG5LWGtoU1BuaVFUc0k3am5YdkZHckFzbktYOC1OMllZM2h0TzdhdEdvMHZQVDFZenFENk0wS0dGaWlndmk3MHdOMVRLTA?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by X on 2026-12-28. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
@@ -939,13 +955,13 @@
 
 ---
 
-### Ticker: NSE:PNGJL - Name: P N Gadgil Jewellers Ltd (LTP: ₹564.95)
+### Ticker: NSE:PNGJL - Name: P N Gadgil Jewellers Ltd (LTP: ₹572)
 
-> **News Status:** No direct company news reported in the last 7 days (2026-12-25 to 2027-01-01). Stale developments older than 1 week are automatically purged.
+> **News Status:** No direct company news reported in the last 7 days (2026-12-26 to 2027-01-02). Stale developments older than 1 week are automatically purged.
 
 ---
 
-### Ticker: NSE:POONAWALLA - Name: Poonawalla Fincorp Limited (LTP: ₹523)
+### Ticker: NSE:POONAWALLA - Name: Poonawalla Fincorp Limited (LTP: ₹528.05)
 
 **A. News Summary:**
 - **Headline:** Poonawalla Fincorp Ltd - 524000 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot
@@ -972,19 +988,19 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
+- **Headline:** GST on Processing Fee: What Poonawalla Fincorp Charges
+- **Category:** `Government Policy & Regulatory`
+- **Date:** 2026-12-30 | **Source:** [ClickPe](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84M0F6OVVJWUU0Rzl3OWFPa0pfVlliYzlCMG82WWlXcHh3Rmk1SXZCakJmRGdidlZIaG1velJkMlRJeEJ6dmVVTFd0dVdFY2V5WmhSazJkUmxZYllGaHd0c1gycXE?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by ClickPe on 2026-12-30. Corporate development in Government Policy & Regulatory.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
 - **Headline:** Why wait for the right moment when you can make every moment worth capturing? This New Year, make your celebrations bigger and bring home what you've always wanted with Poonawalla Fincorp Consumer Durable Loan. Just dream it and do it, kyunki '50
 - **Category:** `Order Inflows & Contracts`
 - **Date:** 2026-12-29 | **Source:** [X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUk1SMHl2d0wyRTRCaU94RnVHeFVCSnF4Yk1vdzRvTHh1bVpOaXAzcTdYaGwyWkU4QUpPeUxLb2NCYVFfdWNUbHZZa0RFdUNVVUdKM1JBcEMzYmFVTkFOUkt2SmdlWXM?oc=5)
 - **Importance Score:** **7/10** | **Sentiment:** Bullish
 - **Short-Term Impact:** Reported by X on 2026-12-29. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** @SaloniC10498 Hi, we understand the concern and would like to help. Please ask the loan account holder to write to us at Social.Support@poonawallafincorp.com along with their contact details for further assistance. Regards, Poonawalla Fincorp
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-26 | **Source:** [X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hTEJpci1wVUZja2Zmd1V3TnJQWUZOVjc1bmEwQ0tyeXU2WFRmZ3ZNdTkzUThHbkQ2UE5hbHJ2eXJOaG83dTBMbDhWcnE2b1VjRnEtZGM0UWVxQzhLLU5RUGdwQU1ZMGM?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by X on 2026-12-26. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
@@ -997,7 +1013,15 @@
 
 ---
 
-### Ticker: NSE:PPL - Name: Prakash Pipes Ltd (LTP: ₹185.38)
+### Ticker: NSE:PPL - Name: Prakash Pipes Ltd (LTP: ₹189.97)
+
+**A. News Summary:**
+- **Headline:** Prakash Pipes Ltd - 542684 - Announcement under Regulation 30 (LODR)-Newspaper Publication
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ed2221f-b583-400d-a2eb-8dc8503be1ab.pdf)
+- **Importance Score:** **9/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 542684.
+- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
 
 **A. News Summary:**
 - **Headline:** Prakash Pipes Shareholding Pattern: Promoter, FII & DII Holding
@@ -1009,7 +1033,23 @@
 
 ---
 
-### Ticker: NSE:RAILTEL - Name: RailTel Corporation of India Ltd (LTP: ₹211.81)
+### Ticker: NSE:RAILTEL - Name: RailTel Corporation of India Ltd (LTP: ₹213.33)
+
+**A. News Summary:**
+- **Headline:** RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Change in Directorate
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/db9c352a-badd-491c-bc0b-417669cee926.pdf)
+- **Importance Score:** **9/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 543265.
+- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
+
+**A. News Summary:**
+- **Headline:** RailTel Corporation of India secures Rs 27-cr order from Department of Posts
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2027-01-01 | **Source:** [Dailyhunt](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaHNjY3lkTmFlaWVCNW9ISW4tV0YxVTQzNjRHWW42N2NkcnFtLThsTGxzZnVVZk5OQVJBb2FzRDFHWm1ybFdVTHo2UzdmY09GRW5heWFzMFhZMFFSWHVqWkF1SzAwc2pOVDY5R202eVFJbnpTVTQwYmZHbFp4SXlZMWZvUVFvNnhYRDJZa285SWRhOVd3VkZpNFBEejVNSTdWcDhvdThIUmJMZXk2ZEhlaFlZNm5CYmZaOE5yaHhnSzN6RDRWSmZKcklaUGVubzVYMlJvb2drbkdsYXptTmVaQXdsTVZZZE1uTW9iQ2U5Unh3OW0zd2s0?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Dailyhunt on 2027-01-01. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order
@@ -1051,17 +1091,9 @@
 - **Short-Term Impact:** Reported by Dalal Street Investment Journal on 2026-12-26. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** RailTel bags Rs 40-cr order from Punjab and Haryana High Court
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-26 | **Source:** [Dailyhunt](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVDFELUo3MnY5RkRzRmgyOE95OUVMVkxwd3h4bFR2U2hiYXVJUTBpM2YxTTFqZXpqekdoNjdaWWRDMEIzYm1nMW5qQmVkYnU1d3FtWkd0RkdMUW0xYURXU2M1cUdsMG9KZzNRdWg0eDhPUHp5TFdrMUdCY3d5Q3RSd1RVY0Q2ZlNJNk5QdUZKWXlDSDU4cC1wWU90RnZxeTdBT3VsZ1BSa0hudGFMcjNBU0xfWGxOd1BPRy1UVVc3TFZZSV9DdXhLejJ6ZVE3Y2N6c2EtZDRITGtjOWVDc3lFTXFuaEs?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Dailyhunt on 2026-12-26. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:RELIANCE - Name: Reliance Industries Ltd (LTP: ₹1231)
+### Ticker: NSE:RELIANCE - Name: Reliance Industries Ltd (LTP: ₹1230.7)
 
 **A. News Summary:**
 - **Headline:** Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?
@@ -1073,7 +1105,47 @@
 
 ---
 
-### Ticker: NSE:SBIN - Name: State Bank of India (LTP: ₹1083)
+### Ticker: NSE:SBIN - Name: State Bank of India (LTP: ₹1070)
+
+**A. News Summary:**
+- **Headline:** State Bank of India - 500112 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/31f595a3-d0ea-4c43-a266-ad86559df62c.pdf)
+- **Importance Score:** **9/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 500112.
+- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
+
+**A. News Summary:**
+- **Headline:** State Bank of India - 500112 - Disclosure Under Regulation 30 Of SEBI (LODR) Regulations
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [BSE Official Filing (PDF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/9566508b-770c-4354-801a-a60d97301bab.pdf)
+- **Importance Score:** **9/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 500112.
+- **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
+
+**A. News Summary:**
+- **Headline:** SBI Pension Funds appoints Pankaj Kandwal as MD & CEO
+- **Category:** `Management & Strategy`
+- **Date:** 2027-01-01 | **Source:** [People Matters - HR News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObl9rdEdkUEdKTENvTXpIUHZZQ29CaWhrZGp6WUtPZnpSRkF1elJaLVpkd18xczY4bTRDamtTRllodXdwdmJMd1ZKaFV6d2tVZ04xMlgxd0dSSkNJdThkTzBhRllreEZGNkhYNW5DR2VPai1yY3NPcjFXbnl3MTZ6T3pGYmdVdjhsWVVoUHBwVkw3ZkhUZHZSYzRRR2QwNURZeGI2MUdPTjRkQQ?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by People Matters - HR News on 2027-01-01. Corporate development in Management & Strategy.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list
+- **Category:** `Government Policy & Regulatory`
+- **Date:** 2027-01-01 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMikAJBVV95cUxON1RGeXZXLVdTZHhmRmE3VHRCSmlCWWUyTmZMYy1uamcxZEQtLWg0d09YdUlwa2pMNHhkVEtoQXJCbGo1MW5mZUxabmU1OURSaTQ2R3R1TEc5VWc0SXA3Q1FMdG9DSFNkU29Sb1Z4QlhJUUloVFROWUZPOFk3UVVqNmFtUWZYM3FxMk5kQjV0UWpkSXhNeXU3SUxnSlpjb3l1bEdnQzA1d0xtdmV1cFIyMVRRY1EybGhMdUVDbDM2bjVTaWFsTk4yeEJaQ0p0TVVVTGR6U0dVaXM3RHdmRFpKTzJQME53dWxSWXFLWGZoOUtIeGZNWjE1b05USUVIenJhS1RPaVJWd0pUS0x5emxjQdIBlgJBVV95cUxPQUNld2NyVDctY2tfb09Sb1NsSFJJSURvOWxfekJkYVU2MEM4OXVNNE16UTFxZzdNY0doaWZwbFpJT0hUX1R5WXQwTVJjQk12QXNvUnVUdHJWdzNYcnFRR3U5NTVrT2dJcTc0enpPbG1ralg5eWNocE1yblU3ZEZFVm1MQ2dEbVZ1UXoyOWpBZ3JpeEV1MGF6WDFrVXdHaU8tUnktMHd3SFVSWmdpOW00c2JfbTFLSTVhQUVVYmFwWFFpdEt2OGtITHFoRmFkTXhHYXhWcVlPckdWSm91UEJoWk93emF0RGdKa3NCMUNYemZsUmZvbjBaenRJdGlQb0hNajh2YTk3Y2Z3Rmhvb2Z1TzRsMGVLUQ?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by Livemint on 2027-01-01. Corporate development in Government Policy & Regulatory.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** SBI, TVS Supply Chain Solutions face GST demands worth ₹491 crore across 7 states
+- **Category:** `Government Policy & Regulatory`
+- **Date:** 2027-01-01 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWW5saktScG9ueFlpelVBNk1keTBVVlBpS3NpZG5IM2wzbEtBS2tWUFRQdnZNalZVdV9maEotakRRV2hZX2l0MW5MTzhTaXZDT21wZGhsWWU3MlBSVWVselRVR0ZGZ0JPdHkxaU9NdFpiM0U4VkkwUFpOX0Q5Tm5pUHZJaFNlQVR4Q0RRR00wbGpfWjlBUEM5U1ZacDV3djlpSElrUnc3YzRTOE5WSlJwTVAtenZ5QUxEMFJ1MnlkcFAzamlobEHSAcsBQVVfeXFMT082dEw4WDJHaFhtSG9OWktuN191QTlPZl9sMzh0Yk5GaWxlU1lwSXNpanQ0aVlqX2U4Ml9UNTRFa1dHeG1ZUkJVRU5acVZPSU9NbDFYaVNhUG9HdjhPbnFKNmdQRUVZdlU3ZU1WNC1TN0RRWFV0dTFLVk9JTERMamhrdjVWOHJ1cG5nWGRNZTdXUWdjUjExVF9VbGdoMWlqeGxMUUo4MWhhemFHekYzckU3c0J4eHRUM0YycTMtdTR6SGF1Mzh4bWlXNFU?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by CNBC TV18 on 2027-01-01. Corporate development in Government Policy & Regulatory.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** SBI Pension Funds appoints Pankaj Kandwal as Managing Director & Chief Executive Officer
@@ -1099,33 +1171,9 @@
 - **Short-Term Impact:** Reported by Gujarat Samachar on 2026-12-31. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** SBI Pension Funds appoints Pankaj Kandwal as MD & CEO
-- **Category:** `Management & Strategy`
-- **Date:** 2026-12-31 | **Source:** [afaqs!](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlhJTW91N1JKY2dWWHJCYkNIX2lyNnJ1UXQ2dVRZQ3BsVnFGYk9ZQ1ZlSTRDd2Z1U0tYMnJPM1MtTDFkNU56Q1pLSnVBb2Y2YXVTR1JOODlKYnJjRGNTaHN4ZFkybTFGTDJwaHpncWF0SFJiLW43UEswTjQxRFowb2ZkanhOQS1EYjRzeEMwTTZXRENXMzc3SEMwYXljVlU?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by afaqs! on 2026-12-31. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** SBI Pension Funds names Pankaj Kandwal as MD & CEO
-- **Category:** `Management & Strategy`
-- **Date:** 2026-12-31 | **Source:** [Exchange4Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxOazkyMF9HbUprSk9FVVR0ZlJPTmFzS2VTU3JvYUUwUzdvUmljMDBSdVRiUk81RTdXUTRjQlFrQmFzRmM0X3lmR3o2MFpzSXRfcnpkUWRoVUgyZmdiaDJUVnhOZkJnbUZMMFAwbzhEQnFnRFNYcFllR1FQc2NWV2IxM2FXUl9ENHYzemdDT0tKamRvaXlRTGJXZzEyc1NhU2IzRURsaVMyTEFjNFVSdnBUMmFB?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Exchange4Media on 2026-12-31. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** SBI Pension Funds appoints Shri Pankaj Kandwal as Managing Director & Chief Executive Officer
-- **Category:** `Management & Strategy`
-- **Date:** 2026-12-31 | **Source:** [ETHRWorld](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONm5aemhNeW96Q2J2TmpXODE5VTJTX2RUdzRqbXk5N3lpSWpCWlN4Q3N4N0VCb3JPYnlVMnZMM2xIVV9ZMHVxMzZTanBkU203S1g5dDhPTXJjTVFtNkd1c1pUNXl6ajFEejlTSkF4Z0VjVHFJUW92OE9WUE5nVlozWjlNT1EyNDlCLVZXa0d3VHMzcDRmVjFGTHctSHdydVJ4akRhLUtiOTNuV01HU2V2bmV1OV94Z0hLaWl1MU1FSWV0TnM5THpmWEtNUkd1dlFOMkZ0anVOWi1hM25kQXJzN1F6alpaMVJod2Rz0gHwAUFVX3lxTE1vN0Y4UlMxZThBVlg2SUlkOWlzY05SZ1lGZUY5N1IzUkVSVDRjMFc0R1BmU2N4eEZVZGg3VmRpdG9TWFlfOWg3MERmb3FRLXZ1ZlVMaDViRXZRRTM5Vlg3MmtRUnQ4UWV6Y3pMcDRiUUhzWjhoZEYyMl9kQy1tcUtZWW82Q3E3Q0NGejUtV0VTMWhUNDltMGdaVTBLZXVkbi1qdUNVamdOWkwwT2hITU9uOVQxeEVzYjFqYWU3bEF1d0dweno4ZXllYXVHT3A2TV9ycFFOUGFselZJZVB6OGxhQktvUmtJLXJUd3RhTnN4Mg?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by ETHRWorld on 2026-12-31. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:SJVN - Name: SJVN Ltd (LTP: ₹57.52)
+### Ticker: NSE:SJVN - Name: SJVN Ltd (LTP: ₹57.21)
 
 **A. News Summary:**
 - **Headline:** Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN
@@ -1153,7 +1201,15 @@
 
 ---
 
-### Ticker: NSE:SKIPPER - Name: Skipper Ltd (LTP: ₹477.15)
+### Ticker: NSE:SKIPPER - Name: Skipper Ltd (LTP: ₹485.15)
+
+**A. News Summary:**
+- **Headline:** Skipper Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends
+- **Category:** `Financial Performance & Results`
+- **Date:** 2026-12-31 | **Source:** [BSE India](https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2U5ZHRfMVlwZEN0OEtMOUlDMm1FdFg5cHhhNDhmSWJLR3A2VUZVQ3pIbFpPbU4wRzRjT1pOZ3NIc2RNNXZlcHZnVlVxYWZOWjVlMzlDbF9Cd2dsdjBNYUd2S3JCdW9fVktRR0ZmRjlIVEhpd1F4RS15d0RjNEJmcWx4bzZiVVRrUkxPTW8zNzltMjBBdUh5cU1uSQ?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by BSE India on 2026-12-31. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Skipper Limited GST Demand Order Dec 2026 | NSE:SKIPPER
@@ -1163,25 +1219,33 @@
 - **Short-Term Impact:** Reported by Kalkine India on 2026-12-30. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Skipper Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-25 | **Source:** [BSE India](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjhVbTR5dnJvNGlfVmdiQmVMejlKbFBfZVh2OTNLUWxLUkpESGRxcEh0Q3kyZVBNamhNaTVUQlBZcW51eF9uWDBDeFhqSGIxdWdjU2RWa0NZT3VZQjRYLVBxaGZJYnZBT0NKbWJma2t2OUlxWmF6cXRpYURUVFVfMldOSEI0ZndhYlB6OENuaDZqQQ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by BSE India on 2026-12-25. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Skipper Ltd Bulk Deals, Skipper Block Deals
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-25 | **Source:** [BSE India](https://news.google.com/rss/articles/CBMijwFBVV95cUxOR1Nhc3RfR1lHUHFxRVJ0VUdZYWVFZkIyYXpDMko4X0RraGVjOGZ5YXBjZGpCdE1JeXpqakk0b2dLZ2JIQndHSWpRZkd0bGM3N2xtTmhLc1otQWdLT3hZMGJKZzVHbXpnNjJBUzIwdlNsQ0pncG9aM1hNd3ZJaElkWm5IU2VrbkdHMmg5VlZjZw?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by BSE India on 2026-12-25. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:SWSOLAR - Name: Sterling and Wilson Renewable Energy Ltd (LTP: ₹142.35)
+### Ticker: NSE:SWSOLAR - Name: Sterling and Wilson Renewable Energy Ltd (LTP: ₹145.64)
+
+**A. News Summary:**
+- **Headline:** STERLING AND WILSON RENEWABLE ENERGY | India's Sterling and Wilson rises on $141 mln order win
+- **Category:** `Order Inflows & Contracts`
+- **Date:** 2027-01-01 | **Source:** [Stockopedia](https://news.google.com/rss/articles/CBMinAJBVV95cUxQRG9Bc3pab0pxeXZ2SWk2Mmt1TWhCZXh3WmtZQm84QWtTNURfOC1fUE9HT3FHY2d0Q2tHdFNRQ195SXFiTEZkanhTM3lkeW5qU1BKTUdvM1FwbUIxRmdsV2dJeFVNOXJtWlU0eGswelBaa3NsM2pyNF9XUUZxak0tRHB2YjZQMWNWbzBMUlhUdldmNHdUS1B6bVNKdllpRVdxV21Lc1Yta1ExNnhUSlRGWGJDNmp3UHpqUFZWWktBZjlvVHFsNVNuUFY5aGNhOFhYZVFaWkNFZG54VVM0NXE0WENGQlFJR2czbTFETmJST2ZLb0FkeXo1eEZLQW84cEh2YVBHZVE3dHhWeExmeEdld01zLWhSam5zWXBoZg?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Stockopedia on 2027-01-01. Corporate development in Order Inflows & Contracts.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** India's Sterling and Wilson rises on receiving $9 mln under indemnity agreement
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [Stockopedia](https://news.google.com/rss/articles/CBMivAJBVV95cUxPTEROb3VWSzBqS0ZiYjhiMFZ6OW45TmtwcWl3SkVRcG1pTkxsaE5MYl9qRXR0ZXAtVGZHWTBKU1ZxZFRWTzVLbGJPWm9sZnlrRmRvWTAwSFNMaVhNcUxjQzloWGNxemJLMFNicW5KUTJ6Z1d2THBPRmFiTkNZUWVCeUZxNU1VU1FMdDd4MVpSWGs5Tk1tdFlpSzVuVGdsdk9xQjcxa21ackd3VGttOEZqQ0ZkNnEzTFpUdFRDTUkzOEtVcGNvN3lUOE50TDRPRlFDZWVadkduOUtxNGd6OUhtd0VQN293R2Q1U2xndllhY2hVcWE4REdxSWxiNTFxSkJZb3YzRDhER2lGazZuUHRBM2h6bWZGVmFvanZCRVRWNGJyd2t6VWhKZG9TZDdFVTRmTXJ0dEJzYU9mV0hS?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by Stockopedia on 2027-01-01. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Sterling and Wilson Renewable Energy (SWSOLAR:NSE) Q2 2026 Earnings Call Transcript and Summary
+- **Category:** `Financial Performance & Results`
+- **Date:** 2027-01-01 | **Source:** [gloom.sh](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FNnpIQU1NREphc1hxVzNaclZDOGNZRTVyVDFROE10NUFKQkJTUGktb25zMHlxLUtjRFJxLWVjLWNnVWUwZ25JVXpxRjRTejYwOFc4UlUyRjZpdWY2TFhjdFNOOHBlQQ?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by gloom.sh on 2027-01-01. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** India's Sterling and Wilson rises on order wins worth 10.80 bln rupees
@@ -1207,33 +1271,9 @@
 - **Short-Term Impact:** Reported by Projects Today on 2026-12-30. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Sterling And Wilson Wins Rs 2,520 Cr Renewable Energy Orders
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-29 | **Source:** [TradingView](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcEV4N1Zta21HZWowWF9lRm5uUC1pM0N2QmRUb0h5M0I2akpOYzBIYmZIbnhheUdUdG8xOGJCXzAxMHVibG5ISzJmZVQwT2lpYURkdkxKVUFqTFZtekRlMGxfcFE4ZjYtV2RUSHMwVVVXckZ4QVJwWmpmZlZFaGRWbUtaN3A2MVU3RlpHODZCTE5Yb0lTX0NiOF9ZLWV3MW5ZaXhza0RpeHlaX05aUklOOVFUN2NibUxo?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by TradingView on 2026-12-29. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Order rush: BEL, Sterling & Wilson & 4 companies bag over ₹11,000-cr deals
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-26 | **Source:** [The Financial Express](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUtJNVZPNzBuREFTeU5KclIzaEFSNkRFS2gzbG94RnhKVDJPREhDSTRUeDFBNVFUQkZCNDEtRW1vaVZRU3pxZGFLZnJmcXZnRnREV1dSM1RlSEp3dmNoX0RjMFUtdzdZZzN1NzB0VEF5RkZJaXNGQTVERlJnYzBsRFotVWRnWXhDOHo3WjFKcnhjV3ZpMUp2b1V6d1lqbEd2N3FqMmR6bDZMTUtKRTNaMUg4V2vSAbsBQVVfeXFMTmdSRkI0eTFlb3F6RTExZFlHRUxmdk1FSDB0bmxTM2pGY3h6U3VvV29hZEdIQW96WENydUZYTDV0dnV3Nmplbk1NcHc2b1ktc3g2Z0RaNU1ScTlGTWhvVlk2NzVqazlwX0oyeHZmRHpjTngtYVlqMkVQaS0tUl84SXBHSVM3M0o2YXhyV3Y1a1FSS0ZvdDNHRU1fWDV3WWttQnVsZHpZZnhLWW9FcW1tdGdjQ0Rzb3RGNEg0bw?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by The Financial Express on 2026-12-26. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Sterling And Wilson Renewable Energy Receives Full ₹128.08 Crore Indemnity Claim From Shapoorji Pallonji
-- **Category:** `Government Policy & Regulatory`
-- **Date:** 2026-12-25 | **Source:** [Sahi](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOalVESFliNUY5X0xUbkdWalNRLXdkeEhMUnhLa2FpdW9ZX2piRUc2Y2w4OXpmNEF5Yk9CMUNXd1hwby1sdWVRT2Rybkx4OHBWMHBDU3E0THlwUlRsRU5MS3FpXzl1bGlQZUVrdnJQckpmZk5CNXAzamFDVm53VWxhaGxWbUlPa3d6Vm0tUVdFY0RFM1BUTUVOeWpGd05hLTZSRnBCaFV3Q1VVd1FGb1lYZ0wwRDgwTkwwVHdyd2VPQTV2RlBoY0xvbQ?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Sahi on 2026-12-25. Corporate development in Government Policy & Regulatory.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:TATAPOWER - Name: Tata Power Company Ltd (LTP: ₹321)
+### Ticker: NSE:TATAPOWER - Name: Tata Power Company Ltd (LTP: ₹324.75)
 
 **A. News Summary:**
 - **Headline:** Public EV charging profitable at 12-13% utilisation: Tata Power CEO
@@ -1275,17 +1315,9 @@
 - **Short-Term Impact:** Reported by The Economic Times on 2026-12-26. Corporate development in Capex & Expansion.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** India extends order for Tata Power's Mundra plant to run at full capacity until May 2027
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-25 | **Source:** [Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Reuters on 2026-12-25. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:TATATECH - Name: Tata Technologies Ltd (LTP: ₹657.9)
+### Ticker: NSE:TATATECH - Name: Tata Technologies Ltd (LTP: ₹658.1)
 
 **A. News Summary:**
 - **Headline:** VTU and Tata technologies sign MoU to establish skill centre in Kanakapura
@@ -1297,7 +1329,15 @@
 
 ---
 
-### Ticker: NSE:TCS - Name: Tata Consultancy Services Limited (LTP: ₹2518.9)
+### Ticker: NSE:TCS - Name: Tata Consultancy Services Limited (LTP: ₹2506)
+
+**A. News Summary:**
+- **Headline:** Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates
+- **Category:** `Corporate Action & M&A`
+- **Date:** 2027-01-01 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMijwJBVV95cUxOemJRWHMtZDZldWF1a3RfUndESUd2ODAwbzVTbG1PVWYzTF9CcUdJU1JRRXJ2Q2hTVGU3bG5yaHVpdDR6cXFBRGEwZGZWcE5jenVMYnRYNXZGN0V4Tkx5MVhuNXRIMWYzYUlaYTlXVm9vRkFrQWNtZ3otZnZBWEdqaUFqQzJ3MUFBVTdRSFppS3UyenBXUnRFd2ZBdUZxQUhQazlHMG5jS2lBV3BRZGFDRm01M2xwd3B3Y3NjcW84MzNRWjhVZEtMRTFvd1dld3l6NDFiNF9qQ0UxRDVTYVpXTlVtVXhRMVVJa3NXMVZ2X1BIdWZoLUw4aHQ2NEhjZVIyandVVGhxUjZxVXdQNDlz0gGUAkFVX3lxTE9BVmlUa1k4VG5IUVYySURMNlV3S3RNdlV3d2cxLVhNTUdZLXh4V3VJRXBtd3ZVa1lEaktjUVQ2M2dOVzRrYzMtdXdDTHNBcGU3bjkwSUlwa2ROb203Y3djNG15MkoxSXlLQUo0UERFQkR5OENZMDZvbG9xdDc5Y2EyQUdZYzl3UVJzTkRMZS1rcnVna19RTlljbFlaZHRtaVk0dVdocTYyOVlYWFpCaEZ1MXZNUUwxUEM2dkc5S0tubHJiQmx3QnBqd2Q3SEFyREdKaFA2MGpaUmlLNU9HRnZsdmt1bGpuQUNIa1dZOURXUG5pZkJNSnVfWjNLc2JZZWRrUlh3WWhzdXRjLXBjT3Rkb2NWYQ?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Livemint on 2027-01-01. Corporate development in Corporate Action & M&A.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Dividend alert: TCS to IRCTC, record dates coming up for 3 stocks – Check details
@@ -1308,19 +1348,19 @@
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
-- **Headline:** Infosys discloses $1 billion cybersecurity revenue, outpaces rival TCS
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-31 | **Source:** [The Economic Times](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFkxaWxDcHF1VHE1LXc5MmVEcGpXX1pzMTlWT2NMYU96NXlLZURNYVJyR0kyc3hybE8wR2NpWEI5bU9YOHRnVG8zQ3lRSGV5UlpDWWZjVXVudFBWS1dpTnJ5ZHhjNFZ6N0I3MEUwU2p0aVB1WVhWR1NZUTFUTXNycFRYX3lRZmVTTzZmSkhwbUp4ZldSSFRnaDZDV3kxa09LUkgtUlhZY1pIXzlEcTByajhnUjZTYnJoMTNwMFN0OEtFbjBJREdkTWJwX3RKd20waV8tVkVBMXB2LWpo0gHiAUFVX3lxTFB0a1hKSGpIM3dVLWtvY2lIVk5BRGJ2VFNLdnNnYmhZLWNvOU1ZR21FQ2p5em8wallNdzZYSlRGcHdIYlowSHU4S1hQTnRVdDd0YnUzS0YxeHZYS00xQUVWWDBDbkw1eVRZRG43M1AzRXFCMDhJdWVBYlhfSEk0LS1hcTZhdjI5NktDWnpQTF9BeDdaNm1EVE9EV3Y5VUJhWVVYaXZDNVhyTWxMb01lNXUyQkQ3OU04Umo5U2hKa3J3Sk1rbkpnYmFleXR1Y3ZtaGUwODV3Ym1QdWVvWUk2dzlodnc?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by The Economic Times on 2026-12-31. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
 - **Headline:** TCS shares gain 3% ahead of Jan 12 results
 - **Category:** `Financial Performance & Results`
 - **Date:** 2026-12-31 | **Source:** [BusinessLine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckpuSHZOZFNsVEhvYnRKTEt3TmdZSklQdGFDMGJhOHZCcnl0UXNFT1ozMXRqRjNibHZOYmdJV3REdV9xMXBxYlVRRmNvQnN1d1ZkdDJ6OUZHaURIZ3FqVm9VVk1hQVFYQW1TZkZvVXFDbE81RE1Sdm1LSzFkcGw3ZGVoRW9ZVi03ak5MZi1LbG13RDY0elVNODA3dVl0dlBiS1RBSGcxQi13M0tTeEU5NUV0NXd6TlRrUDZNdDFNLUNCQdIByAFBVV95cUxQNmxSTGJtNVg5LVdXVkhidGtnakJFUW1RZjZ4SjdITW1DaEtUcDV3RmlWa2lXb041N2lVdzBVMXdIRlN2dUZKYUZCQUFMOTZwaWc3MU51MHlNYTY0TjBIQlhndDlOZDU5VEFBNWxhYURuc2tHNkdIZDE0R2ozc3VvdW5wNW9HNTFBRUxfcm01QTdmWDdzYnE0ajdxN3dOd2dpbDBrVnp4aEkwTi1JTVhUV2VacHgwa3ZZVG5xOEFidG5HZ3NTWm11NQ?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by BusinessLine on 2026-12-31. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Infosys discloses $1 billion cybersecurity revenue, outpaces rival TCS
+- **Category:** `Financial Performance & Results`
+- **Date:** 2026-12-31 | **Source:** [The Economic Times](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFkxaWxDcHF1VHE1LXc5MmVEcGpXX1pzMTlWT2NMYU96NXlLZURNYVJyR0kyc3hybE8wR2NpWEI5bU9YOHRnVG8zQ3lRSGV5UlpDWWZjVXVudFBWS1dpTnJ5ZHhjNFZ6N0I3MEUwU2p0aVB1WVhWR1NZUTFUTXNycFRYX3lRZmVTTzZmSkhwbUp4ZldSSFRnaDZDV3kxa09LUkgtUlhZY1pIXzlEcTByajhnUjZTYnJoMTNwMFN0OEtFbjBJREdkTWJwX3RKd20waV8tVkVBMXB2LWpo0gHiAUFVX3lxTFB0a1hKSGpIM3dVLWtvY2lIVk5BRGJ2VFNLdnNnYmhZLWNvOU1ZR21FQ2p5em8wallNdzZYSlRGcHdIYlowSHU4S1hQTnRVdDd0YnUzS0YxeHZYS00xQUVWWDBDbkw1eVRZRG43M1AzRXFCMDhJdWVBYlhfSEk0LS1hcTZhdjI5NktDWnpQTF9BeDdaNm1EVE9EV3Y5VUJhWVVYaXZDNVhyTWxMb01lNXUyQkQ3OU04Umo5U2hKa3J3Sk1rbkpnYmFleXR1Y3ZtaGUwODV3Ym1QdWVvWUk2dzlodnc?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by The Economic Times on 2026-12-31. Corporate development in Financial Performance & Results.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
@@ -1339,17 +1379,17 @@
 - **Short-Term Impact:** Reported by Livemint on 2026-12-29. Corporate development in Strategic Corporate News.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs
-- **Category:** `Strategic Corporate News`
-- **Date:** 2026-12-28 | **Source:** [Business Standard](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZjFjalV5WHE3TkVrTVhQNDNGZktMeEIydy14S0cwd0lvZkp6eVBqUjhUekkwZHNicHBjN24wY001eERrTi12VzdCRFVCUEhrcUp1YVR2S2JXSzJqRnZPdl95bTB6RDBhQjMxd0Mwa2tEeWMyWXlVY0Uydk4yWGVfSVRIQ3hZYmZqT3JSQk50bEVUcy1ZbTNIRjNrcVNGYVhHcU9vanpJbG1GLURpSklmNWtvemNfek9KcjdJRnVRV0hzTmZ6M1ZNdjdmTHhlRFHSAdQBQVVfeXFMTzljWlgzcTFfcXliOGxKUmo2WVloUHVUVXpZUTg5Tm1OeG1DaXJuci1TbG9UYmlUemZ6eUdvRDFhdHo0Rkl3bGxudTRXbzFsUnNVSHNFNlJkS01fUVl5M1F0S2lFcVJ3eHJNLWtEQVJZeV9zY1NXQk9CV0dEUS1lODRzTFVTNnh2QjE1dV9GQTdfM0V1Q1E4UU9JczRsSVdNc1BOMUZDT1BJNk9IZDBpbDAtdW9TRm82RHFuckVsMlZYVzk5dk1kdEhoV0NfQlE3aVVLOXU?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bearish
-- **Short-Term Impact:** Reported by Business Standard on 2026-12-28. Corporate development in Strategic Corporate News.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:TEMBO - Name: Tembo Global Industries Ltd (LTP: ₹51.55)
+### Ticker: NSE:TEMBO - Name: Tembo Global Industries Ltd (LTP: ₹51.02)
+
+**A. News Summary:**
+- **Headline:** Tembo Global result | PDF | Companies | Regulation
+- **Category:** `Financial Performance & Results`
+- **Date:** 2027-01-01 | **Source:** [Scribd](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRDluQ29hVHdYWEpySkl6Y1BvUDhKbEJ0NnVoQ2pEcWN5b0lnRzFFQkYwNmlLRGtoNmJIX0luZ3NJQUp2dG5KNXJ0ZzdacXhXWWFYakdILXhKX0VLeXpPZUF4Wk1EV0owXzA2OUlZTQ?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by Scribd on 2027-01-01. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Tembo Global Industries consolidated net profit rises 15.09% in the September 2026 quarter
@@ -1377,7 +1417,31 @@
 
 ---
 
-### Ticker: NSE:TITAGARH - Name: Titagarh Rail Systems Ltd (LTP: ₹722)
+### Ticker: NSE:TITAGARH - Name: Titagarh Rail Systems Ltd (LTP: ₹725.55)
+
+**A. News Summary:**
+- **Headline:** Ramkrishna Titagarh Rail Wheels commences commercial production at ₹2,181-crore Chennai facility
+- **Category:** `Capex & Expansion`
+- **Date:** 2027-01-01 | **Source:** [ET Auto](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSE9mT1VORHBkWDF4dEVKMWtUOXdOVDZrc2tEbUdRWFlsbml2TDU0TUhqTGVpZFZqUGJzSllZT1lmM3dMQnBONTJSTjBjeUpfVkE2ZXJzck5qV0NXdElXNjdRMl9hMWQ4RDJCeDVYZUdsVk0ycDdmSjlLbUVlaml5Vm5zWWRNSlRJN1pFOFVzMW1uUTFBeDhWbkJnZEs4S1ZqQWxFdTlLSFhBZ0MtblZVSHo5bFRGeW5uQmtWUWVHdWdreGI5TnVNVzNYZWVjSjM0RXBKRS0xQ2lCNE9MZXVCcExfNkN3N1dlMDBRWFNCYktXc3ZkTjZZV0VDWdIBgAJBVV95cUxQRkQzWTl1Y1ZvTDdHSDEtaTJadF9HZ3NKWTU5Tl9XeldsNTJYaWx3TWJRT3k4dTVuVnRPaWhLV25zTnRhcktteU9lRnRQRENfZVM1X1JCWU1pMjVJRkNfZFJyaUV5ZHFkTHk5a1ZQbm82X3Z5OUgwVnpBSDVZOERfazJhQ1Z4WFRHdXdmYnQ2LXZMSnhrYy16eU1jRldOZF9pQU5kTTV1dkhvUlNTQVkxcFl3YTFydzI1eUhpZC1sU3BUc04zeEIyZWtwNDkydTNCeWktczRDbkhNZ21kNTFRMzhycVRFcV9DWDNiT2tzNjFtWWhhYjRzRXBxMTg2bl9t?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by ET Auto on 2027-01-01. Corporate development in Capex & Expansion.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** #StockInNews | Ramkrishna Forgings' joint venture, Ramkrishna Titagarh Rail Wheels (RTRWL), commences commercial production of forged rail wheels at its Chennai facility from January 1, 2027. The Tiruvallur-based plant has an annual installed capacity
+- **Category:** `Corporate Action & M&A`
+- **Date:** 2027-01-01 | **Source:** [X](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyMk0yN1ktX1NPRENBSER2VUZkanlxSWgwTVJteEdJZUlZU05FNVVuUUxrVWk1dkxHSEZEUnBIc2FsSXFUcHU1ODZhWWpZUGpOWnZpbUJOU19wUVRGMG93?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by X on 2027-01-01. Corporate development in Corporate Action & M&A.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** TITAGARH RAIL SYSTEMS LIMITED: JOINT VENTURE RAMKRISHNA TITAGARH RAIL WHEELS LIMITED COMMENCES COMMERCIAL PRODUCTION; PLANT LOCATED IN TIRUVALLUR DISTRICT, TAMIL NADU; INSTALLED CAPACITY OF 2,28,000 WH
+- **Category:** `Corporate Action & M&A`
+- **Date:** 2027-01-01 | **Source:** [X](https://news.google.com/rss/articles/CBMiYkFVX3lxTE85aWtDdEw2RUpfZGFzamlTNGtNU2FKOVcxSnc2X1RKaEVfSFRoNDFSSFBLNUxJSHpkX3o3LVh3a0l6TUZJYTNYS1dfeExxTnNmZk1neTFyRkw1TkZwNlp6SGlB?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by X on 2027-01-01. Corporate development in Corporate Action & M&A.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Vande Bharat Sleeper, Siemens Partnership and Metro Expansion: Can Titagarh Rail Systems Regain Its Momentum?
@@ -1403,33 +1467,33 @@
 - **Short-Term Impact:** Reported by X on 2026-12-29. Corporate development in Capex & Expansion.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Passenger rail to drive 60-70% of Titagarh's revenue by FY30: MD Umesh Chowdhary
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-29 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVg3djE2MUY0WnNVb2JhT1ZEOEtSTndzbjFLbTJTTXk5NGtvekNCandNNWk5aTkwTFRCUnBnNll2MERJZ1Z2dUJGQ09wblNkY2l4ejJ6U0lmcnM5SGMyYzZ6cjI0LTB1YUZ5Njl1Y0d4elV6XzRHOU11blNyazdXREpjRTVuZzhJR0VvQUZUQWVnaUUwOWtzdWFOb1JDa2JtSE5JZWN0eG1LU1VBVGNVQkVsSUZERWxINTl30gHAAUFVX3lxTE9oNHNWWTBMbGNrTjhmZXhXYTBXSG5qUGdiQ2NfaFByYnpLRFlKNE1GTkV0c0Q4ZWFaNFRYQUhGLVZMcTU0Q19aYVFwWXZjMnhrUXJsTEVDbHRUbmxuOHhPbFVUWWJjbUtsU0xkejV5VUtQNWJ2dEVRMkdTT2hQM2xZVXFaLWlndHh6Sko2ZWotenN5NEF1YndXbnFBbjF3UUFIZFdQT0o4LXNwUVV5ZUNZS3IzaTUyLWZlYl9mWUtJZA?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by CNBC TV18 on 2026-12-29. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Titagarh Rail targets 1,000 wagons a month by March 2027, says MD Umesh Chowdhary
-- **Category:** `Management & Strategy`
-- **Date:** 2026-12-29 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWEw3V2c0X1hCbmRnNThlY0ZST1J1R2dOWDdhUVIyRG9GMnE3ZW1FaTdSajVHRWVrWm91SmdCTlQxWm9xdkk1WjE3d1FiY2xXbkk4emhvY19TSU1zNjJpRExqVmRNdnZCNVpDdlktdnFYQlJHVXBKRnhmbkxBVXNwZ2l5eDNHRGF2R2I2V1AzU215ckpDMXNWSGdyZ3dPR1N0U0RyUUFsUXFYNXRxZWZ4akdqRUxESzFjRXRBNVF0Z3VNZlI5WkhQSmJfdXJjbWczQW5Gd2lhRXVObXRjSXRHMkRjVGvSAeoBQVVfeXFMTjhSZ25fVVZWWmJRanBQbEtoSUZFdEQtTU1tUGVvLXpTUmhQemU5SlJBRlJLSkNtUHBuN1ZySFJxQW15TU9pRDZLcy03VF9OcnhZTG5FZUVkVUZ6c0RYeFhWUXhMMEFSS3dGLW9zbWtZRG15aDVpLUlaTWh0eDNKN18xdlFWYlVIOThHYlp3M3lycW1MOVlOamd6R2NiUDhlUEU4UEY4Vmh2ZDZVTGtxelVEWWFRdDRWNVppcWtkTU4tLUJIWUk1Wmk1cS1yYlVENjMwSXhiVU1YUHhTbGhyTFhnOEZ0M1o1ei13?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by CNBC TV18 on 2026-12-29. Corporate development in Management & Strategy.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
-**A. News Summary:**
-- **Headline:** Titagarh Rail Systems Slows Wagon Production, Targets 1,000 Wagons Monthly by Q4
-- **Category:** `Financial Performance & Results`
-- **Date:** 2026-12-29 | **Source:** [Sahi](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGlIQUViU3cwMTY2VHJxblpzMVoySC1NOFM0MkxBemc1aEhxUTdsZUxSeV9QVVp6aTQ4Y055TkNGZzlqSUFldzlZOWVhckxSMTNiam9oQ2w2a3pJWGFjYTRGaWFzM0FiMlJvd0tGYmk2dE5TSHdQQW1ocDl2bEF3WXJ6dG1FXzRUOGVTb1QtWkJzMkZ6amR4OVJOVUJlZEdzMnU4QmRFUF8?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Sahi on 2026-12-29. Corporate development in Financial Performance & Results.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:TMCV - Name: Tata Motors Commercial Vehicles Ltd (LTP: ₹388.5)
+### Ticker: NSE:TMCV - Name: Tata Motors Commercial Vehicles Ltd (LTP: ₹400.7)
+
+**A. News Summary:**
+- **Headline:** Tata Motors CV Sales Jump 18% in December, Q3 Up 21%
+- **Category:** `Financial Performance & Results`
+- **Date:** 2027-01-01 | **Source:** [Rediff MoneyWiz](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUdCcnJaalR2MHMzNXNobkhKNjNIMkhKTlBLb0EtTWlkbW9xRnpkaFJaZE5kQnhLdGR0d0xrMzJjNjkwOThhSy04ajhQN2o0VmthVGdCeWgyZGxzc1NzRU5jSnFUTmhBTHk1VDIyQUU1R1FuMFNTdmplV003UE44MDlqcldrcXlXWWlJUVNPTDlBQURxVE5ISDNMOXlRWHRqWWRN0gGoAUFVX3lxTE9tSHRnYm91eFhKRVJkak91TzB0T2FmLWlMczRQYVYxMkJNdVdoZ0RSazFmSFVzQ2JRM1I2alNxdk1mbWpYQ1lEeWFUbTFFTXVOQ3UxRC12Mnl4OFhoVWZLSVVsME0wcmxjSEczbGFialZseUN5SzhpNVpkRXlXWFN5OUhscmRpZXBucXJSWVBzYTh0QlJhcmN3TUhvdDRmcTU4Xzktb3Bodw?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Rediff MoneyWiz on 2027-01-01. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Tata Motors commercial vehicle sales grow 21% in Q3, international volumes rise 167%
+- **Category:** `Financial Performance & Results`
+- **Date:** 2027-01-01 | **Source:** [CNBC TV18](https://news.google.com/rss/articles/CBMiywFBVV95cUxQWGdCYmh1WXFrdEN6VFdLWW42MGFacHA2QkpNQno0TFFCYlJmdm5JeDEwSE45LW0tV3ZMQ3hyVVZQTXNzWF9kT3JTeU5aNnAxT29QVWJrMHpjMzZ6U1Y4U3lOMzVET0NkUGgyZncwVy0wN2RISllQalgxTWR5QTlkUmxnelpSVEZIMFhBZlJxdkhHZUxwR29FaUR5VmhUdVhBQkRiZ1R3TWR5QmtiUHdVWUJnR0tUaVV3TUxQOUdTMWVHUE9jUHptTHEwY9IB0AFBVV95cUxQR1I4UGRTWFMzR3RfaWdsVmQzZXVOS1pvZElIMlM2ZHptLTZXSkVVZ1JUZWpZMzFXZTByWjVnSTNBVjI5aGRqNjVMSHJaSWJLa09CNHJ0clVCbEJJRFJ4S0FlcnhRTUlEd0RZeHl1LTR1NU9JZDd4b1lNb3Q2TlA4Q2VmZEFtS1dEYW5Vam9Vc2xQUmlqcjFYN0U4MVhOaU5CRzM4SmJHdlJNVkNOMlRkTjV3Z1FhckhpLVhURFBJZl8xNFBLRFZ3RVU5dEM2Z29y?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by CNBC TV18 on 2027-01-01. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Tata Motors commercial vehicle sales rise 21 per cent in Q3 FY27
+- **Category:** `Financial Performance & Results`
+- **Date:** 2027-01-01 | **Source:** [Indian Television Dot Com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTm9kZjVzU1VjT0d3X3Z3dVYyMEhWNlBzd1lTV1hVaFYwbkRiSWs5RzRxU2FMeFZOUFlXSWJDem13YXg3M3RQd1pjQS1aQ2lOUzg3aHItOW95Tm5OdFFqdVhySF9qZk5oZ0djR1FPM0M5U05OQzktb2s4dlUwZWJNdkxCbEQ0UUE1dEozNjF2OU5hdVYzQkRHcEJ2cGhZems?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by Indian Television Dot Com on 2027-01-01. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Avendus on CVs Initiate Buy on Tata Motors CV – TP Rs 500 TMCV leads MHCV goods segment, with a 49% volume share in 1HFY27 Maintain BUY on Ashok Leyland – TP Rs 170 Replacement demand and OEM pricing discipline should support earnings e
@@ -1450,14 +1514,14 @@
 **A. News Summary:**
 - **Headline:** NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27
 - **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-28 | **Source:** [ANI News](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSWJFdllBT19IZnQtOUlaMFBpelBNSV9QZVZUMnF3TnhhWjR6SXhtOXZfTXZuejJEWXRTdTRfLTI0OFJVOHh5ZzB4RDVIcm12MjJsUmxZNFdha0oyZ3htdWkyODdBZFFmT3VYZmxVajRoTmJHOWFQemNIQUQtdW5rZlB0VXlndjc1dTZrM04yRXRMWjdoQWtyeW9TR1BaMVhlRC1vYmRoWTdGYU1NbHl3R2JiRVEydDdaMUR5WGJOanBiYVpCOUswY2dwWkYzS3NNUTBRRGIzaFlKR1hiREtwQVhB?oc=5)
+- **Date:** 2026-12-28 | **Source:** [webindia123](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aZXdhNC1uXzIwbDJjVGU2bVJKZDd3NXVwby1rcmhSX2JGdmJ4cVpvSkZ0eFptNHNCTUgtdjhqd3NsakNIdTZwSDU1bTZDdUthT2FNTXRlb2V3UWt0bzU0RkF2X3BFTkN0akY3NnBKeXJVOXNISndqb21SelNoZw?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by ANI News on 2026-12-28. Corporate development in Order Inflows & Contracts.
+- **Short-Term Impact:** Reported by webindia123 on 2026-12-28. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---
 
-### Ticker: NSE:TMPV - Name: Tata Motors Passenger Vehicles Ltd (LTP: ₹246.4)
+### Ticker: NSE:TMPV - Name: Tata Motors Passenger Vehicles Ltd (LTP: ₹247.75)
 
 **A. News Summary:**
 - **Headline:** Tata Motors Passenger Vehicles Ltd - 500570 - Special Window For Re-Lodgement Of Transfer Deeds Of Physical Shares.
@@ -1467,17 +1531,9 @@
 - **Short-Term Impact:** Official regulatory disclosure filed with BSE under Scrip Code 500570.
 - **Long-Term Impact:** Direct regulatory compliance event filed on official exchange repository.
 
-**A. News Summary:**
-- **Headline:** Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake
-- **Category:** `Capex & Expansion`
-- **Date:** 2026-12-25 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMiigJBVV95cUxPZ2I1SnFReE9xNkhFaEstU2VjVmdUU3cxRDlWYmxtNXNxLUhHWl96QjRLUE81ekY2UEJqRXRwcnNhQUpsSEE0TkVheHZhNU5COGdRNzRwSEpiaHlvbmgxUk1tMnpNSG5JQjdUUlRpa0VaTEdfX2YwbnFmNTZ3a0lEVW1vTTlyR2hxd3VmRHlndUs1akRNa29xLW5zWkFRMkJVdzFtQXd0NnBjY2JOUFhaRTZFN09VQXlGdXY4a2c3aXhVMHdydUtPYURQa1BvcFV5RUxHQUxnNW52MGJfMnZCZ3JIMWNiWWU1WURpQnI1VEd2V08zZVFrSE1PdUtGa29rRDZNaFhKWndXQdIBjwJBVV95cUxNNjczYjZWbU5lYUd4N3c3eDhYYlpMV1JhSllzcWdndi1YUkdneXVFV2ZjZEJrb1NWaWpYekhRNnhkLU5oaVBJR0pUUTFMTFFmTWZPajdnWFNkS3MtdlRwaGtoR3JaSU5qMTZrVjRJSXRHazNQaVFaeEFEZDczYWxyLXkwT0o4eUd4RUw4T3JvazF5V0Z2TlQ1RmQ5N1cwTmV1WmEtWmdST2E0QURna1pyVjVRZ2ZyZDVKUjB4dlBVemJpNlprVkpWRWFkWlVKa1ExU2l0MkxTWWJ4MkZQTzhyU3FmcHItUExMckk4eVlDa19zTkVKd3d4MTJoSmZaTmdpbmhGYnNyaXZvWXRucFRB?oc=5)
-- **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Livemint on 2026-12-25. Corporate development in Capex & Expansion.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:VPRPL - Name: Vishnu Prakash R Punglia Ltd (LTP: ₹19.95)
+### Ticker: NSE:VPRPL - Name: Vishnu Prakash R Punglia Ltd (LTP: ₹21.19)
 
 **A. News Summary:**
 - **Headline:** Vishnu Prakash R Punglia Ltd Bulk Deals, Vprpl Block Deals
@@ -1505,7 +1561,15 @@
 
 ---
 
-### Ticker: NSE:WAAREERTL - Name: Waaree Renewable Technologies Ltd (LTP: ₹545.05)
+### Ticker: NSE:WAAREERTL - Name: Waaree Renewable Technologies Ltd (LTP: ₹608.55)
+
+**A. News Summary:**
+- **Headline:** Waaree Renewable Technologies stock jumps 13.6% after 40% decline in six months - What's sparking sudden rebound?
+- **Category:** `Strategic Corporate News`
+- **Date:** 2027-01-01 | **Source:** [Livemint](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbFhtUU81Z0pjeF9MUGRtaDd4c2NRVjB2UXRNWnFyS215Vk9ZN3c2aTVVNW13dS1hcDNUSkF3R3lONXN0S0s3UHNpYWQ4TlFLUEZKcWlFOXQ5cjhhMGxCNFMyeGEybnA1cHZTcDlTeV9zellkY042a1VzMl9kZjlpNmhXS2Zvazg2d0NFdUVQbFFTRXFNY0JSRjVVcklTak5tZUh1Nk1FZ3dON0dORllFdTJOWm5ZUFJaN3lYZjFlSWRZNDFNNHZvZWE1dElEWk9uWFM1TmJWd1lCRDZlNlNHQnhxMmMxYmIxV1hqcXdWVl9CeWJ2ZlpwWFJscUZTOGxSa0plUFhQLWbSAY4CQVVfeXFMTVJVbFROWHRQdXJpeVc5dlppRDM5TjVEbDV5bm9xQWQtMFYyTTBWRmhoaFJoWXUxbWVneWJsT3lVN1NkVU10dElmdG52eUhqNUI3Z0JZM01HTFRPeHlDOTBQOEVlZWpCcWJvMFFoYU9ZWWNORFNvRElyU1Y5WE4tcF9QUGJDSlduV3pxVVJ5WWNvS3JoTjRJZzNGU3JNQjJKQlVkY0xZZW5iNTV2Z0RYbURxSmVSNXdKQllvZHRYbDNNdmxnMGwwSi1scWw4b3BidG5rRkFHUFRFM3dmZzYzVUxGbEJKTzA4dGM3YklyT2ZKbGN6SmVXUy1UZXZMcXhScm8wVFRhVUlLcS1aempB?oc=5)
+- **Importance Score:** **7/10** | **Sentiment:** Bullish
+- **Short-Term Impact:** Reported by Livemint on 2027-01-01. Corporate development in Strategic Corporate News.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
 - **Headline:** Waaree Renewable Tech board appoints M V Raghavan as additional director
@@ -1518,9 +1582,9 @@
 **A. News Summary:**
 - **Headline:** Waaree Renewable Tech Appoints M V Raghavan as Director
 - **Category:** `Management & Strategy`
-- **Date:** 2026-12-30 | **Source:** [Rediff Money](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzNjR2lXMXhFS0lxSTNBam11TjVJNDMyQWNRVVYzTkJzdnhPaEVDZWRtV08xczN3bWV5UTRFTWVQT0E4WVZLMG9Wd2ZpWFNKem1sanRkMmh2MkhvTjRqY0c0eGUzLU1DMHJ4RE14eDlxYWZNUWo5TjEyR1djV00wZmxZOVkxejBhdjUyMGN0dmN6dGFTVWhyYjRzR24zZHhOT2Mzc1BaRms1d1U?oc=5)
+- **Date:** 2026-12-30 | **Source:** [Rediff MoneyWiz](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzNjR2lXMXhFS0lxSTNBam11TjVJNDMyQWNRVVYzTkJzdnhPaEVDZWRtV08xczN3bWV5UTRFTWVQT0E4WVZLMG9Wd2ZpWFNKem1sanRkMmh2MkhvTjRqY0c0eGUzLU1DMHJ4RE14eDlxYWZNUWo5TjEyR1djV00wZmxZOVkxejBhdjUyMGN0dmN6dGFTVWhyYjRzR24zZHhOT2Mzc1BaRms1d1U?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
-- **Short-Term Impact:** Reported by Rediff Money on 2026-12-30. Corporate development in Management & Strategy.
+- **Short-Term Impact:** Reported by Rediff MoneyWiz on 2026-12-30. Corporate development in Management & Strategy.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 **A. News Summary:**
@@ -1547,17 +1611,9 @@
 - **Short-Term Impact:** Reported by Stockopedia on 2026-12-29. Corporate development in Order Inflows & Contracts.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
-**A. News Summary:**
-- **Headline:** Waaree Renewable's Arm Wins a Transmission Line Order From a PSU: Is the Solar Player Wiring Up a New Growth Engine?
-- **Category:** `Order Inflows & Contracts`
-- **Date:** 2026-12-28 | **Source:** [Ventura Securities](https://news.google.com/rss/articles/CBMilgJBVV95cUxPUHNrRnROaXN2cGxfNkhyM2FUMzA2RHUxMFRVQVk4S01DZ29wd1RZWkpMWlhZTDZUcF9zdGhiUms5V19ITzBOTFVZTGQ0VGIzWWk2OHF1aEF4Zko4TUp6dGFpTS1hWjVueGkwZDJtVjdjakEtVVhKNzBrOE9vR2VLTzJ5Z0FfWjlxeFF3ZTE4OE9IRmJDQjItY3NYVTlpQ2xLdThCdDdxVVRjNkhYb1Z4azZEaXktcU44dW9zdFNONzNFX3gyVlJ5VFE0aVpObHQ5QlFjb2p1Wk9HdWU1MUw0b19wYlNOT202a2Z4cWxUbGdzeTNxZnZaSE9rV29mRVlCejdHaS1LbTB5LWFJY3l2OTV1R0Y5Zw?oc=5)
-- **Importance Score:** **7/10** | **Sentiment:** Bullish
-- **Short-Term Impact:** Reported by Ventura Securities on 2026-12-28. Corporate development in Order Inflows & Contracts.
-- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
-
 ---
 
-### Ticker: NSE:WELSPUNLIV - Name: Welspun Living Ltd (LTP: ₹271.65)
+### Ticker: NSE:WELSPUNLIV - Name: Welspun Living Ltd (LTP: ₹266.3)
 
 **A. News Summary:**
 - **Headline:** Welspun Living Limited Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends
@@ -1565,6 +1621,14 @@
 - **Date:** 2026-12-31 | **Source:** [BSE India](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2lJRDJHQ04tUXZXdzZWbWlmbFBQV3dkQ1kwcTJoazl6MUZ1N04wWEN4U0E0MERLZW9JdUF3elZPSmlveWxNby01b0k4RTVrNmJyR0tQVjZCTHNhdjZBRVQ2a0dJY1FIcGUyNjZGTzA3c3R6Smo3NldlRFBHV2tmOEtMeVk4YTBYYVkxenFVX05Za1hlSmthOGd0NGI2U193U2lNS2E4SkFUTmFYRGc?oc=5)
 - **Importance Score:** **6/10** | **Sentiment:** Neutral
 - **Short-Term Impact:** Reported by BSE India on 2026-12-31. Corporate development in Financial Performance & Results.
+- **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
+
+**A. News Summary:**
+- **Headline:** Welspun Living is hiring CA Fresher - Costing & Plant Finance in Mumbai
+- **Category:** `Capex & Expansion`
+- **Date:** 2026-12-31 | **Source:** [My Student Club](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzdNX09nZEh1Y19rb0NfeHhETjBBLU1BcV9qNERwbjQ5cXhLY2J3ZnRTU29WbWpVQTBrb3I1X0VyLVFXY1BYTlJqdUtfRDZsdERzd0tfTmpHUlVFc2RzMjZKaWZZS0ViWk9NSEpTSHRFN3Z6WmQ4Zkh0QjROZzFvRlpRX3hYbmMwQ1dnM1BINFVrSlNtWVYxRlVBbUoyWEYzZF9PSGo5cWlLdVVDY3Yw?oc=5)
+- **Importance Score:** **6/10** | **Sentiment:** Neutral
+- **Short-Term Impact:** Reported by My Student Club on 2026-12-31. Corporate development in Capex & Expansion.
 - **Long-Term Impact:** Operational and fundamental impact tracked against long-term sector trends.
 
 ---

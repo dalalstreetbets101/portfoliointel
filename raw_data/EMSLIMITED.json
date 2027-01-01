@@ -3,15 +3,15 @@
   "company_name": "EMS Ltd",
   "sector": "Infra & Railways",
   "news_found": true,
-  "ltp": 236.2,
-  "change": 1.05,
-  "change_percent": 0.45,
-  "prev_close": 235.15,
+  "ltp": 226.62,
+  "change": -9.58,
+  "change_percent": -4.06,
+  "prev_close": 236.2,
   "fifty_two_week_high": 464.7,
-  "fifty_two_week_low": 231.75,
+  "fifty_two_week_low": 225.35,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-25) EMS Ltd Shares Trade Near All-Time Lows: Can Shareholders Recover Their Losses? [Trade Brains]",
+    "direct_company_news": "No material corporate news reported in the last 7 days.",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -54,22 +54,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from X publication."
-    },
-    {
-      "date": "2026-12-25",
-      "headline": "EMS Ltd Shares Trade Near All-Time Lows: Can Shareholders Recover Their Losses?",
-      "category": "Strategic Corporate News",
-      "source_name": "Trade Brains",
-      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHQ2T1ktVXRINVpBSXZUZEI2QWNNSUtmTTdTUFd4eUMwX09mNlpONHhzWDNiWnp2aEpEN3NQQmtNblJOZUFNdC1YQV85bDZlQ0JTSy1aaFhvMnQxc0hrMXlTYXdIT2k2aktmWU1tbFBvWmUtR0dTMTFTWktCNkpKRHl5UWw5d0FJYXhiVTVLLTFYRzNnaE14YkFZVkE1NnlMNENiSFF3SF8tNnp5WHl3RWhjREdSMkpiQl9ZWmhxNi1adw?oc=5",
-      "sentiment": "Bearish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Trade Brains on 2026-12-25. Corporate development in Strategic Corporate News.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bearish",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Near-term market volatility or earnings/regulatory headwind.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Trade Brains publication."
     }
   ]
 }

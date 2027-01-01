@@ -3,15 +3,15 @@
   "company_name": "Jio Financial Services Limited",
   "sector": "Financials",
   "news_found": true,
-  "ltp": 199.89,
-  "change": 2.53,
-  "change_percent": 1.28,
-  "prev_close": 197.36,
+  "ltp": 201.34,
+  "change": 1.45,
+  "change_percent": 0.73,
+  "prev_close": 199.89,
   "fifty_two_week_high": 306,
   "fifty_two_week_low": 194.3,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-29) Jio Financial- Allianz JV gets IRDAI nod to commence general insurance business [CNBC TV18]",
+    "direct_company_news": "(2026-12-30) Shares of Jio Financial Services slide nearly 4% on Wednesday after the Reliance Group company confirmed a cyber incident at its subsidiary Jio Payments Bank, adding to the long list of institutions facing cyberattacks in recent days. Read more here https://t. [X]",
     "sector_news": "Sector developments monitored across Financials.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -72,6 +72,38 @@
       "hidden_implications": "Information verified directly from X publication."
     },
     {
+      "date": "2026-12-30",
+      "headline": "Jio Financial Services and @Allianz have received IRDAI approval to enter India’s general insurance market through their 50:50 joint venture, Jio Allianz. The two partners have already invested ₹640.1 Cr in the venture, with each contributing ₹320.05 Cr. The",
+      "category": "Corporate Action & M&A",
+      "source_name": "X",
+      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YLXZlT05leVdLVm5LLWsxTXpfdUJhMEk4VmlHRk5HQkkxSmJpOVI4aGc3bmVsaXhEZTl1VnNRTlZoRVpmNDlZcFpuWGJ6WXY4anNnZmlTaFc3aV9zVzV2SnRIOGY?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by X on 2026-12-30. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from X publication."
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Shares of Jio Financial Services slide nearly 4% on Wednesday after the Reliance Group company confirmed a cyber incident at its subsidiary Jio Payments Bank, adding to the long list of institutions facing cyberattacks in recent days. Read more here https://t.",
+      "category": "Corporate Action & M&A",
+      "source_name": "X",
+      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfQjdJTm9QWGFhdm9WcHE2R1Q3MmxGdlhmYmJvVFkxcU9zMHo1VGQ5YXFSZjhSMlJQVmk1NVNVdjBTWnNnX3V0a005blhyVzJGeXh3RVRoeE5DSXR1VGRr?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by X on 2026-12-30. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from X publication."
+    },
+    {
       "date": "2026-12-29",
       "headline": "Jio Financial, Allianz get IRDAI nod to launch general insurance business in India",
       "category": "Capex & Expansion",
@@ -86,22 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Business Today publication."
-    },
-    {
-      "date": "2026-12-29",
-      "headline": "Jio Financial- Allianz JV gets IRDAI nod to commence general insurance business",
-      "category": "Corporate Action & M&A",
-      "source_name": "CNBC TV18",
-      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFhoTU1GVzhqb29zb2FQZ2txMDRURWktY3U3d3ZZemYzbHNHUzY2RXdsYml0Tm54RjdyakUwQ20yUHViV0tiTEY3blRyVHhnNG15b3c0eGtkbDNGRllBdEZja3hsc0otMDZWUGRUVDQ4VlNnN05GUmJ6VHlUbGhVT0xGQ3RTN3hpS1lrQm03aTM1YnJYUFNrb01JS1ZSbUN4dG1UZG1aQ1RmUEhwcDY4eVY2QnlRVlo1cGxLOXg1QnFlMENBbUtLUk1wdzZ6WEV20gHWAUFVX3lxTE1remxPN29aTHM3VU5IeXBNUUxRbjFBY3RTZlNDRmFSeU1wVjJxNnEyWjBiVkFmbEZGb2dNZGpmc3pDdFdxcEJXM0lRclRWcUVvcDk5XzcxeURTVWpjRVdXdUluNS10TVJTNXFmTVFObHBNU0dhb04za1dIeEpydERGSnFoeU9lUEdlYUpLeDJvNmx6NXFwNW1JbDV5WTFuTFAtZUVjTGpwaVY1Y0h3SXpNVU02UjNzNTJaMnhRSlVBMkVtZ2pzMTU1Y1BESFRnTlVsbW1DOFE?oc=5",
-      "sentiment": "Neutral",
-      "importance_score": 6,
-      "short_term_impact": "Reported by CNBC TV18 on 2026-12-29. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Neutral",
-      "opportunities": "Monitoring risk factors and entry levels.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from CNBC TV18 publication."
     }
   ]
 }

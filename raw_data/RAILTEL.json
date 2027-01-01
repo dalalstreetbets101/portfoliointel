@@ -3,10 +3,10 @@
   "company_name": "RailTel Corporation of India Ltd",
   "sector": "IT & Telecom",
   "news_found": true,
-  "ltp": 211.81,
-  "change": 3.3,
-  "change_percent": 1.58,
-  "prev_close": 208.51,
+  "ltp": 213.33,
+  "change": 1.52,
+  "change_percent": 0.72,
+  "prev_close": 211.81,
   "fifty_two_week_high": 381,
   "fifty_two_week_low": 205.99,
   "currency": "INR",
@@ -16,13 +16,44 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-26) RailTel bags Rs 40-cr order from Punjab and Haryana High Court [Dailyhunt]",
+    "order_inflow_changes": "(2026-12-26) RailTel Secures Rs 40.50 Crore Work Order for Digitisation of 45 Crore Judicial Record Pages [Dalal Street Investment Journal]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2027-01-01",
+      "headline": "RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Change in Directorate",
+      "source_name": "BSE Official Filing (PDF)",
+      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db9c352a-badd-491c-bc0b-417669cee926.pdf",
+      "sentiment": "Neutral",
+      "importance_score": 9,
+      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 543265.",
+      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Verified exchange-level corporate action/announcement.",
+      "risks": "Subject to operational execution.",
+      "red_flags": "None",
+      "hidden_implications": "Original signed filing document available at official BSE repository."
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "RailTel Corporation of India secures Rs 27-cr order from Department of Posts",
+      "category": "Order Inflows & Contracts",
+      "source_name": "Dailyhunt",
+      "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaHNjY3lkTmFlaWVCNW9ISW4tV0YxVTQzNjRHWW42N2NkcnFtLThsTGxzZnVVZk5OQVJBb2FzRDFHWm1ybFdVTHo2UzdmY09GRW5heWFzMFhZMFFSWHVqWkF1SzAwc2pOVDY5R202eVFJbnpTVTQwYmZHbFp4SXlZMWZvUVFvNnhYRDJZa285SWRhOVd3VkZpNFBEejVNSTdWcDhvdThIUmJMZXk2ZEhlaFlZNm5CYmZaOE5yaHhnSzN6RDRWSmZKcklaUGVubzVYMlJvb2drbkdsYXptTmVaQXdsTVZZZE1uTW9iQ2U5Unh3OW0zd2s0?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Dailyhunt on 2027-01-01. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Dailyhunt publication."
+    },
     {
       "date": "2026-12-31",
       "headline": "RailTel Corporation of India Ltd - 543265 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
@@ -101,22 +132,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
-    },
-    {
-      "date": "2026-12-26",
-      "headline": "RailTel bags Rs 40-cr order from Punjab and Haryana High Court",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Dailyhunt",
-      "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVDFELUo3MnY5RkRzRmgyOE95OUVMVkxwd3h4bFR2U2hiYXVJUTBpM2YxTTFqZXpqekdoNjdaWWRDMEIzYm1nMW5qQmVkYnU1d3FtWkd0RkdMUW0xYURXU2M1cUdsMG9KZzNRdWg0eDhPUHp5TFdrMUdCY3d5Q3RSd1RVY0Q2ZlNJNk5QdUZKWXlDSDU4cC1wWU90RnZxeTdBT3VsZ1BSa0hudGFMcjNBU0xfWGxOd1BPRy1UVVc3TFZZSV9DdXhLejJ6ZVE3Y2N6c2EtZDRITGtjOWVDc3lFTXFuaEs?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Dailyhunt on 2026-12-26. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Dailyhunt publication."
     }
   ]
 }

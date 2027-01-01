@@ -3,15 +3,15 @@
   "company_name": "Indian Oil Corporation Ltd",
   "sector": "Auto, FMCG & Energy",
   "news_found": true,
-  "ltp": 147.3,
-  "change": 0.73,
-  "change_percent": 0.5,
-  "prev_close": 146.57,
+  "ltp": 144.71,
+  "change": -2.59,
+  "change_percent": -1.76,
+  "prev_close": 147.3,
   "fifty_two_week_high": 188.96,
   "fifty_two_week_low": 124.92,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-27) 10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List [Livemint]",
+    "direct_company_news": "(2026-12-29) Indian Oil Corporation dividend record date on Dec 30: Last day to buy for payout [Dailyhunt]",
     "sector_news": "Sector developments monitored across Auto, FMCG & Energy.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,38 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2027-01-01",
+      "headline": "IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90",
+      "category": "Strategic Corporate News",
+      "source_name": "Business Standard",
+      "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZzlweVNUTk5WTG5EbjMtdldkNW9ON3VmNTVSV1dzU1VPTnh4a0RxMk5rQXNJZ1JEOTQ2Yjl1RGhHTUdUQl9fNXdIaEZsYW8zaWZNQVZBVzQ0dENGaGRjWUctU3JNaDRXdXhNQlYxWW1vbm9EZ29YYVV6YU90eGNLQ2pITnQ3aFBlREdtb0xfTDJSNFRTaTFsQnd2emNPS0ZJenRQY19FTGJnMjhMZDlBVVltWllEYmxEOElTNzU2cWhoR0NTaHRRbzEybldhYnBjQ2NpVmpR0gHbAUFVX3lxTE1ZU1h0T1BJbjRxanlFUDMxZW1heVlRTHNUdUJjZkVUdjJNTDR1dnQ0VjhxTkF3bkZHaUdXUHRBaXF0Q1M1WlhnZUg4M1pIWGN6ZU83UHQycFhHM1F6US1Yb2FpNlYxN3gtNUVzX1F1bXRGckMtakdZMGxyZ3lxalFfdEo5Q2ZyQWtrZ3o1a0dkRFFvUmlEa2N4cnVrbnUxZzlQX2RCRXhDRTlKZ3gtTFNFeHdQazdiczNYNEViVDk5bmlOd0tEeUFVNVBzY2wtVEJwd3BvSlFtbExtRQ?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Business Standard on 2027-01-01. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Business Standard publication."
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+      "category": "Strategic Corporate News",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUW45U1g3eU5zSC1HWkFXV0JkenhrVVluNmlvaTBXQUIzZFZiRVJMVE81YTZmWnVJRzQtTXZJZ2NWMFdlOU1XVHZBa2hiM2dOcjhNckt5Zkh5S0NINzlRdHctQ1h0SDJEOXNjV1Nzb0lsWFduWE1teVZXR0F6Q2FTRS1HZkx3SEtoNjQ0aDdQWmtVVm5nWFNUeWF3bGpvbWEtVTNjdy1FVzB5d19aelhydExwTVJSVHhrQmxqN2JyNDdmalNkdkljWjZNdXp1VkFnX3BwNHhVMG9pTkRJM3kxMWF5LXBNVmvSAewBQVVfeXFMTThUanM2U2tNMk85Zk04ZERjeUJiMmVidEhqa1Jxc1BnWWpoWmIyejV4OTltWmVhNWNTY1dUaGI3eHdlNlp4dmR3Z3I0aDdxdW9wR0w3LXZZdXRUdUo3N1B3Y180amtrMC1hbGVlV0c4OV92TGdBZ0NFcHMzcTBJQmRMUTg1TkxuR3BuTUhCSXJhNS1HRDk4V002ZWk1S3NfZ05zZHRLT044SFNHSkx5VEphLWV2TUtaTXJ2aVIxTjFDOW01NlBGRVY0MnNPbEdrS1VPTFFsb0I1MF9tcVo1MUpmTmhlbDBySUg5OS0?oc=5",
+      "sentiment": "Bearish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Moneycontrol.com on 2027-01-01. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bearish",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Near-term market volatility or earnings/regulatory headwind.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Moneycontrol.com publication."
+    },
     {
       "date": "2026-12-31",
       "headline": "State govt gives in-principle nod for VISL-IOCL bunkering JV at Vizhinjam",
@@ -86,38 +118,6 @@
       "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from Dailyhunt publication."
-    },
-    {
-      "date": "2026-12-28",
-      "headline": "Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility",
-      "category": "Corporate Action & M&A",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZHlabzRVcFpJVVN2TXlUN1ZFSTVVOU5mdGdmOVNWeFg3VFA0ZXlZNUJEVmlTYjRQdHZNZGdmNEgxRlRJOVJkUGRRd0RCMjh4ZHJJUVhac19UZ3ZmUDJwSm5xenREcWFpM01NbEtMdy1weERBOUJlbmRRdmpmTTNPSC1ZRkVPYXBTN0hNT3JqYTQ2Z0k5VWxNZnNSV1hpQmNTLTAzaUEyWmNKbXpMaGU2VHZaT3hWbEZrZENzczFVTG5kd2tWZ2dfZWVBRFJFY3FiVU1VZzJrLW0zWXFIdXFMRDVySktDNG1MNnN5LTNVY2hiSlRGa0Z0NzRLSUp6eS1NLWh4cWREQdIBjAJBVV95cUxQSW5qNGlpOVRlWF9rV1czYlNaYk9UY1o1YXBEdWg3cHRHZmtqQlV1SXJFd3JscEVhZU1GOWQtX2RqaVhHaE82X2J1cGd1MHYxV2xicnZmR1MzcGRMQ1JTM3pVWFJJNi1TUmJOX2pqTVUxWW5mRFJmek9JVHI3RjRjdTBPOWR6d1J2QkZuMVN3SnF0UUFjWnk1TXpGSzNSazl5Yi05cnhWUUttZHZTSUgyZGpYWFVaTFRqbkpTNUhJcFlEeHN3VDI5TXFtMlQwbGxFczl1WjFyN0VXMU13N2ZhRWRqdFlpVkFLc1pkX0RmTFE5RGswSVdFbE90alNSX2l0a1B6SnMzaEZnQ2Y2?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Livemint on 2026-12-28. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
-      "category": "Corporate Action & M&A",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPalhqckplV0NobkpfUkU1VFlYZTV5YmpiWUFFSGdoRnNSTjNjTzFPRUYyMzcyQ0RTRGV3NUwzcUNWM0p4eGdDa3c4RjNzWHBMOWhWUHhoY1RMUFpGLW9rVFVnXzhxaW95dUlvMHE4RExlSTIxd0s5Rl9XRjVCWWJUT2QtRTBVWXlUZnl1WVA3RlhKMk15cEFqYmJvQ2I2NWNKdkRobnd4MnpmRmViMjE0cjhDZmZHaU5yc2M4MmJ5TWREelhnR1N0QTA2eWNma090bTV6NUtSNVYzOGNQenZITFlOUFNJV0R1UXJST3BvWThyanRrZWxjeEdwMzNKYWdzT3hWd3Jn0gGLAkFVX3lxTE1hTFRnTWMyaDVSbGpVbUFPeWJ5dE5JWE5NNHBYQWdNcXlOYUhuS2Rpb3QxYzB2YUc4SjBjc1diaU91N2p1WGNhbUVFZnJOd09qcHFoRmdnTHVpMlpOeU82cUVYeEtaX3VzLXFfQTkyR3dZRnVTMGp4aFlyTkViUi1VN2hMX3NvRmY3M2VJTG5Dclk4X0U5UXFwYXdEeklPT01jaTB5TDFBSW5yZXVUZG5TdVg5RnJXWWZfVzdZbTJ5NElOOEgydUM2elFHb0xDN09vcUdnMHoyRFJnbDZEYmNnNW9rWVQ0VVNTMDZUeTFySldFVmxEZEpsRHE5ZkI3Um5KdU8ta0JJWDlvWQ?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Livemint on 2026-12-27. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
     }
   ]
 }
