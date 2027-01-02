@@ -11,7 +11,7 @@
   "fifty_two_week_low": 98.78,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "No material corporate news reported in the last 7 days.",
+    "direct_company_news": "(2027-01-01) IREDA launches official website of GIFT City subsidiary [Press Trust of India]",
     "sector_news": "Sector developments monitored across Power & Renewables.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -25,18 +25,19 @@
   "developments": [
     {
       "date": "2027-01-01",
-      "headline": "Indian Renewable Energy Development Agency Ltd - 544026 - Announcement under Regulation 30 (LODR)-Change in Directorate",
-      "source_name": "BSE Official Filing (PDF)",
-      "source_link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6e6081a7-7d0c-4b4f-b7cc-f8f5837bf15f.pdf",
-      "sentiment": "Neutral",
-      "importance_score": 9,
-      "short_term_impact": "Official regulatory disclosure filed with BSE under Scrip Code 544026.",
-      "long_term_impact": "Direct regulatory compliance event filed on official exchange repository.",
+      "headline": "IREDA launches official website of GIFT City subsidiary",
+      "category": "Corporate Action & M&A",
+      "source_name": "Press Trust of India",
+      "source_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMFRWNjJQalc1YzMwcUw2VHp4NW95bjN6VHZ5SlRaSEVacXY4V1ZRUy1nWVA1Y1BQaFg3aHQ0eTVORFpkSVM3WWlVXzdnV0J5aTM0am9BUHRNUDROR2dpRTNXRFZtdmFKaExlOVJqTVEyNGkzaVlJMlh2NmU2SlF2cnY1Zl9IY2cydGlvdkZYb1dqNkY1V3FWeFYtQU1EMEttb081Yg?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by Press Trust of India on 2027-01-01. Corporate development in Corporate Action & M&A.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
-      "opportunities": "Verified exchange-level corporate action/announcement.",
-      "risks": "Subject to operational execution.",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
       "red_flags": "None",
-      "hidden_implications": "Original signed filing document available at official BSE repository."
+      "hidden_implications": "Information verified directly from Press Trust of India publication."
     },
     {
       "date": "2027-01-01",
@@ -72,7 +73,7 @@
     },
     {
       "date": "2026-12-29",
-      "headline": "IREDA Shares Surge 5% as Loan Book Tops \u20b91 Lakh Crore",
+      "headline": "IREDA Shares Surge 5% as Loan Book Tops ₹1 Lakh Crore",
       "category": "Order Inflows & Contracts",
       "source_name": "Equitypandit",
       "source_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHdtdkk0RDRDWEh6emw0X1NFZEFMSnpfOVkybU84am9kNWU4djY0UmtPWWtTbnlrdHFkWENpSU9jQTlTYUF0dXNyQWhIb0VXV3dZM1FUdHpCWUk0bjJlVFA4aUJMaFNtSm9nV2VPSk0tSHlZdkYzZTZOYkxUZnQyeWFJNi1OUjNOMmdfVk9nZnR0blMz?oc=5",

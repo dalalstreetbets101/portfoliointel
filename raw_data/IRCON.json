@@ -7,11 +7,11 @@
   "change": 0.45,
   "change_percent": 0.44,
   "prev_close": 101.46,
-  "fifty_two_week_high": 182.37,
+  "fifty_two_week_high": 181.53,
   "fifty_two_week_low": 95.76,
   "currency": "INR",
   "canvas_categories": {
-    "direct_company_news": "(2026-12-30) PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns [Livemint]",
+    "direct_company_news": "(2026-12-31) Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date [Livemint]",
     "sector_news": "Sector developments monitored across Infra & Railways.",
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
@@ -23,6 +23,22 @@
     "promoter_activity": "Promoter shareholding stability and pledge tracking."
   },
   "developments": [
+    {
+      "date": "2027-01-02",
+      "headline": "Gujarat Metro contracts: LCC Projects wins Surat work, IRCON gets Ahmedabad project",
+      "category": "Order Inflows & Contracts",
+      "source_name": "CNBC TV18",
+      "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNnltTlZHRGNsb1F4OVIxMUd2MWtHOWsxaVR1WXdncEZlUG5PMXhMTXhoQm1LUmJ2RS1IUEE4S3YwaTdtcHB5NTVoYzlJZG5rSUk0X0RmZnU1OU9GQnJadFFkV2xZeEEtREFhdS14TDAySTQ4amJ0SlJLMGFCWkE3TmdVdGtEdmZKb2dlU25VYmMwc0t1ZXl3cFVJeEpKVTB4S01Ca3Q3X1E3RnRpeTVQeDdMVmc5VVprLTkxMU1ZeEE4cjFmWWJVS2Y4OXpScmNNWFp5YtIB2gFBVV95cUxQMzdQelhBQk5PWWdWcnJkbl9jb2hHNjItYU5hd3FVTHhVeEN2bVotM09tMnBacFA1OTBZeWwwcEpTQkJERy1LNDJ6MTJ1bmUtbUsyYTFTNk1pMzRSX1F6RTZkWk9KZ0xUcWRMUlE3XzZGVGVVOG9kRlRXb3FLWUNzNC1FeElOUU4tbXZKaXd2Vk5ZODVSRU5kcG5ENFZMS3JkZFdqMHhjWklTMWZQalIwQXJhMjg2NmhSaFFrNmFfQ3lndXlQN0UxZzdsTzhncXdYejdQUEdQMTA0dw?oc=5",
+      "sentiment": "Bullish",
+      "importance_score": 7,
+      "short_term_impact": "Reported by CNBC TV18 on 2027-01-02. Corporate development in Order Inflows & Contracts.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Bullish",
+      "opportunities": "Positive operational and institutional sentiment momentum.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from CNBC TV18 publication."
+    },
     {
       "date": "2027-01-01",
       "headline": "IRCON International Ltd - 541956 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
@@ -40,7 +56,7 @@
     },
     {
       "date": "2027-01-01",
-      "headline": "IRCON International shares to be in focus as JV bags \u20b9920 crore Gujarat Metro order; stock down 71% from peak",
+      "headline": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak",
       "category": "Order Inflows & Contracts",
       "source_name": "Livemint",
       "source_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYl9FOUJOclMzN3lWZm9YWFExN1FHQ0g5TlpPWlhkZnJWaDVOU1ZPbEZEUjZSVFBSeVV5eWhpY0x4cVJQY211WVYyYkVkY3BZYkt4aWdKMUFpMWEySEhGS3Bwc0dNbEtlUW5pMjJWTGdwSEREZ29MT3lkYmxEYW01LVZNcnpjd0RKSzRzRFpFeVdzOUtVMWpmMzc1dWREM0xFeEF5ZjZwWmRDUVpzbS1FTEJhbTRfaG5WbU8zZzBXZDJZeWNZVWoweVhKR182TU03eFZuZXdBV2dvMlFSTEczRE5MLUVBd05IOTdVd0pyd0x3X0VMQXl1MnEzbTJRN1V5QTVmVDhrdWVmU3fSAZACQVVfeXFMT1F2LWxnbERFQVJUQWNUeVNlT1cxM3NkRkduOUdwQ25yQlBNbnNZR2lUZDVFbi01TjVHajJjYjYwUHo5dkFjVXQyVmNNZGlkTlYyS1Q4cFdmVkVpOFBBOEtJaGRzM3pRWEhkTUlLYW9kQ2pHQjZtYUFmVDFTaUtkT3A2SEd3UGlJRkVyb2I1MTktVDJyVnNncjhzT2xPUXM0elB2dXhwLVpWUE9MeXBTWUx6ZTJIcUFQRi02UkczNlo4OWNxT2hhV0k2eFNLM0RSTHlla1AwSW5jVjg2TmZmUHhpTWZaaDhyS0REYU1jMFZ5ZlM4X3RpVFZZLUNZMnpsZ0N1TzJVM1dnYVRhQ19ubTk?oc=5",
@@ -95,22 +111,6 @@
       "sentiment": "Bullish",
       "importance_score": 7,
       "short_term_impact": "Reported by Livemint on 2026-12-31. Corporate development in Corporate Action & M&A.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Livemint publication."
-    },
-    {
-      "date": "2026-12-30",
-      "headline": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns",
-      "category": "Corporate Action & M&A",
-      "source_name": "Livemint",
-      "source_link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaFdxWmRUV2VxZ1VuQmVNYlJONU1aQmR1bWpHbzJlMkd2S0dfX3ZCOUFWTWVfSThaT2VzVDBmMi1vVTdpMzZYMWJpWjB2R2djMHNNd3RPOHhud1NqLUNNRUd4ZTBPWnQ1NFZ4RktIalF1T0hDSDJOcFBpOGc5ZXA4MTh0ZmRBTTBETExNVHpiODJBWENZcFg5TDRYS1Z1Q1JvQzVRWjQxRzA5bWJRaXgwZ1dhaUg2bTI1X1diOF9RTnEzd0kzQkN3TnZWcFp4Rjk1WHJNTzIzWXF2MFFZVFo1OC0zQ0RaWVNyaWxpZ01hZGFfMXNTc2J0S2c5dDZJdFJ0dFQzSlRWYVN6LVBT0gGSAkFVX3lxTE96QmxQWjVVdVJrV1I3SFpZci04UDh4RWg2SjFDMzFiUVlFdWFqQTlKSjJsZHNLNUNNbnNTNUtDRUUzNF9pRkN2blo0R2FUc3poSTR4ajVUd1MwMkZ4WGxLaTNzOVltMGtGZ2tPYjdQTGhSaHZnMnFlZnBadXphZ1dKQzd4UUV1YVNQTUZEZmpzejNtcVVZd0lqQVVGWm0wT3lRQnRJWjJ1aUtsWTNla3lpbG13TENSRWVEUWhwN1lEdEJNNnpUVkUwLW5CVklVQUliN1FYYmxxdUt3ZkYyWDc3ZXNNcnZqdW9zTXF2dlJoNGVwYUNEcnEzZ2JtZmxUcE92NFhpVFBaM2FGX1V3SmZsZUE?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Livemint on 2026-12-30. Corporate development in Corporate Action & M&A.",
       "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
       "thesis_impact": "Bullish",
       "opportunities": "Positive operational and institutional sentiment momentum.",

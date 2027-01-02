@@ -7,7 +7,7 @@
   "change": 1.52,
   "change_percent": 0.72,
   "prev_close": 211.81,
-  "fifty_two_week_high": 381,
+  "fifty_two_week_high": 377.65,
   "fifty_two_week_low": 205.99,
   "currency": "INR",
   "canvas_categories": {
@@ -16,7 +16,7 @@
     "competitor_news": "Peer performance and market share movements.",
     "government_policy_changes": "Policy environment remains supportive for domestic industry.",
     "raw_material_changes": "Input cost trends monitored against operating margins.",
-    "order_inflow_changes": "(2026-12-26) RailTel Secures Rs 40.50 Crore Work Order for Digitisation of 45 Crore Judicial Record Pages [Dalal Street Investment Journal]",
+    "order_inflow_changes": "(2026-12-31) Ref: RailTel/Sectt/21/SE/S-16 Date: 31-Dec-2026 Sub: Intimation regarding major order secured. Dear Sir/Madam, Pursuant to Regul [BSE India]",
     "demand_cycle_changes": "Demand trends across institutional and retail segments.",
     "management_commentary": "Quarterly guidance and management strategic updates.",
     "institutional_activity": "FII/DII holding changes and block trading trends.",
@@ -55,8 +55,24 @@
       "hidden_implications": "Information verified directly from Dailyhunt publication."
     },
     {
+      "date": "2027-01-01",
+      "headline": "Live Business Associations Tenders In Railtel Corporation Of India Limited 2027",
+      "category": "Strategic Corporate News",
+      "source_name": "Tender247",
+      "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUM5SkVYRGlaeVpRMjBOVk9VaEpOak0zSFFBZzVZVi1xZDU5SW1lVk5xZGlzbllDWFJqbi14eFhWZ1AyNzAyYVQxR0hqMmNoT2l4bmxRYUZEaWZ2TUtVblg4dk8xcnVaVUtvV3Jiel93WHBsNjZYTVZLdVJxQjlpdWtuWVo2VW9JT3VORFZyS0dtdENJM3pwSzRWTHM2alBycW5VdjNWNWtTdEdZZk95UzNpbw?oc=5",
+      "sentiment": "Neutral",
+      "importance_score": 6,
+      "short_term_impact": "Reported by Tender247 on 2027-01-01. Corporate development in Strategic Corporate News.",
+      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
+      "thesis_impact": "Neutral",
+      "opportunities": "Monitoring risk factors and entry levels.",
+      "risks": "Broad market swings and execution risk.",
+      "red_flags": "None",
+      "hidden_implications": "Information verified directly from Tender247 publication."
+    },
+    {
       "date": "2026-12-31",
-      "headline": "RailTel secures \u20b927 crore order from Department of Posts for last-mile delivery services",
+      "headline": "RailTel secures ₹27 crore order from Department of Posts for last-mile delivery services",
       "category": "Order Inflows & Contracts",
       "source_name": "CNBC TV18",
       "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaGdhVG9aTjJBUzhJRzZCdkFjcUpPYXVvSjMyMHJkTUtxcUVWUFF2cG4wRVJaUWhCcURjek1VaUZXM1A0YU9MeUlscHlocjJDMEl0T19aeEgtMDVOUlZIemN0YkZTdE9NM0VnYTV6NUVUd2tZOTJRb2RoeVJiRW5vYkdJaXFCaDkwQVNfcDVUd0V5cm1JOUZzdHBTS0pRSFY3LTY1dDByUnRmMWhaUG1UTGtpdGJjQ0RYMk5oOEY2aWJkRFZ2Rl9UMTRuMjVobW10MFpHNTAyR2dtVTdEbWhr?oc=5",
@@ -101,22 +117,6 @@
       "risks": "Near-term market volatility or earnings/regulatory headwind.",
       "red_flags": "None",
       "hidden_implications": "Information verified directly from CNBC TV18 publication."
-    },
-    {
-      "date": "2026-12-26",
-      "headline": "RailTel Secures Rs 40.50 Crore Work Order for Digitisation of 45 Crore Judicial Record Pages",
-      "category": "Order Inflows & Contracts",
-      "source_name": "Dalal Street Investment Journal",
-      "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMUFBeE83SEpqQ3Z3SHNhWnBaVHU0SElKaTRDamxTaHVtMGs1Ry14dnRxdGlPZzNVbzJYcVItN2hSRnYtUmw4cUlqMWtWaTZjZHh1MlNhYVVKOExRT3N0dzhtX09kMWVpYVhidF9DVmw0QnphUktvMHFtYXhlUXdfWDNUX29HYnJlVUc2V3Ftd0NxWjlQYVNLR3h3LTNma2FBVWJYMm5PcFk0dUQ3MWlCanVvT01naWxIVEoyYWlxUGtBN19idG5PbWVyZ1A4ZEFtcDNnSjlxNA?oc=5",
-      "sentiment": "Bullish",
-      "importance_score": 7,
-      "short_term_impact": "Reported by Dalal Street Investment Journal on 2026-12-26. Corporate development in Order Inflows & Contracts.",
-      "long_term_impact": "Operational and fundamental impact tracked against long-term sector trends.",
-      "thesis_impact": "Bullish",
-      "opportunities": "Positive operational and institutional sentiment momentum.",
-      "risks": "Broad market swings and execution risk.",
-      "red_flags": "None",
-      "hidden_implications": "Information verified directly from Dalal Street Investment Journal publication."
     }
   ]
 }
